@@ -6252,3 +6252,16 @@
 {"t":"2026-11-28T23:33:14.875Z","kind":"list","domain":"ai","subtopic":"federated-learning","letter":"S","added":0}
 {"t":"2026-11-28T23:33:15.024Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
 {"t":"2026-11-28T23:33:23.902Z","kind":"word","outcome":"published","domain":"ai","subtopic":"federated-learning","term":"Multi-access edge computing","reason":null}
+{"t":"2026-11-28T23:33:29.572Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-11-28T23:33:39.826Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-28T23:34:02.530Z","kind":"list","domain":"ai","subtopic":"federated-learning","letter":"M","added":9}
+{"t":"2026-11-28T23:34:07.925Z","kind":"word","outcome":"held","domain":"ai","subtopic":"federated-learning","term":"Model bias","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-28T23:34:09.770Z","kind":"word","outcome":"held","domain":"ai","subtopic":"federated-learning","term":"Model deployment","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-28T23:34:11.939Z","kind":"word","outcome":"held","domain":"ai","subtopic":"federated-learning","term":"Model ensemble","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-28T23:34:15.262Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-11-28T23:34:15.262Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-28T23:34:35.427Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-28T23:34:35.454Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-11-28T23:34:35.454Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-11-28T23:34:55.632Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-11-28T23:34:55.633Z","kind":"limits","term":"Machine learning algorithm","message":"no model available for writer (excluded: OpenAI) google-ai-studio/gemini-3.5-flash: google-ai-studio HTTP 429; google-ai-studio/gemini-3.6-flash: google-ai-studio HTTP 429"}
