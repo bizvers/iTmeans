@@ -1,0 +1,15 @@
+{
+  "id": "w-3kbvcjbx",
+  "status": "held",
+  "term": "Hyperbolic tangent",
+  "domain": "ai",
+  "subtopic": "reinforcement-learning",
+  "slug": "hyperbolic-tangent",
+  "hold_reason": "review: NVIDIA: Hindi meaning incorrectly describes it as a softmax function; tanh outputs (-1,1) and is not a softmax function",
+  "objections": [
+    "NVIDIA: Hindi meaning incorrectly describes it as a softmax function; tanh outputs (-1,1) and is not a softmax function",
+    "Alibaba: Definition is incorrect; it is not a 'softmax function' (softmax is a different activation function).",
+    "Google: The definition calls it a 'softmax function', which is incorrect. Tanh maps values to [-1, 1], whereas softmax maps a vector to a probability distribution summing to 1."
+  ],
+  "created_at": "2026-11-28"
+}
