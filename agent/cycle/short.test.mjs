@@ -279,6 +279,27 @@ test("a share left unwritten because a free limit ran out does not count against
   } finally { delete globalThis.__mockWriterBudget; }
 });
 
+test("a letter below its minimum is counted too, and closed only after 6 empty rounds (not 3)", async () => {
+  set({ current_topic: "video-editing/color", topic_defaults: { review_every: 100000 }, topic_rules: { "video-editing/color": { min: 1000, max: 2000 } } });
+  writeJson(P.pause, { paused: false, reason: "", at: "" });
+  const p0 = loadProgress();
+  p0.letter_fails = {}; p0.exhausted = {}; p0.done_topics = (p0.done_topics ?? []).filter((k) => k !== "video-editing/color");
+  const { saveProgress } = await import("./lib.mjs");
+  saveProgress(p0);
+  globalThis.__mockNoSource = /./;
+  try {
+    const { saveProgress: save } = await import("./lib.mjs");
+    const seeded = async (n) => { // every letter already has n empty rounds; one more round
+      const p = loadProgress(); p.letter_fails = { "video-editing/color": Object.fromEntries([..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((l) => [l, n])) };
+      p.exhausted = {}; p.done_topics = (p.done_topics ?? []).filter((k) => k !== "video-editing/color"); save(p);
+      await runCycle({ mock: true, maxPerRun: 26 });
+      return (loadProgress().exhausted["video-editing/color"] ?? []).length;
+    };
+    const at4 = await seeded(4), at5 = await seeded(5);
+    assert.ok(at5 > at4, `a below-minimum letter closes on its 6th empty round, not before (${at4} closed after 5, ${at5} after 6)`);
+  } finally { delete globalThis.__mockNoSource; }
+});
+
 function workflowCountsListedAsMoved() {
   return /r\.topicDone\|\|r\.listed/.test(readFileSync(".github/workflows/hourly-cycle.yml", "utf8"));
 }
