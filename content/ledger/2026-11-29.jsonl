@@ -3212,3 +3212,12 @@
 {"t":"2026-11-29T17:40:06.555Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
 {"t":"2026-11-29T17:40:06.555Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
 {"t":"2026-11-29T17:40:08.012Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"NetCDF","reason":null}
+{"t":"2026-11-29T17:40:20.662Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized utility","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:40:20.668Z","kind":"letter-closed","domain":"programming-languages","subtopic":"python","letter":"U","words":19}
+{"t":"2026-11-29T17:40:20.912Z","kind":"topic-done","domain":"programming-languages","subtopic":"python","words":461}
+{"t":"2026-11-29T17:40:20.912Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:40:41.029Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-11-29T17:40:41.029Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:40:47.801Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list","message":"google-ai-studio HTTP 503"}
+{"t":"2026-11-29T17:40:47.801Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-11-29T17:41:21.095Z","kind":"suggest","domain":"programming-languages","topics":["rust","swift"]}
