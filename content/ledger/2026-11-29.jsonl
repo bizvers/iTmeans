@@ -907,3 +907,9 @@
 {"t":"2026-11-29T02:12:45.152Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Global scope","reason":null}
 {"t":"2026-11-29T02:12:45.164Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Newline","reason":null}
 {"t":"2026-11-29T02:12:45.178Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Border-spacing","reason":null}
+{"t":"2026-11-29T02:12:57.593Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"css","term":"Responsive table","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T02:12:57.599Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-29T02:13:17.729Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T02:13:17.729Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T02:13:37.862Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T02:13:37.862Z","kind":"limits","term":"Inline-level","message":"no model available for writer (excluded: Google,NVIDIA,Alibaba,Zhipu AI,Mistral AI,Meta) groq/openai/gpt-oss-20b: groq HTTP 429; groq/openai/gpt-oss-120b: groq HTTP 429"}
