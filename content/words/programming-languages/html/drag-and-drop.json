@@ -16,7 +16,15 @@
   "status": "published",
   "source_url": "https://en.wikipedia.org/wiki/Drag_and_drop",
   "written_by": "nvidia-nim/nvidia/nemotron-3.5-lightning-30b-a3b",
-  "checked_by": [],
+  "checked_by": [
+    "groq/openai/gpt-oss-20b",
+    "nvidia-nim/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "cloudflare-workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct"
+  ],
   "created_at": "2026-11-16",
-  "checked_at": null
+  "checked_at": "2026-11-29",
+  "review_objections": [
+    "Alibaba: Kind is listed as 'tool', but it is a user interaction pattern or API feature, not a tool.",
+    "Google: 'Tool' is an incorrect classification; it is a feature or API, not a software tool."
+  ]
 }
