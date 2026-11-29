@@ -3047,3 +3047,252 @@
 {"t":"2026-11-29T17:18:03.691Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
 {"t":"2026-11-29T17:19:17.703Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
 {"t":"2026-11-29T17:22:02.372Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-11-29T17:26:29.803Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:26:32.192Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:26:33.875Z","kind":"list","domain":"programming-languages","subtopic":"python","letter":"S","added":7}
+{"t":"2026-11-29T17:26:58.946Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:27:19.045Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-11-29T17:27:19.045Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:27:19.707Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:27:20.874Z","kind":"list","domain":"programming-languages","subtopic":"python","letter":"E","added":3}
+{"t":"2026-11-29T17:28:34.412Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:28:35.234Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:28:36.270Z","kind":"list","domain":"programming-languages","subtopic":"python","letter":"H","added":15}
+{"t":"2026-11-29T17:28:46.567Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:28:47.874Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list","message":"google-ai-studio HTTP 503"}
+{"t":"2026-11-29T17:28:47.874Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:28:48.413Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-11-29T17:29:38.274Z","kind":"list","domain":"programming-languages","subtopic":"python","letter":"J","added":10}
+{"t":"2026-11-29T17:30:50.418Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Jupyter Server Config","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:30:55.528Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized framework","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:30:59.141Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Exception handling in Python","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:31:03.340Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Jupyter Server Metrics","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:31:06.049Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Numpy.linspace","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:31:09.654Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized library","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:31:21.831Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Numpy.mean","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:31:27.943Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized module","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:31:28.822Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-11-29T17:31:28.823Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T17:31:28.823Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T17:31:28.823Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-11-29T17:31:28.824Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-11-29T17:31:28.824Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-11-29T17:31:49.027Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-11-29T17:31:49.044Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-11-29T17:32:19.529Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-11-29T17:34:42.266Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-11-29T17:36:00.280Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"High-level programming language","reason":null}
+{"t":"2026-11-29T17:36:00.301Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Exec","reason":null}
+{"t":"2026-11-29T17:36:00.322Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Main function","reason":null}
+{"t":"2026-11-29T17:36:00.342Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Binary search algorithm","reason":null}
+{"t":"2026-11-29T17:36:00.365Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Import","reason":null}
+{"t":"2026-11-29T17:36:00.387Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"PySide","reason":null}
+{"t":"2026-11-29T17:36:00.407Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"ASGI","reason":null}
+{"t":"2026-11-29T17:36:00.428Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Hypertext","reason":null}
+{"t":"2026-11-29T17:36:00.447Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"pytest","reason":null}
+{"t":"2026-11-29T17:36:00.464Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Bitwise operation","reason":null}
+{"t":"2026-11-29T17:36:00.481Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Linear regression","reason":null}
+{"t":"2026-11-29T17:36:00.499Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Truthiness","reason":null}
+{"t":"2026-11-29T17:36:00.516Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Function pointer","reason":null}
+{"t":"2026-11-29T17:36:00.538Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Memory allocation","reason":null}
+{"t":"2026-11-29T17:36:00.556Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Wildcard import","reason":null}
+{"t":"2026-11-29T17:36:00.574Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Elasticsearch","reason":null}
+{"t":"2026-11-29T17:36:00.593Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Named tuple","reason":null}
+{"t":"2026-11-29T17:36:00.612Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Immutable","reason":null}
+{"t":"2026-11-29T17:36:00.630Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"WebOb","reason":null}
+{"t":"2026-11-29T17:36:00.649Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Google Cloud Functions","reason":null}
+{"t":"2026-11-29T17:36:00.667Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"NLTK","reason":null}
+{"t":"2026-11-29T17:36:00.685Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Undo","reason":null}
+{"t":"2026-11-29T17:36:00.702Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"File sharing","reason":null}
+{"t":"2026-11-29T17:36:00.719Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Nose","reason":null}
+{"t":"2026-11-29T17:36:00.741Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Wheel (package format)","reason":null}
+{"t":"2026-11-29T17:36:00.758Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Hypothesis","reason":null}
+{"t":"2026-11-29T17:36:00.779Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Route","reason":null}
+{"t":"2026-11-29T17:36:00.796Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Chameleon (template engine)","reason":null}
+{"t":"2026-11-29T17:36:00.817Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"JAX (machine learning library)","reason":null}
+{"t":"2026-11-29T17:36:00.835Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Static typing","reason":null}
+{"t":"2026-11-29T17:36:00.853Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"File extension","reason":null}
+{"t":"2026-11-29T17:36:00.873Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Caffe (deep learning framework)","reason":null}
+{"t":"2026-11-29T17:36:00.893Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Jinja2","reason":null}
+{"t":"2026-11-29T17:36:00.910Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Appium","reason":null}
+{"t":"2026-11-29T17:36:00.929Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"HTTPS","reason":null}
+{"t":"2026-11-29T17:36:00.948Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"OOP","reason":null}
+{"t":"2026-11-29T17:36:00.967Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Werkzeug","reason":null}
+{"t":"2026-11-29T17:36:00.990Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Google Cloud Platform","reason":null}
+{"t":"2026-11-29T17:36:01.010Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Operator (computer programming)","reason":null}
+{"t":"2026-11-29T17:36:01.027Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Astropy","reason":null}
+{"t":"2026-11-29T17:36:01.045Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Index","reason":null}
+{"t":"2026-11-29T17:36:01.063Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Statement (computer science)","reason":null}
+{"t":"2026-11-29T17:36:01.081Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Extensible","reason":null}
+{"t":"2026-11-29T17:36:01.100Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Literal","reason":null}
+{"t":"2026-11-29T17:36:01.117Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Type alias","reason":null}
+{"t":"2026-11-29T17:36:01.135Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"File encryption","reason":null}
+{"t":"2026-11-29T17:36:01.153Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Host","reason":null}
+{"t":"2026-11-29T17:36:01.172Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"HTTP","reason":null}
+{"t":"2026-11-29T17:36:01.191Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Unbound variable","reason":null}
+{"t":"2026-11-29T17:36:01.208Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"File server","reason":null}
+{"t":"2026-11-29T17:36:01.225Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Mamba (package manager)","reason":null}
+{"t":"2026-11-29T17:36:01.243Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Tkinter","reason":null}
+{"t":"2026-11-29T17:36:01.262Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Extension module","reason":null}
+{"t":"2026-11-29T17:36:01.280Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Mapping (computer science)","reason":null}
+{"t":"2026-11-29T17:36:01.297Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Truth value","reason":null}
+{"t":"2026-11-29T17:36:01.315Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Google Cloud Pub/Sub","reason":null}
+{"t":"2026-11-29T17:36:01.332Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Python (programming language)","reason":null}
+{"t":"2026-11-29T17:36:01.350Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Black (software)","reason":null}
+{"t":"2026-11-29T17:36:01.368Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Instance","reason":null}
+{"t":"2026-11-29T17:36:01.386Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Router","reason":null}
+{"t":"2026-11-29T17:36:01.404Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"File locking","reason":null}
+{"t":"2026-11-29T17:36:01.422Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Google BigQuery","reason":null}
+{"t":"2026-11-29T17:36:01.440Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Timeout","reason":null}
+{"t":"2026-11-29T17:36:01.458Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Executable file","reason":null}
+{"t":"2026-11-29T17:36:01.475Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"python","term":"Lifecycle","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-11-29T17:36:01.493Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Superclass","reason":null}
+{"t":"2026-11-29T17:36:01.511Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"python","term":"Chain of responsibility pattern","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-11-29T17:36:01.528Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"python","term":"Line continuation","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-11-29T17:36:01.545Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Shell (computing)","reason":null}
+{"t":"2026-11-29T17:36:01.563Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"File upload","reason":null}
+{"t":"2026-11-29T17:36:01.580Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"python","term":"Optimization (computer science)","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-11-29T17:36:01.598Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Asyncio","reason":null}
+{"t":"2026-11-29T17:36:01.615Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Hash map","reason":null}
+{"t":"2026-11-29T17:36:01.632Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Python Package Index","reason":null}
+{"t":"2026-11-29T17:36:01.650Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Enumerate","reason":null}
+{"t":"2026-11-29T17:36:01.667Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"File manager","reason":null}
+{"t":"2026-11-29T17:36:01.686Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Nested function","reason":null}
+{"t":"2026-11-29T17:36:01.703Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"CatBoost","reason":null}
+{"t":"2026-11-29T17:36:01.720Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Job queue","reason":null}
+{"t":"2026-11-29T17:36:01.739Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Return statement","reason":null}
+{"t":"2026-11-29T17:36:01.756Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Bison (parser)","reason":null}
+{"t":"2026-11-29T17:36:01.775Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Indentation","reason":null}
+{"t":"2026-11-29T17:36:01.793Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Root directory","reason":null}
+{"t":"2026-11-29T17:36:01.810Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Chainer","reason":null}
+{"t":"2026-11-29T17:36:01.827Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Memory address","reason":null}
+{"t":"2026-11-29T17:36:01.846Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Wildcard","reason":null}
+{"t":"2026-11-29T17:36:01.864Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Google Cloud Run","reason":null}
+{"t":"2026-11-29T17:36:01.882Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Ordered dictionary","reason":null}
+{"t":"2026-11-29T17:36:39.268Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"JupyterHub API","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:36:46.715Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Numpy.ndarray","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:36:48.281Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized package","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:36:50.993Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"JupyterHub Auth","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:36:53.723Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Numpy.sum","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:36:56.098Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-29T17:36:56.099Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-11-29T17:36:56.100Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T17:36:56.100Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-11-29T17:36:56.101Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-11-29T17:36:56.101Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-11-29T17:37:16.384Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-11-29T17:37:17.007Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-11-29T17:37:17.027Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Chain of responsibility pattern","reason":null}
+{"t":"2026-11-29T17:37:17.046Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Lifecycle","reason":null}
+{"t":"2026-11-29T17:37:17.064Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Uninitialized object","reason":null}
+{"t":"2026-11-29T17:37:17.081Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Uninitialized pointer","reason":null}
+{"t":"2026-11-29T17:37:17.098Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"External memory","reason":null}
+{"t":"2026-11-29T17:37:35.574Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:37:37.956Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:37:39.415Z","kind":"list","domain":"programming-languages","subtopic":"python","letter":"N","added":5}
+{"t":"2026-11-29T17:37:46.954Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"JupyterHub Config","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:37:48.768Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Numpy.zeros","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:37:50.545Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"JupyterHub Deployment","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:37:53.543Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized struct","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:37:53.550Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-29T17:37:53.551Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-11-29T17:37:53.551Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T17:38:13.667Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T17:38:13.667Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T17:39:23.552Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-11-29T17:39:23.552Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-11-29T17:39:24.220Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Optimization (computer science)","reason":null}
+{"t":"2026-11-29T17:39:24.239Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Line continuation","reason":null}
+{"t":"2026-11-29T17:39:24.256Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"Ncurses","reason":null}
+{"t":"2026-11-29T17:39:42.506Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"JupyterHub Logging","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:39:44.308Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"JupyterHub Monitoring","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:39:46.427Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized tool","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:39:46.433Z","kind":"letter-closed","domain":"programming-languages","subtopic":"python","letter":"J","words":18}
+{"t":"2026-11-29T17:39:46.434Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-29T17:40:06.555Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T17:40:06.555Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T17:40:08.012Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"python","term":"NetCDF","reason":null}
+{"t":"2026-11-29T17:40:20.662Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"python","term":"Uninitialized utility","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T17:40:20.668Z","kind":"letter-closed","domain":"programming-languages","subtopic":"python","letter":"U","words":19}
+{"t":"2026-11-29T17:40:20.912Z","kind":"topic-done","domain":"programming-languages","subtopic":"python","words":461}
+{"t":"2026-11-29T17:40:20.912Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:40:41.029Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-11-29T17:40:41.029Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:40:47.801Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list","message":"google-ai-studio HTTP 503"}
+{"t":"2026-11-29T17:40:47.801Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-11-29T17:41:21.095Z","kind":"suggest","domain":"programming-languages","topics":["rust","swift"]}
+{"t":"2026-11-29T17:41:27.967Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:41:48.170Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-11-29T17:41:48.170Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:42:54.547Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:42:58.079Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"A","added":24}
+{"t":"2026-11-29T17:42:58.849Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"B","added":20}
+{"t":"2026-11-29T17:42:59.476Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"C","added":11}
+{"t":"2026-11-29T17:43:00.227Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"D","added":19}
+{"t":"2026-11-29T17:43:00.891Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"E","added":14}
+{"t":"2026-11-29T17:43:01.688Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"F","added":21}
+{"t":"2026-11-29T17:43:01.689Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"list"}
+{"t":"2026-11-29T17:45:56.527Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:45:59.242Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"G","added":18}
+{"t":"2026-11-29T17:46:00.104Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"H","added":22}
+{"t":"2026-11-29T17:46:00.906Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"I","added":20}
+{"t":"2026-11-29T17:46:01.583Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"J","added":12}
+{"t":"2026-11-29T17:46:02.411Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"K","added":20}
+{"t":"2026-11-29T17:46:03.284Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"L","added":22}
+{"t":"2026-11-29T17:46:03.284Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:46:06.268Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-11-29T17:49:49.056Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"M","added":16}
+{"t":"2026-11-29T17:49:49.804Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"N","added":13}
+{"t":"2026-11-29T17:49:50.583Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"O","added":16}
+{"t":"2026-11-29T17:49:51.420Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"P","added":20}
+{"t":"2026-11-29T17:49:52.012Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"Q","added":9}
+{"t":"2026-11-29T17:49:52.814Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"R","added":18}
+{"t":"2026-11-29T17:49:52.814Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-11-29T17:53:52.817Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-11-29T17:53:52.817Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:53:56.016Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-29T17:53:56.674Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list","message":"google-ai-studio HTTP 503"}
+{"t":"2026-11-29T17:53:56.674Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-11-29T17:56:37.421Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:56:39.918Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-11-29T17:56:40.081Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list","message":"nvidia-nim HTTP 502"}
+{"t":"2026-11-29T17:56:40.081Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:56:45.154Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"S","added":3}
+{"t":"2026-11-29T17:56:45.784Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"T","added":11}
+{"t":"2026-11-29T17:56:46.551Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"U","added":19}
+{"t":"2026-11-29T17:56:47.168Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"V","added":10}
+{"t":"2026-11-29T17:56:47.695Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"W","added":4}
+{"t":"2026-11-29T17:56:48.148Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"X","added":1}
+{"t":"2026-11-29T17:56:48.148Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T17:57:08.276Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-11-29T17:57:08.276Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-11-29T17:57:13.294Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T17:57:14.750Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"Y","added":0}
+{"t":"2026-11-29T17:57:15.212Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"Z","added":2}
+{"t":"2026-11-29T18:07:58.049Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Callback hell","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:10.633Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Uncaught abort error","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:15.608Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Zero-fill right shift","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:17.419Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Alpine.js","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:25.733Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Quokka.js","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:28.419Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Uncaught aggregate error","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:32.634Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Web Library","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:42.227Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Nodemon","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:47.330Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Type guard","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:48.798Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Uncaught assertion error","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:50.917Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"View component","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:08:56.631Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Laravel Cashier","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:09:05.071Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Uncaught compile error","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:09:09.242Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Web Tool","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:09:14.612Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"javascript","term":"Event cancelable","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T18:09:15.133Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-11-29T18:09:15.134Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-11-29T18:09:15.134Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T18:09:15.135Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T18:09:15.135Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-11-29T18:09:17.894Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T18:09:20.395Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-11-29T18:09:20.395Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-11-29T18:09:35.423Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-11-29T18:09:41.476Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T18:10:01.575Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T18:10:29.175Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
