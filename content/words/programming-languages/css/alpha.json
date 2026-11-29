@@ -16,7 +16,14 @@
   "status": "published",
   "source_url": "https://developer.mozilla.org/en-US/docs/Glossary/Alpha",
   "written_by": "nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b",
-  "checked_by": [],
+  "checked_by": [
+    "google-ai-studio/gemini-3.1-flash-lite",
+    "nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b",
+    "cloudflare-workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct"
+  ],
   "created_at": "2026-11-29",
-  "checked_at": null
+  "checked_at": "2026-11-29",
+  "review_objections": [
+    "Alibaba: Kind 'term' is acceptable, but topic 'css' is weak; Alpha is a general color concept, though used in CSS. However, the definition is fine. Wait, looking closer: 'Alpha' is not a CSS property name, it's a component of color. The entry is borderline but acceptable as a concept. Let's look for clearer errors."
+  ]
 }
