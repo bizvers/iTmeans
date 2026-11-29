@@ -16,7 +16,14 @@
   "status": "published",
   "source_url": "https://en.wikipedia.org/wiki/GNU_Bison",
   "written_by": "nvidia-nim/nvidia/nemotron-3.5-lightning-30b-a3b",
-  "checked_by": [],
+  "checked_by": [
+    "nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b",
+    "groq/qwen/qwen3.8-27b"
+  ],
   "created_at": "2026-11-29",
-  "checked_at": null
+  "checked_at": "2026-11-29",
+  "review_objections": [
+    "Google: Bison is a parser generator tool, but it is not a Python-specific tool; it is primarily associated with C/C++.",
+    "Zhipu AI: Topic is listed as python, but Bison is a C/C++ parser generator."
+  ]
 }
