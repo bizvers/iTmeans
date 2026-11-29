@@ -4112,3 +4112,34 @@
 {"t":"2026-11-29T21:07:38.977Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"javascript","term":"WebXR","reason":"kind.hi must be a short Devanagari word"}
 {"t":"2026-11-29T21:07:38.997Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"javascript","term":"isNaN","reason":null}
 {"t":"2026-11-29T21:07:39.016Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"javascript","term":"Worker","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-11-29T21:07:58.975Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-11-29T21:07:59.003Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-11-29T21:07:59.004Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-11-29T21:07:59.004Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-11-29T21:07:59.005Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-11-29T21:08:19.194Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-11-29T21:08:19.194Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-11-29T21:08:19.227Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-11-29T21:08:39.365Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-11-29T21:10:41.548Z","kind":"review","domain":"programming-languages","upto":50,"of":1000,"held":8}
+{"t":"2026-11-29T21:10:53.905Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-11-29T21:10:53.907Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-11-29T21:10:53.907Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-11-29T21:13:53.908Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-11-29T21:13:53.918Z","kind":"review","domain":"programming-languages","upto":100,"of":1000,"held":20}
+{"t":"2026-11-29T21:14:06.358Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-11-29T21:14:06.359Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-11-29T21:15:54.622Z","kind":"review","domain":"programming-languages","upto":150,"of":1000,"held":34}
+{"t":"2026-11-29T21:16:06.945Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-11-29T21:16:06.947Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-11-29T21:17:46.256Z","kind":"review","domain":"programming-languages","upto":200,"of":1000,"held":62}
+{"t":"2026-11-29T21:17:58.412Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-11-29T21:17:58.414Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-11-29T21:19:40.181Z","kind":"review","domain":"programming-languages","upto":250,"of":1000,"held":83}
+{"t":"2026-11-29T21:19:52.335Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-11-29T21:19:52.337Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-11-29T21:22:29.613Z","kind":"review","domain":"programming-languages","upto":300,"of":1000,"held":105}
+{"t":"2026-11-29T21:22:41.766Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-11-29T21:22:41.767Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-11-29T21:22:43.058Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-11-29T21:22:43.058Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
