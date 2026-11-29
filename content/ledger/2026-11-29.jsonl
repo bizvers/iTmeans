@@ -883,3 +883,33 @@
 {"t":"2026-11-29T02:09:37.258Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"mask","reason":null}
 {"t":"2026-11-29T02:09:37.273Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Grid-column","reason":null}
 {"t":"2026-11-29T02:09:37.286Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Virtual machine","reason":null}
+{"t":"2026-11-29T02:10:55.180Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T02:10:57.630Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T02:10:58.437Z","kind":"list","domain":"programming-languages","subtopic":"css","letter":"N","added":9}
+{"t":"2026-11-29T02:11:21.555Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"css","term":"inline-grid","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T02:11:23.662Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"css","term":"Responsive navigation","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T02:11:24.882Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-29T02:11:24.883Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-11-29T02:11:24.883Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T02:11:24.884Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-11-29T02:11:24.884Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-11-29T02:11:24.884Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-11-29T02:11:24.885Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-11-29T02:11:45.011Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T02:11:45.011Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T02:12:44.976Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Name","reason":null}
+{"t":"2026-11-29T02:12:44.990Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Transition-duration","reason":null}
+{"t":"2026-11-29T02:12:45.004Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"First-line","reason":null}
+{"t":"2026-11-29T02:12:45.096Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"image-orientation","reason":null}
+{"t":"2026-11-29T02:12:45.111Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Scroll-snap-type","reason":null}
+{"t":"2026-11-29T02:12:45.125Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Alpha","reason":null}
+{"t":"2026-11-29T02:12:45.139Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Grid-auto-columns","reason":null}
+{"t":"2026-11-29T02:12:45.152Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Global scope","reason":null}
+{"t":"2026-11-29T02:12:45.164Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Newline","reason":null}
+{"t":"2026-11-29T02:12:45.178Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"css","term":"Border-spacing","reason":null}
+{"t":"2026-11-29T02:12:57.593Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"css","term":"Responsive table","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-11-29T02:12:57.599Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-29T02:13:17.729Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T02:13:17.729Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T02:13:37.862Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T02:13:37.862Z","kind":"limits","term":"Inline-level","message":"no model available for writer (excluded: Google,NVIDIA,Alibaba,Zhipu AI,Mistral AI,Meta) groq/openai/gpt-oss-20b: groq HTTP 429; groq/openai/gpt-oss-120b: groq HTTP 429"}
