@@ -4435,3 +4435,15 @@
 {"t":"2026-11-29T22:28:00.720Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
 {"t":"2026-11-29T22:28:20.817Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
 {"t":"2026-11-29T22:28:20.841Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"javascript","term":"Keydown","reason":null}
+{"t":"2026-11-29T22:28:40.588Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-29T22:28:43.035Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-11-29T22:29:47.699Z","kind":"list","domain":"programming-languages","subtopic":"javascript","letter":"K","added":0}
+{"t":"2026-11-29T22:29:51.837Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-11-29T22:29:51.839Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-29T22:30:11.973Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-29T22:30:11.973Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-29T22:30:13.074Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"javascript","term":"Keyup","reason":null}
+{"t":"2026-11-29T22:30:13.093Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"javascript","term":"Keyboard shortcut","reason":null}
+{"t":"2026-11-29T22:30:13.335Z","kind":"topic-done","domain":"programming-languages","subtopic":"javascript","words":446}
+{"t":"2026-11-29T22:30:13.336Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-29T22:30:14.163Z","kind":"suggest","domain":"programming-languages","topics":["php"]}
