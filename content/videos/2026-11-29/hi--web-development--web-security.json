@@ -1,0 +1,57 @@
+{
+  "id": "v-hi-websec01",
+  "date": "2026-11-29",
+  "lang": "hi",
+  "article": "content/articles/2026-11-29/web-development--web-security.json",
+  "domain": "web-development",
+  "subtopic": "web-security",
+  "path": "वेब डेवलपमेंट › वेब सुरक्षा",
+  "hook": {
+    "say": "आपका पासवर्ड कैसे चोरी होता है?",
+    "show": ["आपका पासवर्ड", "कैसे चोरी होता है?"],
+    "shots": [
+      { "clip": "silent-thief-leaning-out-of-a-house-window-31379", "ss": 0.9, "x": 0.26, "grade": "gamma:1.4" }
+    ]
+  },
+  "words": [
+    { "id": "w-spuk5b7t", "term": "Phishing", "letter": "P", "pron": "फिशिंग", "kind": "हमला",
+      "meaning": "झूठे ईमेल से उपयोगकर्ता का डेटा चुराना।",
+      "say": "चोर बैंक या कंपनी के नाम से झूठा ईमेल भेजता है; नक़ली साइट पर डाला पासवर्ड उसके पास पहुँचता है। इसे फिशिंग कहते हैं।",
+      "shots": [
+        { "clip": "typing-on-a-laptop-close-up-1781", "ss": 0, "x": 0.28, "grade": "none", "label": "झूठा ईमेल, नक़ली साइट" },
+        { "clip": "close-up-shot-of-a-person-typing-on-a-laptop-1808", "ss": 0, "x": 0.43, "grade": "none", "mode": "cut", "at": 4.2, "label": "पासवर्ड सीधे चोर के पास", "tone": "warn" }
+      ] },
+    { "id": "w-7htfdskc", "term": "Brute-force attack", "letter": "B", "pron": "ब्रूट-फोर्स अटैक", "kind": "हमला",
+      "meaning": "पासवर्ड का अनुमान लगाकर सिस्टम को हैक करने की विधि।",
+      "say": "दूसरा रास्ता ब्रूट-फोर्स अटैक है: एक प्रोग्राम ढेरों पासवर्ड आज़माता है। छोटा, आसान पासवर्ड जल्दी टूटता है, लंबा बहुत देर में।",
+      "meter": true,
+      "shots": [
+        { "clip": "balaclava-assailant-steals-computer-from-car-31363", "ss": 3, "x": 0.65, "grade": "none", "label": "ढेरों पासवर्ड आज़माना" },
+        { "clip": "balaclava-assailant-steals-computer-from-car-31363", "ss": 3, "x": 0.65, "grade": "none", "mode": "cut", "at": 4.75, "label": "छोटा पासवर्ड: जल्दी टूटता", "tone": "warn", "meter": 0.2 },
+        { "clip": "typing-on-a-laptop-close-up-1781", "ss": 0, "x": 0.72, "grade": "none", "mode": "cut", "at": 6.95, "label": "लंबा पासवर्ड: बहुत देर", "tone": "ok", "meter": 0.95 }
+      ] },
+    { "id": "w-cqyt39bm", "term": "Two-factor authentication", "letter": "T", "pron": "टू-फैक्टर ऑथेंटिकेशन", "kind": "विधि",
+      "meaning": "दो प्रमाणीकरण कारकों से पहुँच सुनिश्चित करना",
+      "say": "बचाव है टू-फैक्टर ऑथेंटिकेशन: पासवर्ड के साथ फ़ोन पर आया एक बार का कोड भी चाहिए। तब अकेले पासवर्ड से चोर नहीं घुस पाता।",
+      "shots": [
+        { "clip": "woman-typing-on-her-cell-phone-43270", "ss": 0, "x": 0.5, "grade": "none", "label": "दूसरा ताला: फ़ोन पर कोड" },
+        { "clip": "silent-thief-leaning-out-of-a-house-window-31379", "ss": 0, "x": 0.32, "grade": "none", "mode": "wipe", "at": 5.6, "label": "सिर्फ़ पासवर्ड से नहीं घुसता", "tone": "ok" }
+      ] }
+  ],
+  "takeaway": {
+    "say": "तो दूसरा ताला दोनों तरह की चोरी से बचाता है।",
+    "steps": ["लंबा पासवर्ड: देर से टूटता", "दूसरा ताला: दोनों से बचाव"],
+    "shot": { "clip": "woman-typing-on-her-cell-phone-43270", "ss": 1.5, "x": 0.5, "grade": "none" }
+  },
+  "footage": [
+    { "clip": "silent-thief-leaning-out-of-a-house-window-31379", "page": "https://mixkit.co/free-stock-video/silent-thief-leaning-out-of-a-house-window-31379/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "typing-on-a-laptop-close-up-1781", "page": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "close-up-shot-of-a-person-typing-on-a-laptop-1808", "page": "https://mixkit.co/free-stock-video/close-up-shot-of-a-person-typing-on-a-laptop-1808/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "balaclava-assailant-steals-computer-from-car-31363", "page": "https://mixkit.co/free-stock-video/balaclava-assailant-steals-computer-from-car-31363/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "woman-typing-on-her-cell-phone-43270", "page": "https://mixkit.co/free-stock-video/woman-typing-on-her-cell-phone-43270/", "licence": "Mixkit Stock Video Free License" }
+  ],
+  "written_by": "anthropic/claude (on order)",
+  "checked_by": ["nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b", "google-ai-studio/gemini-3.5-flash-lite"],
+  "checked_at": "2026-11-29",
+  "status": "checked"
+}
