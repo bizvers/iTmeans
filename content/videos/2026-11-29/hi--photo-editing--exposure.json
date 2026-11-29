@@ -1,0 +1,58 @@
+{
+  "id": "v-hi-phexpo01",
+  "date": "2026-11-29",
+  "lang": "hi",
+  "article": "content/articles/2026-11-29/photo-editing--exposure.json",
+  "domain": "photo-editing",
+  "subtopic": "exposure",
+  "path": "फ़ोटो एडिटिंग › एक्सपोज़र",
+  "hook": {
+    "say": "फ़ोटो की रोशनी कौन तय करता है?",
+    "show": ["फ़ोटो की रोशनी", "कौन तय करता है?"],
+    "shots": [
+      { "clip": "photo-session-of-a-girl-in-the-desert-34405", "ss": 1, "x": 0.5, "grade": "none" }
+    ]
+  },
+  "words": [
+    { "id": "w-86iy7qm2", "term": "Shutter speed", "letter": "S", "pron": "शटर स्पीड", "kind": "सेटिंग",
+      "meaning": "शटर के खुलने का समय जो एक्सपोज़र तय करता है।",
+      "say": "शटर जितनी देर खुला रहे, सेंसर पर उतनी ज़्यादा रोशनी पड़ती है। इसे शटर स्पीड कहते हैं। ज़्यादा देर में हिलती चीज़ें धुँधली हो सकती हैं।",
+      "shots": [
+        { "clip": "pink-flowers-wave-in-the-breeze-1168", "ss": 0, "x": 0.5, "grade": "bright:-0.32", "label": "कम देर खुला: कम रोशनी" },
+        { "clip": "pink-flowers-wave-in-the-breeze-1168", "ss": 0, "x": 0.5, "grade": "none", "mode": "wipe", "at": 2.5, "label": "ज़्यादा देर खुला: ज़्यादा रोशनी", "tone": "ok" }
+      ] },
+    { "id": "w-8ri3hzyp", "term": "Aperture value", "letter": "A", "pron": "एपचर वैल्यू", "kind": "शब्द",
+      "meaning": "लेंस की खोले हुए हिस्से का आकार।",
+      "say": "दूसरी है एपचर वैल्यू, यानी लेंस का छेद कितना खुला है। छेद जितना बड़ा, रोशनी उतनी ज़्यादा; छोटा छेद, कम रोशनी।",
+      "meter": true,
+      "shots": [
+        { "clip": "dsrl-camera-shutter-opening-and-closing-2374", "ss": 0, "x": 0.5, "grade": "none", "label": "लेंस का छेद" },
+        { "clip": "gigantic-field-of-sunflowers-on-a-sunny-day-4881", "ss": 2, "x": 0.5, "grade": "none", "mode": "cut", "at": 4.2, "label": "बड़ा छेद: ज़्यादा रोशनी", "tone": "ok", "meter": 0.9 },
+        { "clip": "gigantic-field-of-sunflowers-on-a-sunny-day-4881", "ss": 2, "x": 0.5, "grade": "bright:-0.32", "mode": "cut", "at": 6.85, "label": "छोटा छेद: कम रोशनी", "meter": 0.15 }
+      ] },
+    { "id": "w-e9za9se8", "term": "ISO speed", "letter": "I", "pron": "आईएसओ स्पीड", "kind": "सेटिंग",
+      "meaning": "सेंसर की रोशनी के प्रति संवेदनशीलता।",
+      "say": "आईएसओ स्पीड बताती है कि सेंसर रोशनी के लिए कितना संवेदनशील है। इसे बढ़ाने से कम रोशनी में फ़ोटो उजली आती है, पर दाने बढ़ते हैं।",
+      "shots": [
+        { "clip": "interior-of-a-department-room-3112", "ss": 0, "x": 0.21, "grade": "gamma:0.75", "label": "कम रोशनी में" },
+        { "clip": "interior-of-a-department-room-3112", "ss": 0, "x": 0.21, "grade": "gamma:1.7", "mode": "wipe", "at": 4.2, "label": "उजली, पर दाने भी", "tone": "warn" }
+      ] }
+  ],
+  "takeaway": {
+    "say": "अच्छी फ़ोटो के लिए तीनों का संतुलन बिठाना पड़ता है।",
+    "steps": ["शटर, एपचर और ISO", "तीनों का संतुलन"],
+    "shot": { "clip": "photoshoot-of-a-girl-posing-in-the-desert-34409", "ss": 3, "x": 0.5, "grade": "none" }
+  },
+  "footage": [
+    { "clip": "photo-session-of-a-girl-in-the-desert-34405", "page": "https://mixkit.co/free-stock-video/photo-session-of-a-girl-in-the-desert-34405/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "pink-flowers-wave-in-the-breeze-1168", "page": "https://mixkit.co/free-stock-video/pink-flowers-wave-in-the-breeze-1168/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "dsrl-camera-shutter-opening-and-closing-2374", "page": "https://mixkit.co/free-stock-video/dsrl-camera-shutter-opening-and-closing-2374/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "gigantic-field-of-sunflowers-on-a-sunny-day-4881", "page": "https://mixkit.co/free-stock-video/gigantic-field-of-sunflowers-on-a-sunny-day-4881/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "interior-of-a-department-room-3112", "page": "https://mixkit.co/free-stock-video/interior-of-a-department-room-3112/", "licence": "Mixkit Stock Video Free License" },
+    { "clip": "photoshoot-of-a-girl-posing-in-the-desert-34409", "page": "https://mixkit.co/free-stock-video/photoshoot-of-a-girl-posing-in-the-desert-34409/", "licence": "Mixkit Stock Video Free License" }
+  ],
+  "written_by": "anthropic/claude (on order)",
+  "checked_by": ["nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b", "google-ai-studio/gemini-3.5-flash-lite"],
+  "checked_at": "2026-11-29",
+  "status": "checked"
+}
