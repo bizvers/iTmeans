@@ -338,3 +338,126 @@
 {"t":"2026-11-30T01:41:55.846Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
 {"t":"2026-11-30T01:42:10.123Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
 {"t":"2026-11-30T01:44:11.026Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-11-30T01:47:12.896Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-30T01:47:15.262Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-11-30T01:47:25.624Z","kind":"list","domain":"programming-languages","subtopic":"c","letter":"J","added":0}
+{"t":"2026-11-30T01:49:02.640Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-11-30T01:49:22.798Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-11-30T01:49:22.798Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-11-30T01:49:23.725Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-11-30T01:53:23.726Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-11-30T01:53:23.726Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-11-30T01:53:24.427Z","kind":"list","domain":"programming-languages","subtopic":"c","letter":"X","added":1}
+{"t":"2026-11-30T01:56:13.496Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"c","term":"XDR","reason":"no trusted source: no MDN page for this term; Wikipedia page is a disambiguation page; no matching Wikipedia page in search"}
+{"t":"2026-11-30T01:56:31.513Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-11-30T01:56:31.514Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-11-30T01:56:31.514Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-30T01:56:31.514Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-11-30T01:56:31.515Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-11-30T01:56:31.515Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-11-30T01:56:31.515Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-11-30T01:56:37.578Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-11-30T01:56:57.747Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-11-30T01:57:33.857Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-11-30T01:57:35.666Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-11-30T01:57:55.828Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-11-30T01:57:55.829Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-11-30T01:59:27.772Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Weakly typed","reason":null}
+{"t":"2026-11-30T01:59:27.791Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Z-function (computer science)","reason":null}
+{"t":"2026-11-30T01:59:27.810Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Pointer to member","reason":null}
+{"t":"2026-11-30T01:59:27.829Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Array data structure","reason":null}
+{"t":"2026-11-30T01:59:27.848Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Hardware interrupt","reason":null}
+{"t":"2026-11-30T01:59:27.869Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Rvalue","reason":null}
+{"t":"2026-11-30T01:59:27.887Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Zilog Z80","reason":null}
+{"t":"2026-11-30T01:59:27.904Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Google Test","reason":null}
+{"t":"2026-11-30T01:59:27.922Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Public","reason":null}
+{"t":"2026-11-30T01:59:27.939Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Automatic variable","reason":null}
+{"t":"2026-11-30T01:59:27.962Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Header-only library","reason":null}
+{"t":"2026-11-30T01:59:27.981Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Type identity","reason":null}
+{"t":"2026-11-30T01:59:27.998Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Exception specification","reason":null}
+{"t":"2026-11-30T01:59:28.014Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Non-virtual function","reason":null}
+{"t":"2026-11-30T01:59:28.031Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"James Coplien","reason":null}
+{"t":"2026-11-30T01:59:28.047Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"XDG","reason":null}
+{"t":"2026-11-30T01:59:28.066Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"New","reason":null}
+{"t":"2026-11-30T01:59:28.084Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Zero-overhead principle","reason":null}
+{"t":"2026-11-30T01:59:28.101Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Gnuplot","reason":null}
+{"t":"2026-11-30T01:59:28.121Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Private","reason":null}
+{"t":"2026-11-30T01:59:28.143Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Xmake","reason":null}
+{"t":"2026-11-30T01:59:28.159Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Flexible array member","reason":null}
+{"t":"2026-11-30T01:59:28.175Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Overhead (computing)","reason":null}
+{"t":"2026-11-30T01:59:28.192Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Wild pointer","reason":null}
+{"t":"2026-11-30T01:59:28.209Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Gprof","reason":null}
+{"t":"2026-11-30T01:59:28.225Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Static member","reason":null}
+{"t":"2026-11-30T01:59:28.242Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Dispatch table","reason":null}
+{"t":"2026-11-30T01:59:28.260Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Memory hierarchy","reason":null}
+{"t":"2026-11-30T01:59:28.280Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Weakly specified","reason":null}
+{"t":"2026-11-30T01:59:28.296Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Whence","reason":null}
+{"t":"2026-11-30T01:59:28.312Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Make (software)","reason":null}
+{"t":"2026-11-30T01:59:28.329Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"XLC","reason":null}
+{"t":"2026-11-30T01:59:28.346Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Facade pattern","reason":null}
+{"t":"2026-11-30T01:59:28.362Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Out of memory","reason":null}
+{"t":"2026-11-30T01:59:28.379Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Wide string","reason":null}
+{"t":"2026-11-30T01:59:28.395Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Eigen (C++ library)","reason":null}
+{"t":"2026-11-30T01:59:28.413Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"New type","reason":null}
+{"t":"2026-11-30T01:59:28.429Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Visual Studio","reason":null}
+{"t":"2026-11-30T01:59:28.445Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Floating-point arithmetic","reason":null}
+{"t":"2026-11-30T01:59:28.462Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Parameter","reason":null}
+{"t":"2026-11-30T01:59:28.478Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Constexpr","reason":null}
+{"t":"2026-11-30T01:59:28.493Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Lookup table","reason":null}
+{"t":"2026-11-30T01:59:28.512Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Void pointer","reason":null}
+{"t":"2026-11-30T01:59:28.528Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Memory pool","reason":null}
+{"t":"2026-11-30T01:59:28.545Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Jump instruction","reason":null}
+{"t":"2026-11-30T01:59:28.561Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Virtual dispatch","reason":null}
+{"t":"2026-11-30T01:59:28.576Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Dangling pointer","reason":null}
+{"t":"2026-11-30T01:59:28.594Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Memory alignment","reason":null}
+{"t":"2026-11-30T01:59:28.612Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Unsigned int","reason":null}
+{"t":"2026-11-30T01:59:28.628Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"C++ Core Guidelines","reason":null}
+{"t":"2026-11-30T01:59:28.645Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Lock-free programming","reason":null}
+{"t":"2026-11-30T01:59:28.660Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Type casting","reason":null}
+{"t":"2026-11-30T01:59:28.676Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Diamond problem","reason":null}
+{"t":"2026-11-30T01:59:28.693Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Memory fragmentation","reason":null}
+{"t":"2026-11-30T01:59:28.709Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Win32","reason":null}
+{"t":"2026-11-30T01:59:28.725Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Herb Sutter","reason":null}
+{"t":"2026-11-30T01:59:28.742Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Type introspection","reason":null}
+{"t":"2026-11-30T01:59:28.759Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"John Carmack","reason":null}
+{"t":"2026-11-30T01:59:28.775Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Hardware description language","reason":null}
+{"t":"2026-11-30T01:59:28.791Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Unsigned char","reason":null}
+{"t":"2026-11-30T01:59:28.807Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"C preprocessor","reason":null}
+{"t":"2026-11-30T01:59:28.823Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Linear search","reason":null}
+{"t":"2026-11-30T01:59:28.839Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Try block","reason":null}
+{"t":"2026-11-30T01:59:28.855Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Backus–Naur form","reason":null}
+{"t":"2026-11-30T01:59:28.872Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Integer type","reason":null}
+{"t":"2026-11-30T01:59:28.887Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Static library","reason":null}
+{"t":"2026-11-30T01:59:28.903Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"C++ Standard Library","reason":null}
+{"t":"2026-11-30T01:59:28.918Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Long long","reason":null}
+{"t":"2026-11-30T01:59:28.935Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Void","reason":null}
+{"t":"2026-11-30T01:59:28.951Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"GStreamer","reason":null}
+{"t":"2026-11-30T01:59:28.967Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Static variable","reason":null}
+{"t":"2026-11-30T01:59:28.982Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Nested namespace definition","reason":null}
+{"t":"2026-11-30T01:59:29.000Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Labeled statement","reason":null}
+{"t":"2026-11-30T01:59:29.017Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Where","reason":null}
+{"t":"2026-11-30T01:59:29.033Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Effective C++","reason":null}
+{"t":"2026-11-30T01:59:29.050Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"New operator","reason":null}
+{"t":"2026-11-30T01:59:29.066Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Visual C++","reason":null}
+{"t":"2026-11-30T01:59:29.083Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Decltype","reason":null}
+{"t":"2026-11-30T01:59:29.099Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Memory corruption","reason":null}
+{"t":"2026-11-30T01:59:29.116Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Unsigned long","reason":null}
+{"t":"2026-11-30T01:59:29.133Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Ellipsis (computer programming)","reason":null}
+{"t":"2026-11-30T01:59:29.151Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Noexcept specifier","reason":null}
+{"t":"2026-11-30T01:59:29.168Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Binary search tree","reason":null}
+{"t":"2026-11-30T01:59:29.184Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Internal linkage","reason":null}
+{"t":"2026-11-30T01:59:29.208Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"User-defined literal","reason":null}
+{"t":"2026-11-30T01:59:29.225Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Function object","reason":null}
+{"t":"2026-11-30T01:59:29.241Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Function prototype","reason":null}
+{"t":"2026-11-30T01:59:29.259Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Statement","reason":null}
+{"t":"2026-11-30T01:59:29.276Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"B (programming language)","reason":null}
+{"t":"2026-11-30T01:59:29.294Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Integer truncation","reason":null}
+{"t":"2026-11-30T01:59:29.310Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Static analysis","reason":null}
+{"t":"2026-11-30T01:59:29.326Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Asio (C++ library)","reason":null}
+{"t":"2026-11-30T01:59:29.343Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Hardware virtualization","reason":null}
+{"t":"2026-11-30T01:59:29.359Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"c","term":"Rvalue reference","reason":"pronunciation_hi must be Devanagari"}
+{"t":"2026-11-30T01:59:29.376Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"c","term":"Barton–Nackman trick","reason":"pronunciation_hi must be Devanagari"}
+{"t":"2026-11-30T01:59:29.393Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Interface","reason":null}
+{"t":"2026-11-30T01:59:29.412Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"c","term":"Unsigned short","reason":"pronunciation_hi must be Devanagari"}
+{"t":"2026-11-30T01:59:29.428Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Fluent interface","reason":null}
+{"t":"2026-11-30T01:59:29.444Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Partial template specialization","reason":null}
