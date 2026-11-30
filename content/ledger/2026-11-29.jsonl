@@ -4800,3 +4800,14 @@
 {"t":"2026-11-29T23:58:29.793Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"GLib","reason":null}
 {"t":"2026-11-29T23:58:29.806Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Return value optimization","reason":null}
 {"t":"2026-11-29T23:58:29.818Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"c","term":"Clang","reason":null}
+{"t":"2026-11-29T23:58:42.125Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-11-29T23:58:42.144Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-11-29T23:58:42.145Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-11-29T23:58:42.146Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-11-29T23:58:42.146Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-11-29T23:59:02.253Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-11-29T23:59:02.253Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-11-29T23:59:02.263Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-11-29T23:59:02.376Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-11-29T23:59:22.347Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-11-29T23:59:58.420Z","kind":"review","domain":"programming-languages","upto":50,"of":1000,"held":13}
