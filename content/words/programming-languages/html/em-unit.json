@@ -16,7 +16,15 @@
   "status": "published",
   "source_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/em",
   "written_by": "nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b",
-  "checked_by": [],
+  "checked_by": [
+    "groq/openai/gpt-oss-20b",
+    "nvidia-nim/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "google-ai-studio/gemini-3.1-flash-lite",
+    "cloudflare-workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct"
+  ],
   "created_at": "2026-11-16",
-  "checked_at": null
+  "checked_at": "2026-11-29",
+  "review_objections": [
+    "Alibaba: Topic is listed as 'html', but 'em' is a CSS unit, not an HTML concept."
+  ]
 }

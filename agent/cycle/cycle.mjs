@@ -194,6 +194,18 @@ async function runShort({ settings, taxonomy, pool, maxPerRun, dryRun, ctxBase }
       commitResult(item, { ok: false, reasons: [s.reason] }, dryRun); out.held++; out.noSource = (out.noSource ?? 0) + 1;
     }
     picks = keep;
+    // A chunk is often cut off after 15 minutes (slow models) before the end-of-run count below; then the letters whose words were
+    // all held for "no source" never reached 3 fails and the same junk lists came back every chunk (28 Nov 2026, 4 hours without
+    // a word). So these letters are counted and saved NOW, and left out of the end-of-run count.
+    const counts0 = topicCounts(topic.d.id, topic.s.id), fails0 = ((progress.letter_fails ??= {})[key] ??= {});
+    for (const l of [...triedLetters]) {
+      if (keep.some((k) => k.letter === l)) continue; // a word of this letter is still going to be written
+      triedLetters.delete(l);
+      fails0[l] = (fails0[l] ?? 0) + 1;
+      if (fails0[l] >= (counts0.by[l] < rules.min ? BELOW_MIN_FAILS : 3) && !exhausted.includes(l)) { exhausted.push(l); ledgerNote({ kind: "letter-closed", domain: topic.d.id, subtopic: topic.s.id, letter: l, words: counts0.by[l] }, dryRun); }
+    }
+    progress.exhausted[key] = exhausted;
+    save();
   }
 
   if (picks.length) {
@@ -239,9 +251,9 @@ async function runShort({ settings, taxonomy, pool, maxPerRun, dryRun, ctxBase }
   const fails = ((progress.letter_fails ??= {})[key] ??= {});
   for (const l of triedLetters) { // a share left unwritten because a free limit ran out is not the letter's fault
     if (pubLetters.has(l)) { delete fails[l]; continue; }
-    if (counts.by[l] >= rules.min) {
+    {
       fails[l] = (fails[l] ?? 0) + 1;
-      if (fails[l] >= 3 && !exhausted.includes(l)) { exhausted.push(l); ledgerNote({ kind: "letter-closed", domain: topic.d.id, subtopic: topic.s.id, letter: l, words: counts.by[l] }, dryRun); }
+      if (fails[l] >= (counts.by[l] < rules.min ? BELOW_MIN_FAILS : 3) && !exhausted.includes(l)) { exhausted.push(l); ledgerNote({ kind: "letter-closed", domain: topic.d.id, subtopic: topic.s.id, letter: l, words: counts.by[l] }, dryRun); }
     }
   }
   // a "popular" topic: closed after POPULAR_TRIES runs in a row in which the models were asked (words written, or an empty list)
@@ -282,6 +294,9 @@ async function runShort({ settings, taxonomy, pool, maxPerRun, dryRun, ctxBase }
   return out;
 }
 
+// A letter below its minimum is closed too, but later (28 Nov 2026: ai/ai-security stuck for hours, letters at 2-4 of 5, models only invented
+// terms with no source page, every one held). 6 empty rounds in a row, so a slow letter still gets many chances.
+const BELOW_MIN_FAILS = 6;
 const timedFetch = (url, opts) => fetch(url, { ...opts, signal: AbortSignal.timeout(30000) }); // a source site that hangs must not block the run
 export async function runCycle({ mock = false, dryRun = false, maxPerRun = 5, fetchImpl = timedFetch } = {}) {
   if (!mock && process.env.CYCLE_ENABLED !== "true") return ledgerNote({ kind: "skip", reason: "CYCLE_ENABLED is not true" }, dryRun);

@@ -232,6 +232,22 @@ test("a letter at its minimum whose words keep failing is closed after 3 rounds,
   } finally { delete globalThis.__mockNoSource; }
 });
 
+test("a letter whose words all have no source is counted once per run (saved right after the source check, not twice)", async () => {
+  set({ current_topic: "video-editing/color", topic_defaults: { review_every: 100000 }, topic_rules: { "video-editing/color": { min: 0, max: 20 } } });
+  writeJson(P.pause, { paused: false, reason: "", at: "" });
+  const p0 = loadProgress();
+  p0.letter_fails = {}; p0.exhausted = {}; p0.done_topics = (p0.done_topics ?? []).filter((k) => k !== "video-editing/color");
+  const { saveProgress } = await import("./lib.mjs");
+  saveProgress(p0);
+  globalThis.__mockNoSource = /./;
+  try {
+    await runCycle({ mock: true, maxPerRun: 26 });
+    const fails = loadProgress().letter_fails?.["video-editing/color"] ?? {};
+    const vals = Object.values(fails);
+    assert.ok(vals.length > 0 && vals.every((n) => n === 1), JSON.stringify(fails));
+  } finally { delete globalThis.__mockNoSource; }
+});
+
 test("a busy source site (HTTP 429) neither holds the word nor counts a try", async () => {
   set({ current_topic: "video-editing/audio", topic_defaults: { review_every: 100000 } });
   writeJson(P.pause, { paused: false, reason: "", at: "" });
@@ -263,6 +279,27 @@ test("a share left unwritten because a free limit ran out does not count against
   } finally { delete globalThis.__mockWriterBudget; }
 });
 
+test("a letter below its minimum is counted too, and closed only after 6 empty rounds (not 3)", async () => {
+  set({ current_topic: "video-editing/color", topic_defaults: { review_every: 100000 }, topic_rules: { "video-editing/color": { min: 1000, max: 2000 } } });
+  writeJson(P.pause, { paused: false, reason: "", at: "" });
+  const p0 = loadProgress();
+  p0.letter_fails = {}; p0.exhausted = {}; p0.done_topics = (p0.done_topics ?? []).filter((k) => k !== "video-editing/color");
+  const { saveProgress } = await import("./lib.mjs");
+  saveProgress(p0);
+  globalThis.__mockNoSource = /./;
+  try {
+    const { saveProgress: save } = await import("./lib.mjs");
+    const seeded = async (n) => { // every letter already has n empty rounds; one more round
+      const p = loadProgress(); p.letter_fails = { "video-editing/color": Object.fromEntries([..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((l) => [l, n])) };
+      p.exhausted = {}; p.done_topics = (p.done_topics ?? []).filter((k) => k !== "video-editing/color"); save(p);
+      await runCycle({ mock: true, maxPerRun: 26 });
+      return (loadProgress().exhausted["video-editing/color"] ?? []).length;
+    };
+    const at4 = await seeded(4), at5 = await seeded(5);
+    assert.ok(at5 > at4, `a below-minimum letter closes on its 6th empty round, not before (${at4} closed after 5, ${at5} after 6)`);
+  } finally { delete globalThis.__mockNoSource; }
+});
+
 function workflowCountsListedAsMoved() {
   return /r\.topicDone\|\|r\.listed/.test(readFileSync(".github/workflows/hourly-cycle.yml", "utf8"));
 }
@@ -270,4 +307,15 @@ function workflowCountsListedAsMoved() {
 test("a run with no published word restarts itself when the review moved on (progress.json changed)", () => {
   const y = readFileSync(".github/workflows/hourly-cycle.yml", "utf8");
   assert.match(y, /diff --name-only "\$START_SHA" HEAD -- content\/settings\/progress\.json[\s\S]{0,200}MORE=yes/);
+});
+
+test("list requests share a time budget: out of budget, fill is not called and the run still returns (so progress gets saved)", async () => {
+  const { pickShort } = await import("./topic.mjs");
+  set({ current_topic: "" });
+  let calls = 0;
+  const fill = Object.assign(async () => { calls++; return 0; }, { many: async () => { calls++; return {}; } });
+  const r = await pickShort({ taxonomy: tax(), settings: readJson(P.settings), progress: { done_topics: [], exhausted: {} }, maxTotal: 5, fill, fillBudgetMs: 0 });
+  assert.equal(calls, 0);
+  assert.ok(Array.isArray(r.picks));
+  assert.equal(r.exhausted.length, 0); // nothing is closed just because time ran out
 });

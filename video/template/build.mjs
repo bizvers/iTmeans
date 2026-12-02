@@ -14,6 +14,21 @@ const UI = {
 };
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
+// The big English term: 132 px, or 104 px when longer than 10 letters. A term still too wide for the 760 px column
+// (Space Grotesk 700 is about half an em a letter) goes on two lines, split at the space nearest the middle, and the
+// lines under it (pronunciation, meaning, caption) move down by one line. One long word without a space is shrunk to fit.
+const TERM_W = 760, EM = 0.5;
+export function termLayout(term) {
+  const size = term.length > 10 ? 104 : 132;
+  if (term.length * EM * size <= TERM_W) return { lines: [term], size, dy: 0 };
+  const cuts = [...term.matchAll(/ /g)].map((m) => m.index);
+  if (!cuts.length) return { lines: [term], size: Math.floor(TERM_W / (term.length * EM)), dy: 0 };
+  const mid = term.length / 2, at = cuts.reduce((x, y) => (Math.abs(y - mid) < Math.abs(x - mid) ? y : x));
+  const lines = [term.slice(0, at), term.slice(at + 1)];
+  const two = Math.min(104, Math.floor(TERM_W / (Math.max(...lines.map((l) => l.length)) * EM)));
+  return { lines, size: two, dy: Math.round(two * 1.05) };
+}
+
 export function buildHtml(S, ctx) {
   const L = UI[S.lang], C = S.color, CL = S.colorLight ?? "#c9b8ff";
   const tw = [], media = [], audio = [], add = (s) => tw.push(s);
@@ -26,7 +41,7 @@ export function buildHtml(S, ctx) {
 
   // captions: the spoken line in chunks of <= 5 words (break at । ? .), the word being said lit
   let capN = 0;
-  const captions = (text, start, dur, until) => {
+  const captions = (text, start, dur, until, top = 0) => {
     const words = text.split(/\s+/).filter(Boolean), total = words.reduce((n, w) => n + w.length + 1, 0);
     const chunks = []; let cur = [];
     for (const w of words) { cur.push(w); if (cur.length === 5 || /[।?.!]$/.test(w)) { chunks.push(cur); cur = []; } }
@@ -40,7 +55,7 @@ export function buildHtml(S, ctx) {
         add(`tl.fromTo("#${id}-${j}",{backgroundColor:"rgba(0,0,0,0)"},{backgroundColor:"${C}",duration:.06},${t});`);
         if (!(i === chunks.length - 1 && j === ch.length - 1)) add(`tl.to("#${id}-${j}",{backgroundColor:"rgba(0,0,0,0)",duration:.08},${at(p2)});`);
         return `<span id="${id}-${j}">${esc(w)}</span>`; }).join(" ");
-      html += `<p id="${id}" class="clip cap" data-start="${s0}" data-duration="${(s1 - s0).toFixed(2)}">${spans}</p>`;
+      html += `<p id="${id}" class="clip cap" data-start="${s0}" data-duration="${(s1 - s0).toFixed(2)}"${top ? ` style="top:${top}px"` : ""}>${spans}</p>`;
       pos += len;
     });
     return html;
@@ -97,7 +112,9 @@ export function buildHtml(S, ctx) {
 
   // WORDS
   const scenes = S.words.map((w, i) => {
-    const [a, b] = T.w[i], p = `w${i + 1}`, big = w.term.length > 10 ? 104 : 132;
+    const [a, b] = T.w[i], p = `w${i + 1}`, tl2 = termLayout(w.term), dy = tl2.dy;
+    // with a two-line term the caption moves down too; for Law it stops above the "not legal advice" line (top 1290)
+    const capTop = dy ? (S.domain === "law" ? Math.min(1150 + dy, 1222) : 1150 + dy) : 0;
     voice(p, V.w[i]);
     const vEnd = V.w[i] + ctx.voiceDur[p];
     const chips = sceneShots(p, w.shots, a, b);
@@ -110,10 +127,10 @@ export function buildHtml(S, ctx) {
     return `<section id="${p}" class="clip scene" data-start="${a}" data-duration="${b - a}">
   ${chips}${extras(p, w, a)}
   <p class="kick">${i + 1} / 3${w.kind ? ` · ${esc(w.kind)}` : ""}</p>
-  <h2 class="term" id="${p}-term" style="font-size:${big}px">${esc(w.term)}</h2>
-  <p class="pron" id="${p}-pron">${esc(w.pron)}${w.literal ? ` <span>/ ${esc(w.literal)}</span>` : ""}</p>
-  <p class="mean" id="${p}-mean">${esc(w.meaning)}</p>
-  ${captions(w.say, V.w[i], ctx.voiceDur[p], Math.min(b, vEnd + 0.5))}</section>`;
+  <h2 class="term" id="${p}-term" style="font-size:${tl2.size}px">${tl2.lines.map(esc).join("<br>")}</h2>
+  <p class="pron" id="${p}-pron"${dy ? ` style="top:${910 + dy}px"` : ""}>${esc(w.pron)}${w.literal ? ` <span>/ ${esc(w.literal)}</span>` : ""}</p>
+  <p class="mean" id="${p}-mean"${dy ? ` style="top:${1000 + dy}px"` : ""}>${esc(w.meaning)}</p>
+  ${captions(w.say, V.w[i], ctx.voiceDur[p], Math.min(b, vEnd + 0.5), capTop)}</section>`;
   });
 
   // TAKEAWAY
@@ -124,11 +141,11 @@ export function buildHtml(S, ctx) {
   <ol class="steps">${S.takeaway.steps.map((s, i) => `<li id="tk-s${i}"><b>${i + 1}</b><span>${esc(s)}</span></li>`).join("")}</ol></section>`;
   S.takeaway.steps.forEach((_, i) => add(`tl.fromTo("#tk-s${i}",{opacity:0,x:-60},{opacity:1,x:0,duration:.3,ease:"power3.out"},${33.15 + i * 1.8});`));
 
-  // OUTRO (fixed): paper page, the mark typed in, the rail leafed through
+  // OUTRO (fixed): paper page, the logo (ctx.logo = the site's itmeans-logo.svg) revealed letter by letter, the rail leafed through
   voice("outro", V.outro);
   const O = ctx.brand.outro[S.lang];
   const outro = `<section id="outro" class="clip scene" data-start="38" data-duration="7">
-  <div class="mark" id="ot-mark">iT<span>means</span></div>
+  <div class="mark" id="ot-mark">${ctx.logo}</div>
   <p class="o1" id="ot-1">${esc(O[0])}</p><p class="o2" id="ot-2">${esc(O[1])}</p><p class="o3" id="ot-3">${esc(O[2])}</p></section>`;
   add(`tl.fromTo("#ot-mark",{clipPath:"inset(0 100% 0 0)",scale:1.15},{clipPath:"inset(0 0% 0 0)",scale:1,duration:.5,ease:"steps(7)"},38.1);`);
   add(`tl.fromTo("#ot-1",{opacity:0,y:20},{opacity:1,y:0,duration:.3},39.3);tl.fromTo("#ot-2",{opacity:0,scale:.7},{opacity:1,scale:1,duration:.3,ease:"back.out(2.5)"},40.6);tl.fromTo("#ot-3",{opacity:0,y:20},{opacity:1,y:0,duration:.3},42.2);`);
@@ -196,8 +213,8 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#000; }
 .steps b { flex:none; width:96px; height:96px; border-radius:50%; background:var(--acc); color:#fff; display:grid; place-items:center; font:700 56px/1 "Space Grotesk"; }
 .lawnote { position:absolute; z-index:36; left:120px; top:1290px; font:600 30px/1 "Noto Sans Devanagari"; color:rgba(255,255,255,.85); }
 #outro { background:var(--paper); color:var(--ink); display:grid; align-content:center; justify-items:center; gap:46px; padding:0 160px 380px 120px; text-align:center; }
-.mark { font:700 170px/1 "Space Grotesk"; letter-spacing:-.03em; }
-.mark span { color:var(--acc); }
+.mark { line-height:0; }
+.mark svg { display:block; width:720px; height:auto; }
 .o1 { font:600 50px/1.35 "Noto Sans Devanagari"; }
 .o2 { font:700 56px/1 "Space Grotesk"; background:var(--acc); color:#fff; border-radius:60px; padding:28px 56px; }
 .o3 { font:700 72px/1 "Space Grotesk"; color:var(--acc); }

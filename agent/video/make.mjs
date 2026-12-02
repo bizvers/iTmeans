@@ -89,6 +89,18 @@ function makeShot(src, s, dur, out) {
 }
 
 // ---------- 3. voice: Gemini TTS (key from .env / secrets, never printed), cached by text
+// Seconds of a PCM WAV file. Walks the RIFF chunks instead of assuming a 44-byte header: the lines cut by ffmpeg
+// in ttsBatch carry a LIST chunk before "data", and reading fixed offsets gave ~0 s (silent voice, broken captions).
+export function wavSeconds(b) {
+  let rate = 0;
+  for (let o = 12; o + 8 <= b.length; ) {
+    const id = b.toString("ascii", o, o + 4), size = b.readUInt32LE(o + 4);
+    if (id === "fmt ") rate = b.readUInt32LE(o + 16); // byte rate
+    if (id === "data") { if (!rate) throw new Error("WAV: data before fmt"); return size / rate; }
+    o += 8 + size + (size % 2);
+  }
+  throw new Error("WAV: no data chunk");
+}
 let lastCall = 0;
 const dayOut = new Set(); // voice models whose free daily limit (10 lines) is spent
 async function tts(text, lang, out, extraStyle = "") {
@@ -123,7 +135,7 @@ async function tts(text, lang, out, extraStyle = "") {
     }
   }
   if (cache !== out) fs.copyFileSync(cache, out);
-  const b = fs.readFileSync(out); return b.readUInt32LE(40) / b.readUInt32LE(28);
+  return wavSeconds(fs.readFileSync(out));
 }
 
 // All of a video's new lines in ONE request (the free limit is 10 requests a day per model), then cut at the pauses.
@@ -137,7 +149,7 @@ async function ttsBatch(lines, lang, dir) {
       await tts(todo.map(([, t]) => t).join("\n\n...\n\n"), lang, joined, " Read each paragraph, then stay completely silent for two full seconds before the next paragraph:");
       const text = spawnSync("ffmpeg", ["-hide_banner", "-i", joined, "-af", "silencedetect=noise=-38dB:d=0.75", "-f", "null", "-"], { encoding: "utf8" }).stderr ?? "";
       const sil = [...text.matchAll(/silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)/g)].map((m) => [+m[1], +m[2]]);
-      const total = fs.readFileSync(joined).readUInt32LE(40) / fs.readFileSync(joined).readUInt32LE(28);
+      const total = wavSeconds(fs.readFileSync(joined));
       const gaps = sil.filter(([a, b]) => a > 0.2 && b < total - 0.2).sort((x, y) => (y[1] - y[0]) - (x[1] - x[0])).slice(0, todo.length - 1).sort((x, y) => x[0] - y[0]);
       if (gaps.length === todo.length - 1) {
         let start = 0;
@@ -184,7 +196,8 @@ export async function makeVideo(file, { render = true } = {}) {
   const over = [["hook", LIMIT.hook], ["w1", LIMIT.word], ["w2", LIMIT.word], ["w3", LIMIT.word], ["take", LIMIT.take], ["outro", LIMIT.outro]].filter(([id, l]) => voiceDur[id] > l);
   if (over.length) throw new Error("spoken line too long for its slot (shorten the script): " + over.map(([id, l]) => `${id} ${voiceDur[id].toFixed(1)}s > ${l}s`).join(", "));
 
-  fs.writeFileSync(path.join(work, "index.html"), buildHtml(S, { voiceDur, fontCss: fs.readFileSync(A("fonts", "fonts.css"), "utf8"), brand: BRAND }));
+  const logo = fs.readFileSync(R(BRAND.logo), "utf8"); // the site's own logo file (SVG paths, no font needed)
+  fs.writeFileSync(path.join(work, "index.html"), buildHtml(S, { voiceDur, fontCss: fs.readFileSync(A("fonts", "fonts.css"), "utf8"), brand: BRAND, logo }));
   fs.writeFileSync(path.join(work, "credits.json"), JSON.stringify([...credits].map(([id, page]) => ({ id, page, licence: "Mixkit Stock Video Free License" })), null, 1));
   console.log(`built ${work}`);
   if (!render) return work;
