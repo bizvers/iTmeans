@@ -1,4 +1,4 @@
-// Run: node --test agent/cycle   (uses a scratch copy of the repo; never touches real content)
+﻿// Run: node --test agent/cycle   (uses a scratch copy of the repo; never touches real content)
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -15,7 +15,10 @@ const { ingest } = await import("./ingest.mjs");
 const { Pool } = await import("./providers.mjs");
 const { MOCK_ROWS, mockModel, mockResolve } = await import("./mock.mjs");
 const { codeCheck, copyCheck, shouldPause, resolveSource } = await import("./checks.mjs");
-const { P, readJson, writeJson, ID_RE, resolveRelated } = await import("./lib.mjs");
+const { P, readJson, writeJson, ID_RE, resolveRelated, wordExists } = await import("./lib.mjs");
+const { wordsIn } = await import("./words-store.mjs");
+// a word by address, whether it is a pack line or a loose file
+const readWord = (root, d, s, slug) => wordsIn(root, d, s).find((x) => x.w.slug === slug)?.w;
 
 writeJson(P.settings, { ...readJson(P.settings), stop_all: false, entry_stage: "full", no_daily_cap: false }); // real settings may be paused; tests start from "on" (the short stage has its own tests: short.test.mjs)
 writeJson(P.pause, { paused: false, reason: "", at: "" }); // the real cycle may be paused (pause.json is copied with content/settings)
@@ -27,7 +30,7 @@ test("publishes good words, holds the bad one, no pause under 50%", async () => 
   queue("web-development", "database", ["Gadget"]);
   const r = await runCycle({ mock: true });
   assert.deepEqual([r.published, r.held, r.paused], [2, 1, false]);
-  const w = readJson(path.join(P.words, "web-development/backend/widget.json"));
+  const w = readWord(P.words, "web-development", "backend", "widget");
   assert.equal(w.status, "published");
   assert.equal(w.written_by, "mock/writer-1");
   assert.equal(w.checked_by.length, 2);
@@ -42,7 +45,7 @@ test("publishes good words, holds the bad one, no pause under 50%", async () => 
 });
 
 test("resolveRelated reuses existing words and queued terms instead of duplicating them", () => {
-  const w = readJson(path.join(P.words, "web-development/backend/widget.json"));
+  const w = readWord(P.words, "web-development", "backend", "widget");
   const ids = resolveRelated(["Widget", "alpha", "Brand New Term"], { domain: "web-development", sub: "backend", selfId: "w-zzzzzzzz" });
   assert.equal(ids[0], w.id);                       // an existing published word is reused
   assert.equal(ids[1], w.related[0]);               // "alpha" was already reserved in the queue
@@ -82,7 +85,7 @@ test("pause rule writes pause.json when over half are held, and the next run is 
 
 test("code check catches numbers in effect, law section numbers, missing hindi", () => {
   const tax = readJson(P.taxonomy);
-  const base = readJson(path.join(real, "content/words/web-development/backend/cache.json"));
+  const base = structuredClone(readWord(path.join(real, "content/words"), "web-development", "backend", "cache"));
   base.field_meaning.hi = "पास में रखा डेटा, ताकि दोबारा तुरंत मिले।"; // the hand-written sample is over the 60-char rule
   assert.deepEqual(codeCheck(base, { domain: "web-development", subtopic: "frontend", taxonomy: tax }), []);
   const bad = structuredClone(base); bad.effect.en = "Faster by 40%"; bad.literal_meaning.hi = "only english";
@@ -94,7 +97,7 @@ test("code check catches numbers in effect, law section numbers, missing hindi",
 });
 
 test("copy check finds 8 copied words; pause rule math", () => {
-  const w = readJson(path.join(real, "content/words/web-development/backend/cache.json"));
+  const w = structuredClone(readWord(path.join(real, "content/words"), "web-development", "backend", "cache"));
   const src = "intro " + w.field_meaning.en + " outro";
   assert.equal(copyCheck(w, src).length, 1);
   assert.equal(copyCheck(w, "totally different text").length, 0);
@@ -173,7 +176,7 @@ test("ingest: Claude-written drafts go through the same checks; rejected ones st
   const pool = new Pool(MOCK_ROWS, { mock: mockModel });
   const r = await ingest([{ term: "Hue Shift", ...base }, { term: "Bad Tone", ...base }], { pool, resolve: mockResolve });
   assert.deepEqual(r.map((x) => x.status), ["published", "rejected (left in queue)"]);
-  const w = readJson(path.join(P.words, "photo-editing/color/hue-shift.json"));
+  const w = readWord(P.words, "photo-editing", "color", "hue-shift");
   assert.equal(w.written_by, "claude-code/sonnet-5.5");
   assert.ok(readJson(path.join(P.queue, "photo-editing__color.json")).some((e) => e.term === "Bad Tone")); // still queued
 });
@@ -191,7 +194,7 @@ test("contributor packet: new terms are queued, checkers exclude the contributor
   const r = await ingest({ format: "itmeans-draft-1", ai_company: "ChatGPT", ai_model: "gpt-x", domain: "photo-editing", subtopic: "color",
     words: [{ term: "Tone Curve", ...sample }, { term: "Nowhere", domain: "no-such", ...sample }] }, { pool, resolve: mockResolve, ignoreCap: true });
   assert.deepEqual(r.map((x) => x.status), ["published", "not in queue"]);
-  const w = readJson(path.join(P.words, "photo-editing/color/tone-curve.json"));
+  const w = readWord(P.words, "photo-editing", "color", "tone-curve");
   assert.equal(w.written_by, "contributor/gpt-x");
   assert.ok(!w.checked_by.some((c) => /openai/i.test(JSON.stringify(c))), "no OpenAI checker for an OpenAI-written word");
 });
@@ -206,7 +209,7 @@ test("inbox: finished files move to done/ with a result; unreadable ones to fail
   assert.deepEqual(fs.readdirSync(inbox).filter((x) => x.endsWith(".json")), []);
   assert.equal(fs.readdirSync(path.join(inbox, "done")).filter((x) => x.endsWith(".result.json")).length, 1);
   assert.match(readJson(path.join(inbox, "failed", fs.readdirSync(path.join(inbox, "failed")).find((x) => x.endsWith(".result.json")))).error, /itmeans-draft-1/);
-  assert.ok(fs.existsSync(path.join(P.words, "photo-editing/color/split-toning.json")));
+  assert.ok(wordExists("photo-editing", "color", "split-toning"));
 });
 test("review objections quoting a section number are not saved on the word", async () => {
   const { safeObjections } = await import("./short.mjs");

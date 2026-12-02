@@ -34,7 +34,7 @@
 - AI जाँच: विषय के हर 1000 शब्द पर पाँचों AI एक साथ (कम से कम 2 सहमत); जाँच पूरी होने तक नए शब्द नहीं; शक वाला शब्द रोक-सूची में। पहला पड़ाव 10,000 शब्द; उसके बाद 26-कॉलम विस्तृत काम (500 बनाओ, 500 नई जाँचो) — अभी बना नहीं।
 
 ## ढाँचा
-- `content/taxonomy/` क्षेत्र और उप-विषय · `content/words/<domain>/<subtopic>/<slug>.json` छपे शब्द · `content/queue/` लिखे जाने वाले शब्द · `content/held/` रोक-सूची · `content/ledger/` घंटेवार बही
+- `content/taxonomy/` क्षेत्र और उप-विषय · `content/words/<domain>/<subtopic>/<LETTER>.jsonl` छपे शब्द (हर पंक्ति एक शब्द; पुरानी `<slug>.json` भी पढ़ी जाती है; `agent/cycle/words-store.mjs`, `scripts/pack-words.mjs`) · `content/queue/` लिखे जाने वाले शब्द · `content/held/` रोक-सूची · `content/ledger/` घंटेवार बही
 - `agent/cycle/` घंटेवार चक्र का कोड · `agent/prompts/` लिखने/जाँचने के आदेश · `config/models.json` मॉडल-सूची (चाबियाँ नहीं)
 - `site/` वेबसाइट (static site; Next.js या Astro — पड़ाव 1 में तय) · `.github/workflows/` घंटेवार समय-सारणी
 

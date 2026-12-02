@@ -71,17 +71,32 @@ export function validateContent() {
         const sd = path.join(dd, s);
         if (!fs.statSync(sd).isDirectory()) continue;
         if (!subKey.has(`${d}/${s}`)) err(`content/words/${d}/${s}`, "folder is not a domain/subtopic in taxonomy.json");
-        for (const f of listJson(sd)) {
+        for (const f of listJson(sd)) { // loose word files (the old way; still read)
           wordFiles++;
           const file = path.join(sd, f);
           const w = load(file);
           if (w) all.push({ w, file, d, s, f });
         }
+        for (const f of fs.readdirSync(sd).filter((x) => x.endsWith(".jsonl"))) { // packed words: <LETTER>.jsonl, one word per line, sorted by slug
+          const file = path.join(sd, f), where = rel(file), letter = f.slice(0, -6);
+          if (!/^([A-Z]|_)$/.test(letter)) err(where, "pack file name must be one capital letter, like A.jsonl");
+          let prev = "";
+          fs.readFileSync(file, "utf8").replace(/^﻿/, "").split("\n").forEach((line, i) => {
+            if (!line.trim()) return;
+            let w;
+            try { w = JSON.parse(line); } catch (e) { err(`${where}:${i + 1}`, `invalid JSON (${e.message})`); return; }
+            wordFiles++;
+            if (w.letter !== letter) err(`${where}:${i + 1}`, `letter "${w.letter}" does not belong in ${f}`);
+            if (w.slug <= prev) err(`${where}:${i + 1}`, `lines must be sorted by slug, one line per slug ("${w.slug}" after "${prev}")`);
+            prev = w.slug ?? prev;
+            all.push({ w, file, d, s, f: `${w.slug}.json`, line: i + 1 });
+          });
+        }
       }
     }
   }
-  for (const { w, file, d, s, f } of all) {
-    const where = rel(file);
+  for (const { w, file, d, s, f, line } of all) {
+    const where = line ? `${rel(file)}:${line}` : rel(file);
     if (w.domain !== d) err(where, `domain "${w.domain}" does not match folder "${d}"`);
     if (w.subtopic !== s) err(where, `subtopic "${w.subtopic}" does not match folder "${s}"`);
     if (!w.slug || !SLUG.test(w.slug)) err(where, `slug "${w.slug}" is missing or not lowercase-with-hyphens`);

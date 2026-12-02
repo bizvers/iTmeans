@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { P, REPO, readJson, writeJson, ledgerAppend, ledgerRead, slugify, today, assignMissingIds, resolveRelated, removeFromQueue, loadWords, loadHeld, loadProgress, saveProgress } from "./lib.mjs";
+import { P, REPO, readJson, writeJson, ledgerAppend, ledgerRead, slugify, today, assignMissingIds, resolveRelated, removeFromQueue, loadWords, loadHeld, loadProgress, saveProgress, saveWord, wordExists, wordCountIn } from "./lib.mjs";
 import { Pool, extractJson } from "./providers.mjs";
 import { codeCheck, resolveSource, warmWikipedia, copyCheck, shouldPause } from "./checks.mjs";
 import { pickShort, topicFinished, topicCounts, topicKey, rulesFor } from "./topic.mjs";
@@ -18,7 +18,7 @@ const prompt = (name, vars) => {
 };
 const POPULAR_TRIES = 3; // runs in a row without a published word before a "popular" topic counts as finished
 const Q = ["belongs_to_subtopic", "literal_ok", "field_ok", "effect_usage_ok", "hi_en_same", "level_ok"];
-const wordCount = (d, s) => { const f = path.join(P.words, d, s); return fs.existsSync(f) ? fs.readdirSync(f).filter((x) => x.endsWith(".json")).length : 0; };
+const wordCount = (d, s) => wordCountIn(d, s);
 
 /** Pick the next words: per active domain up to its remaining daily cap, subtopic with fewest words first. */
 export function pickWords(taxonomy, settings, maxTotal) {
@@ -32,7 +32,7 @@ export function pickWords(taxonomy, settings, maxTotal) {
     for (const { s } of subs) {
       if (left <= 0 || picks.length >= maxTotal) break;
       const qf = path.join(P.queue, `${d.id}__${s.id}.json`);
-      const queue = readJson(qf, []).filter((q) => !doneIds.has(q.id) && !fs.existsSync(path.join(P.words, d.id, s.id, `${slugify(q.term)}.json`)) && !fs.existsSync(path.join(P.held, `${d.id}__${slugify(q.term)}.json`))); // skip published and held words
+      const queue = readJson(qf, []).filter((q) => !doneIds.has(q.id) && !wordExists(d.id, s.id, slugify(q.term)) && !fs.existsSync(path.join(P.held, `${d.id}__${slugify(q.term)}.json`))); // skip published and held words
       queue.sort((a, b) => (!!b.both - !!a.both) || a.term.localeCompare(b.term));
       const take = queue.slice(0, Math.min(left, maxTotal - picks.length, 1)); // 1 per subtopic per pass = spreads across subtopics
       for (const q of take) { picks.push({ domain: d, sub: s, term: q.term, id: q.id }); left--; }
@@ -80,7 +80,7 @@ async function backTranslation(pool, word, passScore, exclude = []) {
 
 /** Checks 1-5 on a finished word (written by a model, or by Claude through ingest.mjs). Returns {ok, reasons, word}. */
 export async function runChecks(pool, item, ctx, word, writer) {
-  const reasons = codeCheck(word, { domain: item.domain.id, subtopic: item.sub.id, taxonomy: ctx.taxonomy });
+  const reasons = codeCheck(word, { domain: item.domain.id, subtopic: item.sub.id, taxonomy: ctx.taxonomy, isNew: ctx.isNew ?? true }); // isNew=false: filling in an already published short word
   if (reasons.length) return { ok: false, reasons };
   const s = await ctx.resolveSource(word.term, item.domain.id);
   if (!s.ok) return { ok: false, reasons: [s.reason] };
@@ -112,7 +112,7 @@ export function commitResult(item, res, dryRun) {
   if (res.ok) {
     // the writer names related TERMS; code turns them into permanent ids (new terms are reserved in the queue)
     if (res.word.related != null) res.word.related = resolveRelated(res.word.related, { domain: item.domain.id, sub: item.sub.id, selfId: item.id, write: !dryRun }); // a short word has no related yet
-    if (!dryRun) { writeJson(path.join(P.words, item.domain.id, item.sub.id, `${res.word.slug}.json`), res.word); removeFromQueue(item.domain.id, item.sub.id, item.id); }
+    if (!dryRun) { saveWord(res.word); removeFromQueue(item.domain.id, item.sub.id, item.id); }
   } else {
     const held = res.held ?? heldRecord(item, res.reasons);
     if (!dryRun) { writeJson(path.join(P.held, `${item.domain.id}__${held.slug}.json`), held); removeFromQueue(item.domain.id, item.sub.id, item.id); }

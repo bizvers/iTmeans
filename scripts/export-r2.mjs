@@ -12,6 +12,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { P, readJson } from "../agent/cycle/lib.mjs";
+import { wordsIn } from "../agent/cycle/words-store.mjs";
 import { wordKeys, shardOf } from "../site/src/lib/search-key.mjs";
 
 const REPO = path.resolve(path.dirname(P.taxonomy), "..", "..");
@@ -27,8 +28,7 @@ const jsonFiles = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) 
 
 // every published word of the active domains (refs need all of them, even when only some are exported)
 const all = [];
-for (const d of active) for (const s of d.subtopics) for (const f of jsonFiles(path.join(C, "words", d.id, s.id))) {
-  const w = readJson(f);
+for (const d of active) for (const s of d.subtopics) for (const { w } of wordsIn(path.join(C, "words"), d.id, s.id)) { // pack lines and loose files
   if (w.status === "published") all.push(w);
 }
 const byTerm = (a, b) => a.term.localeCompare(b.term, "en");

@@ -4,7 +4,7 @@
 //              In that mode it also respects CYCLE_ENABLED and "stop all", like the cycle itself.
 import fs from "node:fs";
 import path from "node:path";
-import { P, REPO, readJson, writeJson, slugify, takenIds, newId } from "./lib.mjs";
+import { P, REPO, readJson, writeJson, slugify, takenIds, newId, wordExists } from "./lib.mjs";
 import { Pool, extractTerms } from "./providers.mjs";
 
 const arg = (name) => process.argv.find((a) => a.startsWith(`--${name}=`))?.slice(name.length + 3);
@@ -19,7 +19,7 @@ if (below !== Infinity) {
 
 if (below !== Infinity && readJson(P.settings).entry_stage === "short") { console.log("fill-queue: entry stage is short; the cycle lists words letter by letter itself"); process.exit(0); }
 
-const exists = (d, s, term) => fs.existsSync(path.join(P.words, d, s, `${slugify(term)}.json`)) || fs.existsSync(path.join(P.held, `${d}__${slugify(term)}.json`));
+const exists = (d, s, term) => wordExists(d, s, slugify(term)) || fs.existsSync(path.join(P.held, `${d}__${slugify(term)}.json`));
 const queueFile = (d, s) => path.join(P.queue, `${d.id}__${s.id}.json`);
 const left = (d, s) => readJson(queueFile(d, s), []).filter((q) => !exists(d.id, s.id, q.term)).length;
 

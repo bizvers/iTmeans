@@ -3,7 +3,7 @@
 // A short entry is the SAME word file as a full one with the detail fields still empty (see checks.mjs hasDetail).
 import fs from "node:fs";
 import path from "node:path";
-import { P, REPO, readJson, writeJson, slugify, today, newId, takenIds, loadWords, ledgerAppend, canon, usedKeys } from "./lib.mjs";
+import { P, REPO, readJson, writeJson, slugify, today, newId, takenIds, loadWords, ledgerAppend, canon, usedKeys, saveWord, deleteWord } from "./lib.mjs";
 import { extractJson, extractTerms } from "./providers.mjs";
 import { usedTerm } from "./topic.mjs";
 import { SECTION } from "./checks.mjs";
@@ -200,12 +200,12 @@ export async function reviewStep(pool, progress, taxonomy, { steps = 4, dryRun =
           held++;
           if (!dryRun) {
             writeJson(path.join(P.held, `${x.domain}__${x.w.slug}.json`), { id: x.w.id, status: "held", term: x.w.term, domain: x.domain, subtopic: x.sub, slug: x.w.slug, hold_reason: `review: ${why[0]}`, objections: why, created_at: today() });
-            fs.unlinkSync(x.file);
+            deleteWord(x.domain, x.sub, x.w.slug);
           }
         } else {
           checked++;
           const by = agreed.map((a) => `${a.row.service}/${a.row.model}`); // only the AIs that found no fault; objections stay in the ledger/review note
-          if (!dryRun) writeJson(x.file, { ...x.w, checked_by: by, checked_at: today(), ...(safeObjections(obj).length ? { review_objections: safeObjections(obj) } : {}) });
+          if (!dryRun) saveWord({ ...x.w, checked_by: by, checked_at: today(), ...(safeObjections(obj).length ? { review_objections: safeObjections(obj) } : {}) });
         }
       }
     }

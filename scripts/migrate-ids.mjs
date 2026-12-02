@@ -1,4 +1,4 @@
-// One-time migration (improvement step 3): gives every word, queue entry and held record a permanent id,
+﻿// One-time migration (improvement step 3): gives every word, queue entry and held record a permanent id,
 // and turns each word's "related" slug list into a list of ids.
 //   node scripts/migrate-ids.mjs           -> DRY RUN on a scratch copy of content/; prints what would change, touches nothing
 //   node scripts/migrate-ids.mjs --write   -> really changes content/ (do this once, then commit)
@@ -23,7 +23,7 @@ if (!process.argv.includes("--write")) {
   process.exit(0);
 }
 
-const { P, loadWords, loadQueues, loadHeld, takenIds, newId, writeJson, slugify, resolveRelated, ID_RE } = await import("../agent/cycle/lib.mjs");
+const { P, loadWords, loadQueues, loadHeld, takenIds, newId, writeJson, slugify, resolveRelated, ID_RE, saveWord } = await import("../agent/cycle/lib.mjs");
 
 // Nicer English names for the old "related" slugs that were never real words (the slug alone loses capitals).
 const TERMS = {
@@ -39,7 +39,7 @@ const log = { wordIds: 0, heldIds: 0, queueIds: 0, queueDropped: [], relatedConv
 
 // A. ids for words and held records
 const words = loadWords();
-for (const x of words) if (!x.w.id) { x.w = { id: newId(taken), ...x.w }; writeJson(x.file, x.w); log.wordIds++; }
+for (const x of words) if (!x.w.id) { x.w = { id: newId(taken), ...x.w }; saveWord(x.w); log.wordIds++; }
 const held = loadHeld();
 for (const x of held) if (!x.h.id) { x.h = { id: newId(taken), ...x.h }; writeJson(x.file, x.h); log.heldIds++; }
 
@@ -64,7 +64,7 @@ for (const x of loadWords()) {
   if (!Array.isArray(w.related) || w.related.every((r) => ID_RE.test(r))) continue;
   const items = w.related.map((r) => TERMS[r] ?? r);
   const ids = resolveRelated(items, { domain: x.domain, sub: x.sub, selfId: w.id });
-  writeJson(x.file, { ...w, related: ids });
+  saveWord({ ...w, related: ids });
   log.relatedConverted++;
 }
 for (const q of loadQueues()) for (const e of q.entries) if (!queueBefore.has(e.id)) log.newQueued.push(`${q.domain}/${q.sub}: ${e.term}`);
