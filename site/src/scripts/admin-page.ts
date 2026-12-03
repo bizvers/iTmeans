@@ -1,5 +1,6 @@
 // Admin page logic. The settings are saved to Firestore (config/settings); the hourly cycle applies them (scripts/sync-admin-settings.mjs).
 import { getAccount, type Report } from "../lib/account";
+import { sortSuggestions } from "../../../agent/cycle/topic-name.mjs";
 
 const root = document.getElementById("adm");
 (async () => {
@@ -49,6 +50,7 @@ const root = document.getElementById("adm");
     ($("f-bt") as HTMLInputElement).value = String(S.backtranslation_pass_score);
     capOf = (id: string) => (S.daily_caps as { domain: string; cap: number }[]).find((c) => c.domain === id)?.cap ?? 0;
     tax = loadTaxonomy(saved);
+    sgOff = new Set<string>(S.suggest_off ?? []); sgGone = new Set<string>(S.suggest_dismissed ?? []);
     renderDomains(); renderCaps();
     renderTopics({ ...D.settings, ...(saved ?? {}), topic_defaults: { ...D.settings.topic_defaults, ...(saved?.topic_defaults ?? {}) } });
     const toggles = (host: HTMLElement, items: any[], key: "id" | "code", got: Record<string, boolean> | undefined) => {
@@ -105,6 +107,77 @@ const root = document.getElementById("adm");
     return [a, b] as const;
   }
 
+  // ---- topic suggestions, inside each subject's box: add, dismiss (and bring back), or stop them for the subject
+  type Sug = { domain: string; id: string; en: string; hi: string };
+  const PAGE = 10;
+  let sgOff = new Set<string>(), sgGone = new Set<string>();
+  const sgOpen = new Set<string>(), sgShowGone = new Set<string>(), sgLimit: Record<string, number> = {}, sgFind: Record<string, string> = {}, sgMsg: Record<string, string> = {};
+  const key = (s: Sug) => `${s.domain}/${s.id}`;
+  const sgList = (d: Dom) => sortSuggestions(D.suggestions as Sug[], [d], [...sgGone])[d.id] as { open: Sug[]; dismissed: Sug[] };
+  const button = (cls: string, text: string, onClick: () => void) => { const b = el("button", cls, text) as HTMLButtonElement; b.type = "button"; b.addEventListener("click", onClick); return b; };
+
+  /** Draws the list again after a change and saves it at once; the result is told right there. */
+  async function sgChange(d: Dom) {
+    readBack(); sgMsg[d.id] = "…"; renderDomains();
+    sgMsg[d.id] = (await saveNow()) ? root!.dataset.saved! : root!.dataset.failed!;
+    const m = document.getElementById(`sg-msg-${d.id}`); if (m) m.textContent = sgMsg[d.id];
+  }
+
+  function suggestBox(d: Dom) {
+    const { open, dismissed } = sgList(d), off = sgOff.has(d.id);
+    const label = () => `${I.sgBtn} (${off ? I.sgStopped : open.length}) ${sgOpen.has(d.id) ? "▲" : "▼"}`;
+    const panel = el("div", "sg"); panel.id = `sg-${d.id}`; panel.hidden = !sgOpen.has(d.id);
+    const toggle = button("btn sg-btn", label(), () => {
+      if (!sgOpen.delete(d.id)) sgOpen.add(d.id);
+      panel.hidden = !sgOpen.has(d.id); toggle.textContent = label(); toggle.setAttribute("aria-expanded", String(!panel.hidden));
+    });
+    toggle.setAttribute("aria-expanded", String(!panel.hidden)); toggle.setAttribute("aria-controls", panel.id);
+
+    const radios = el("fieldset", "sg-radios"); radios.append(el("legend", undefined, I.sgLegend));
+    for (const [value, text] of [[false, I.sgOn], [true, I.sgStop]] as [boolean, string][]) {
+      const l = el("label", "chk"), r = el("input") as HTMLInputElement;
+      r.type = "radio"; r.name = `sg-mode-${d.id}`; r.checked = off === value;
+      r.addEventListener("change", () => { if (value) sgOff.add(d.id); else sgOff.delete(d.id); void sgChange(d); });
+      l.append(r, document.createTextNode(" " + text)); radios.append(l);
+    }
+    const msg = el("p", "desc", sgMsg[d.id] ?? ""); msg.id = `sg-msg-${d.id}`; msg.setAttribute("role", "status");
+    panel.append(radios, msg);
+    if (off) { panel.append(el("p", "desc", I.sgStoppedNote)); return { toggle, panel }; }
+
+    const find = el("input") as HTMLInputElement;
+    find.type = "search"; find.placeholder = I.sgSearch; find.setAttribute("aria-label", I.sgSearch); find.value = sgFind[d.id] ?? "";
+    const body = el("div");
+    let visible: Sug[] = [];
+    const draw = () => {
+      body.replaceChildren();
+      const q = (sgFind[d.id] ?? "").trim().toLowerCase();
+      const found = q ? open.filter((s) => `${s.en} ${s.hi}`.toLowerCase().includes(q)) : open;
+      visible = found.slice(0, sgLimit[d.id] ?? PAGE);
+      if (!found.length) body.append(el("p", "desc", I.sgNone));
+      for (const s of visible) {
+        const row = el("div", "sg-row");
+        const yes = button("btn", I.sgAdd, () => { d.subtopics.push({ id: s.id, en: s.en, hi: s.hi, isNew: true }); renderCaps(); fillTopicSelects(); void sgChange(d); });
+        const no = button("btn", I.sgRemove, () => { sgGone.add(key(s)); void sgChange(d); });
+        yes.setAttribute("aria-label", `${I.sgAdd}: ${shown(s)}`); no.setAttribute("aria-label", `${I.sgRemove}: ${shown(s)}`);
+        const act = el("span", "sg-act"); act.append(yes, no);
+        row.append(el("b", undefined, shown(s)), el("span", "other", other(s)), act); body.append(row);
+      }
+      const foot = el("div", "sg-foot");
+      if (found.length > visible.length) foot.append(button("lnk", `${I.sgMore} (${found.length - visible.length})`, () => { sgLimit[d.id] = visible.length + PAGE; draw(); }));
+      if (visible.length > 1) foot.append(button("lnk", I.sgRemoveShown, () => { for (const s of visible) sgGone.add(key(s)); void sgChange(d); }));
+      if (dismissed.length) foot.append(button("lnk", `${I.sgDismissed} (${dismissed.length})`, () => { if (!sgShowGone.delete(d.id)) sgShowGone.add(d.id); draw(); }));
+      body.append(foot);
+      if (sgShowGone.has(d.id)) for (const s of dismissed) {
+        const row = el("div", "sg-row gone");
+        row.append(el("b", undefined, shown(s)), el("span", "other", other(s)), button("btn sg-act", I.sgRestore, () => { sgGone.delete(key(s)); void sgChange(d); }));
+        body.append(row);
+      }
+    };
+    find.addEventListener("input", () => { sgFind[d.id] = find.value; sgLimit[d.id] = PAGE; draw(); });
+    draw(); panel.append(find, body);
+    return { toggle, panel };
+  }
+
   function renderDomains() {
     const host = $("f-domains"); host.replaceChildren();
     for (const d of tax) {
@@ -147,7 +220,8 @@ const root = document.getElementById("adm");
         });
         edit.append(ok); edit.hidden = false;
       });
-      box.append(head, chips, edit, addRow, msg); host.append(box);
+      const sg = suggestBox(d); head.append(sg.toggle);
+      box.append(head, sg.panel, chips, edit, addRow, msg); host.append(box);
     }
   }
 
@@ -184,24 +258,6 @@ const root = document.getElementById("adm");
     }
   }
 
-  function renderSuggestions() {
-    const host = $("sg-list"); host.replaceChildren();
-    const open = (D.suggestions as { domain: string; id: string; en: string; hi: string }[]).filter((s) => {
-      const d = tax.find((x) => x.id === s.domain);
-      return d && !d.subtopics.some((x) => x.id === s.id);
-    });
-    $("sg-none").hidden = open.length > 0;
-    for (const s of open) {
-      const row = el("div", "rep-head"), b = el("button", "btn", I.approveBtn) as HTMLButtonElement; b.type = "button";
-      b.addEventListener("click", () => {
-        const d = tax.find((x) => x.id === s.domain)!;
-        readBack(); d.subtopics.push({ id: s.id, en: s.en, hi: s.hi, isNew: true });
-        renderDomains(); renderCaps(); renderSuggestions(); fillTopicSelects(); void saveNow();
-      });
-      row.append(el("b", undefined, shown(s)), el("span", undefined, `${shown(tax.find((x) => x.id === s.domain)!)} › ${other(s)}`), b); host.append(row);
-    }
-  }
-
   function fillTopicSelects(current = ($("f-current") as HTMLSelectElement).value) {
     const all = tax.flatMap((d) => d.subtopics.map((s) => ({ key: `${d.id}/${s.id}`, name: `${shown(d)} › ${shown(s)}` })));
     const cur = $("f-current") as HTMLSelectElement, sel = $("rl-topic") as HTMLSelectElement;
@@ -215,7 +271,7 @@ const root = document.getElementById("adm");
     ($("f-tmin") as HTMLInputElement).value = String(df.min); ($("f-tmax") as HTMLInputElement).value = String(df.max); ($("f-trev") as HTMLInputElement).value = String(df.review_every);
     // saved as a list in Firestore ([{key, ...}]); the build's settings.json has a map
     rules = Array.isArray(S.topic_rules) ? Object.fromEntries(S.topic_rules.filter((x: any) => typeof x?.key === "string").map(({ key, ...r }: any) => [key, r])) : { ...(S.topic_rules ?? {}) };
-    fillTopicSelects(S.current_topic ?? ""); renderRules(); renderSuggestions();
+    fillTopicSelects(S.current_topic ?? ""); renderRules();
     const t = topics.find((x) => x.key === D.nowKey);
     const r = D.nowKey ? { ...(S.domain_rules?.[D.nowKey.split("/")[0]] ?? {}), ...(rules[D.nowKey] ?? {}) } : {}; // subject rule, then topic rule (agent/cycle/topic.mjs rulesFor)
     const target = r.target ?? (r.mode === "popular" ? df.popular_target : 26 * (r.max ?? df.max));
@@ -244,7 +300,7 @@ const root = document.getElementById("adm");
     readBack();
     tax.push({ id, en, hi, active: false, isNew: true, subtopics: [{ id: sid, en: sen, hi: shi, isNew: true }] });
     for (const f of ["nd-hi", "nd-en", "nd-shi", "nd-sen"]) ($(f) as HTMLInputElement).value = "";
-    renderDomains(); renderCaps(); fillTopicSelects(); renderSuggestions();
+    renderDomains(); renderCaps(); fillTopicSelects();
     msg.textContent = "…";
     msg.textContent = (await saveNow()) ? root.dataset.saved! : root.dataset.failed!; // adding saves at once (it used to need a second press on "save")
   });
@@ -279,6 +335,8 @@ const root = document.getElementById("adm");
     // a list, not a map: the keys would be "subject/topic" and a "/" in a Firestore field name can make the whole save fail
     topic_rules: Object.entries(rules).map(([key, r]) => ({ key, ...r })),
     current_topic: ($("f-current") as HTMLSelectElement).value,
+    suggest_off: [...sgOff],
+    suggest_dismissed: [...sgGone],
     domains: Object.fromEntries([...$("f-domains").querySelectorAll<HTMLInputElement>("input[type=checkbox][data-k]")].map((i) => [i.dataset.k!, i.checked])),
     languages: Object.fromEntries([...$("f-langs").querySelectorAll<HTMLInputElement>("input")].map((i) => [i.dataset.k!, i.checked])),
   });

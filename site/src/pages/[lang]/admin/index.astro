@@ -110,7 +110,8 @@ const jobs = [
     nameHi: t("nameHi"), nameEn: t("nameEn"), errNames: t("errNames"), errExists: t("errExists"), errReserved: t("errReserved"),
     errEnglish: t("errEnglish"), added: t("addedRemindSave"), needSub: t("needSubtopic"),
     ruleNone: t("ruleNone"), rulePopular: t("rulePopular"), ruleLetters: t("ruleLetters"), ruleTarget: t("ruleTarget"), ruleRemove: t("ruleRemove"),
-    workAuto: t("workAuto"), topicNone: t("topicNone"), topicWords: t("topicWords"), approveBtn: t("approveBtn"), approvedRemind: t("approvedRemind") })} data-resumed={t("resumeSent")} data-failed={t("saveFailed")} data-new={t("statusNew")} data-done={t("statusDone")} data-markdone={t("markDone")} data-error={t("errorTry")}>
+    workAuto: t("workAuto"), topicNone: t("topicNone"), topicWords: t("topicWords"), sgBtn: t("sgBtn"), sgStopped: t("sgStopped"), sgLegend: t("sgLegend"), sgOn: t("sgOn"), sgStop: t("sgStop"), sgStoppedNote: t("sgStoppedNote"), sgSearch: t("sgSearch"),
+    sgNone: t("suggestNone"), sgAdd: t("addBtn"), sgRemove: t("ruleRemove"), sgRemoveShown: t("sgRemoveShown"), sgMore: t("sgMore"), sgDismissed: t("sgDismissed"), sgRestore: t("sgRestore") })} data-resumed={t("resumeSent")} data-failed={t("saveFailed")} data-new={t("statusNew")} data-done={t("statusDone")} data-markdone={t("markDone")} data-error={t("errorTry")}>
     <h1>{t("basecampWelcome")}</h1>
     {lang !== "en" && <p class="bc-en">Welcome to Basecamp</p>}
     <p id="adm-loading">{t("loading")}</p>
@@ -227,11 +228,6 @@ const jobs = [
             <button type="button" class="btn" id="rl-add">{t("ruleSet")}</button>
           </div>
           <div id="rl-list"></div>
-        </div>
-        <div class="set">
-          <b>{t("suggestTitle")}</b>
-          <p class="desc" id="sg-none" hidden>{t("suggestNone")}</p>
-          <div id="sg-list"></div>
         </div>
         <div class="set">
           <div class="row tight"><button type="button" class="btn p f-save">{t("saveSettings")}</button><span class="f-msg" role="status"></span></div>
