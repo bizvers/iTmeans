@@ -910,3 +910,36 @@
 {"t":"2026-12-03T17:17:29.520Z","kind":"word","outcome":"retry","domain":"science","subtopic":"physics","term":"Metastability","reason":"field_meaning.hi first sentence over 60 chars"}
 {"t":"2026-12-03T17:17:29.536Z","kind":"word","outcome":"published","domain":"science","subtopic":"physics","term":"Terminal velocity","reason":null}
 {"t":"2026-12-03T17:17:29.553Z","kind":"word","outcome":"published","domain":"science","subtopic":"physics","term":"Baryon asymmetry of the Universe","reason":null}
+{"t":"2026-12-03T17:19:09.508Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-12-03T17:19:12.406Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-03T17:19:33.351Z","kind":"list","domain":"science","subtopic":"physics","letter":"C","added":15}
+{"t":"2026-12-03T17:22:07.710Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-03T17:22:10.110Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-03T17:22:11.047Z","kind":"list","domain":"science","subtopic":"physics","letter":"F","added":15}
+{"t":"2026-12-03T17:25:17.474Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Unit current","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T17:25:24.041Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Unit length","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-03T17:25:26.123Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Wave phase","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-03T17:25:28.240Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Yellow dwarf","reason":"no trusted source: Wikipedia page is a disambiguation page; no matching Wikipedia page in search"}
+{"t":"2026-12-03T17:25:30.044Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Averaged power","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T17:25:30.678Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-03T17:25:30.679Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-03T17:25:30.679Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-03T17:25:30.679Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-03T17:25:30.680Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-03T17:25:30.680Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-03T17:25:30.680Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-03T17:25:33.451Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-03T17:25:37.044Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-03T17:25:37.312Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-03T17:25:37.312Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-03T17:25:43.560Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-03T17:25:43.560Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-03T17:25:53.589Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-03T17:27:13.561Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-03T17:27:13.561Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-03T17:27:17.830Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-03T17:27:28.096Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-03T17:28:03.483Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-03T17:30:28.097Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-03T17:32:03.485Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-03T17:32:03.485Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
