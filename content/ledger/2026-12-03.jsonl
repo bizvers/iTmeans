@@ -3279,3 +3279,38 @@
 {"t":"2026-12-03T23:19:38.230Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
 {"t":"2026-12-03T23:23:38.232Z","kind":"call-failed","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer","message":"The operation was aborted due to timeout"}
 {"t":"2026-12-03T23:23:38.232Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-03T23:25:58.679Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-03T23:26:48.577Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-03T23:26:51.433Z","kind":"list","domain":"ai","subtopic":"deep-learning","letter":"B","added":2}
+{"t":"2026-12-03T23:26:58.889Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-03T23:28:30.376Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-03T23:28:50.649Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-03T23:28:50.649Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-03T23:28:51.664Z","kind":"list","domain":"ai","subtopic":"deep-learning","letter":"N","added":2}
+{"t":"2026-12-03T23:29:05.029Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-03T23:30:31.704Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-03T23:30:32.790Z","kind":"list","domain":"ai","subtopic":"deep-learning","letter":"C","added":10}
+{"t":"2026-12-03T23:30:35.439Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-03T23:31:41.642Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-03T23:31:42.558Z","kind":"list","domain":"ai","subtopic":"deep-learning","letter":"D","added":5}
+{"t":"2026-12-03T23:33:05.029Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"Neural network overfitting","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:11.288Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"Cascade-correlation neural network","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:13.776Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"Deep learning accelerator","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:16.601Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"Neural network underfitting","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:22.893Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"CelebA","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:32.502Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"DeepVoice","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:34.294Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"Cosine annealing","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:35.811Z","kind":"word","outcome":"held","domain":"ai","subtopic":"deep-learning","term":"CUB-200-2011","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T23:33:36.704Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-03T23:33:36.704Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-03T23:33:36.705Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-03T23:33:36.705Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-03T23:33:36.706Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-03T23:33:36.706Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-03T23:33:36.707Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-03T23:33:57.043Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-03T23:33:57.083Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-03T23:33:57.089Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-03T23:35:14.581Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-03T23:36:56.001Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-03T23:39:23.983Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
