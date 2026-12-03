@@ -591,3 +591,19 @@
 {"t":"2026-12-03T16:18:55.468Z","kind":"word","outcome":"published","domain":"science","subtopic":"physics","term":"Fermi surface","reason":null}
 {"t":"2026-12-03T16:18:55.480Z","kind":"word","outcome":"published","domain":"science","subtopic":"physics","term":"Magnetic moment","reason":null}
 {"t":"2026-12-03T16:18:55.493Z","kind":"word","outcome":"published","domain":"science","subtopic":"physics","term":"Tidal force","reason":null}
+{"t":"2026-12-03T16:28:00.473Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Jordan-Wigner transformation","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-03T16:28:03.783Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Killian vector","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T16:28:05.587Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Zeno's paradox of Achilles and the tortoise","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T16:28:08.605Z","kind":"word","outcome":"held","domain":"science","subtopic":"physics","term":"Ginzburg-Landau theory","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-03T16:28:11.605Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-03T16:28:11.607Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-03T16:28:11.607Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-03T16:28:11.607Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-03T16:28:11.608Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-03T16:28:11.608Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-03T16:28:11.608Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-03T16:28:14.440Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-03T16:28:18.338Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-03T16:28:21.294Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-03T16:32:11.609Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-03T16:32:11.609Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
