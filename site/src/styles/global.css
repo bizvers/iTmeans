@@ -257,6 +257,19 @@ dialog input, .acts textarea, .acts input { display: block; width: 100%; margin-
 .adm .dom-head .other { color: var(--mut); font-size: 13px; margin-left: 6px; }
 .adm .dom-head .lnk { color: var(--acc); font: 600 12.5px var(--head); }
 .adm .dom-head .tag + .lnk { margin-left: auto; }
+/* topic suggestions inside a subject's box */
+.adm .sg-btn { font-size: 12.5px; padding: 4px 12px; }
+.adm .sg { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 10px; }
+.adm .sg-radios { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; border: 0; margin: 0; padding: 0; }
+.adm .sg-radios legend { float: left; font: 600 12.5px var(--head); color: var(--mut); margin-right: 14px; padding: 0; }
+.adm .sg input[type=search] { width: 100%; margin: 4px 0; padding: 6px 10px; font: 400 14px var(--body); color: var(--ink); background: var(--field); border: 1px solid var(--line); border-radius: 8px; }
+.adm .sg-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.adm .sg-row .other { color: var(--mut); font-size: 13px; }
+.adm .sg-row .sg-act { margin-left: auto; display: flex; gap: 8px; }
+.adm .sg-row .btn { font-size: 12.5px; padding: 3px 12px; }
+.adm .sg-row.gone b { color: var(--mut); text-decoration: line-through; }
+.adm .sg-foot { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; }
+.adm .sg-foot .lnk { color: var(--acc); font: 600 12.5px var(--head); }
 .adm .tag { font: 600 11.5px var(--head); padding: 2px 9px; border-radius: 99px; background: var(--field); color: var(--mut); border: 1px solid var(--line); }
 .adm .tag.on { background: var(--accbg); color: var(--ink); border-color: transparent; }
 .adm .tag.new { background: var(--warnbg); color: var(--acc); border-color: var(--acc); }

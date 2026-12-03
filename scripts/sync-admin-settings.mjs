@@ -97,6 +97,20 @@ function applyTopicRules(doc, taxonomy, settings, changes) {
   }
 }
 
+/** Topic suggestions: dismissed ones ("subject/topic") and subjects whose suggestions are stopped. The saved list replaces the old one. */
+function applySuggestChoices(doc, taxonomy, settings, changes) {
+  const known = new Set(taxonomy.domains.map((d) => d.id));
+  const take = (key, ok) => {
+    if (!Array.isArray(doc[key])) return;
+    const next = [...new Set(doc[key].filter((x) => typeof x === "string" && ok(x)))].sort().slice(0, 2000);
+    if (JSON.stringify(next) === JSON.stringify(settings[key] ?? [])) return;
+    if (next.length) settings[key] = next; else delete settings[key];
+    changes.push(`${key}: ${next.length}`);
+  };
+  take("suggest_dismissed", (x) => { const [d, s, more] = x.split("/"); return more === undefined && known.has(d) && okId(s); });
+  take("suggest_off", (x) => known.has(x));
+}
+
 /** Applies one settings document to the repository files. Returns a list of what changed. */
 export function applySettings(doc) {
   const changes = [];
@@ -113,6 +127,7 @@ export function applySettings(doc) {
 
   applyTaxonomyEdits(doc, taxonomy, settings, changes); // first, so a subject added and switched on in the same save works
   applyTopicRules(doc, taxonomy, settings, changes);
+  applySuggestChoices(doc, taxonomy, settings, changes);
   const known = new Set(taxonomy.domains.map((d) => d.id));
   if (Array.isArray(doc.daily_caps)) {
     for (const c of doc.daily_caps) {

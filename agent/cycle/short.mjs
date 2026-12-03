@@ -7,6 +7,7 @@ import { P, REPO, readJson, writeJson, slugify, today, newId, takenIds, loadWord
 import { extractJson, extractTerms } from "./providers.mjs";
 import { usedTerm } from "./topic.mjs";
 import { SECTION } from "./checks.mjs";
+import { nameKey } from "./topic-name.mjs";
 
 const prompt = (name, vars) => {
   let t = fs.readFileSync(path.join(REPO, "agent/prompts", name), "utf8");
@@ -218,15 +219,21 @@ export async function reviewStep(pool, progress, taxonomy, { steps = 4, dryRun =
 }
 
 // ---------------------------------------------------------------- 5 new topic names after a topic is finished
-export async function suggestTopics(pool, taxonomy, { d, s }, { dryRun = false } = {}) {
+export async function suggestTopics(pool, taxonomy, { d, s }, { dryRun = false, settings = {} } = {}) {
+  if ((settings.suggest_off ?? []).includes(d.id)) return 0; // the admin stopped suggestions for this subject: no model is asked
   const existing = d.subtopics.map((x) => x.en).join(", ");
   const r = await pool.ask("list", prompt("suggest.md", { finished: s.en, domain: d.en, existing }));
   const have = new Set(taxonomy.domains.flatMap((x) => x.subtopics.map((y) => `${x.id}/${y.id}`)));
   const list = readJson(P.suggestions, []);
+  // names already a topic, already suggested, or dismissed by the admin (dismissed ids are all in the list) never come again
+  const names = new Set([...d.subtopics, ...list.filter((x) => x.domain === d.id)].map((x) => nameKey(x.en)));
+  const dismissed = new Set(settings.suggest_dismissed ?? []);
   const add = [];
   for (const t of extractJson(r.text).topics ?? []) {
     const en = String(t.en ?? "").trim(), hi = String(t.hi ?? "").trim(), id = slugify(en).slice(0, 40);
-    if (!en || !hi || !id || have.has(`${d.id}/${id}`) || list.some((x) => x.domain === d.id && x.id === id) || add.some((x) => x.id === id)) continue;
+    if (!en || !hi || !id || have.has(`${d.id}/${id}`) || dismissed.has(`${d.id}/${id}`) || list.some((x) => x.domain === d.id && x.id === id)) continue;
+    if (names.has(nameKey(en))) continue;
+    names.add(nameKey(en));
     add.push({ domain: d.id, id, en, hi, after: `${d.id}/${s.id}`, at: today() });
     if (add.length === 5) break;
   }

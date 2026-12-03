@@ -280,7 +280,7 @@ async function runShort({ settings, taxonomy, pool, maxPerRun, dryRun, ctxBase }
   }
   for (const k of [...(progress.suggest_pending ?? [])]) { // 3. five new topic names for the admin (retried next hour if the models are busy)
     const [di, si] = k.split("/"), d = taxonomy.domains.find((x) => x.id === di), s = d?.subtopics.find((x) => x.id === si);
-    try { if (d && s) await suggestTopics(pool, taxonomy, { d, s }, { dryRun }); progress.suggest_pending = progress.suggest_pending.filter((x) => x !== k); }
+    try { if (d && s) await suggestTopics(pool, taxonomy, { d, s }, { dryRun, settings }); progress.suggest_pending = progress.suggest_pending.filter((x) => x !== k); }
     catch (e) { ledgerNote({ kind: "suggest-failed", topic: k, message: e.message }, dryRun); }
   }
   save();
