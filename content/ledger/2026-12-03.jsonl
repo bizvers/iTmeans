@@ -422,3 +422,23 @@
 {"t":"2026-12-03T15:36:05.833Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
 {"t":"2026-12-03T15:36:08.409Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
 {"t":"2026-12-03T15:36:10.852Z","kind":"list","domain":"law","subtopic":"foreign-exchange-management-law-fema","letter":"*","added":0}
+{"t":"2026-12-03T15:36:15.128Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-03T15:40:15.131Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-03T15:40:15.131Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-12-03T15:40:21.303Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-03T15:40:24.511Z","kind":"list","domain":"law","subtopic":"foreign-exchange-management-law-fema","letter":"*","added":8}
+{"t":"2026-12-03T15:40:29.094Z","kind":"word","outcome":"held","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Foreign exchange hedging","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T15:40:31.473Z","kind":"word","outcome":"held","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Foreign exchange risk management","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T15:40:31.474Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-03T15:40:31.474Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-03T15:40:31.475Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-03T15:40:31.475Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-03T15:40:31.475Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-03T15:40:31.476Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-03T15:40:56.955Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-03T15:41:33.467Z","kind":"word","outcome":"published","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Currency board","reason":null}
+{"t":"2026-12-03T15:41:33.491Z","kind":"word","outcome":"published","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Foreign exchange intervention","reason":null}
+{"t":"2026-12-03T15:41:33.513Z","kind":"word","outcome":"published","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Currency appreciation","reason":null}
+{"t":"2026-12-03T15:41:33.534Z","kind":"word","outcome":"published","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Currency crisis","reason":null}
+{"t":"2026-12-03T15:41:33.557Z","kind":"word","outcome":"published","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Currency devaluation","reason":null}
+{"t":"2026-12-03T15:41:33.579Z","kind":"word","outcome":"published","domain":"law","subtopic":"foreign-exchange-management-law-fema","term":"Capital controls","reason":null}
