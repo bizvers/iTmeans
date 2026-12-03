@@ -1,3 +1,58 @@
 {"t":"2026-12-03T00:37:43.163Z","kind":"skip","reason":"CYCLE_ENABLED is not true"}
 {"t":"2026-12-03T04:27:17.041Z","kind":"skip","reason":"CYCLE_ENABLED is not true"}
 {"t":"2026-12-03T05:44:34.560Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-03T14:20:07.392Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"list"}
+{"t":"2026-12-03T14:21:14.457Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-12-03T14:21:21.675Z","kind":"list","domain":"law","subtopic":"competition-act","letter":"*","added":39}
+{"t":"2026-12-03T14:22:06.893Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Market allocation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:10.081Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Competition (Amendment) Act, 2007","reason":"no trusted source: no Wikipedia page for this term | no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:11.733Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Competition (Amendment) Act, 2009","reason":"no trusted source: no Wikipedia page for this term | no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:13.404Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Competition (Amendment) Act, 2019","reason":"no trusted source: no Wikipedia page for this term | no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:15.714Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Competition law in India","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:20.805Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Failing firm defence","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:22.605Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Gun jumping","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:25.781Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Margin squeeze","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:30.273Z","kind":"word","outcome":"held","domain":"law","subtopic":"competition-act","term":"Tie-in selling","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-03T14:22:31.210Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-03T14:22:31.210Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-03T14:22:31.211Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-03T14:22:31.211Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-03T14:22:31.211Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-03T14:22:31.212Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-03T14:22:31.212Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-03T14:22:40.437Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-03T14:22:42.083Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-03T14:24:12.085Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-03T14:24:12.085Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-03T14:24:12.853Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-03T14:24:12.853Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-03T14:24:56.527Z","kind":"word","outcome":"retry","domain":"law","subtopic":"competition-act","term":"Bid rigging","reason":"field_meaning.hi has letters of another script"}
+{"t":"2026-12-03T14:24:56.559Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Merger control","reason":null}
+{"t":"2026-12-03T14:24:56.592Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Consumer welfare standard","reason":null}
+{"t":"2026-12-03T14:24:56.622Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Limit pricing","reason":null}
+{"t":"2026-12-03T14:24:56.658Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Tying","reason":null}
+{"t":"2026-12-03T14:24:56.688Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Cartel","reason":null}
+{"t":"2026-12-03T14:24:56.724Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Predatory pricing","reason":null}
+{"t":"2026-12-03T14:24:56.755Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Cross-border merger","reason":null}
+{"t":"2026-12-03T14:24:56.787Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"National Competition Policy","reason":null}
+{"t":"2026-12-03T14:24:56.817Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Vertical restraints","reason":null}
+{"t":"2026-12-03T14:24:56.845Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Competition Appellate Tribunal","reason":null}
+{"t":"2026-12-03T14:24:56.874Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Price discrimination","reason":null}
+{"t":"2026-12-03T14:24:56.906Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Dominant firm","reason":null}
+{"t":"2026-12-03T14:24:56.935Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Per se illegality","reason":null}
+{"t":"2026-12-03T14:24:56.964Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Market power","reason":null}
+{"t":"2026-12-03T14:24:56.991Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Competition law","reason":null}
+{"t":"2026-12-03T14:24:57.019Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Leniency program","reason":null}
+{"t":"2026-12-03T14:24:57.048Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Rule of reason","reason":null}
+{"t":"2026-12-03T14:24:57.076Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Competition Commission of India","reason":null}
+{"t":"2026-12-03T14:24:57.104Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Resale price maintenance","reason":null}
+{"t":"2026-12-03T14:24:57.130Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Dominant position","reason":null}
+{"t":"2026-12-03T14:24:57.158Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Price fixing","reason":null}
+{"t":"2026-12-03T14:24:57.185Z","kind":"word","outcome":"retry","domain":"law","subtopic":"competition-act","term":"Competition policy","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-03T14:24:57.212Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Antitrust law","reason":null}
+{"t":"2026-12-03T14:24:57.239Z","kind":"word","outcome":"retry","domain":"law","subtopic":"competition-act","term":"Essential facilities doctrine","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-03T14:24:57.265Z","kind":"word","outcome":"retry","domain":"law","subtopic":"competition-act","term":"Refusal to deal","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-03T14:24:57.291Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Exclusive dealing","reason":null}
+{"t":"2026-12-03T14:24:57.321Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Collective dominance","reason":null}
+{"t":"2026-12-03T14:24:57.348Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Leniency (competition law)","reason":null}
+{"t":"2026-12-03T14:24:57.374Z","kind":"word","outcome":"published","domain":"law","subtopic":"competition-act","term":"Relevant market","reason":null}
