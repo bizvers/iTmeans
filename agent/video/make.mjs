@@ -8,6 +8,7 @@ import crypto from "node:crypto";
 import { execFileSync, spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { buildHtml, LIMIT } from "../../video/template/build.mjs";
+import { wordsIn } from "../cycle/words-store.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const R = (...p) => path.join(ROOT, ...p);
@@ -24,8 +25,7 @@ export function checkScript(S) {
   need(art.status === "published", "article is not published");
   need(art.domain === S.domain && art.subtopic === S.subtopic, "article topic does not match");
   need(S.words?.length === 3 && S.words.every((w, i) => w.id === art.words[i]), "the three words must be the article's words, in order");
-  const dir = R("content/words", S.domain, S.subtopic);
-  const byId = Object.fromEntries(fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => readJson(path.join(dir, f))).map((w) => [w.id, w]));
+  const byId = Object.fromEntries(wordsIn(R("content/words"), S.domain, S.subtopic).map(({ w }) => [w.id, w])); // pack lines and loose files
   for (const w of S.words ?? []) {
     const f = byId[w.id];
     need(f?.status === "published", `word ${w.id} not published`);

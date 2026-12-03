@@ -54,10 +54,13 @@ function load(): Loaded {
   for (const d of domains) for (const s of d.subtopics) {
     const dir = path.join(ROOT, "words", d.id, s.id);
     if (!fs.existsSync(dir)) continue;
-    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
-      const w = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8").replace(/^﻿/, "")) as Word;
+    for (const f of fs.readdirSync(dir).sort()) {
+      const raw = f.endsWith(".json") || f.endsWith(".jsonl") ? fs.readFileSync(path.join(dir, f), "utf8").replace(/^﻿/, "") : null;
+      if (raw === null) continue;
       wordFileReads++;
-      if (w.status === "published") out.push(w);
+      // packed: <LETTER>.jsonl holds one word per line; loose: <slug>.json holds one word (the old way, still read)
+      const words = f.endsWith(".jsonl") ? raw.split("\n").filter((l) => l.trim()).map((l) => JSON.parse(l) as Word) : [JSON.parse(raw) as Word];
+      for (const w of words) if (w.status === "published") out.push(w);
     }
   }
   // other languages' text (content/translations/<lang>/<id>.json) rides on the word as _tr, as in the R2 bundles, so the

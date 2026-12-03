@@ -17,7 +17,17 @@ const readOr = (f: string, fallback: any) => { try { return read(f); } catch { r
 const progress = { done_topics: [], exhausted: {}, review_job: null, total_published: 0, ...readOr("settings/progress.json", {}) };
 const suggestions = readOr("settings/suggestions.json", []);
 // words of every topic as of this build, and the topic being filled now (same rule as the cycle: agent/cycle/topic.mjs)
-const countIn = (d: string, s: string) => { const dir = path.join(ROOT, "words", d, s); return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")).length : 0; };
+// words are packed (<LETTER>.jsonl, one word per line) or loose (<slug>.json, the old way): count both
+const countIn = (d: string, s: string) => {
+  const dir = path.join(ROOT, "words", d, s);
+  if (!fs.existsSync(dir)) return 0;
+  let n = 0;
+  for (const f of fs.readdirSync(dir)) {
+    if (f.endsWith(".jsonl")) n += fs.readFileSync(path.join(dir, f), "utf8").split("\n").filter((l) => l.trim()).length;
+    else if (f.endsWith(".json")) n++;
+  }
+  return n;
+};
 const topics = tax.domains.flatMap((d: any) => (d.subtopics ?? []).map((s: any) => ({ key: `${d.id}/${s.id}`, domain: d.id, id: s.id, en: s.en, hi: s.hi, words: countIn(d.id, s.id), done: progress.done_topics.includes(`${d.id}/${s.id}`) })));
 const nowKey = (settings.current_topic && topics.find((x: any) => x.key === settings.current_topic && !x.done && tax.domains.find((d: any) => d.id === x.domain)?.active)?.key)
   ?? tax.domains.filter((d: any) => d.active).sort((a: any, b: any) => (a.order ?? 0) - (b.order ?? 0)).flatMap((d: any) => (d.subtopics ?? []).map((s: any) => `${d.id}/${s.id}`)).find((k: string) => !progress.done_topics.includes(k)) ?? null;
@@ -51,9 +61,13 @@ const wordsDir = path.join(ROOT, "words");
 const walk = (dir: string) => { if (!fs.existsSync(dir)) return; for (const f of fs.readdirSync(dir, { withFileTypes: true })) {
   const p = path.join(dir, f.name);
   if (f.isDirectory()) walk(p);
-  else if (f.name.endsWith(".json")) { try { const w = JSON.parse(fs.readFileSync(p, "utf8").replace(/^﻿/, "")); if (w.status !== "published") continue; totalWords++;
-    if (w.written_by) written[w.written_by] = (written[w.written_by] ?? 0) + 1;
-    for (const c of w.checked_by ?? []) checked[c] = (checked[c] ?? 0) + 1; } catch { /* a broken file is reported by the content check */ } }
+  else if (f.name.endsWith(".json") || f.name.endsWith(".jsonl")) { try {
+    const raw = fs.readFileSync(p, "utf8").replace(/^﻿/, "");
+    for (const w of f.name.endsWith(".jsonl") ? raw.split("\n").filter((l) => l.trim()).map((l) => JSON.parse(l)) : [JSON.parse(raw)]) {
+      if (w.status !== "published") continue; totalWords++;
+      if (w.written_by) written[w.written_by] = (written[w.written_by] ?? 0) + 1;
+      for (const c of w.checked_by ?? []) checked[c] = (checked[c] ?? 0) + 1;
+    } } catch { /* a broken file is reported by the content check */ } }
 } };
 walk(wordsDir);
 const wordsToday = todayLed.filter((e: any) => e.kind === "word");

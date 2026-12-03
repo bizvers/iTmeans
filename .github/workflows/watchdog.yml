@@ -25,7 +25,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git fetch -q origin ai-words || { echo "no ai-words branch yet"; exit 0; }
-          count() { git ls-tree -r --name-only "$1" -- content/words | grep -c '\.json$' || true; }
+          # words = loose word files (.json) + lines of the packed files (.jsonl, one word per line)
+          count() {
+            FILES=$(git ls-tree -r --name-only "$1" -- content/words)
+            LOOSE=$(printf '%s\n' "$FILES" | grep -c '\.json$' || true)
+            PACKED=$(printf '%s\n' "$FILES" | grep '\.jsonl$' | while read -r f; do git show "$1:$f" | grep -c . || true; done | awk '{s+=$1} END {print s+0}')
+            echo $((LOOSE + PACKED))
+          }
           NOW=$(count origin/ai-words)
           OLD_REF=$(git rev-list -1 --before="70 minutes ago" origin/ai-words)
           OLD=$( [ -n "$OLD_REF" ] && count "$OLD_REF" || echo 0 )

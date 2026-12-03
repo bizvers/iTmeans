@@ -14,6 +14,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { P, readJson } from "../agent/cycle/lib.mjs";
+import { wordsIn } from "../agent/cycle/words-store.mjs";
 import { ftsText } from "../site/src/lib/search-key.mjs";
 
 const REPO = path.resolve(path.dirname(P.taxonomy), "..", "..");
@@ -52,8 +53,7 @@ const trDir = path.join(C, "translations");
 const trLangs = fs.existsSync(trDir) ? fs.readdirSync(trDir).filter((l) => fs.statSync(path.join(trDir, l)).isDirectory()) : [];
 const readTr = (l, id) => { const f = path.join(trDir, l, `${id}.json`); return fs.existsSync(f) ? readJson(f) : null; };
 const rows = new Map();
-for (const d of taxonomy.domains.filter((x) => x.active)) for (const s of d.subtopics) for (const f of jsonFiles(path.join(C, "words", d.id, s.id))) {
-  const w = readJson(f);
+for (const d of taxonomy.domains.filter((x) => x.active)) for (const s of d.subtopics) for (const { w } of wordsIn(path.join(C, "words"), d.id, s.id)) { // pack lines and loose files
   if (w.status !== "published") continue;
   const m = w.field_meaning ?? {};
   // other languages (scale step s5): their pronunciation joins kp and their meaning joins khi, so a Bengali reader finds

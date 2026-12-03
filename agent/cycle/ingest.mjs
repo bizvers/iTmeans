@@ -12,7 +12,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { P, REPO, readJson, writeJson, slugify, ledgerRead, takenIds, newId, today } from "./lib.mjs";
+import { P, REPO, readJson, writeJson, slugify, ledgerRead, takenIds, newId, today, wordExists } from "./lib.mjs";
 import { Pool } from "./providers.mjs";
 import { resolveSource } from "./checks.mjs";
 import { runChecks, commitResult } from "./cycle.mjs";
@@ -47,7 +47,7 @@ function queueNew(taxonomy, f) {
   const d = taxonomy.domains.find((x) => x.id === f.domain), s = d?.subtopics.find((x) => x.id === f.subtopic);
   const term = typeof f.term === "string" ? f.term.trim() : "";
   if (!s || !/^[A-Za-z0-9]/.test(term) || term.length > 80) return null;
-  if (fs.existsSync(path.join(P.words, d.id, s.id, `${slugify(term)}.json`)) || fs.existsSync(path.join(P.held, `${d.id}__${slugify(term)}.json`))) return null;
+  if (wordExists(d.id, s.id, slugify(term)) || fs.existsSync(path.join(P.held, `${d.id}__${slugify(term)}.json`))) return null;
   const qf = path.join(P.queue, `${d.id}__${s.id}.json`);
   const entry = { id: newId(takenIds()), term, both: false };
   writeJson(qf, [...readJson(qf, []), entry]);

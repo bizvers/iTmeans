@@ -3,6 +3,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { allWords, putWord, removeWord, hasSlug, countIn, slugsIn, wordsIn } from "./words-store.mjs";
 
 // ITMEANS_ROOT lets tests and mock runs work in a scratch copy instead of the real content.
 export const REPO = process.env.ITMEANS_ROOT ?? path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -71,8 +72,7 @@ export function usedKeys(domain, withQueue = false) {
   const keys = new Set();
   const dd = path.join(P.words, domain);
   if (fs.existsSync(dd)) for (const s of fs.readdirSync(dd)) {
-    const sd = path.join(dd, s);
-    if (fs.statSync(sd).isDirectory()) for (const f of fs.readdirSync(sd)) if (f.endsWith(".json")) keys.add(canon(f.slice(0, -5)));
+    if (fs.statSync(path.join(dd, s)).isDirectory()) for (const slug of slugsIn(P.words, domain, s)) keys.add(canon(slug));
   }
   if (fs.existsSync(P.held)) for (const f of fs.readdirSync(P.held)) if (f.startsWith(`${domain}__`) && f.endsWith(".json")) keys.add(canon(f.slice(domain.length + 2, -5)));
   if (withQueue && fs.existsSync(P.queue)) for (const f of fs.readdirSync(P.queue)) if (f.startsWith(`${domain}__`) && f.endsWith(".json")) for (const q of readJson(path.join(P.queue, f), [])) keys.add(canon(q.term));
@@ -98,14 +98,14 @@ const jsonFiles = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) 
 
 /** Every published/held-status word file: [{file, w}] (all domains in the folder, active or not). */
 export function loadWords() {
-  const out = [];
-  if (!fs.existsSync(P.words)) return out;
-  const dirs = (p) => fs.readdirSync(p, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
-  for (const d of dirs(P.words)) for (const s of dirs(path.join(P.words, d))) {
-    for (const file of jsonFiles(path.join(P.words, d, s))) out.push({ file, domain: d, sub: s, w: readJson(file) });
-  }
-  return out;
+  return allWords(P.words).map(({ file, domain, sub, w }) => ({ file, domain, sub, w })); // pack lines and loose files (words-store.mjs)
 }
+// Saving / removing / asking about words goes through words-store.mjs, bound to the words folder:
+export const saveWord = (w) => putWord(P.words, w);
+export const deleteWord = (domain, sub, slug) => removeWord(P.words, domain, sub, slug);
+export const wordExists = (domain, sub, slug) => hasSlug(P.words, domain, sub, slug);
+export const wordCountIn = (domain, sub) => countIn(P.words, domain, sub);
+export const wordsInTopic = (domain, sub) => wordsIn(P.words, domain, sub);
 /** Queue files: [{file, domain, sub, entries}] */
 export function loadQueues() {
   return jsonFiles(P.queue).map((file) => {
@@ -128,7 +128,7 @@ export function takenIds() {
 export function assignMissingIds({ write = true } = {}) {
   const taken = takenIds();
   let n = 0;
-  for (const x of loadWords()) if (!x.w.id) { x.w = { id: newId(taken), ...x.w }; n++; if (write) writeJson(x.file, x.w); }
+  for (const x of loadWords()) if (!x.w.id) { x.w = { id: newId(taken), ...x.w }; n++; if (write) saveWord(x.w); }
   for (const q of loadQueues()) {
     let changed = false;
     q.entries = q.entries.map((e) => { if (e.id) return e; changed = true; n++; return { id: newId(taken), ...e }; });

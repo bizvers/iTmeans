@@ -2,7 +2,7 @@
 // Pure helpers + small file reads. The cycle owns content/settings/progress.json; the admin owns settings.json.
 import fs from "node:fs";
 import path from "node:path";
-import { P, readJson, slugify, canon, usedKeys } from "./lib.mjs";
+import { P, readJson, slugify, canon, usedKeys, wordExists, wordsInTopic } from "./lib.mjs";
 
 export const LETTERS = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
 export const DEFAULTS = { min: 5, max: 20, review_every: 1000, popular_target: 100 };
@@ -37,11 +37,9 @@ export function currentTopic(taxonomy, settings, progress) {
 
 /** Published words of a topic by letter: {A: 3, B: 1 ...} plus total. Held words are not counted. */
 export function topicCounts(domainId, subId) {
-  const dir = path.join(P.words, domainId, subId);
   const by = Object.fromEntries(LETTERS.map((l) => [l, 0]));
   let total = 0;
-  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
-    const w = readJson(path.join(dir, f), null);
+  for (const { w } of wordsInTopic(domainId, subId)) {
     if (!w || w.status !== "published") continue;
     total++;
     if (by[w.letter] !== undefined) by[w.letter]++;
@@ -59,7 +57,7 @@ export function topicFinished(rules, counts, exhausted = []) {
 export const usedTerm = (d, term) => { // a word that already came (anywhere in this subject, published or held) never comes again
   const slug = slugify(term);
   const dd = path.join(P.words, d);
-  if (fs.existsSync(dd)) for (const s of fs.readdirSync(dd)) if (fs.existsSync(path.join(dd, s, `${slug}.json`))) return true;
+  if (fs.existsSync(dd)) for (const s of fs.readdirSync(dd)) if (wordExists(d, s, slug)) return true;
   if (fs.existsSync(path.join(P.held, `${d}__${slug}.json`))) return true;
   return usedKeys(d).has(canon(term)); // also a spelling variant / plural / short name of a word that already came
 };
