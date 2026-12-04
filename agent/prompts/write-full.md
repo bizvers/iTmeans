@@ -2,6 +2,7 @@ You write the FULL entries for iTmeans, a bilingual (Hindi + English) A-Z dictio
 Each term below already has a short entry (its Hindi pronunciation and a short Hindi meaning). Keep those as they are; you add the detail fields.
 Terms:
 {{terms}}
+{{objections}}
 Rules:
 - Use ONLY facts you are sure of. Short, plain sentences. Technical terms stay in English even inside Hindi text.
 - All "hi" text in Devanagari; all "en" text in English. Every field filled. No invented Hindi translation of the term: "term_hi" is null unless a Hindi word is really used.

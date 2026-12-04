@@ -61,6 +61,24 @@ export function codeCheck(w, { domain, subtopic, taxonomy, isNew = true }) {
  * Check 2: the CODE finds the source, not the AI. Trusted sites only; the term must appear on the page.
  * web-development: MDN first, then Wikipedia. Every other domain: Wikipedia. Returns {ok,url,text,reason}.
  */
+/** A Wikipedia "list of things with this name" page. "Axios commonly refers to:" got past the old "may refer to" test. */
+export const isDisambiguation = (extract) => /\bmay (also )?refer to\b|\b(can|could|might|commonly|usually|often|generally) (also )?refers? to\s*:|\brefers? to (one of )?(the following|several things)\b|disambiguation/i.test(String(extract).slice(0, 300));
+
+/**
+ * Does an MDN page title name THIS term? "angularAcceleration" is not "Angular" and "text-anchor" is not "Anchor";
+ * a member page ("VRPose: angularAcceleration property") counts only for exactly that member, written the same way.
+ */
+export function mdnNames(title, term) {
+  const esc = String(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const member = /^[^:]+:\s*(.+?)\s+(static )?(property|method|event|constructor)$/i.exec(title ?? "");
+  if (member && !String(title).toLowerCase().startsWith(String(term).toLowerCase())) {
+    const name = member[1].replace(/\(\)$/, ""), want = String(term).replace(/\(\)$/, ""), low = want.toLowerCase();
+    // the dictionary may capitalise a code name ("SessionStorage"); a plain word ("anchor") must be written the same way
+    return name === want || (/[a-z][A-Z]/.test(name) && name.toLowerCase() === low) || low === `${name} ${member[3]}`.toLowerCase();
+  }
+  return new RegExp(`(^|[^\\p{L}\\p{N}_-])${esc}(s|es)?($|[^\\p{L}\\p{N}_-])`, "iu").test(title ?? "");
+}
+
 // Polite requests to the source sites: a short gap between calls, and on "429 too many requests" wait and ask again.
 // A real run with 200 words got HTTP 429 from Wikipedia for 75 of them.
 const GAP_MS = 300;
@@ -147,7 +165,7 @@ async function wikiSearch(term, hint, fetchImpl, has) {
       const pr = await fetchImpl(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${encodeURIComponent(h.title)}`, WIKI_H);
       if (!pr.ok) { status = pr.status; continue; }
       const page = Object.values((await pr.json()).query?.pages ?? {})[0];
-      if (!page?.extract || /may refer to/i.test(page.extract.slice(0, 300)) || !has(page.extract) || !onTopic(page.extract)) continue;
+      if (!page?.extract || isDisambiguation(page.extract) || !has(page.extract) || !onTopic(page.extract)) continue;
       return { ok: true, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, "_"))}`, text: page.extract };
     }
   }
@@ -165,7 +183,7 @@ async function resolveOne(term, domainId, fetchImpl0, hint) {
     const r = await fetchImpl(`https://developer.mozilla.org/api/v1/search?q=${encodeURIComponent(term)}&locale=en-US&size=3`, H);
     if (!r.ok) throw new Error(`MDN search HTTP ${r.status}`);
     for (const d of (await r.json()).documents ?? []) {
-      if (!d.title?.toLowerCase().includes(term.toLowerCase())) continue;
+      if (!mdnNames(d.title, term)) continue;
       const url = `https://developer.mozilla.org${d.mdn_url}`;
       const pr = await fetchImpl(url, H);
       if (pr.ok) { const text = strip(await pr.text()); if (has(text)) return { ok: true, url, text }; }
@@ -175,14 +193,14 @@ async function resolveOne(term, domainId, fetchImpl0, hint) {
   tries.push(async () => {
     const hit = wikiCache.get(term);
     if (hit?.missing) throw new Error("no Wikipedia page for this term");
-    if (hit?.extract && !/may refer to|disambiguation/i.test(hit.extract.slice(0, 300)) && has(hit.extract))
+    if (hit?.extract && !isDisambiguation(hit.extract) && has(hit.extract))
       return { ok: true, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(hit.title.replace(/ /g, "_"))}`, text: hit.extract };
     const api =`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${encodeURIComponent(term)}`;
     const r = await fetchImpl(api, H);
     if (!r.ok) throw new Error(`Wikipedia HTTP ${r.status}`);
     const page = Object.values((await r.json()).query?.pages ?? {})[0];
     if (!page || page.missing !== undefined || !page.extract) throw new Error("no Wikipedia page for this term");
-    if (/may refer to|disambiguation/i.test(page.extract.slice(0, 300))) throw new Error("Wikipedia page is a disambiguation page");
+    if (isDisambiguation(page.extract)) throw new Error("Wikipedia page is a disambiguation page");
     if (!has(page.extract)) throw new Error("term not found in the Wikipedia page");
     return { ok: true, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, "_"))}`, text: page.extract };
   });
@@ -205,6 +223,33 @@ export async function resolveSource(term, domainId, fetchImpl = fetch, hint = nu
   }
   return { ok: false, reason: why.join(" | ") };
 }
+/**
+ * Reads again the source page a short word was published with (full stage), so a second search cannot land on another page.
+ * Only the two trusted sites are read. {ok:false} when it cannot be read or no longer names the term: the caller searches again.
+ */
+export async function readSource(url, term, fetchImpl0 = fetch) {
+  const fetchImpl = (u, o) => polite(fetchImpl0, u, o);
+  const H = { headers: { "User-Agent": "iTmeans-checker/1.0 (+https://github.com/bizvers/iTmeans)" } };
+  const core = (term.replace(/\s*\([^)]*\)\s*/g, " ").trim() || term).toLowerCase();
+  try {
+    const u = new URL(url);
+    let text = "";
+    if (u.protocol === "https:" && u.hostname === "en.wikipedia.org" && u.pathname.startsWith("/wiki/")) {
+      const title = decodeURIComponent(u.pathname.slice(6)).replace(/_/g, " ");
+      const r = await fetchImpl(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${encodeURIComponent(title)}`, H);
+      if (r.ok) text = Object.values((await r.json()).query?.pages ?? {})[0]?.extract ?? "";
+      if (isDisambiguation(text)) text = "";
+    } else if (u.protocol === "https:" && u.hostname === "developer.mozilla.org") {
+      const r = await fetchImpl(url, H);
+      const html = r.ok ? await r.text() : "";
+      const title = (/<h1[^>]*>([\s\S]*?)<\/h1>/i.exec(html)?.[1] ?? "").replace(/<[^>]+>/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
+      if (mdnNames(title, core)) text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, " ");
+    }
+    if (text.toLowerCase().includes(core)) return { ok: true, url, text };
+  } catch { /* a bad or unreachable address: search again */ }
+  return { ok: false, reason: "stored source page could not be used" };
+}
+
 /** Check 4: no run of `n` consecutive words copied verbatim from the source (copyright). */
 export function copyCheck(w, sourceText, n = 8) {
   const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " ").split(/\s+/).filter(Boolean);
