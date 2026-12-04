@@ -175,6 +175,7 @@ async function runShort({ settings, taxonomy, pool, maxPerRun, dryRun, ctxBase }
   } catch (e) { return fail(e, "pick"); }
   const key = topicKey(topic.d, topic.s);
   progress.exhausted[key] = exhausted;
+  const earlyCounted = new Set();
   const pubLetters = new Set(), triedLetters = new Set(); // triedLetters: letters whose words were really written/checked this run
 
   // Source FIRST (23 Nov 2026): about half the written words were then held for "no trusted source" (mostly Law terms without a
@@ -199,7 +200,10 @@ async function runShort({ settings, taxonomy, pool, maxPerRun, dryRun, ctxBase }
     // a word). So these letters are counted and saved NOW, and left out of the end-of-run count.
     const counts0 = topicCounts(topic.d.id, topic.s.id), fails0 = ((progress.letter_fails ??= {})[key] ??= {});
     for (const l of [...triedLetters]) {
-      if (keep.some((k) => k.letter === l)) continue; // a word of this letter is still going to be written
+      // A word of this letter is still going to be written: that run may be cut off before the end-of-run count (slow models), so the
+      // no-source hold is counted now anyway; a published word of the letter clears the count at the end of the run (keeper, 4 Dec 2026:
+      // SQL letters kept getting new junk lists, 0 fails ever saved, no word for 90 minutes).
+      if (keep.some((k) => k.letter === l)) { if (!earlyCounted.has(l)) { earlyCounted.add(l); fails0[l] = (fails0[l] ?? 0) + 1; } continue; }
       triedLetters.delete(l);
       fails0[l] = (fails0[l] ?? 0) + 1;
       if (fails0[l] >= (counts0.by[l] < rules.min ? BELOW_MIN_FAILS : 3) && !exhausted.includes(l)) { exhausted.push(l); ledgerNote({ kind: "letter-closed", domain: topic.d.id, subtopic: topic.s.id, letter: l, words: counts0.by[l] }, dryRun); }

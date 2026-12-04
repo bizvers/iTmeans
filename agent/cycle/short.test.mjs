@@ -319,3 +319,20 @@ test("list requests share a time budget: out of budget, fill is not called and t
   assert.ok(Array.isArray(r.picks));
   assert.equal(r.exhausted.length, 0); // nothing is closed just because time ran out
 });
+
+test("a letter with one no-source word and another still to write is counted at once (a cut-off run must not lose the count)", async () => {
+  set({ current_topic: "photo-editing/color", topic_defaults: { review_every: 100000 }, topic_rules: { "photo-editing/color": { min: 1000, max: 2000 } } });
+  writeJson(P.pause, { paused: false, reason: "", at: "" });
+  const p0 = loadProgress();
+  p0.letter_fails = {}; p0.exhausted = {}; p0.done_topics = (p0.done_topics ?? []).filter((k) => k !== "photo-editing/color");
+  const { saveProgress } = await import("./lib.mjs");
+  saveProgress(p0);
+  globalThis.__mockNoSource = /[aeiou]{2}|e$/i; // some terms have no source, the others are kept and then the writers hit a limit
+  globalThis.__mockWriterBudget = 0;
+  try {
+    await runCycle({ mock: true, maxPerRun: 52 });
+    const fails = loadProgress().letter_fails?.["photo-editing/color"] ?? {};
+    assert.ok(Object.values(fails).length > 0, "fails were saved before the writing step: " + JSON.stringify(fails));
+  } finally { delete globalThis.__mockNoSource; delete globalThis.__mockWriterBudget; }
+});
+
