@@ -2292,3 +2292,50 @@
 {"t":"2026-12-04T11:06:07.995Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
 {"t":"2026-12-04T11:06:09.664Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker","message":"google-ai-studio HTTP 503"}
 {"t":"2026-12-04T11:06:09.664Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-04T11:06:40.765Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-04T11:06:43.183Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-04T11:06:45.305Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"A","added":0}
+{"t":"2026-12-04T11:06:45.603Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"E","added":2}
+{"t":"2026-12-04T11:06:45.905Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"F","added":0}
+{"t":"2026-12-04T11:06:46.201Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"M","added":1}
+{"t":"2026-12-04T11:06:46.557Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"T","added":2}
+{"t":"2026-12-04T11:06:46.867Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"U","added":0}
+{"t":"2026-12-04T11:07:22.068Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"sql","term":"Enterprise database","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-04T11:07:30.166Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"sql","term":"Hyperbolic translation","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-04T11:07:35.367Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-04T11:07:35.368Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-04T11:07:35.369Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-04T11:07:35.369Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-04T11:07:35.370Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-04T11:07:35.370Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-04T11:07:35.370Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-04T11:07:55.540Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-04T11:07:55.560Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-04T11:07:55.609Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-04T11:07:56.640Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-04T11:08:00.471Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-04T11:08:02.060Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-04T11:08:03.254Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-04T11:08:03.254Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-04T11:08:16.700Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-04T11:08:16.700Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-04T11:08:20.109Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"INDEXED VIEW","reason":null}
+{"t":"2026-12-04T11:08:20.127Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Buffer pool","reason":null}
+{"t":"2026-12-04T11:08:20.145Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Repeatable read","reason":null}
+{"t":"2026-12-04T11:08:20.163Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"SQL:2008","reason":null}
+{"t":"2026-12-04T11:08:20.181Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Relvar","reason":null}
+{"t":"2026-12-04T11:08:20.199Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"INLINE VIEW","reason":null}
+{"t":"2026-12-04T11:08:20.217Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"DISTINCT","reason":null}
+{"t":"2026-12-04T11:08:20.235Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"SQL/CLI","reason":null}
+{"t":"2026-12-04T11:08:20.255Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Over clause","reason":null}
+{"t":"2026-12-04T11:08:20.273Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Microsoft Access","reason":null}
+{"t":"2026-12-04T11:08:20.291Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Concurrency control","reason":null}
+{"t":"2026-12-04T11:08:20.310Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Standard SQL","reason":null}
+{"t":"2026-12-04T11:08:20.327Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Oracle Corporation","reason":null}
+{"t":"2026-12-04T11:08:20.344Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Distributed database","reason":null}
+{"t":"2026-12-04T11:08:20.362Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Third normal form","reason":null}
+{"t":"2026-12-04T11:08:20.379Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Programmer","reason":null}
+{"t":"2026-12-04T11:08:20.397Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Extended SQL","reason":null}
+{"t":"2026-12-04T11:08:20.415Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Hyperbolic space","reason":null}
+{"t":"2026-12-04T11:08:20.433Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Table scan","reason":null}
+{"t":"2026-12-04T11:08:20.452Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Projection","reason":null}
