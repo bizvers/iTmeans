@@ -2339,3 +2339,22 @@
 {"t":"2026-12-04T11:08:20.415Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Hyperbolic space","reason":null}
 {"t":"2026-12-04T11:08:20.433Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Table scan","reason":null}
 {"t":"2026-12-04T11:08:20.452Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Projection","reason":null}
+{"t":"2026-12-04T11:08:25.963Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-04T11:08:46.080Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-04T11:08:46.080Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-12-04T11:08:49.837Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-04T11:10:01.623Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"E","added":2}
+{"t":"2026-12-04T11:10:01.999Z","kind":"list","domain":"programming-languages","subtopic":"sql","letter":"M","added":6}
+{"t":"2026-12-04T11:10:06.458Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-04T11:10:06.458Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-04T11:10:06.459Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-04T11:10:26.539Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-04T11:11:36.459Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-04T11:11:36.459Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-04T11:11:39.704Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-04T11:12:03.744Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"MATCH (SQL)","reason":null}
+{"t":"2026-12-04T11:12:03.763Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Hypercube","reason":null}
+{"t":"2026-12-04T11:12:03.781Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"sql","term":"Entity–attribute–value model","reason":null}
+{"t":"2026-12-04T11:12:03.894Z","kind":"topic-done","domain":"programming-languages","subtopic":"sql","words":362}
+{"t":"2026-12-04T11:12:03.894Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-04T11:12:27.634Z","kind":"suggest","domain":"programming-languages","topics":[]}
