@@ -11,9 +11,12 @@ import { pathToFileURL } from "node:url";
 import { P, REPO, readJson, writeJson, ledgerAppend, resolveRelated, saveWord, wordsInTopic } from "./lib.mjs";
 import { Pool, extractJson } from "./providers.mjs";
 import { resolveSource, readSource, hasDetail } from "./checks.mjs";
+import { detailStatus } from "./detail-status.mjs";
 import { runChecks } from "./cycle.mjs";
 
 const TRIES = path.join(REPO, "content/settings/expand-tries.json"); // {id: failures}
+const WHY = path.join(REPO, "content/settings/expand-why.json"); // {id: last failure reason}, shown in the admin page
+const DOUBTFUL = path.join(REPO, "content/settings/doubtful-sources.json"); // words that wait until their source is put right
 const prompt = (name, vars) => {
   let t = fs.readFileSync(path.join(REPO, "agent/prompts", name), "utf8");
   for (const [k, v] of Object.entries(vars)) t = t.replaceAll(`{{${k}}}`, () => v); // a function: "$" in a model's own text stays as it is
@@ -21,10 +24,11 @@ const prompt = (name, vars) => {
 };
 const isLimits = (e) => String(e.message).startsWith("no model available");
 
-/** Published short words of one subtopic that still need their detail fields, A to Z. */
+/** Words of one subtopic that can be expanded now (ready, or stuck after only one try), A to Z. See detail-status.mjs. */
 export function shortWords(domain, sub, tries = {}) {
+  const doubtful = readJson(DOUBTFUL, {});
   return wordsInTopic(domain, sub)
-    .filter(({ w }) => w.status === "published" && !hasDetail(w) && (tries[w.id] ?? 0) < 2)
+    .filter(({ w }) => w.status === "published" && !hasDetail(w) && (tries[w.id] ?? 0) < 2 && detailStatus(w, { tries, doubtful }).status !== "short")
     .sort((a, b) => a.w.term.localeCompare(b.w.term));
 }
 
@@ -53,8 +57,9 @@ export async function expand({ domainId, subId, max = 40, batch = 8, dry = false
   const sources = new Map(); // id -> source page settled for this run
   const ctx = { taxonomy, isNew: false, passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
   const results = [];
+  const why = readJson(WHY, {});
   const fail = (w, reason, counts = true) => {
-    if (counts) tries[w.id] = (tries[w.id] ?? 0) + 1;
+    if (counts) { tries[w.id] = (tries[w.id] ?? 0) + 1; why[w.id] = String(reason).slice(0, 200); if (!dry) writeJson(WHY, why); }
     results.push({ term: w.term, status: "failed", reason });
     if (!dry) ledgerAppend({ kind: "expand", outcome: "failed", domain: domainId, subtopic: subId, term: w.term, reason });
   };

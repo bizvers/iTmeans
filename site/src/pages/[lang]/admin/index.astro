@@ -7,6 +7,7 @@ import Base from "../../../layouts/Base.astro";
 import { languages as activeLanguages } from "../../../lib/content";
 import { tr, REPO_URL } from "../../../lib/ui";
 import { safeJson } from "../../../lib/safe-json";
+import { topicDetail } from "../../../lib/detail-status";
 export function getStaticPaths() { return activeLanguages.map((l) => ({ params: { lang: l.code } })); }
 const { lang } = Astro.params as { lang: string };
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -31,6 +32,14 @@ const countIn = (d: string, s: string) => {
 const topics = tax.domains.flatMap((d: any) => (d.subtopics ?? []).map((s: any) => ({ key: `${d.id}/${s.id}`, domain: d.id, id: s.id, en: s.en, hi: s.hi, words: countIn(d.id, s.id), done: progress.done_topics.includes(`${d.id}/${s.id}`) })));
 const nowKey = (settings.current_topic && topics.find((x: any) => x.key === settings.current_topic && !x.done && tax.domains.find((d: any) => d.id === x.domain)?.active)?.key)
   ?? tax.domains.filter((d: any) => d.active).sort((a: any, b: any) => (a.order ?? 0) - (b.order ?? 0)).flatMap((d: any) => (d.subtopics ?? []).map((s: any) => `${d.id}/${s.id}`)).find((k: string) => !progress.done_topics.includes(k)) ?? null;
+// detailed stage: each topic's words by standing ("detail" tab; the word lists are fetched one topic at a time)
+const detail = topics.map((x: any) => {
+  const d = tax.domains.find((y: any) => y.id === x.domain), rows = topicDetail(x.domain, x.id);
+  const n = (s: string) => rows.filter((r) => r[1] === s).length;
+  return { key: `${x.domain}--${x.id}`, name: `${lang === "en" ? d.en : d.hi} › ${lang === "en" ? x.en : x.hi}`, total: rows.length, done: n("done"), ready: n("ready"), stuck: n("stuck"), short: n("short") };
+}).filter((x: any) => x.total);
+const sum = (k: string) => detail.reduce((s: number, x: any) => s + x[k], 0);
+const detailStart = detail.find((x: any) => x.key === "web-development--frontend")?.key ?? detail[0]?.key;
 // current values as of this build (the saved admin settings, when present, win in the browser)
 const data = {
   base: `${base}/${lang}/`,
@@ -93,6 +102,7 @@ const controls = [
   { id: "cycle", icon: "↻", label: t("ctlCycle") },
   { id: "work", icon: "≡", label: t("ctlWork") },
   { id: "subjects", icon: "☰", label: t("ctlSubjects") },
+  { id: "detail", icon: "▤", label: t("ctlDetail") },
   { id: "languages", icon: "अ", label: t("ctlLanguages") },
   { id: "auto", icon: "▶", label: t("ctlAuto") },
   { id: "reports", icon: "!", label: t("ctlReports") },
@@ -234,6 +244,24 @@ const jobs = [
         </div>
       </section>
 
+      <section id="p-detail" class="panel" role="tabpanel" aria-labelledby="tab-detail" hidden data-url={`${base}/admin/detail/`} data-i18n={JSON.stringify({
+        of: t("dtDone"), all: t("dtAll"), done: t("dtDone"), ready: t("dtReady"), stuck: t("dtStuck"), short: t("dtShort"), more: t("sgMore"), none: t("dtNone"), loading: t("loading"), error: t("errorTry"),
+        why: { "no-source": t("dtNoSource"), "list-page": t("dtListPage"), "mdn-mismatch": t("dtWrongPage"), missing: t("dtMissing"), "title-differs": t("dtTitleDiffers"), unreviewed: t("dtUnreviewed"),
+          source: t("dtNoTrusted"), "meaning-mismatch": t("dtMismatch"), reply: t("dtReply"), format: t("dtFormat"), objection: t("dtObjection") } })}>
+        <h2>{t("ctlDetail")}</h2>
+        <p class="hint intro">{t("dtIntro")}</p>
+        <p class="desc">{t("dtTotal")}: <b>{sum("done")} / {sum("total")}</b> · {t("dtReady")}: {sum("ready")} · {t("dtStuck")}: {sum("stuck")} · {t("dtShort")}: {sum("short")}</p>
+        <div class="set">
+          <select id="dt-topic" aria-label={t("ctlDetail")}>
+            {detail.map((x: any) => <option value={x.key} selected={x.key === detailStart} data-done={x.done} data-total={x.total}>{x.name} ({x.done} / {x.total})</option>)}
+          </select>
+          <p class="desc" id="dt-count"></p>
+          <progress id="dt-bar" max="1" value="0"></progress>
+          <div id="dt-filters" class="row tight" role="group"></div>
+          <div id="dt-list" aria-live="polite"></div>
+        </div>
+      </section>
+
       <section id="p-work" class="panel" role="tabpanel" aria-labelledby="tab-work" hidden>
         <h2>{t("workTitle")}</h2>
         <p class="hint">{t("workIntro")}</p>
@@ -312,6 +340,7 @@ const jobs = [
     <script type="application/json" id="adm-data" set:html={safeJson(data)} />
   </div>
   <script>import "../../../scripts/admin-page.ts";</script>
+  <script>import "../../../scripts/admin-detail.ts";</script>
   <style>
     .wk-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 14px 0; }
     .wk-cards div { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }

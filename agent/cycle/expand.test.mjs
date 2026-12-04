@@ -18,7 +18,7 @@ const { readSource } = await import("./checks.mjs");
 
 const short = (term, id) => ({ id, term, domain: "web-development", subtopic: "frontend", letter: term[0], slug: term.toLowerCase(), status: "published",
   pronunciation_hi: "नमूना", field_meaning: { hi: "जाँच के लिए नमूना।" }, kind: { en: "term", hi: "शब्द" }, source_url: `https://en.wikipedia.org/wiki/${term}`,
-  written_by: "mock/writer-1", checked_by: [], created_at: "2026-11-20" });
+  written_by: "mock/writer-1", checked_by: ["mock/checker-1"], created_at: "2026-11-20" });
 
 const entry = (term, literal) => ({ term, level: "basic", term_hi: null, literal_meaning: { hi: "नमूना अर्थ।", en: literal }, field_meaning_en: "This is a sample made for testing.",
   effect: { hi: "जाँच आसान होती है।", en: "Testing becomes easier." }, effect_flow: [{ hi: "एक", en: "One" }, { hi: "दो", en: "Two" }, { hi: "तीन", en: "Three" }],
@@ -58,6 +58,16 @@ test("no source: the writer is not asked; a busy source site does not count as a
   assert.equal(out.results[0].status, "failed");
   assert.equal(calls.length, 0);
   assert.equal(JSON.parse(fs.readFileSync(path.join(tmp, "content/settings/expand-tries.json"), "utf8"))["w-bbbbbbbb"], undefined);
+});
+
+test("status: only a checked word with a sound source is ready", async () => {
+  const { detailStatus } = await import("./detail-status.mjs");
+  const w = short("Widget", "w-cccccccc");
+  assert.equal(detailStatus(w).status, "ready");
+  assert.deepEqual(detailStatus({ ...w, checked_by: [] }), { status: "short", why: "unreviewed" });
+  assert.deepEqual(detailStatus(w, { doubtful: { [`${w.source_url} Widget`]: "list-page" } }), { status: "short", why: "list-page" });
+  assert.deepEqual(detailStatus(w, { tries: { [w.id]: 1 }, why: { [w.id]: "back-translation mismatch (score 20)" } }), { status: "stuck", why: "meaning-mismatch" });
+  assert.equal(detailStatus({ ...w, effect: {}, literal_meaning: {} }).status, "done");
 });
 
 test("readSource reads only the trusted sites", async () => {

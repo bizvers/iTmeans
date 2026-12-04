@@ -257,6 +257,17 @@ dialog input, .acts textarea, .acts input { display: block; width: 100%; margin-
 .adm .dom-head .other { color: var(--mut); font-size: 13px; margin-left: 6px; }
 .adm .dom-head .lnk { color: var(--acc); font: 600 12.5px var(--head); }
 .adm .dom-head .tag + .lnk { margin-left: auto; }
+/* detailed stage: a topic's words by standing */
+.adm #dt-topic { max-width: 100%; }
+.adm #dt-bar { display: block; width: 100%; max-width: 760px; height: 8px; accent-color: var(--acc); margin: 0 0 10px; }
+.adm #dt-filters button[aria-pressed="true"] { background: var(--accbg); border-color: var(--acc); }
+.adm #dt-list { max-width: 760px; margin-top: 8px; }
+.adm .dt-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.adm .dt-row .why { color: var(--mut); font-size: 12.5px; }
+.adm .dt-tag { margin-left: auto; font: 600 11.5px var(--head); padding: 2px 9px; border-radius: 99px; border: 1px solid var(--line); color: var(--mut); }
+.adm .dt-tag.done { background: var(--accbg); color: var(--ink); border-color: transparent; }
+.adm .dt-tag.ready { color: var(--ink); }
+.adm .dt-tag.stuck { background: var(--warnbg); color: var(--acc); border-color: var(--acc); }
 /* topic suggestions inside a subject's box */
 .adm .sg-btn { font-size: 12.5px; padding: 4px 12px; }
 .adm .sg { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 10px; }
