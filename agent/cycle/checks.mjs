@@ -128,7 +128,9 @@ async function wikiSearch(term, hint, fetchImpl, has) {
   // a found page must also be about the topic ("Grant" -> "Cary Grant" has no "database"): a word of the topic/subject on the page
   const GENERIC = new Set(["development", "editing", "design", "basics", "general", "other", "advanced"]);
   const flat = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
-  const ctx = [...new Set(hints.flatMap((h) => String(h).toLowerCase().split(/[^a-z0-9]+/)).filter((w) => w.length >= 4 && !GENERIC.has(w)).map((w) => w.replace(/(ies|es|s)$/, "")))];
+  // 4 Dec 2026: a short ALL-CAPS topic ("SQL") was dropped (< 4 letters), leaving only "programming languages", which SQL pages never
+  // repeat: every SQL word was held for "no source". Acronyms of 3+ letters now count as topic words.
+  const ctx = [...new Set(hints.flatMap((h) => String(h).split(/[^A-Za-z0-9]+/)).filter((w) => (w.length >= 4 || (w.length === 3 && w === w.toUpperCase())) && !GENERIC.has(w.toLowerCase())).map((w) => w.toLowerCase().replace(/(ies|es|s)$/, "")))];
   const times = (s, w) => s.split(w).length - 1;
   // at least twice (one passing mention, e.g. "Internet Movie Database" on an actor's page, is not enough)
   const onTopic = (text) => { const t = flat(text); return (!must || t.includes(must)) && (!ctx.length || ctx.some((w) => times(t, w) >= 2)); };

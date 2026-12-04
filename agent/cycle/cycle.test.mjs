@@ -215,3 +215,15 @@ test("review objections quoting a section number are not saved on the word", asy
   const { safeObjections } = await import("./short.mjs");
   assert.deepEqual(safeObjections([{ text: "groq: wrong, see Section 12" }, { text: "groq: too vague" }]), ["groq: too vague"]);
 });
+
+test("search: a short ALL-CAPS topic (SQL) counts as a topic word, so SQL pages are accepted", async () => {
+  const j = (o) => ({ ok: true, status: 200, json: async () => o });
+  const f = async (url) => {
+    const p = new URL(url).searchParams;
+    if (p.get("list") === "search") return j({ query: { search: [{ title: "Join (SQL)" }] } });
+    if (p.get("titles") === "Join (SQL)") return j({ query: { pages: { 4: { title: "Join (SQL)", extract: "A left join keeps every row of the left table. SQL defines joins; every SQL engine supports them." } } } });
+    return j({ query: { pages: { "-1": { missing: "" } } } });
+  };
+  const r = await resolveSource("Left join", "programming-languages", f, ["SQL", "Programming Languages"]);
+  assert.equal(r.ok, true, r.reason);
+});
