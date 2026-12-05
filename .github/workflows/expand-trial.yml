@@ -1,0 +1,56 @@
+# Detailed (26-column) stage, started BY HAND only (Actions -> expand-trial -> Run workflow). Fills the detail of up to `max`
+# short words of one topic with the free models (agent/cycle/expand.mjs; all checks as for every full word).
+# The result goes to its OWN branch "expand-trial", never to ai-words or main: it reaches the site only after the owner
+# looks at it and a pull request is merged. Started on the user's decision of 5 Dec 2026 (trials on a home PC stalled when it slept).
+name: expand-trial
+on:
+  workflow_dispatch:
+    inputs:
+      domain: { description: "Subject id", default: "web-development", required: true }
+      subtopic: { description: "Topic id", default: "frontend", required: true }
+      max: { description: "How many words at most", default: "50", required: true }
+permissions:
+  contents: write
+concurrency:
+  group: expand-trial
+  cancel-in-progress: false
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Start from the latest words (ai-words), with main's code
+        run: |
+          git config user.name "iTmeans bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -B expand-trial origin/ai-words
+          git merge -X theirs --no-edit origin/main
+      - name: Expand
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+        run: |
+          set -o pipefail
+          timeout 50m node agent/cycle/expand.mjs --domain="${{ inputs.domain }}" --subtopic="${{ inputs.subtopic }}" --max="${{ inputs.max }}" --batch=2 --group=5 | tee /tmp/expand.txt || true
+          { echo '```'; cat /tmp/expand.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Check content, then save to the branch expand-trial
+        if: always()
+        run: |
+          node scripts/validate-content.mjs
+          git add content
+          if git diff --cached --quiet; then echo "nothing new"; else
+            git commit -m "expand trial: ${{ inputs.domain }}/${{ inputs.subtopic }} $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push --force origin expand-trial
+          fi

@@ -43,6 +43,12 @@ export function mockModel(_row, prompt) {
     return JSON.stringify({ bad });
   }
   if (prompt.includes("Suggest 5 NEW topics")) return JSON.stringify({ topics: ["One", "Two", "Three", "Four", "Five", "Six"].map((n) => ({ en: `New ${n}`, hi: `नया ${n}` })) });
+  if (prompt.includes("ENTRIES: ")) { // grouped check (expand.mjs): an entry with "Bad" or "A wrong meaning." is objected to
+    const list = JSON.parse(prompt.split("ENTRIES: ")[1].split("\n")[0]);
+    return JSON.stringify({ results: list.map((e) => { const bad = /Bad|A wrong meaning\./.test(JSON.stringify(e)); return { term: e.term, belongs_to_subtopic: true, literal_ok: !bad, field_ok: true, effect_usage_ok: true, hi_en_same: true, level_ok: true, score: bad ? 40 : 92, objections: bad ? ["literal meaning is wrong (mock)"] : [] }; }) });
+  }
+  if (prompt.includes("HINDI TEXTS: ")) return JSON.stringify({ en: JSON.parse(prompt.split("HINDI TEXTS: ")[1].split("\n")[0]).map(() => "This is a sample made for testing.") });
+  if (prompt.includes("PAIRS: ")) return JSON.stringify({ results: JSON.parse(prompt.split("PAIRS: ")[1].split("\n")[0]).map(() => ({ score: 90, same: true })) });
   if (prompt.includes("independent checker")) {
     const bad = /Bad/.test(term);
     return JSON.stringify({ belongs_to_subtopic: true, literal_ok: true, field_ok: !bad, effect_usage_ok: true, hi_en_same: true, level_ok: true, score: bad ? 40 : 92, objections: bad ? ["field meaning is wrong (mock)"] : [] });

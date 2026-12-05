@@ -12,7 +12,7 @@ for (const d of ["content/taxonomy", "content/settings", "agent/prompts"]) fs.cp
 fs.rmSync(path.join(tmp, "content/settings/expand-tries.json"), { force: true });
 process.env.ITMEANS_ROOT = tmp;
 const { expand } = await import("./expand.mjs");
-const { saveWord, wordsInTopic } = await import("./lib.mjs");
+const { saveWord, deleteWord, wordsInTopic } = await import("./lib.mjs");
 const { mockModel, MOCK_ROWS } = await import("./mock.mjs");
 const { readSource } = await import("./checks.mjs");
 
@@ -29,9 +29,11 @@ function fakePool(calls) {
   return { async ask(role, prompt, exclude = []) {
     calls.push({ role, prompt });
     const row = MOCK_ROWS.find((r) => r.role.includes(role) && !exclude.includes(r.company)) ?? MOCK_ROWS[0];
-    if (prompt.includes("You write the FULL entries")) return { row, text: JSON.stringify({ entries: [entry("Gizmo", prompt.includes("A checker objected") ? "A right meaning." : "A wrong meaning.")] }) };
-    if (prompt.includes("independent checker") && prompt.includes("A wrong meaning.")) return { row, text: JSON.stringify({ belongs_to_subtopic: true, literal_ok: false, field_ok: true, effect_usage_ok: true, hi_en_same: true, level_ok: true, score: 40, objections: ["literal meaning is wrong"] }) };
-    return { row, text: mockModel(row, prompt) };
+    if (prompt.includes("You write the FULL entries")) {
+      const terms = [...prompt.split("Terms:")[1].matchAll(/^- "([^"]+)"/gm)].map((m) => m[1]);
+      return { row, text: JSON.stringify({ entries: terms.map((t) => entry(t, t === "Gizmo" && !prompt.includes("A checker objected") ? "A wrong meaning." : "A right meaning.")) }) };
+    }
+    return { row, text: mockModel(row, prompt) }; // grouped check: mock objects to "A wrong meaning." and to terms with "Bad"
   } };
 }
 
@@ -58,6 +60,36 @@ test("no source: the writer is not asked; a busy source site does not count as a
   assert.equal(out.results[0].status, "failed");
   assert.equal(calls.length, 0);
   assert.equal(JSON.parse(fs.readFileSync(path.join(tmp, "content/settings/expand-tries.json"), "utf8"))["w-bbbbbbbb"], undefined);
+});
+
+test("a group of 5: writing in twos, one check request per checker, the doubtful one revised and still refused", async () => {
+  deleteWord("web-development", "frontend", "doodad"); // left over from the test above
+  const terms = ["Knob", "Lever", "Pulley", "Ratchet", "Bad widget"];
+  terms.forEach((t, i) => saveWord(short(t, `w-dddddd${"abcde"[i]}${"abcde"[i]}`)));
+  const calls = [];
+  const out = await expand({ domainId: "web-development", subId: "frontend", pool: fakePool(calls), reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  const by = (s) => out.results.filter((r) => r.status === s).map((r) => r.term).sort();
+  assert.deepEqual(by("expanded"), ["Knob", "Lever", "Pulley", "Ratchet"]);
+  assert.deepEqual(by("failed"), ["Bad widget"]);
+  const n = (re) => calls.filter((c) => re.test(c.prompt)).length;
+  assert.equal(n(/You write the FULL entries/), 4);  // 3 requests of up to 2 words, then 1 revision
+  assert.equal(n(/ENTRIES: /), 4);                   // 2 checkers for the group, 2 for the revised word
+  assert.equal(n(/HINDI TEXTS: /), 1);               // back-translation only for the 4 that passed the first check
+  for (const c of calls.filter((c) => /ENTRIES: /.test(c.prompt))) assert.ok(!/Lorem/.test(c.prompt));
+});
+
+test("no checker left: the group waits, nothing is counted against its words, the run goes on", async () => {
+  saveWord(short("Sprocket", "w-eeeeeeee"));
+  const calls = [], base = fakePool(calls);
+  const pool = { rows: MOCK_ROWS, async ask(role, prompt, exclude = []) {
+    if (role === "checker") { calls.push({ role, prompt }); throw new Error(`no model available for checker (excluded: ${exclude.join(",")})`); }
+    return base.ask(role, prompt, exclude);
+  } };
+  const out = await expand({ domainId: "web-development", subId: "frontend", pool, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  assert.ok(out.results.length && out.results.every((r) => r.status === "waiting")); // also "Bad widget", left from the test above
+  assert.ok(out.results.some((r) => r.term === "Sprocket"));
+  const tries = JSON.parse(fs.readFileSync(path.join(tmp, "content/settings/expand-tries.json"), "utf8"));
+  assert.equal(tries["w-eeeeeeee"], undefined);
 });
 
 test("status: only a checked word with a sound source is ready", async () => {
