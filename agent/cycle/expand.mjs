@@ -1,22 +1,25 @@
 // Full (26-column) stage: fills the DETAIL fields of already published SHORT words, in the same file (same id, slug, address).
-// Writing: batches of terms, one request per batch (prompts/write-full.md). Checking: the same checks 1-5 as every full word
-// (code, trusted source, copy check, two checkers from companies other than the writer, back-translation).
-// The source is settled BEFORE writing (the page the short word was published with, else a new search): no writer call for a word without one.
-// An entry the checks object to is revised ONCE with those objections, then checked again from the start.
+// Words go in groups of `group` (default 5):
+//   1. the source is settled BEFORE writing (the page the short word was published with, else a new search): no writer call without one
+//   2. writing: small requests of `batch` terms (default 2), because long replies came back cut off (4 Dec 2026: 5 of 15 words lost)
+//   3. checking the whole group together (checkGroup): code check and copy check per word; then ONE request per checker for the
+//      group, two checkers from companies other than every writer in it; then back-translation of the group in two requests
+//   4. entries the checks object to are revised ONCE (one request each, with the objections) and checked again together
+// The rules are the same as for every full word; only the number of requests is smaller.
 // A word that fails is NOT removed or held (it is already published as a short word); it is tried again later, and skipped after 2 failures.
-// Run: node --env-file=.env agent/cycle/expand.mjs --domain=web-development --subtopic=frontend [--max=40] [--batch=8] [--dry]
+// Run: node --env-file=.env agent/cycle/expand.mjs --domain=web-development --subtopic=frontend [--max=40] [--batch=2] [--group=5] [--dry]
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { P, REPO, readJson, writeJson, ledgerAppend, resolveRelated, saveWord, wordsInTopic } from "./lib.mjs";
+import { P, REPO, readJson, writeJson, ledgerAppend, resolveRelated, saveWord, wordsInTopic, today } from "./lib.mjs";
 import { Pool, extractJson } from "./providers.mjs";
-import { resolveSource, readSource, hasDetail } from "./checks.mjs";
+import { resolveSource, readSource, hasDetail, codeCheck, copyCheck } from "./checks.mjs";
 import { detailStatus } from "./detail-status.mjs";
-import { runChecks } from "./cycle.mjs";
 
 const TRIES = path.join(REPO, "content/settings/expand-tries.json"); // {id: failures}
 const WHY = path.join(REPO, "content/settings/expand-why.json"); // {id: last failure reason}, shown in the admin page
 const DOUBTFUL = path.join(REPO, "content/settings/doubtful-sources.json"); // words that wait until their source is put right
+const Q = ["belongs_to_subtopic", "literal_ok", "field_ok", "effect_usage_ok", "hi_en_same", "level_ok"];
 const prompt = (name, vars) => {
   let t = fs.readFileSync(path.join(REPO, "agent/prompts", name), "utf8");
   for (const [k, v] of Object.entries(vars)) t = t.replaceAll(`{{${k}}}`, () => v); // a function: "$" in a model's own text stays as it is
@@ -40,85 +43,174 @@ function merge(short, e) {
 
 const termLine = (w) => `- "${w.term}" (Hindi pronunciation: ${w.pronunciation_hi}; Hindi meaning: ${w.field_meaning.hi})`;
 const busy = (reason) => /HTTP (429|5\d\d)/.test(reason); // the source site is busy: not the word's fault
+const lower = (t) => String(t).toLowerCase();
 
 /** One writer request for these short words; returns the entries by lower-case term and who wrote them. */
 async function writeEntries(pool, domain, sub, words, objections, exclude) {
   const r = await pool.ask("writer", prompt("write-full.md", { domain: domain.en, subtopic: sub.en, terms: words.map(termLine).join("\n"), objections }), exclude);
   exclude.push(r.row.company);
-  return { entries: new Map((extractJson(r.text).entries ?? []).map((e) => [String(e.term).toLowerCase(), e])), row: r.row };
+  return { entries: new Map((extractJson(r.text).entries ?? []).map((e) => [lower(e.term), e])), row: r.row };
 }
 
-export async function expand({ domainId, subId, max = 40, batch = 8, dry = false, pool, resolve = resolveSource, reread = readSource }) {
+/**
+ * Writes words in requests of `batch`. The whole group is written by ONE company where possible, so enough other companies are
+ * left to check it (4 Dec 2026: retries spread one group over four companies and no checker was left). A company whose reply
+ * is broken, or whose models are used up, is dropped for the group and the next one writes. Returns [{x, e, row}] and the words left unwritten.
+ */
+async function writeAll(pool, domain, sub, list, batch, note) {
+  const out = [], lost = [], dropped = [];
+  const companies = [...new Set((pool.rows ?? []).map((r) => r.company))];
+  let chosen = null;
+  for (let i = 0; i < list.length; i += batch) {
+    const part = list.slice(i, i + batch);
+    let got = null, err = null;
+    for (let attempt = 0; attempt < 4 && !got; attempt++) {
+      const only = chosen && companies.length ? companies.filter((c) => c !== chosen) : [...dropped];
+      const asked = [...only];
+      try { got = await writeEntries(pool, domain, sub, part.map((x) => x.w), note(part), asked); chosen ??= got.row.company; }
+      catch (e) {
+        err = e;
+        if (isLimits(e) && !chosen) throw e; // no writer at all: the free limits are used up
+        const who = isLimits(e) ? chosen : asked[only.length]; // the company that answered badly, or whose models are used up
+        if (who) dropped.push(who);
+        if (who === chosen) chosen = null;
+        if (!isLimits(e)) note.bad?.(e);
+      }
+    }
+    for (const x of part) {
+      const e = got?.entries.get(lower(x.w.term));
+      if (e) out.push({ x, e, row: got.row }); else lost.push({ x, reason: got ? "writer gave no entry for this term" : `writer: ${err?.message}`, writerTrouble: !got });
+    }
+  }
+  return { out, lost };
+}
+
+/**
+ * Checks 1-5 for a group of written entries with as few requests as possible. Returns [{ok, reasons, word}] in the same order.
+ * The two checkers come from companies other than ALL the writers of the group (and the second other than the first).
+ */
+export async function checkGroup(pool, items, ctx) {
+  const res = items.map(({ x, e, row }) => {
+    const word = merge(x.w, e), s = ctx.sources.get(x.w.id);
+    const bad = [...codeCheck(word, { domain: ctx.domain.id, subtopic: ctx.sub.id, taxonomy: ctx.taxonomy, isNew: false }), ...copyCheck(word, s.text)];
+    return { ok: !bad.length, reasons: bad, word, row, url: s.url };
+  });
+  const live = () => res.filter((r) => r.ok);
+  if (!live().length) return res;
+
+  // AI checks: one request per checker for the whole group
+  // no checker left (used up, or every company already wrote): the group WAITS for a later run; no failure is counted
+  const wait = (e) => { if (!isLimits(e)) throw e; for (const r of live()) { r.ok = false; r.waiting = true; r.reasons.push("no checker available now"); } return res; };
+  const writers = [...new Set(live().map((r) => r.row.company))];
+  const entries = JSON.stringify(live().map((r) => { const { id, domain, subtopic, letter, slug, status, written_by, checked_by, created_at, source_url, kind, ...rest } = r.word; return rest; }));
+  const text = prompt("check-many.md", { domain: ctx.domain.en, subtopic: ctx.sub.en, entries });
+  let c1, c2;
+  try { c1 = await pool.ask("checker", text, writers); c2 = await pool.ask("checker", text, [...writers, c1.row.company]); }
+  catch (e) { return wait(e); }
+  for (const c of [c1, c2]) {
+    let list = [];
+    try { list = extractJson(c.text).results ?? []; } catch { /* unreadable: every word of the group gets an objection below */ }
+    const byTerm = new Map(list.map((v) => [lower(v.term), v]));
+    for (const r of live()) {
+      const v = byTerm.get(lower(r.word.term));
+      if (!v) { r.ok = false; r.reasons.push(`${c.row.model}: gave no verdict for this term`); continue; }
+      if (!(Q.every((q) => v[q] === true) && v.score >= ctx.passScore)) { r.ok = false; r.reasons.push(...(v.objections?.length ? v.objections : [`${c.row.model}: failed a question or score ${v.score} < ${ctx.passScore}`])); }
+    }
+  }
+  const checkers = [c1, c2].map((c) => `${c.row.service}/${c.row.model}`);
+  if (!live().length) return res;
+
+  // back-translation: Hindi meanings -> English in one request, then all pairs compared in one request
+  const his = live();
+  let t, cmp, back = [];
+  try { t = await pool.ask("checker", prompt("backtranslate-many.md", { list: JSON.stringify(his.map((r) => r.word.field_meaning.hi)) }), [c1.row.company]); }
+  catch (e) { return wait(e); }
+  try { back = extractJson(t.text).en ?? []; } catch { /* checked as a mismatch below */ }
+  const pairs = his.map((r, i) => [r.word.field_meaning.en, String(back[i] ?? "")]);
+  try { cmp = await pool.ask("checker", prompt("compare-many.md", { pairs: JSON.stringify(pairs) }), [c1.row.company]); }
+  catch (e) { return wait(e); }
+  let verdicts = [];
+  try { verdicts = extractJson(cmp.text).results ?? []; } catch { /* mismatch below */ }
+  his.forEach((r, i) => { const v = verdicts[i]; if (!(back[i] && v?.same === true && v.score >= ctx.backPassScore)) { r.ok = false; r.reasons.push(`back-translation mismatch (score ${v?.score})`); } });
+
+  for (const r of live()) Object.assign(r.word, { source_url: r.url, written_by: `${r.row.service}/${r.row.model}`, checked_by: checkers, checked_at: today() });
+  return res;
+}
+
+export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, dry = false, pool, resolve = resolveSource, reread = readSource }) {
   const taxonomy = readJson(P.taxonomy), settings = readJson(P.settings);
   const domain = taxonomy.domains.find((d) => d.id === domainId), sub = domain?.subtopics.find((s) => s.id === subId);
   if (!sub) throw new Error(`unknown domain/subtopic ${domainId}/${subId}`);
-  const tries = readJson(TRIES, {});
+  const tries = readJson(TRIES, {}), why = readJson(WHY, {});
   const todo = shortWords(domainId, subId, tries).slice(0, max);
-  const sources = new Map(); // id -> source page settled for this run
-  const ctx = { taxonomy, isNew: false, passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
+  const ctx = { taxonomy, domain, sub, sources: new Map(), passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
   const results = [];
-  const why = readJson(WHY, {});
   const fail = (w, reason, counts = true) => {
-    if (counts) { tries[w.id] = (tries[w.id] ?? 0) + 1; why[w.id] = String(reason).slice(0, 200); if (!dry) writeJson(WHY, why); }
+    if (counts) { tries[w.id] = (tries[w.id] ?? 0) + 1; why[w.id] = String(reason).slice(0, 200); }
     results.push({ term: w.term, status: "failed", reason });
     if (!dry) ledgerAppend({ kind: "expand", outcome: "failed", domain: domainId, subtopic: subId, term: w.term, reason });
   };
-  for (let i = 0; i < todo.length; i += batch) {
-    const group = [];
-    for (const x of todo.slice(i, i + batch)) {
-      const { w } = x;
-      let s = w.source_url ? await reread(w.source_url, w.term) : { ok: false };
-      if (!s.ok) s = await resolve(w.term, domainId, fetch, [sub.en, domain.en]);
-      if (s.ok) { sources.set(w.id, s); group.push(x); } else fail(w, s.reason, !busy(s.reason));
-    }
-    if (!group.length) continue;
-    let entries, writerRow, lastErr = null, stopped = false;
-    const triedCompanies = [];
-    for (let attempt = 0; attempt < 3 && !entries; attempt++) { // a broken or cut-off reply: the next company writes the batch
-      try { ({ entries, row: writerRow } = await writeEntries(pool, domain, sub, group.map((x) => x.w), "", triedCompanies)); }
-      catch (e) {
-        lastErr = e;
-        if (isLimits(e)) { stopped = true; break; }
-        if (!dry) ledgerAppend({ kind: "expand", outcome: "bad-reply", reason: e.message.slice(0, 100) });
+  const save = () => { if (!dry) { writeJson(TRIES, tries); writeJson(WHY, why); } };
+  const publish = (r, x, revised) => {
+    r.word.created_at = x.w.created_at ?? r.word.created_at; // the word is not new; only its detail is
+    r.word.related = resolveRelated(r.word.related, { domain: domainId, sub: subId, selfId: x.w.id, write: !dry });
+    if (!dry) { saveWord(r.word); ledgerAppend({ kind: "expand", outcome: "expanded", domain: domainId, subtopic: subId, term: x.w.term, revised }); }
+    results.push({ term: x.w.term, status: "expanded", ...(revised ? { revised } : {}) });
+  };
+  const waiting = (w) => { results.push({ term: w.term, status: "waiting", reason: "no checker available now" }); if (!dry) ledgerAppend({ kind: "expand", outcome: "waiting", domain: domainId, subtopic: subId, term: w.term }); };
+  const noteBad = (e) => { if (!dry) ledgerAppend({ kind: "expand", outcome: "bad-reply", reason: e.message.slice(0, 100) }); };
+
+  try {
+    for (let i = 0; i < todo.length; i += group) {
+      const ready = [];
+      for (const x of todo.slice(i, i + group)) {
+        let s = x.w.source_url ? await reread(x.w.source_url, x.w.term) : { ok: false };
+        if (!s.ok) s = await resolve(x.w.term, domainId, fetch, [sub.en, domain.en]);
+        if (s.ok) { ctx.sources.set(x.w.id, s); ready.push(x); } else fail(x.w, s.reason, !busy(s.reason));
       }
-    }
-    if (!entries) { // writer trouble is not the words' fault: no failure is counted against them
-      results.push({ term: `(batch of ${group.length}: ${group[0].w.term}…)`, status: stopped ? "stopped" : "failed", reason: `writer: ${lastErr?.message}` });
-      if (stopped) break;
-      continue;
-    }
-    for (const { w } of group) {
-      const e = entries.get(w.term.toLowerCase());
-      if (!e) { fail(w, "writer gave no entry for this term"); continue; }
-      const item = { domain, sub, term: w.term, id: w.id };
-      const wordCtx = { ...ctx, resolveSource: async () => sources.get(w.id) };
-      let res, revised = false;
-      try {
-        res = await runChecks(pool, item, wordCtx, merge(w, e), writerRow);
-        if (!res.ok) { // one revision with the objections; any company may revise, runChecks keeps the checkers apart from it
-          const note = `A checker objected to your previous version of this entry. Fix these: ${res.reasons.join("; ")}\nYour previous version: ${JSON.stringify(e)}`;
-          const again = await writeEntries(pool, domain, sub, [w], note, []).catch((err) => { if (isLimits(err)) throw err; return null; });
-          const fixed = again?.entries.get(w.term.toLowerCase());
-          if (fixed) { revised = true; res = await runChecks(pool, item, wordCtx, merge(w, fixed), again.row); }
+      if (!ready.length) continue;
+
+      const first = Object.assign(() => "", { bad: noteBad });
+      const { out, lost } = await writeAll(pool, domain, sub, ready, batch, first);
+      for (const l of lost) fail(l.x.w, l.reason, !l.writerTrouble); // writer trouble is not the word's fault
+      if (!out.length) { save(); continue; }
+
+      const checked = await checkGroup(pool, out, ctx);
+      const again = [];
+      checked.forEach((r, k) => (r.ok ? publish(r, out[k].x, false) : r.waiting ? waiting(out[k].x.w) : again.push({ x: out[k].x, e: out[k].e, reasons: r.reasons })));
+      save(); // what is known is kept at once: a run cut off later loses nothing of this group
+
+      if (again.length) { // one revision each, with that word's objections; then the revised ones are checked together
+        const note = Object.assign((part) => {
+          const a = again.find((y) => y.x === part[0]);
+          return `A checker objected to your previous version of this entry. Fix these: ${a.reasons.join("; ")}\nYour previous version: ${JSON.stringify(a.e)}`;
+        }, { bad: noteBad });
+        let fixed;
+        try { fixed = await writeAll(pool, domain, sub, again.map((a) => a.x), 1, note); }
+        catch (e) { for (const a of again) fail(a.x.w, a.reasons[0]); save(); throw e; } // no writer left: the first objections stand
+        for (const l of fixed.lost) fail(l.x.w, again.find((a) => a.x === l.x).reasons[0]);
+        if (fixed.out.length) {
+          const rechecked = await checkGroup(pool, fixed.out, ctx);
+          rechecked.forEach((r, k) => (r.ok ? publish(r, fixed.out[k].x, true) : r.waiting ? fail(fixed.out[k].x.w, again.find((a) => a.x === fixed.out[k].x).reasons[0]) : fail(fixed.out[k].x.w, r.reasons[0])));
         }
-      } catch (err) { if (isLimits(err)) { results.push({ term: w.term, status: "stopped", reason: err.message }); i = todo.length; break; } res = { ok: false, reasons: [err.message] }; }
-      if (!res.ok) { fail(w, res.reasons[0]); continue; }
-      res.word.created_at = w.created_at ?? res.word.created_at; // the word is not new; only its detail is
-      res.word.related = resolveRelated(res.word.related, { domain: domainId, sub: subId, selfId: w.id, write: !dry });
-      if (!dry) { saveWord(res.word); ledgerAppend({ kind: "expand", outcome: "expanded", domain: domainId, subtopic: subId, term: w.term, revised }); }
-      results.push({ term: w.term, status: "expanded", ...(revised ? { revised } : {}) });
+      }
+      save();
     }
-    if (!dry) writeJson(TRIES, tries);
+  } catch (e) {
+    if (!isLimits(e)) throw e;
+    results.push({ term: "(rest)", status: "stopped", reason: e.message }); // a free limit ran out: the rest waits for the next run
   }
-  if (!dry) writeJson(TRIES, tries);
+  save();
   return { results, left: shortWords(domainId, subId, tries).length };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const arg = (k, d) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=")[1] ?? d;
   if (readJson(P.settings).stop_all) { console.log("expand: stop all is on; nothing done"); process.exit(0); }
-  const out = await expand({ domainId: arg("domain"), subId: arg("subtopic"), max: Number(arg("max", 40)), batch: Number(arg("batch", 8)), dry: process.argv.includes("--dry"), pool: new Pool(readJson(P.models).models, { balance: true }) });
-  for (const r of out.results) console.log(`${r.status.padEnd(9)} ${r.term}${r.reason ? "  <- " + r.reason.slice(0, 200) : ""}`);
+  const pool = new Pool(readJson(P.models).models, { balance: true });
+  const t0 = Date.now(), usedBefore = Object.values(pool.used).reduce((a, b) => a + b, 0); // pool.used starts with today's earlier calls
+  const out = await expand({ domainId: arg("domain"), subId: arg("subtopic"), max: Number(arg("max", 40)), batch: Number(arg("batch", 2)), group: Number(arg("group", 5)), dry: process.argv.includes("--dry"), pool });
+  for (const r of out.results) console.log(`${r.status.padEnd(9)} ${r.term}${r.revised ? " (revised)" : ""}${r.reason ? "  <- " + r.reason.slice(0, 200) : ""}`);
   const n = (s) => out.results.filter((r) => r.status === s).length;
-  console.log(JSON.stringify({ expanded: n("expanded"), failed: n("failed"), stopped: n("stopped"), short_left: out.left }));
+  console.log(JSON.stringify({ expanded: n("expanded"), revised: out.results.filter((r) => r.revised).length, failed: n("failed"), waiting: n("waiting"), stopped: n("stopped"), short_left: out.left, ai_requests: Object.values(pool.used).reduce((a, b) => a + b, 0) - usedBefore, minutes: Math.round((Date.now() - t0) / 60000) }));
 }
