@@ -107,12 +107,15 @@ export async function checkGroup(pool, items, ctx) {
   let c1, c2;
   try { c1 = await pool.ask("checker", text, writers); c2 = await pool.ask("checker", text, [...writers, c1.row.company]); }
   catch (e) { return wait(e); }
+  const sent = live();
   for (const c of [c1, c2]) {
     let list = [];
     try { list = extractJson(c.text).results ?? []; } catch { /* unreadable: every word of the group gets an objection below */ }
     const byTerm = new Map(list.map((v) => [lower(v.term), v]));
+    // a model that rewrites the term ("Fetch API" -> "fetch") is matched by position, if it answered every entry in order
+    const byOrder = list.length === sent.length ? new Map(sent.map((r, i) => [r, list[i]])) : new Map();
     for (const r of live()) {
-      const v = byTerm.get(lower(r.word.term));
+      const v = byTerm.get(lower(r.word.term)) ?? byOrder.get(r);
       if (!v) { r.ok = false; r.reasons.push(`${c.row.model}: gave no verdict for this term`); continue; }
       if (!(Q.every((q) => v[q] === true) && v.score >= ctx.passScore)) { r.ok = false; r.reasons.push(...(v.objections?.length ? v.objections : [`${c.row.model}: failed a question or score ${v.score} < ${ctx.passScore}`])); }
     }
