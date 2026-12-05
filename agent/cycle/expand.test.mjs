@@ -92,6 +92,20 @@ test("no checker left: the group waits, nothing is counted against its words, th
   assert.equal(tries["w-eeeeeeee"], undefined);
 });
 
+test("a checker that rewrites the term is matched by position", async () => {
+  saveWord(short("Flange", "w-ffffffff"));
+  const base = fakePool([]);
+  const pool = { async ask(role, prompt, exclude = []) {
+    const r = await base.ask(role, prompt, exclude);
+    if (!/ENTRIES: /.test(prompt)) return r;
+    const j = JSON.parse(r.text);
+    j.results.forEach((v) => { v.term = `the ${v.term} thing`; });
+    return { ...r, text: JSON.stringify(j) };
+  } };
+  const out = await expand({ domainId: "web-development", subId: "frontend", pool, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  assert.deepEqual(out.results.filter((r) => r.term === "Flange").map((r) => r.status), ["expanded"]);
+});
+
 test("status: only a checked word with a sound source is ready", async () => {
   const { detailStatus } = await import("./detail-status.mjs");
   const w = short("Widget", "w-cccccccc");
