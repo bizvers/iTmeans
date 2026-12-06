@@ -300,7 +300,8 @@ async function runShort({ settings, taxonomy, pool, maxPerRun, dryRun, ctxBase }
 
 // A letter below its minimum is closed too, but later (28 Nov 2026: ai/ai-security stuck for hours, letters at 2-4 of 5, models only invented
 // terms with no source page, every one held). 6 empty rounds in a row, so a slow letter still gets many chances.
-const BELOW_MIN_FAILS = 6;
+// 6 Dec 2026: programming-languages/java sat 5+ hours on letters at 3-4 of 5 (every new term held, no source), no word grew: now 4.
+const BELOW_MIN_FAILS = 4;
 const timedFetch = (url, opts) => fetch(url, { ...opts, signal: AbortSignal.timeout(30000) }); // a source site that hangs must not block the run
 export async function runCycle({ mock = false, dryRun = false, maxPerRun = 5, fetchImpl = timedFetch } = {}) {
   if (!mock && process.env.CYCLE_ENABLED !== "true") return ledgerNote({ kind: "skip", reason: "CYCLE_ENABLED is not true" }, dryRun);
