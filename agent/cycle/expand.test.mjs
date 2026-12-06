@@ -22,7 +22,7 @@ const short = (term, id) => ({ id, term, domain: "web-development", subtopic: "f
 
 const entry = (term, literal) => ({ term, level: "basic", term_hi: null, literal_meaning: { hi: "नमूना अर्थ।", en: literal }, field_meaning_en: "This is a sample made for testing.",
   effect: { hi: "जाँच आसान होती है।", en: "Testing becomes easier." }, effect_flow: [{ hi: "एक", en: "One" }, { hi: "दो", en: "Two" }, { hi: "तीन", en: "Three" }],
-  usage: { hi: "परीक्षण में।", en: "In testing." }, example: { hi: "नक़ली उदाहरण।", en: "A fake example." }, caution: { hi: "असली नहीं।", en: "Not real." }, related: ["Alpha thing", "Beta thing"] });
+  usage: { hi: "परीक्षण में।", en: "In testing." }, example: { hi: "यह एक नक़ली उदाहरण है।", en: "This is a fake example." }, caution: { hi: "असली नहीं।", en: "Not real." }, related: ["Alpha thing", "Beta thing"] });
 
 // the writer's first version is "wrong"; the revision (it sees the objection) is right. Checkers object to "wrong".
 function fakePool(calls) {
@@ -114,6 +114,34 @@ test("status: only a checked word with a sound source is ready", async () => {
   assert.deepEqual(detailStatus(w, { doubtful: { [`${w.source_url} Widget`]: "list-page" } }), { status: "short", why: "list-page" });
   assert.deepEqual(detailStatus(w, { tries: { [w.id]: 1 }, why: { [w.id]: "back-translation mismatch (score 20)" } }), { status: "stuck", why: "meaning-mismatch" });
   assert.equal(detailStatus({ ...w, effect: {}, literal_meaning: {} }).status, "done");
+});
+
+test("a checker that gives no verdict is replaced by a checker of another company", async () => {
+  saveWord(short("Grommet", "w-iiiiiiii"));
+  const base = fakePool([]);
+  let silent = 0;
+  const companies = [];
+  const pool = { async ask(role, prompt, exclude = []) {
+    const r = await base.ask(role, prompt, exclude);
+    if (!/ENTRIES: /.test(prompt)) return r;
+    companies.push(r.row.company);
+    if (silent++ === 0) return { ...r, text: '{"results":[]}' }; // the first checker says nothing
+    return r;
+  } };
+  const out = await expand({ domainId: "web-development", subId: "frontend", pool, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  const g = out.results.find((r) => r.term === "Grommet");
+  assert.ok(["expanded", "waiting"].includes(g.status), g.status); // never "failed" for silence
+  assert.equal(new Set(companies).size, companies.length);           // every checker from a different company
+});
+
+test("new detail: literal meaning, effect and example must not be empty repeats", async () => {
+  const { detailQualityCheck } = await import("./checks.mjs");
+  const w = { ...short("Call stack", "w-gggggggg"), pronunciation_hi: "कॉल स्टैक", ...entry("Call stack", "A pile of calls."), field_meaning: { hi: "फ़ंक्शन कॉल का ढेर।", en: "A pile of function calls." } };
+  assert.deepEqual(detailQualityCheck(w), []);
+  assert.match(detailQualityCheck({ ...w, literal_meaning: { hi: "कॉल स्टैक", en: "Call stack" } }).join("|"), /literal meaning/);
+  assert.match(detailQualityCheck({ ...w, effect: { hi: "यह फ़ंक्शन कॉल का ढेर।", en: "It is a pile." } }).join("|"), /effect only repeats/);
+  assert.match(detailQualityCheck({ ...w, example: { hi: "कोड", en: "f();" } }).join("|"), /sentence, not code/);
+  assert.deepEqual(detailQualityCheck(short("Gizmo", "w-hhhhhhhh")), []); // a short word has no detail to check
 });
 
 test("readSource reads only the trusted sites", async () => {
