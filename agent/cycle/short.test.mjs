@@ -279,7 +279,7 @@ test("a share left unwritten because a free limit ran out does not count against
   } finally { delete globalThis.__mockWriterBudget; }
 });
 
-test("a letter below its minimum is counted too, and closed only after 6 empty rounds (not 3)", async () => {
+test("a letter below its minimum is counted too, and closed only after 4 empty rounds (not 3)", async () => {
   set({ current_topic: "video-editing/color", topic_defaults: { review_every: 100000 }, topic_rules: { "video-editing/color": { min: 1000, max: 2000 } } });
   writeJson(P.pause, { paused: false, reason: "", at: "" });
   const p0 = loadProgress();
@@ -295,8 +295,8 @@ test("a letter below its minimum is counted too, and closed only after 6 empty r
       await runCycle({ mock: true, maxPerRun: 26 });
       return (loadProgress().exhausted["video-editing/color"] ?? []).length;
     };
-    const at4 = await seeded(4), at5 = await seeded(5);
-    assert.ok(at5 > at4, `a below-minimum letter closes on its 6th empty round, not before (${at4} closed after 5, ${at5} after 6)`);
+    const at4 = await seeded(2), at5 = await seeded(3);
+    assert.ok(at5 > at4, `a below-minimum letter closes on its 4th empty round, not before (${at4} closed after 3, ${at5} after 4)`);
   } finally { delete globalThis.__mockNoSource; }
 });
 
