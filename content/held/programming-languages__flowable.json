@@ -1,0 +1,14 @@
+{
+  "id": "w-t9fi7dnz",
+  "status": "held",
+  "term": "Flowable",
+  "domain": "programming-languages",
+  "subtopic": "kotlin",
+  "slug": "flowable",
+  "hold_reason": "review: NVIDIA: Flowable is an RxJava class, not a core Kotlin term.",
+  "objections": [
+    "NVIDIA: Flowable is an RxJava class, not a core Kotlin term.",
+    "Alibaba: Flowable is a class in RxJava (Java) and also a concept in Kotlin Coroutines (kotlinx.coroutines.flow). The description mentions RxJava, which is Java-based. If the topic is Kotlin, it should refer to the Kotlin Flow API or clarify the RxJava context. However, RxJava is often used with Kotlin. But strictly, 'Flowable' in Kotlin context usually refers to the Flow API or the RxJava class. The description is specific to RxJava. This is acceptable if the topic allows Java libraries in Kotlin. But the topic is 'kotlin'. It's a bit mixed. Let's flag it as doubtful because Flowable is primarily an RxJava (Java) class, and while used in Kotlin, the topic 'kotlin' might be misleading if it implies a native Kotlin feature."
+  ],
+  "created_at": "2026-12-06"
+}
