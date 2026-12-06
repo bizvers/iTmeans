@@ -5768,3 +5768,35 @@
 {"t":"2026-12-06T23:31:12.492Z","kind":"suggest","domain":"programming-languages","topics":["matlab"]}
 {"t":"2026-12-06T23:31:18.176Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
 {"t":"2026-12-06T23:32:49.660Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-06T23:32:55.585Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-06T23:33:15.701Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-06T23:33:15.702Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-06T23:33:49.208Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-06T23:35:24.358Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-06T23:35:47.450Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-06T23:35:49.176Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-06T23:35:50.568Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-06T23:35:50.930Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-06T23:36:07.046Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"A/B testing","revised":false}
+{"t":"2026-12-06T23:36:07.863Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Accessibility","revised":false}
+{"t":"2026-12-06T23:36:07.864Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-06T23:36:09.274Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-06T23:36:12.557Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-06T23:36:34.820Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-06T23:36:35.780Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-06T23:37:22.245Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Abstract syntax tree","reason":"field_meaning English has extra sentence ('This structure shows the logical organization of the program.') not present in Hindi"}
+{"t":"2026-12-06T23:37:22.245Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"ActionScript","reason":"Level 'advanced' inappropriate for obsolete/deprecated technology; should be 'legacy' or 'deprecated'"}
+{"t":"2026-12-06T23:37:22.245Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Adaptive web design","reason":"field_meaning Hindi omits 'server determines layout' detail present in English version"}
+{"t":"2026-12-06T23:37:23.480Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-06T23:37:26.749Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-06T23:37:29.342Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or ']' after array element in JSON at position 1898 (line 1 column 1899)"}
+{"t":"2026-12-06T23:37:29.342Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-06T23:38:14.937Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-06T23:39:22.200Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-06T23:39:23.983Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-06T23:39:44.085Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-06T23:39:44.085Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"AJAX"}
+{"t":"2026-12-06T23:39:44.085Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Angular Material"}
+{"t":"2026-12-06T23:39:44.085Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"ARIA"}
+{"t":"2026-12-06T23:39:44.086Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Asynchronous module definition"}
+{"t":"2026-12-06T23:39:44.086Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Atom (software)"}
