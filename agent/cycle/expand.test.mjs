@@ -86,7 +86,9 @@ test("no checker left: the group waits, nothing is counted against its words, th
     return base.ask(role, prompt, exclude);
   } };
   const out = await expand({ domainId: "web-development", subId: "frontend", pool, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
-  assert.ok(out.results.length && out.results.every((r) => r.status === "waiting")); // also "Bad widget", left from the test above
+  const words = out.results.filter((r) => r.term !== "(rest)");
+  assert.ok(words.length && words.every((r) => r.status === "waiting")); // also "Bad widget", left from the test above
+  assert.ok(out.results.some((r) => r.status === "stopped")); // no checker at all: no more groups are written this run
   assert.ok(out.results.some((r) => r.term === "Sprocket"));
   const tries = JSON.parse(fs.readFileSync(path.join(tmp, "content/settings/expand-tries.json"), "utf8"));
   assert.equal(tries["w-eeeeeeee"], undefined);
@@ -132,6 +134,16 @@ test("a checker that gives no verdict is replaced by a checker of another compan
   const g = out.results.find((r) => r.term === "Grommet");
   assert.ok(["expanded", "waiting"].includes(g.status), g.status); // never "failed" for silence
   assert.equal(new Set(companies).size, companies.length);           // every checker from a different company
+});
+
+test("auto: topic after topic in the site's order; nothing started after the time is up", async () => {
+  const { expandAuto } = await import("./expand.mjs");
+  const timeUp = await expandAuto({ pool: fakePool([]), minutes: -1, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  assert.equal(timeUp.results.filter((r) => r.status === "expanded").length, 0);
+  saveWord(short("Hinge", "w-jjjjjjjj"));
+  const out = await expandAuto({ pool: fakePool([]), minutes: 5, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  assert.ok(out.topics.includes("web-development/frontend"));
+  assert.ok(out.results.some((r) => r.term === "Hinge" && r.status === "expanded"));
 });
 
 test("new detail: literal meaning, effect and example must not be empty repeats", async () => {

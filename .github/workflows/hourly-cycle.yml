@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
+      - name: Note the start time (the detail step below gets the time the new words leave)
+        run: echo "JOB_START=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
@@ -121,6 +123,31 @@ jobs:
             if [ $(( $(date +%s) - START )) -gt 2400 ]; then MORE=yes; break; fi
           done
           echo "MORE=$MORE" >> "$GITHUB_ENV"
+      # User's decision, 6 Dec 2026: a new topic gets its 100 popular words once; ALL the rest of the free limits goes to the
+      # detail (26 fields) of words already published, topic after topic (agent/cycle/expand.mjs --auto, same checks as every full word).
+      # New words come first: this step runs only when the step above did not stop for lack of time.
+      - name: Detail of published words, with the time and free limits left
+        if: always() && env.MORE != 'yes'
+        continue-on-error: true
+        env:
+          CYCLE_ENABLED: ${{ vars.CYCLE_ENABLED }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+        run: |
+          set -o pipefail
+          LEFT=$(( 44 - ( $(date +%s) - JOB_START ) / 60 )) # minutes left for starting new groups; a group may take a few more
+          if [ "$LEFT" -lt 5 ]; then echo "only $LEFT minutes left: the detail waits for the next run"; exit 0; fi
+          timeout $(( LEFT + 6 ))m node agent/cycle/expand.mjs --auto --minutes=$LEFT --batch=2 --group=5 | tee /tmp/expand-out.txt || true
+          node scripts/tidy-queue.mjs
+          node scripts/validate-content.mjs && git add content && { git diff --cached --quiet || { git commit -m "detail: $(date -u +%Y-%m-%dT%H:%MZ)"; git push origin ai-words; }; }
+          # stopped by the clock while it was still making words (not by a used-up free limit): start the next run at once
+          if tail -n 1 /tmp/expand-out.txt | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const r=JSON.parse(s);process.exit(r.expanded>0&&r.timeup>0&&!r.stopped?0:1)}catch{process.exit(1)}})'; then echo "MORE=yes" >> "$GITHUB_ENV"; fi
       - name: Summary
         if: always()
         run: node agent/cycle/summary.mjs

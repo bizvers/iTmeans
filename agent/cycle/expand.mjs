@@ -8,6 +8,7 @@
 // The rules are the same as for every full word; only the number of requests is smaller.
 // A word that fails is NOT removed or held (it is already published as a short word); it is tried again later, and skipped after 2 failures.
 // Run: node --env-file=.env agent/cycle/expand.mjs --domain=web-development --subtopic=frontend [--max=40] [--batch=2] [--group=5] [--dry]
+//  or: node agent/cycle/expand.mjs --auto --minutes=30   (hourly: topic after topic until the time or a free limit ends)
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -153,7 +154,7 @@ export async function checkGroup(pool, items, ctx) {
   return res;
 }
 
-export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, dry = false, pool, resolve = resolveSource, reread = readSource }) {
+export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, dry = false, pool, resolve = resolveSource, reread = readSource, deadline = Infinity }) {
   const taxonomy = readJson(P.taxonomy), settings = readJson(P.settings);
   const domain = taxonomy.domains.find((d) => d.id === domainId), sub = domain?.subtopics.find((s) => s.id === subId);
   if (!sub) throw new Error(`unknown domain/subtopic ${domainId}/${subId}`);
@@ -178,6 +179,7 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
 
   try {
     for (let i = 0; i < todo.length; i += group) {
+      if (Date.now() > deadline) { results.push({ term: "(rest)", status: "timeup" }); break; } // the run's time is up: the rest waits for the next run
       const ready = [];
       for (const x of todo.slice(i, i + group)) {
         let s = x.w.source_url ? await reread(x.w.source_url, x.w.term) : { ok: false };
@@ -195,6 +197,8 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
       const again = [];
       checked.forEach((r, k) => (r.ok ? publish(r, out[k].x, false) : r.waiting ? waiting(out[k].x.w) : again.push({ x: out[k].x, e: out[k].e, reasons: r.reasons })));
       save(); // what is known is kept at once: a run cut off later loses nothing of this group
+      // no checker left at all: writing more groups would only spend the writers' limits on words that cannot be checked today
+      if (checked.every((r) => r.waiting && r.reasons.includes("no checker available now"))) throw new Error("no model available for checker (the group waits)");
 
       if (again.length) { // one revision each, with that word's objections; then the revised ones are checked together
         const note = Object.assign((part) => {
@@ -220,13 +224,38 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
   return { results, left: shortWords(domainId, subId, tries).length };
 }
 
+/**
+ * Hourly use (user's decision, 6 Dec 2026: after the new words, ALL the rest of the free limits goes to the detail):
+ * one topic at a time, in the site's order of subjects (active ones) and topics, until the time is up or a free limit ends.
+ */
+export async function expandAuto({ pool, minutes = 30, batch = 2, group = 5, dry = false, resolve, reread }) {
+  const taxonomy = readJson(P.taxonomy), tries = readJson(TRIES, {});
+  const deadline = Date.now() + minutes * 60000, results = [], topics = [];
+  const domains = taxonomy.domains.filter((d) => d.active).sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+  for (const d of domains) for (const s of d.subtopics) {
+    if (Date.now() > deadline || results.some((r) => r.status === "stopped" || r.status === "timeup")) break;
+    if (!shortWords(d.id, s.id, tries).length) continue;
+    topics.push(`${d.id}/${s.id}`);
+    const out = await expand({ domainId: d.id, subId: s.id, max: Infinity, batch, group, dry, pool, deadline, ...(resolve ? { resolve } : {}), ...(reread ? { reread } : {}) });
+    results.push(...out.results.map((r) => ({ ...r, topic: `${d.id}/${s.id}` })));
+  }
+  if (Date.now() > deadline && !results.some((r) => r.status === "stopped" || r.status === "timeup")) results.push({ term: "(rest)", status: "timeup" });
+  return { results, topics };
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const arg = (k, d) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=")[1] ?? d;
-  if (readJson(P.settings).stop_all) { console.log("expand: stop all is on; nothing done"); process.exit(0); }
+  const auto = process.argv.includes("--auto");
+  const skip = (why) => { console.log(`expand: ${why}; nothing done`); console.log(JSON.stringify({ expanded: 0, skipped: why })); process.exit(0); };
+  if (readJson(P.settings).stop_all) skip("stop all is on");
+  if (auto && process.env.CYCLE_ENABLED !== "true") skip("CYCLE_ENABLED is not true");
+  if (auto && readJson(P.pause, { paused: false }).paused) skip("the cycle is paused");
   const pool = new Pool(readJson(P.models).models, { balance: true });
   const t0 = Date.now(), usedBefore = Object.values(pool.used).reduce((a, b) => a + b, 0); // pool.used starts with today's earlier calls
-  const out = await expand({ domainId: arg("domain"), subId: arg("subtopic"), max: Number(arg("max", 40)), batch: Number(arg("batch", 2)), group: Number(arg("group", 5)), dry: process.argv.includes("--dry"), pool });
+  const opts = { batch: Number(arg("batch", 2)), group: Number(arg("group", 5)), dry: process.argv.includes("--dry"), pool };
+  const out = auto ? await expandAuto({ ...opts, minutes: Number(arg("minutes", 30)) })
+    : await expand({ ...opts, domainId: arg("domain"), subId: arg("subtopic"), max: Number(arg("max", 40)) });
   for (const r of out.results) console.log(`${r.status.padEnd(9)} ${r.term}${r.revised ? " (revised)" : ""}${r.reason ? "  <- " + r.reason.slice(0, 200) : ""}`);
   const n = (s) => out.results.filter((r) => r.status === s).length;
-  console.log(JSON.stringify({ expanded: n("expanded"), revised: out.results.filter((r) => r.revised).length, failed: n("failed"), waiting: n("waiting"), stopped: n("stopped"), short_left: out.left, ai_requests: Object.values(pool.used).reduce((a, b) => a + b, 0) - usedBefore, minutes: Math.round((Date.now() - t0) / 60000) }));
+  console.log(JSON.stringify({ expanded: n("expanded"), revised: out.results.filter((r) => r.revised).length, failed: n("failed"), waiting: n("waiting"), stopped: n("stopped"), timeup: n("timeup"), ...(auto ? { topics: out.topics } : { short_left: out.left }), ai_requests: Object.values(pool.used).reduce((a, b) => a + b, 0) - usedBefore, minutes: Math.round((Date.now() - t0) / 60000) }));
 }
