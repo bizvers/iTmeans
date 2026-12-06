@@ -15,6 +15,22 @@ export const SECTION = /(धारा|section|sec\.|article|अनुच्छ�
 export const DETAIL = ["level", "literal_meaning", "effect", "effect_flow", "usage", "example", "caution", "related"];
 export const hasDetail = (w) => DETAIL.some((f) => w[f] != null);
 
+/**
+ * Extra code check for NEWLY WRITTEN detail (not run on words already published). Seen in the 5 Dec 2026 trial:
+ * a literal meaning that only spells the term again, an effect that repeats the meaning, an English example that is only code.
+ */
+export function detailQualityCheck(w) {
+  if (!hasDetail(w)) return [];
+  const bad = [];
+  const bare = (s) => String(s ?? "").toLowerCase().replace(/\([^)]*\)/g, "").replace(/[\s\p{P}\p{S}]/gu, "");
+  const same = (a, b) => { const x = bare(a), y = bare(b); return x.length > 0 && y.length > 0 && (x.includes(y) || y.includes(x)); };
+  if (bare(w.literal_meaning?.hi) === bare(w.pronunciation_hi) || bare(w.literal_meaning?.en) === bare(w.term)) bad.push("literal meaning only repeats the term");
+  if (same(w.effect?.hi, w.field_meaning?.hi) || same(w.effect?.en, w.field_meaning?.en)) bad.push("effect only repeats the field meaning");
+  const ex = String(w.example?.en ?? "");
+  if (/[;{}]|=>/.test(ex) || ex.trim().split(/\s+/).length < 4) bad.push("example.en must be a sentence, not code");
+  return bad;
+}
+
 /** Check 1: code check. Returns a list of problems ([] = pass). */
 export function codeCheck(w, { domain, subtopic, taxonomy, isNew = true }) {
   const bad = [];
