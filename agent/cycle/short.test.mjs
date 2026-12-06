@@ -336,3 +336,11 @@ test("a letter with one no-source word and another still to write is counted at 
   } finally { delete globalThis.__mockNoSource; delete globalThis.__mockWriterBudget; }
 });
 
+
+test("a topic with no published word is finished once 8 letters gave up", () => {
+  const rules = { mode: "letters", min: 5, max: 20, target: 520 };
+  const none = { by: Object.fromEntries([..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((l) => [l, 0])), total: 0 };
+  assert.equal(topicFinished(rules, none, [..."ABCDEFG"]), false);
+  assert.equal(topicFinished(rules, none, [..."ABCDEFGH"]), true);
+  assert.equal(topicFinished(rules, { ...none, total: 3 }, [..."ABCDEFGH"]), false);
+});
