@@ -3544,3 +3544,8 @@
 {"t":"2026-12-06T14:31:10.962Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
 {"t":"2026-12-06T14:31:31.115Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
 {"t":"2026-12-06T14:31:31.115Z","kind":"limits","term":"Docker Registry","message":"no model available for writer (excluded: Alibaba,Google,NVIDIA,Mistral AI,Meta,Zhipu AI) groq/openai/gpt-oss-20b: groq HTTP 429; groq/openai/gpt-oss-120b: groq HTTP 429"}
+{"t":"2026-12-06T14:32:51.512Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-06T14:32:52.097Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"node-js","term":"Docker Registry","reason":null}
+{"t":"2026-12-06T14:32:52.210Z","kind":"topic-done","domain":"programming-languages","subtopic":"node-js","words":268}
+{"t":"2026-12-06T14:32:52.210Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-06T14:32:52.820Z","kind":"suggest","domain":"programming-languages","topics":["julia","haskell"]}
