@@ -1,0 +1,16 @@
+{
+  "id": "w-b8ddvay7",
+  "status": "held",
+  "term": "Exit block",
+  "domain": "programming-languages",
+  "subtopic": "ruby",
+  "slug": "exit-block",
+  "hold_reason": "review: OpenAI: Ruby has no construct called ‘exit block’; the description is inaccurate.",
+  "objections": [
+    "OpenAI: Ruby has no construct called ‘exit block’; the description is inaccurate.",
+    "NVIDIA: Not a standard Ruby term; 'break'/'next'/'return' exit blocks, but 'exit block' is not a defined concept.",
+    "Alibaba: Incorrect definition. In Ruby, an 'exit block' (or ensure block) is used for cleanup code that runs regardless of exceptions, not specifically for 'exiting a loop early' (which is done via break/next).",
+    "Google: 'Exit block' is not a standard Ruby term; 'at_exit' is the standard mechanism."
+  ],
+  "created_at": "2026-12-06"
+}

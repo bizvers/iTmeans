@@ -1,0 +1,15 @@
+{
+  "id": "w-ctcfupr2",
+  "status": "held",
+  "term": "Finalizer",
+  "domain": "programming-languages",
+  "subtopic": "ruby",
+  "slug": "finalizer",
+  "hold_reason": "review: NVIDIA: Kind should be 'concept' or 'feature', not 'method'; finalizers are not methods.",
+  "objections": [
+    "NVIDIA: Kind should be 'concept' or 'feature', not 'method'; finalizers are not methods.",
+    "Alibaba: In Ruby, finalizers are registered via `ObjectSpace.define_finalizer`. It is not a 'method' kind in the sense of a callable function like `puts`. It is a mechanism or concept. Also, the description is okay, but the kind 'method' is debatable. However, 'Fixnum' is a better candidate for error.",
+    "OpenAI: In Ruby, a finalizer is a concept (proc) rather than a method; kind 'method' is inaccurate."
+  ],
+  "created_at": "2026-12-06"
+}
