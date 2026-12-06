@@ -5081,3 +5081,22 @@
 {"t":"2026-12-06T21:14:14.267Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
 {"t":"2026-12-06T21:14:14.267Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
 {"t":"2026-12-06T21:14:15.667Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"rust","term":"Strong and weak typing","reason":"model gave no entry for this term"}
+{"t":"2026-12-06T21:14:20.799Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-06T21:14:40.958Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-06T21:14:40.958Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-06T21:14:42.300Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-06T21:18:42.302Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-06T21:18:42.302Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-06T21:22:42.303Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-06T21:22:42.303Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-06T21:22:47.976Z","kind":"list","domain":"programming-languages","subtopic":"rust","letter":"*","added":4}
+{"t":"2026-12-06T21:22:52.323Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-06T21:22:52.324Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-06T21:22:52.324Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-06T21:22:52.325Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-06T21:22:52.325Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-06T21:23:23.936Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"rust","term":"Crate","reason":null}
+{"t":"2026-12-06T21:23:23.954Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"rust","term":"Strong and weak typing","reason":null}
+{"t":"2026-12-06T21:23:23.972Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"rust","term":"Lifetime (computer science)","reason":null}
+{"t":"2026-12-06T21:23:23.991Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"rust","term":"Documentation generator","reason":null}
+{"t":"2026-12-06T21:23:24.008Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"rust","term":"Shadowing (computer science)","reason":null}
