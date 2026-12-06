@@ -274,7 +274,7 @@ const root = document.getElementById("adm");
     fillTopicSelects(S.current_topic ?? ""); renderRules();
     const t = topics.find((x) => x.key === D.nowKey);
     const r = D.nowKey ? { ...(S.domain_rules?.[D.nowKey.split("/")[0]] ?? {}), ...(rules[D.nowKey] ?? {}) } : {}; // subject rule, then topic rule (agent/cycle/topic.mjs rulesFor)
-    const target = r.target ?? (r.mode === "popular" ? df.popular_target : 26 * (r.max ?? df.max));
+    const target = r.target ?? ((r.mode ?? "popular") === "popular" ? df.popular_target : 26 * (r.max ?? df.max)); // no rule = 100 popular words (decision of 6 Dec 2026)
     $("tp-now").textContent = t ? `${shown(t)} — ${t.words} / ${target} ${I.topicWords}` : I.topicNone;
     $("tp-total").textContent = String(D.progress.total);
     $("tp-review").hidden = !D.progress.review;

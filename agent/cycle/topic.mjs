@@ -5,13 +5,15 @@ import path from "node:path";
 import { P, readJson, slugify, canon, usedKeys, wordExists, wordsInTopic } from "./lib.mjs";
 
 export const LETTERS = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
-export const DEFAULTS = { min: 5, max: 20, review_every: 1000, popular_target: 100 };
+// mode "popular" for every topic without its own rule (user's decision, 6 Dec 2026): a new topic gets its 100 most used words
+// once; the rest of the free limits goes to the detail of words already published (expand.mjs). mode "letters" = A-Z, min..max per letter.
+export const DEFAULTS = { mode: "popular", min: 5, max: 20, review_every: 1000, popular_target: 100 };
 
 /** min / max per letter and the topic's finishing line, for one topic: topic rule > subject rule (domain_rules) > defaults. */
 export function rulesFor(settings, domainId, subId) {
   const d = { ...DEFAULTS, ...(settings.topic_defaults ?? {}) };
   const o = { ...(settings.domain_rules?.[domainId] ?? {}), ...(settings.topic_rules?.[`${domainId}/${subId}`] ?? {}) };
-  const mode = o.mode === "popular" ? "popular" : "letters";
+  const mode = (o.mode ?? d.mode) === "popular" ? "popular" : "letters";
   const min = o.min ?? d.min, max = Math.max(o.max ?? d.max, min);
   const target = o.target ?? (mode === "popular" ? d.popular_target : LETTERS.length * max); // 26 x 20 = 520 by default
   // style "hard": ask for the field's own technical terms, not everyday words (Law, user's wish 20 Nov 2026)

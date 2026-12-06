@@ -20,13 +20,20 @@ const { P, readJson, writeJson, ID_RE, loadWords, loadProgress } = await import(
 
 const tax = () => readJson(P.taxonomy);
 const base = readJson(P.settings);
-const set = (extra = {}) => writeJson(P.settings, { ...base, current_topic: "", domain_rules: {}, topic_rules: {}, stop_all: false, entry_stage: "short", no_daily_cap: false, daily_caps: base.daily_caps.map((c) => ({ ...c, cap: 500 })), ...extra });
+// the tests below were written for the A-Z ("letters") way; since 6 Dec 2026 a topic without a rule takes 100 popular words
+const set = (extra = {}) => writeJson(P.settings, { ...base, current_topic: "", domain_rules: {}, topic_rules: {}, stop_all: false, entry_stage: "short", no_daily_cap: false, daily_caps: base.daily_caps.map((c) => ({ ...c, cap: 500 })), ...extra,
+  topic_defaults: { ...(base.topic_defaults ?? {}), mode: "letters", ...(extra.topic_defaults ?? {}) } });
 writeJson(P.pause, { paused: false, reason: "", at: "" });
 set();
 
-test("rules: defaults 5..20, topic target 520; admin overrides per topic", () => {
-  assert.deepEqual(rulesFor({}, "a", "b"), { min: 5, max: 20, mode: "letters", target: 520 });
-  const s = { topic_defaults: { min: 3, max: 10 }, topic_rules: { "a/b": { mode: "popular" }, "a/c": { max: 8, min: 2 } } };
+test("rules: a topic without a rule takes 100 popular words (6 Dec 2026)", () => {
+  assert.deepEqual(rulesFor({}, "a", "b"), { min: 5, max: 20, mode: "popular", target: 100 });
+  assert.deepEqual(rulesFor({ topic_rules: { "a/b": { mode: "letters" } } }, "a", "b"), { min: 5, max: 20, mode: "letters", target: 520 });
+});
+
+test("rules: A-Z defaults 5..20, topic target 520; admin overrides per topic", () => {
+  assert.deepEqual(rulesFor({ topic_defaults: { mode: "letters" } }, "a", "b"), { min: 5, max: 20, mode: "letters", target: 520 });
+  const s = { topic_defaults: { mode: "letters", min: 3, max: 10 }, topic_rules: { "a/b": { mode: "popular" }, "a/c": { max: 8, min: 2 } } };
   assert.equal(rulesFor(s, "x", "y").target, 260);
   assert.equal(rulesFor(s, "a", "b").target, 100);
   assert.deepEqual([rulesFor(s, "a", "c").min, rulesFor(s, "a", "c").max], [2, 8]);
@@ -37,7 +44,7 @@ test("rules: a subject rule (domain_rules) covers every topic of that subject; a
   assert.deepEqual([rulesFor(s, "law", "ni-act").mode, rulesFor(s, "law", "ni-act").target], ["popular", 100]);
   assert.deepEqual([rulesFor(s, "law", "bns").mode, rulesFor(s, "law", "bns").target], ["popular", 300]);
   assert.equal(rulesFor(s, "law", "rti").mode, "letters");
-  assert.equal(rulesFor(s, "ai", "x").mode, "letters");
+  assert.equal(rulesFor(s, "ai", "x").mode, "popular"); // no rule: the default
 });
 
 test("Law focus: style 'hard' asks for terms of art; a finished chosen topic moves to the next topic of the SAME subject", async () => {
