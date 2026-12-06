@@ -4158,3 +4158,87 @@
 {"t":"2026-12-06T18:07:14.877Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
 {"t":"2026-12-06T18:07:14.879Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
 {"t":"2026-12-06T18:09:33.235Z","kind":"review","domain":"programming-languages","upto":300,"of":1000,"held":83}
+{"t":"2026-12-06T18:10:39.820Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-06T18:10:42.159Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-06T18:13:20.887Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"C","added":0}
+{"t":"2026-12-06T18:13:21.148Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"G","added":0}
+{"t":"2026-12-06T18:13:21.406Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"I","added":0}
+{"t":"2026-12-06T18:13:21.613Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"K","added":0}
+{"t":"2026-12-06T18:13:21.892Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"L","added":1}
+{"t":"2026-12-06T18:13:22.192Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"M","added":0}
+{"t":"2026-12-06T18:13:22.192Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-06T18:13:44.746Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-06T18:13:46.920Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"T","added":0}
+{"t":"2026-12-06T18:13:47.315Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"U","added":12}
+{"t":"2026-12-06T18:13:47.629Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"X","added":0}
+{"t":"2026-12-06T18:14:01.839Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-06T18:14:21.971Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-06T18:14:21.971Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-06T18:17:47.660Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-06T18:17:49.366Z","kind":"list","domain":"programming-languages","subtopic":"java","letter":"J","added":9}
+{"t":"2026-12-06T18:18:55.459Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Unsigned byte","reason":"no trusted source: no MDN page for this term; term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:02.212Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Unsigned comparison","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:18.396Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Unsigned float","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:24.692Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Unsigned left shift","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:32.501Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Unsigned overflow","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:36.988Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Java Transaction API","reason":"no trusted source: no MDN page for this term; term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:39.107Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Runnable","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:41.464Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Unsigned shift","reason":"no trusted source: no MDN page for this term; term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:43.574Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"Unsigned underflow","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:19:43.977Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-06T18:19:43.978Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-06T18:19:43.978Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-06T18:19:43.978Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-06T18:19:43.979Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-06T18:19:47.742Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-06T18:19:47.742Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-06T18:20:04.700Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-06T18:21:26.871Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-06T18:23:00.701Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"ExecutorService","reason":null}
+{"t":"2026-12-06T18:23:00.729Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Expression Language","reason":null}
+{"t":"2026-12-06T18:23:00.753Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Static","reason":null}
+{"t":"2026-12-06T18:23:00.777Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Oracle JRE","reason":null}
+{"t":"2026-12-06T18:23:00.797Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Autoboxing","reason":null}
+{"t":"2026-12-06T18:23:00.815Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"RESTEasy","reason":null}
+{"t":"2026-12-06T18:23:00.831Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Restlet","reason":null}
+{"t":"2026-12-06T18:23:00.847Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Swing","reason":null}
+{"t":"2026-12-06T18:23:00.864Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Synchronized (Java)","reason":null}
+{"t":"2026-12-06T18:23:00.888Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java Web Start","reason":null}
+{"t":"2026-12-06T18:23:00.905Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"JSTL","reason":null}
+{"t":"2026-12-06T18:23:00.922Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java Card","reason":null}
+{"t":"2026-12-06T18:23:00.939Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Writable (Java)","reason":null}
+{"t":"2026-12-06T18:23:00.956Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Project Valhalla","reason":null}
+{"t":"2026-12-06T18:23:00.974Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Dynamic loading","reason":null}
+{"t":"2026-12-06T18:23:00.990Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Struts","reason":null}
+{"t":"2026-12-06T18:23:01.008Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Sun Microsystems","reason":null}
+{"t":"2026-12-06T18:23:01.031Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Unsigned number","reason":null}
+{"t":"2026-12-06T18:23:01.049Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java SE","reason":null}
+{"t":"2026-12-06T18:23:01.065Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"UTF-32","reason":null}
+{"t":"2026-12-06T18:23:01.081Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Project Loom","reason":null}
+{"t":"2026-12-06T18:23:01.100Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Long (data type)","reason":null}
+{"t":"2026-12-06T18:23:01.118Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"AtomicInteger","reason":null}
+{"t":"2026-12-06T18:23:01.134Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Resource pool","reason":null}
+{"t":"2026-12-06T18:23:01.150Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java EE","reason":null}
+{"t":"2026-12-06T18:23:01.168Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Dynamic proxy","reason":null}
+{"t":"2026-12-06T18:23:01.183Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java Memory Model","reason":null}
+{"t":"2026-12-06T18:23:01.200Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java Naming and Directory Interface","reason":null}
+{"t":"2026-12-06T18:23:01.216Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Oracle WebLogic","reason":null}
+{"t":"2026-12-06T18:23:01.232Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Unsigned arithmetic","reason":null}
+{"t":"2026-12-06T18:23:01.249Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Dropwizard","reason":null}
+{"t":"2026-12-06T18:23:01.266Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Resource manager","reason":null}
+{"t":"2026-12-06T18:23:01.283Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java Collections Framework","reason":null}
+{"t":"2026-12-06T18:23:01.299Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Unsigned double","reason":null}
+{"t":"2026-12-06T18:23:01.314Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Proxy pattern","reason":null}
+{"t":"2026-12-06T18:23:01.331Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Oracle PL/SQL","reason":null}
+{"t":"2026-12-06T18:23:01.347Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Retrofit (software)","reason":null}
+{"t":"2026-12-06T18:23:01.364Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Rhino (JavaScript engine)","reason":null}
+{"t":"2026-12-06T18:23:01.380Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Unsigned right shift","reason":null}
+{"t":"2026-12-06T18:23:01.397Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"AspectJ","reason":null}
+{"t":"2026-12-06T18:23:01.413Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Project Panama","reason":null}
+{"t":"2026-12-06T18:23:01.429Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Druid (database)","reason":null}
+{"t":"2026-12-06T18:23:01.447Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"StAX","reason":null}
+{"t":"2026-12-06T18:23:01.463Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Oracle JVM","reason":null}
+{"t":"2026-12-06T18:23:01.478Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Java ME","reason":null}
+{"t":"2026-12-06T18:23:01.496Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Oracle Service Bus","reason":null}
+{"t":"2026-12-06T18:23:01.514Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Oracle SQL","reason":null}
+{"t":"2026-12-06T18:23:01.532Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Room (database)","reason":null}
