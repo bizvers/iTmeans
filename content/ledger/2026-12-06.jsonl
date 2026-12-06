@@ -5371,3 +5371,26 @@
 {"t":"2026-12-06T22:18:21.160Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
 {"t":"2026-12-06T22:19:38.996Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
 {"t":"2026-12-06T22:19:40.856Z","kind":"list","domain":"programming-languages","subtopic":"swift","letter":"*","added":0}
+{"t":"2026-12-06T22:19:47.873Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-06T22:20:07.995Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-06T22:20:07.995Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"list"}
+{"t":"2026-12-06T22:21:27.857Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-06T22:21:29.549Z","kind":"list","domain":"programming-languages","subtopic":"swift","letter":"*","added":14}
+{"t":"2026-12-06T22:21:38.770Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"swift","term":"Dynamic Type (Apple)","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term | no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T22:21:44.759Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"swift","term":"Responder chain","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T22:21:46.689Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-06T22:21:46.689Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-06T22:21:46.690Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-06T22:21:46.690Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-06T22:21:46.690Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-06T22:24:46.690Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-06T22:24:46.727Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"Core Animation","reason":null}
+{"t":"2026-12-06T22:24:46.759Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"swift","term":"Metal (API)","reason":"kind.hi must be a short Devanagari word"}
+{"t":"2026-12-06T22:24:46.788Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"Copy-on-write","reason":null}
+{"t":"2026-12-06T22:24:46.817Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"LLDB","reason":null}
+{"t":"2026-12-06T22:24:46.844Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"WatchKit","reason":null}
+{"t":"2026-12-06T22:24:46.871Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"Core Image","reason":null}
+{"t":"2026-12-06T22:24:46.897Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"Storyboard (iOS)","reason":null}
+{"t":"2026-12-06T22:24:46.923Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"AppKit","reason":null}
+{"t":"2026-12-06T22:24:46.949Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"Key-value coding","reason":null}
+{"t":"2026-12-06T22:24:46.975Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"swift","term":"UIKit","reason":null}
