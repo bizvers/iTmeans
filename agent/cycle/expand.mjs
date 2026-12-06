@@ -13,7 +13,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { P, REPO, readJson, writeJson, ledgerAppend, resolveRelated, saveWord, wordsInTopic, today } from "./lib.mjs";
 import { Pool, extractJson } from "./providers.mjs";
-import { resolveSource, readSource, hasDetail, codeCheck, copyCheck } from "./checks.mjs";
+import { resolveSource, readSource, hasDetail, codeCheck, detailQualityCheck, copyCheck } from "./checks.mjs";
 import { detailStatus } from "./detail-status.mjs";
 
 const TRIES = path.join(REPO, "content/settings/expand-tries.json"); // {id: failures}
@@ -92,7 +92,7 @@ async function writeAll(pool, domain, sub, list, batch, note) {
 export async function checkGroup(pool, items, ctx) {
   const res = items.map(({ x, e, row }) => {
     const word = merge(x.w, e), s = ctx.sources.get(x.w.id);
-    const bad = [...codeCheck(word, { domain: ctx.domain.id, subtopic: ctx.sub.id, taxonomy: ctx.taxonomy, isNew: false }), ...copyCheck(word, s.text)];
+    const bad = [...codeCheck(word, { domain: ctx.domain.id, subtopic: ctx.sub.id, taxonomy: ctx.taxonomy, isNew: false }), ...detailQualityCheck(word), ...copyCheck(word, s.text)];
     return { ok: !bad.length, reasons: bad, word, row, url: s.url };
   });
   const live = () => res.filter((r) => r.ok);
@@ -102,25 +102,38 @@ export async function checkGroup(pool, items, ctx) {
   // no checker left (used up, or every company already wrote): the group WAITS for a later run; no failure is counted
   const wait = (e) => { if (!isLimits(e)) throw e; for (const r of live()) { r.ok = false; r.waiting = true; r.reasons.push("no checker available now"); } return res; };
   const writers = [...new Set(live().map((r) => r.row.company))];
-  const entries = JSON.stringify(live().map((r) => { const { id, domain, subtopic, letter, slug, status, written_by, checked_by, created_at, source_url, kind, ...rest } = r.word; return rest; }));
-  const text = prompt("check-many.md", { domain: ctx.domain.en, subtopic: ctx.sub.en, entries });
-  let c1, c2;
-  try { c1 = await pool.ask("checker", text, writers); c2 = await pool.ask("checker", text, [...writers, c1.row.company]); }
-  catch (e) { return wait(e); }
-  const sent = live();
-  for (const c of [c1, c2]) {
+  const text = (items) => prompt("check-many.md", { domain: ctx.domain.en, subtopic: ctx.sub.en,
+    entries: JSON.stringify(items.map((r) => { const { id, domain, subtopic, letter, slug, status, written_by, checked_by, created_at, source_url, kind, ...rest } = r.word; return rest; })) });
+  // the verdict of checker c for word r: by term, or by position if it rewrote the term ("Fetch API" -> "fetch") but answered every entry in order
+  const reader = (c, sent) => {
     let list = [];
-    try { list = extractJson(c.text).results ?? []; } catch { /* unreadable: every word of the group gets an objection below */ }
+    try { list = extractJson(c.text).results ?? []; } catch { /* unreadable: no verdicts */ }
     const byTerm = new Map(list.map((v) => [lower(v.term), v]));
-    // a model that rewrites the term ("Fetch API" -> "fetch") is matched by position, if it answered every entry in order
     const byOrder = list.length === sent.length ? new Map(sent.map((r, i) => [r, list[i]])) : new Map();
-    for (const r of live()) {
-      const v = byTerm.get(lower(r.word.term)) ?? byOrder.get(r);
-      if (!v) { r.ok = false; r.reasons.push(`${c.row.model}: gave no verdict for this term`); continue; }
-      if (!(Q.every((q) => v[q] === true) && v.score >= ctx.passScore)) { r.ok = false; r.reasons.push(...(v.objections?.length ? v.objections : [`${c.row.model}: failed a question or score ${v.score} < ${ctx.passScore}`])); }
-    }
+    return (r) => byTerm.get(lower(r.word.term)) ?? byOrder.get(r);
+  };
+  const judge = (r, v, c) => {
+    if (!(Q.every((q) => v[q] === true) && v.score >= ctx.passScore)) { r.ok = false; r.reasons.push(...(v.objections?.length ? v.objections : [`${c.row.model}: failed a question or score ${v.score} < ${ctx.passScore}`])); }
+    (r.checkers ??= []).push(`${c.row.service}/${c.row.model}`);
+  };
+  const sent = live();
+  let c1, c2;
+  try { c1 = await pool.ask("checker", text(sent), writers); c2 = await pool.ask("checker", text(sent), [...writers, c1.row.company]); }
+  catch (e) { return wait(e); }
+  for (const c of [c1, c2]) { const get = reader(c, sent); for (const r of sent) { const v = get(r); if (r.ok && v) judge(r, v, c); } }
+  // a checker that gave no verdict for a word is replaced by a checker of yet another company (at most 2 more requests);
+  // a word still without two verdicts WAITS for a later run: silence is not a failure
+  const used = new Set([...writers, c1.row.company, c2.row.company]);
+  for (let extra = 0; extra < 2; extra++) {
+    const open = live().filter((r) => (r.checkers?.length ?? 0) < 2);
+    if (!open.length) break;
+    let c;
+    try { c = await pool.ask("checker", text(open), [...used]); } catch (e) { if (!isLimits(e)) throw e; break; }
+    used.add(c.row.company);
+    const get = reader(c, open);
+    for (const r of open) { const v = get(r); if (v) judge(r, v, c); }
   }
-  const checkers = [c1, c2].map((c) => `${c.row.service}/${c.row.model}`);
+  for (const r of live()) if ((r.checkers?.length ?? 0) < 2) { r.ok = false; r.waiting = true; r.reasons.push("a checker gave no verdict; waits for a later run"); }
   if (!live().length) return res;
 
   // back-translation: Hindi meanings -> English in one request, then all pairs compared in one request
@@ -136,7 +149,7 @@ export async function checkGroup(pool, items, ctx) {
   try { verdicts = extractJson(cmp.text).results ?? []; } catch { /* mismatch below */ }
   his.forEach((r, i) => { const v = verdicts[i]; if (!(back[i] && v?.same === true && v.score >= ctx.backPassScore)) { r.ok = false; r.reasons.push(`back-translation mismatch (score ${v?.score})`); } });
 
-  for (const r of live()) Object.assign(r.word, { source_url: r.url, written_by: `${r.row.service}/${r.row.model}`, checked_by: checkers, checked_at: today() });
+  for (const r of live()) Object.assign(r.word, { source_url: r.url, written_by: `${r.row.service}/${r.row.model}`, checked_by: r.checkers, checked_at: today() });
   return res;
 }
 
