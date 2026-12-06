@@ -51,6 +51,9 @@ export function topicCounts(domainId, subId) {
 export function topicFinished(rules, counts, exhausted = []) {
   if (counts.total >= rules.target) return true;
   if (rules.mode === "popular") return exhausted.includes("*");
+  // a topic whose terms have no MDN/Wikipedia page at all (nothing published after 8 letters gave up) is closed, so the cycle
+  // moves on instead of spending hours on the remaining letters (6 Dec 2026: Node.js held every word)
+  if (counts.total === 0 && exhausted.filter((l) => l !== "*").length >= 8) return true;
   return LETTERS.every((l) => counts.by[l] >= rules.max || exhausted.includes(l));
 }
 
