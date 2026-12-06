@@ -4340,3 +4340,8 @@
 {"t":"2026-12-06T18:41:28.419Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
 {"t":"2026-12-06T18:41:30.639Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"java","term":"Runtime verification (Java)","reason":null}
 {"t":"2026-12-06T18:41:38.246Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"java","term":"WebSphere Business Services","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-06T18:41:48.233Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-06T18:42:08.358Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-06T18:42:08.358Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-06T18:42:28.512Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-06T18:42:28.512Z","kind":"limits","term":"WebSphere Commerce","message":"no model available for writer (excluded: NVIDIA,Alibaba,Google,Zhipu AI) groq/openai/gpt-oss-20b: groq HTTP 429; groq/openai/gpt-oss-120b: groq HTTP 429"}
