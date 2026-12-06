@@ -134,10 +134,10 @@ jobs:
             git commit -m "cycle: $(date -u +%Y-%m-%dT%H:%MZ)"
             git push origin ai-words
           fi
-      # Also after a failure in a run that was publishing words (17 Nov 2026: a failed run stopped all work for hours,
+      # Also after a failure or a 55-minute time-out (the run is then 'cancelled', 6 Dec 2026: the cycle stopped for hours) in a run that was publishing words (17 Nov 2026: a failed run stopped all work for hours,
       # because GitHub's hourly timer often does not fire). A run that failed without publishing anything does not restart itself.
       - name: Start the next run (time was up, or a failure in the middle of good work; not when the free limits ended)
-        if: always() && (env.MORE == 'yes' || (failure() && env.WORKED == 'yes'))
+        if: always() && (env.MORE == 'yes' || ((failure() || cancelled()) && env.WORKED == 'yes'))
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run hourly-cycle.yml --ref main
