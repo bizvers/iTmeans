@@ -2154,3 +2154,14 @@
 {"t":"2026-12-07T19:53:38.428Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list","message":"The operation was aborted due to timeout"}
 {"t":"2026-12-07T19:53:38.428Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
 {"t":"2026-12-07T19:53:43.244Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":0}
+{"t":"2026-12-07T19:53:48.626Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T19:54:10.992Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T19:54:31.440Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T19:54:31.440Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T19:54:40.364Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":2}
+{"t":"2026-12-07T19:54:40.646Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T19:54:40.646Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T19:55:00.714Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:55:00.715Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T19:55:20.804Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:55:20.839Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Grievance","reason":null}
