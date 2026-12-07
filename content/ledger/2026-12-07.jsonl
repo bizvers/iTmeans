@@ -3339,3 +3339,29 @@
 {"t":"2026-12-07T22:14:16.008Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
 {"t":"2026-12-07T22:14:16.008Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
 {"t":"2026-12-07T22:14:17.560Z","kind":"suggest","domain":"law","topics":["prevention-of-terrorism-act-2002"]}
+{"t":"2026-12-07T22:14:24.346Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T22:14:26.663Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T22:14:28.445Z","kind":"list","domain":"law","subtopic":"property-law","letter":"*","added":8}
+{"t":"2026-12-07T22:14:35.783Z","kind":"word","outcome":"held","domain":"law","subtopic":"property-law","term":"Special use permit","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T22:14:35.785Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T22:14:35.785Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T22:14:35.786Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T22:14:35.786Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T22:14:35.787Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T22:14:35.787Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T22:14:35.787Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T22:14:55.963Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T22:14:55.963Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T22:14:56.148Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T22:14:56.224Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T22:14:56.313Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T22:14:57.686Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T22:14:58.960Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T22:15:00.173Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T22:15:16.367Z","kind":"word","outcome":"published","domain":"law","subtopic":"property-law","term":"Condemnation","reason":null}
+{"t":"2026-12-07T22:15:16.402Z","kind":"word","outcome":"published","domain":"law","subtopic":"property-law","term":"Fixture","reason":null}
+{"t":"2026-12-07T22:15:16.437Z","kind":"word","outcome":"published","domain":"law","subtopic":"property-law","term":"Chattel","reason":null}
+{"t":"2026-12-07T22:15:16.472Z","kind":"word","outcome":"published","domain":"law","subtopic":"property-law","term":"Real property","reason":null}
+{"t":"2026-12-07T22:15:16.509Z","kind":"word","outcome":"published","domain":"law","subtopic":"property-law","term":"Priority","reason":null}
+{"t":"2026-12-07T22:15:16.543Z","kind":"word","outcome":"published","domain":"law","subtopic":"property-law","term":"UCC","reason":null}
+{"t":"2026-12-07T22:15:16.578Z","kind":"word","outcome":"published","domain":"law","subtopic":"property-law","term":"Personal property","reason":null}
