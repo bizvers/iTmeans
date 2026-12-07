@@ -1791,3 +1791,16 @@
 {"t":"2026-12-07T18:50:35.583Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":1}
 {"t":"2026-12-07T18:50:35.753Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
 {"t":"2026-12-07T18:50:39.141Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Severance package","reason":null}
+{"t":"2026-12-07T18:50:44.274Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T18:50:44.505Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"list"}
+{"t":"2026-12-07T18:51:04.684Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T18:51:04.684Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T18:51:24.867Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T18:51:24.867Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T18:51:45.042Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T18:51:45.042Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T18:51:45.234Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-07T18:51:45.234Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-07T18:55:45.236Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T18:55:45.236Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-12-07T18:55:52.268Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":0}
