@@ -1752,3 +1752,33 @@
 {"t":"2026-12-07T18:44:23.195Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
 {"t":"2026-12-07T18:44:23.195Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
 {"t":"2026-12-07T18:44:25.819Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":0}
+{"t":"2026-12-07T18:44:30.749Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T18:44:31.664Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"list"}
+{"t":"2026-12-07T18:44:39.556Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":9}
+{"t":"2026-12-07T18:44:43.804Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Board of conciliation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T18:44:49.223Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Reference to tribunal","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T18:44:52.163Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Workman's compensation","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T18:44:52.164Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T18:44:52.164Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-07T18:44:52.164Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T18:44:52.165Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T18:44:52.165Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T18:44:52.165Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T18:45:12.335Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T18:45:12.335Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-07T18:45:12.342Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T18:45:12.342Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T18:45:12.432Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T18:45:12.439Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T18:45:13.502Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T18:45:14.646Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T18:45:32.556Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T18:45:32.556Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T18:48:52.165Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T18:48:52.165Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T18:49:42.752Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Child Labour","reason":null}
+{"t":"2026-12-07T18:49:42.788Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Notice of dispute","reason":null}
+{"t":"2026-12-07T18:49:42.828Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Shut down","reason":null}
+{"t":"2026-12-07T18:49:42.865Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Redundancy","reason":null}
+{"t":"2026-12-07T18:49:42.900Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Labor dispute","reason":null}
+{"t":"2026-12-07T18:49:42.943Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Payment of Wages","reason":null}
