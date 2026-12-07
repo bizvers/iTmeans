@@ -2570,3 +2570,12 @@
 {"t":"2026-12-07T20:46:43.668Z","kind":"word","outcome":"published","domain":"law","subtopic":"criminal-law","term":"Alford plea","reason":null}
 {"t":"2026-12-07T20:46:43.700Z","kind":"word","outcome":"published","domain":"law","subtopic":"criminal-law","term":"Nolo contendere","reason":null}
 {"t":"2026-12-07T20:46:43.733Z","kind":"word","outcome":"published","domain":"law","subtopic":"criminal-law","term":"Voluntary intoxication","reason":null}
+{"t":"2026-12-07T20:46:49.972Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:47:12.387Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T20:47:15.252Z","kind":"list","domain":"law","subtopic":"criminal-law","letter":"*","added":2}
+{"t":"2026-12-07T20:47:16.247Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T20:47:16.247Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:47:36.412Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:47:36.412Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T20:47:56.605Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:47:56.648Z","kind":"word","outcome":"published","domain":"law","subtopic":"criminal-law","term":"Rico Act","reason":null}
