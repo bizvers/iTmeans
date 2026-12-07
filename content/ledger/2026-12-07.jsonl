@@ -2736,3 +2736,408 @@
 {"t":"2026-12-07T21:04:44.594Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
 {"t":"2026-12-07T21:04:44.594Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
 {"t":"2026-12-07T21:04:45.162Z","kind":"suggest","domain":"law","topics":["corporate-law"]}
+{"t":"2026-12-07T21:06:22.726Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:06:25.082Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:06:25.663Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":0}
+{"t":"2026-12-07T21:06:32.814Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:06:52.981Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:06:52.981Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:06:53.297Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-07T21:08:59.008Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":15}
+{"t":"2026-12-07T21:09:12.518Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Hot cargo","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:09:13.450Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:09:13.451Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:09:13.452Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T21:09:13.452Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T21:09:13.452Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T21:09:13.453Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T21:09:13.453Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T21:09:33.723Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:09:33.806Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:09:33.841Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:09:52.406Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T21:10:10.880Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:10:49.152Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T21:11:08.302Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Bandh","reason":null}
+{"t":"2026-12-07T21:11:08.350Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Indian National Trade Union Congress","reason":null}
+{"t":"2026-12-07T21:11:08.393Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Company union","reason":null}
+{"t":"2026-12-07T21:11:08.447Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Right to organize","reason":null}
+{"t":"2026-12-07T21:11:08.491Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Duty of fair representation","reason":null}
+{"t":"2026-12-07T21:11:08.542Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Right-to-work law","reason":null}
+{"t":"2026-12-07T21:11:08.582Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Blacklist","reason":null}
+{"t":"2026-12-07T21:11:08.623Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Jurisdictional strike","reason":null}
+{"t":"2026-12-07T21:11:08.668Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Featherbedding","reason":null}
+{"t":"2026-12-07T21:11:08.711Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union security agreement","reason":null}
+{"t":"2026-12-07T21:11:08.753Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Hartal","reason":null}
+{"t":"2026-12-07T21:11:08.793Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Yellow-dog contract","reason":null}
+{"t":"2026-12-07T21:11:08.834Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Exclusive representation","reason":null}
+{"t":"2026-12-07T21:11:08.872Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union federation","reason":null}
+{"t":"2026-12-07T21:11:16.191Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:11:36.421Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:11:36.421Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:11:36.930Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T21:11:38.826Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":7}
+{"t":"2026-12-07T21:11:45.305Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Interest arbitration","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:11:47.498Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Labor contract","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:11:49.413Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Recognition dispute","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:11:50.157Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:11:50.158Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:11:50.159Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T21:11:50.159Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T21:12:10.286Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:12:49.659Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T21:13:36.424Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Compulsory arbitration","reason":null}
+{"t":"2026-12-07T21:13:36.470Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Grievance arbitration","reason":null}
+{"t":"2026-12-07T21:13:36.518Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Good faith bargaining","reason":null}
+{"t":"2026-12-07T21:13:36.570Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Strike ballot","reason":null}
+{"t":"2026-12-07T21:13:43.959Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:13:46.322Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:13:48.518Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":0}
+{"t":"2026-12-07T21:13:55.643Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:14:15.900Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:14:15.900Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:14:16.256Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T21:14:18.667Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":1}
+{"t":"2026-12-07T21:14:18.866Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:14:19.247Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Secondary boycott","reason":null}
+{"t":"2026-12-07T21:14:26.293Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:14:46.498Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:14:46.498Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:14:48.164Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-07T21:15:54.767Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":37}
+{"t":"2026-12-07T21:16:51.359Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Blacklist of trade unions","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:16:53.470Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Primary boycott","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:16:57.184Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union audit","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:16:58.983Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union certification","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:00.588Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:02.082Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification appeal","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:03.002Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification certiorari","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:03.922Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification compensation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:05.107Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification compliance","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:06.305Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification damages","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:07.539Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification election","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:09.019Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification enforcement","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:10.223Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification fine","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:11.737Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification hearing","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:12.331Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification imprisonment","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:13.216Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification injunction","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:13.835Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification mandamus","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:15.350Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification order","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:16.230Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification penalty","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:17.722Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification petition","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:18.330Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification prohibition","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:18.929Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification quo warranto","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:19.532Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification restitution","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:21.055Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification review","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:21.928Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union decertification sanction","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:23.503Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union deregistration","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:24.980Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union disaffiliation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:26.509Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union dissolution","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:32.575Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union merger","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:34.913Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union officer","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:17:39.195Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:17:39.196Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-07T21:17:39.197Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T21:17:39.197Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T21:17:39.198Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T21:17:39.198Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T21:17:39.199Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T21:17:59.469Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:17:59.572Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:17:59.610Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:17:59.662Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union affiliation","reason":null}
+{"t":"2026-12-07T21:17:59.707Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union fund","reason":null}
+{"t":"2026-12-07T21:17:59.753Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union membership","reason":null}
+{"t":"2026-12-07T21:17:59.795Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union election","reason":null}
+{"t":"2026-12-07T21:18:07.601Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:18:27.772Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:18:27.772Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:18:28.082Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-07T21:22:08.746Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":7}
+{"t":"2026-12-07T21:22:18.460Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Memorandum of Settlement","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:22:20.584Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Self-Employed Women's Association","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:22:22.414Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:22:22.415Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:22:22.415Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T21:22:22.416Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T21:22:22.416Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T21:22:22.417Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T21:22:22.417Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T21:22:42.722Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:22:42.743Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:22:42.750Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:23:23.382Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T21:23:28.854Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:24:23.054Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T21:24:35.821Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union registration","reason":null}
+{"t":"2026-12-07T21:24:35.866Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Voluntary Arbitration","reason":null}
+{"t":"2026-12-07T21:24:35.918Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"All India Trade Union Congress","reason":null}
+{"t":"2026-12-07T21:24:35.960Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union certification","reason":null}
+{"t":"2026-12-07T21:24:36.003Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union split","reason":null}
+{"t":"2026-12-07T21:24:36.051Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Bharatiya Mazdoor Sangh","reason":null}
+{"t":"2026-12-07T21:24:36.092Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Centre of Indian Trade Unions","reason":null}
+{"t":"2026-12-07T21:24:36.135Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Registrar of Trade Unions","reason":null}
+{"t":"2026-12-07T21:24:43.429Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:24:45.987Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:25:03.288Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":159}
+{"t":"2026-12-07T21:32:21.394Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop action","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:22.889Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop activity","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:26.196Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop aisle","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:27.692Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop alley","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:29.196Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop approach","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:30.688Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop arcade","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:32.184Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop arch","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:33.681Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop area","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:36.988Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop attempt","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:38.480Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop avenue","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:39.983Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop balcony","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:41.493Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop base","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:42.985Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop basin","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:44.487Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop boulevard","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:45.979Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop bowl","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:47.503Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop business","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:48.987Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop butte","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:50.500Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop campaign","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:52.047Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop canyon","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:53.548Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop ceiling","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:55.033Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop circle","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:56.567Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop circuit","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:32:59.867Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop cliff","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:01.437Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop cloister","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:02.906Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop colonnade","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:04.372Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop configuration","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:05.874Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop convention","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:07.400Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop corridor","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:08.904Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop court","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:10.399Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop coverage","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:11.899Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop crater","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:13.394Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop custom","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:14.882Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop dais","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:16.387Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop deck","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:17.908Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop depression","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:19.411Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop design","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:20.892Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop district","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:22.392Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop domain","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:23.887Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop dome","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:25.396Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop door","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:26.900Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop drain","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:28.402Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop drive","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:29.910Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop duration","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:31.405Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop effort","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:33.018Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop endeavor","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:34.515Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop enterprise","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:36.010Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop entrance","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:37.658Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop esplanade","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:39.168Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop exit","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:40.685Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop extent","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:42.194Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop field","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:43.689Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop floor","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:45.190Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop footing","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:46.696Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop form","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:48.179Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop foundation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:49.694Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop gallery","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:51.193Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop garden","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:52.744Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop gate","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:54.210Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop gateway","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:55.698Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop gorge","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:57.281Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop grassland","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:58.785Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop ground","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:33:58.786Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T21:33:58.788Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:33:58.788Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T21:33:58.789Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:33:58.789Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T21:33:58.790Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T21:33:58.791Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T21:34:19.057Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:34:19.105Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:34:19.116Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:34:46.402Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T21:34:54.652Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:35:42.384Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T21:35:49.819Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Strikebreaker","reason":null}
+{"t":"2026-12-07T21:35:49.868Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union dues","reason":null}
+{"t":"2026-12-07T21:35:49.915Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Strike fund","reason":null}
+{"t":"2026-12-07T21:35:49.962Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union label","reason":null}
+{"t":"2026-12-07T21:35:50.006Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop arrangement","reason":null}
+{"t":"2026-12-07T21:35:50.051Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop clause","reason":null}
+{"t":"2026-12-07T21:35:50.099Z","kind":"word","outcome":"retry","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop agreement","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-07T21:39:47.656Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop hallway","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:49.167Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop hole","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:50.667Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop hollow","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:52.258Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop initiative","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:53.812Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop lane","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:55.231Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop lawn","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:56.741Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop layout","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:58.285Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop length","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:39:59.762Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop lintel","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:01.283Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop loop","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:02.787Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop meadow","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:04.291Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop mesa","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:05.843Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop method","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:07.335Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop mode","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:08.856Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop move","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:10.349Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop norm","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:11.873Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop operation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:13.367Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop orbit","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:14.852Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop organization","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:16.372Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop outlet","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:17.902Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop park","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:19.402Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop passage","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:20.947Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop pasture","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:22.425Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop path","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:23.912Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop pedestal","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:25.407Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop period","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:26.920Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop phase","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:28.403Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop pit","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:29.899Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop plain","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:31.426Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop plan","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:32.902Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop plateau","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:34.435Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop platform","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:35.940Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop plaza","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:37.447Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop plinth","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:38.924Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop podium","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:40.457Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop policy","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:41.940Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop porch","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:43.455Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop portal","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:44.958Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop portico","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:46.452Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop practice","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:47.949Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop prairie","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:49.480Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop procedure","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:50.996Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop process","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:52.550Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop program","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:54.040Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop project","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:55.542Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop promenade","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:57.049Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop protocol","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:40:58.537Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop range","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:00.044Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop ravine","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:01.557Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop reach","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:03.037Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop realm","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:04.548Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop region","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:06.056Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop ring","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:07.568Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop road","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:09.051Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop roof","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:10.557Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop route","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:13.865Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop scheme","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:15.358Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop scope","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:16.861Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop sector","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:18.569Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop setup","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:20.092Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop shape","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:41:20.095Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T21:41:20.097Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:41:21.230Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop agreement","reason":null}
+{"t":"2026-12-07T21:41:21.289Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop rule","reason":null}
+{"t":"2026-12-07T21:42:00.599Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:42:20.817Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:42:20.817Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:42:21.516Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"list"}
+{"t":"2026-12-07T21:42:22.544Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":0}
+{"t":"2026-12-07T21:42:25.519Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop sill","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:27.008Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop sink","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:28.514Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop span","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:30.016Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop sphere","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:31.521Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop square","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:33.018Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop stage","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:34.522Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop standard","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:36.059Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop step","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:37.562Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop strategy","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:39.060Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop street","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:40.570Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop structure","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:42.060Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop style","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:43.579Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop tactic","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:45.073Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop technique","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:46.567Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop terrace","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:48.089Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop territory","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:49.569Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop threshold","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:51.096Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop time","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:52.578Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop undertaking","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:54.075Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop usage","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:55.587Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop valley","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:57.088Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop vault","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:42:58.589Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop venture","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:43:00.079Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop veranda","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:43:01.579Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop walkway","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:43:03.078Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop way","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:43:04.632Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Union shop zone","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:43:04.633Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:43:05.640Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Union steward","reason":null}
+{"t":"2026-12-07T21:43:13.076Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:43:33.300Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:43:33.300Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:43:33.649Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T21:43:35.042Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":3}
+{"t":"2026-12-07T21:43:38.895Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:43:38.896Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T21:43:38.896Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T21:44:04.937Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Protected concerted activity","reason":null}
+{"t":"2026-12-07T21:44:04.986Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Concerted activity","reason":null}
+{"t":"2026-12-07T21:44:05.026Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Recognition of trade union","reason":null}
+{"t":"2026-12-07T21:44:12.089Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:44:32.283Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:44:32.283Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:44:32.616Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T21:44:33.686Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":0}
+{"t":"2026-12-07T21:44:40.943Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T21:45:01.130Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T21:45:01.130Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T21:45:03.953Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T21:45:09.967Z","kind":"list","domain":"law","subtopic":"trade-unions-act-1926","letter":"*","added":123}
+{"t":"2026-12-07T21:49:53.169Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union accountability","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:49:57.091Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union advice","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:49:58.881Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union agitation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:02.196Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union analysis","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:03.750Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union answerability","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:08.674Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union armor","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:11.996Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union assessment","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:15.277Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union auditor","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:18.581Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union bulletin","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:20.105Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union bylaw","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:21.987Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union campaign","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:23.397Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union circular","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:28.783Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union committee","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:35.426Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union convention","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:37.659Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union counsel","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:39.137Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union custodianship","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:41.479Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union defense","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:45.060Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union design","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:46.571Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union direction","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:48.098Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union directive","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:49.586Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union district","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:51.112Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union drive","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:52.881Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union duty","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:54.386Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union effort","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:55.873Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union endeavor","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:57.381Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union evaluation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:50:59.212Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union examination","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:00.673Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union fiduciary","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:02.461Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union form","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:04.000Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union gathering","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:06.225Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union guardianship","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:07.742Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union guidance","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:11.116Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union hearing","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:14.479Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union inquiry","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:15.930Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union inspection","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:17.427Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union instruction","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:19.256Z","kind":"word","outcome":"held","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union investigation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T21:51:19.258Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T21:51:19.260Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T21:51:19.261Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-07T21:51:19.261Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T21:51:19.262Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T21:51:19.262Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T21:51:19.262Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T21:51:39.529Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:51:39.535Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:51:39.590Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T21:51:39.641Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union act","reason":null}
+{"t":"2026-12-07T21:51:39.689Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union club","reason":null}
+{"t":"2026-12-07T21:51:39.734Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union demonstration","reason":null}
+{"t":"2026-12-07T21:51:39.773Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Concerted action","reason":null}
+{"t":"2026-12-07T21:51:39.815Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union branch","reason":null}
+{"t":"2026-12-07T21:51:39.855Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union council","reason":null}
+{"t":"2026-12-07T21:51:39.896Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union amendment","reason":null}
+{"t":"2026-12-07T21:51:39.936Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union confederation","reason":null}
+{"t":"2026-12-07T21:51:39.979Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union hall","reason":null}
+{"t":"2026-12-07T21:51:40.026Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union administration","reason":null}
+{"t":"2026-12-07T21:51:40.073Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union command","reason":null}
+{"t":"2026-12-07T21:51:40.115Z","kind":"word","outcome":"published","domain":"law","subtopic":"trade-unions-act-1926","term":"Trade union governance","reason":null}
