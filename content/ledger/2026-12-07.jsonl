@@ -1111,3 +1111,76 @@
 {"t":"2026-12-07T16:46:41.493Z","kind":"topic-done","domain":"law","subtopic":"maritime-law","words":100}
 {"t":"2026-12-07T16:46:41.493Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
 {"t":"2026-12-07T16:46:41.971Z","kind":"suggest","domain":"law","topics":["tax-law"]}
+{"t":"2026-12-07T16:46:48.125Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T16:46:48.887Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T16:47:22.085Z","kind":"list","domain":"law","subtopic":"international-trade-law-and-wto-regulati","letter":"*","added":47}
+{"t":"2026-12-07T16:48:50.206Z","kind":"word","outcome":"held","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Binding overruling","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:48:52.337Z","kind":"word","outcome":"held","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Countervailing duty","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:48:58.621Z","kind":"word","outcome":"held","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Green box","reason":"no trusted source: Wikipedia page is a disambiguation page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:49:02.592Z","kind":"word","outcome":"held","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Most-favoured-nation treatment","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:49:04.631Z","kind":"word","outcome":"held","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"National security exception","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:49:16.128Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T16:49:16.128Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-07T16:49:16.129Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T16:49:16.129Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T16:49:16.129Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T16:49:16.130Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T16:49:16.130Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T16:49:36.471Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T16:49:36.560Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T16:49:37.636Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T16:49:50.613Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-07T16:50:10.828Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T16:50:10.828Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-07T16:50:31.001Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T16:50:31.001Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T16:50:32.490Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-07T16:50:32.491Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T16:50:34.289Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T16:50:35.355Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T16:53:16.131Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T16:53:16.131Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T16:57:16.131Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T16:57:16.131Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-07T16:57:34.042Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Agriculture","reason":null}
+{"t":"2026-12-07T16:57:34.077Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Technical Barriers to Trade","reason":null}
+{"t":"2026-12-07T16:57:34.111Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Anti-subsidy","reason":null}
+{"t":"2026-12-07T16:57:34.144Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"General Agreement on Trade in Services","reason":null}
+{"t":"2026-12-07T16:57:34.178Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Panel (WTO)","reason":null}
+{"t":"2026-12-07T16:57:34.209Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Technical barriers to trade","reason":null}
+{"t":"2026-12-07T16:57:34.248Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Import Licensing Procedures","reason":null}
+{"t":"2026-12-07T16:57:34.278Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on the Application of Sanitary and Phytosanitary Measures","reason":null}
+{"t":"2026-12-07T16:57:34.309Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Customs valuation","reason":null}
+{"t":"2026-12-07T16:57:34.340Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Least developed country","reason":null}
+{"t":"2026-12-07T16:57:34.373Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Sanitary and phytosanitary measures","reason":null}
+{"t":"2026-12-07T16:57:34.407Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Trade in services","reason":null}
+{"t":"2026-12-07T16:57:34.436Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Government Procurement","reason":null}
+{"t":"2026-12-07T16:57:34.469Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Textiles and Clothing","reason":null}
+{"t":"2026-12-07T16:57:34.499Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Blue box","reason":null}
+{"t":"2026-12-07T16:57:34.530Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"General exceptions","reason":null}
+{"t":"2026-12-07T16:57:34.559Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Rules of origin","reason":null}
+{"t":"2026-12-07T16:57:34.589Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Trade in goods","reason":null}
+{"t":"2026-12-07T16:57:34.619Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Subsidies and Countervailing Measures","reason":null}
+{"t":"2026-12-07T16:57:34.655Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Anti-dumping duty","reason":null}
+{"t":"2026-12-07T16:57:34.693Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"General Agreement on Tariffs and Trade","reason":null}
+{"t":"2026-12-07T16:57:34.734Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Nullification or impairment","reason":null}
+{"t":"2026-12-07T16:57:34.768Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Tariff binding","reason":null}
+{"t":"2026-12-07T16:57:34.805Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Voluntary export restraint","reason":null}
+{"t":"2026-12-07T16:57:34.835Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Rules of Origin","reason":null}
+{"t":"2026-12-07T16:57:34.869Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Amber box","reason":null}
+{"t":"2026-12-07T16:57:34.910Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Domestic support","reason":null}
+{"t":"2026-12-07T16:57:34.940Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Mode of supply","reason":null}
+{"t":"2026-12-07T16:57:34.969Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Special and differential treatment","reason":null}
+{"t":"2026-12-07T16:57:35.000Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Trade remedy","reason":null}
+{"t":"2026-12-07T16:57:35.029Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Safeguards","reason":null}
+{"t":"2026-12-07T16:57:35.058Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Anti-dumping","reason":null}
+{"t":"2026-12-07T16:57:35.090Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Enforcement of intellectual property rights","reason":null}
+{"t":"2026-12-07T16:57:35.119Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Non-tariff barrier","reason":null}
+{"t":"2026-12-07T16:57:35.147Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Subsidy","reason":null}
+{"t":"2026-12-07T16:57:35.178Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Trade-related investment measures","reason":null}
+{"t":"2026-12-07T16:57:35.207Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Preshipment Inspection","reason":null}
+{"t":"2026-12-07T16:57:35.236Z","kind":"word","outcome":"retry","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Agreement on Trade-Related Investment Measures","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-07T16:57:35.265Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Dispute Settlement Understanding","reason":null}
+{"t":"2026-12-07T16:57:35.294Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Market access","reason":null}
+{"t":"2026-12-07T16:57:35.324Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Security exceptions","reason":null}
+{"t":"2026-12-07T16:57:35.353Z","kind":"word","outcome":"published","domain":"law","subtopic":"international-trade-law-and-wto-regulati","term":"Trade policy review mechanism","reason":null}
