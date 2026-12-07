@@ -1106,3 +1106,8 @@
 {"t":"2026-12-07T16:44:52.921Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
 {"t":"2026-12-07T16:45:13.088Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
 {"t":"2026-12-07T16:45:13.088Z","kind":"limits","term":"Hague-Visby Rules","message":"no model available for writer (excluded: Google,OpenAI,NVIDIA,Zhipu AI,Meta,Mistral AI) groq/qwen/qwen3.8-27b: groq HTTP 429"}
+{"t":"2026-12-07T16:46:40.851Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T16:46:41.375Z","kind":"word","outcome":"published","domain":"law","subtopic":"maritime-law","term":"Hague-Visby Rules","reason":null}
+{"t":"2026-12-07T16:46:41.493Z","kind":"topic-done","domain":"law","subtopic":"maritime-law","words":100}
+{"t":"2026-12-07T16:46:41.493Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T16:46:41.971Z","kind":"suggest","domain":"law","topics":["tax-law"]}
