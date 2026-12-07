@@ -4161,3 +4161,13 @@
 {"t":"2026-12-07T23:48:54.384Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Model predictive control","reason":null}
 {"t":"2026-12-07T23:48:54.403Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"MuPAD","reason":null}
 {"t":"2026-12-07T23:48:54.422Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Scilab","reason":null}
+{"t":"2026-12-07T23:48:59.500Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T23:49:19.625Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T23:49:19.625Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-07T23:51:25.298Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"list"}
+{"t":"2026-12-07T23:51:26.921Z","kind":"list","domain":"programming-languages","subtopic":"matlab","letter":"*","added":17}
+{"t":"2026-12-07T23:51:27.636Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T23:51:28.189Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Bayesian inference","reason":null}
+{"t":"2026-12-07T23:51:28.287Z","kind":"topic-done","domain":"programming-languages","subtopic":"matlab","words":100}
+{"t":"2026-12-07T23:51:28.287Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-07T23:51:46.811Z","kind":"suggest","domain":"programming-languages","topics":["bash"]}
