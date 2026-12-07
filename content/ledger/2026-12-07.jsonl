@@ -2108,3 +2108,327 @@
 {"t":"2026-12-07T19:40:10.045Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
 {"t":"2026-12-07T19:40:10.046Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
 {"t":"2026-12-07T19:40:10.046Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-07T19:42:21.053Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T19:42:23.478Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T19:42:43.731Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T19:42:43.732Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T19:42:47.293Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":6}
+{"t":"2026-12-07T19:42:50.990Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Right to set-off","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:42:52.833Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Right to specific performance","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:42:59.145Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Sympathetic strike","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:43:04.594Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Voluntary retirement","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:43:04.595Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T19:43:04.596Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T19:43:04.596Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T19:43:04.596Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T19:43:04.597Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T19:43:24.700Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:43:24.700Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T19:43:24.925Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T19:43:24.953Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T19:43:26.177Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Early retirement","reason":null}
+{"t":"2026-12-07T19:43:26.205Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Reinstatement","reason":null}
+{"t":"2026-12-07T19:43:26.234Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Back wages","reason":null}
+{"t":"2026-12-07T19:43:26.265Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Amparo","reason":null}
+{"t":"2026-12-07T19:43:26.297Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Termination","reason":null}
+{"t":"2026-12-07T19:43:31.794Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T19:43:51.930Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:43:51.930Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T19:44:12.128Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T19:44:12.128Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T19:44:18.348Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T19:44:21.924Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":2}
+{"t":"2026-12-07T19:44:25.625Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Right to lockout","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:44:25.626Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T19:44:26.414Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Industrial court jurisdiction","reason":null}
+{"t":"2026-12-07T19:44:31.831Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T19:44:51.961Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:44:51.961Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T19:45:12.177Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T19:45:12.177Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T19:45:32.282Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:45:32.282Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T19:45:38.425Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list"}
+{"t":"2026-12-07T19:49:38.427Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T19:49:38.427Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-07T19:53:38.428Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T19:53:38.428Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-12-07T19:53:43.244Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":0}
+{"t":"2026-12-07T19:53:48.626Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T19:54:10.992Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T19:54:31.440Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T19:54:31.440Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T19:54:40.364Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":2}
+{"t":"2026-12-07T19:54:40.646Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T19:54:40.646Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T19:55:00.714Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:55:00.715Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T19:55:20.804Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:55:20.839Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Grievance","reason":null}
+{"t":"2026-12-07T19:55:26.258Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T19:55:46.402Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:55:46.402Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T19:56:06.677Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T19:56:06.677Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T19:56:08.458Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T19:56:12.278Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":26}
+{"t":"2026-12-07T19:56:35.883Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Alternative cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:37.664Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Concurrent cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:40.762Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Direct cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:42.336Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Employee representation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:45.947Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Indirect cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:48.061Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Joint consultation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:53.665Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Multiple cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:56.889Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Primary cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:56:58.741Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Remote cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:57:01.394Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Remoteness","reason":"no trusted source: Wikipedia page is a disambiguation page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:57:03.360Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Secondary cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:57:05.749Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Single cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:57:07.721Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Tertiary cause","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:57:09.449Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Thin skull","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T19:57:10.593Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T19:57:10.594Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T19:57:10.594Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T19:57:10.594Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T19:57:10.595Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T19:57:10.595Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T19:57:10.595Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T19:57:29.799Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-07T19:57:29.799Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T19:57:30.795Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T19:57:30.817Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T19:57:30.844Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T19:57:31.668Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T19:57:32.371Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T19:57:33.006Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T19:58:39.168Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Bargaining","reason":null}
+{"t":"2026-12-07T19:58:39.205Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Leave","reason":null}
+{"t":"2026-12-07T19:58:39.236Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Immediate cause","reason":null}
+{"t":"2026-12-07T19:58:39.269Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Ultimate cause","reason":null}
+{"t":"2026-12-07T19:58:39.297Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Demotion","reason":null}
+{"t":"2026-12-07T19:58:39.326Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Management representation","reason":null}
+{"t":"2026-12-07T19:58:39.355Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Indirect evidence","reason":null}
+{"t":"2026-12-07T19:58:39.385Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Unsafe work","reason":null}
+{"t":"2026-12-07T19:58:39.421Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Hazardous work","reason":null}
+{"t":"2026-12-07T19:58:39.449Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Several liability","reason":null}
+{"t":"2026-12-07T19:58:39.477Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Joint management council","reason":null}
+{"t":"2026-12-07T19:58:39.507Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Expulsion","reason":null}
+{"t":"2026-12-07T19:58:39.535Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Night work","reason":null}
+{"t":"2026-12-07T19:58:45.070Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T19:59:05.208Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T19:59:05.208Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T19:59:25.498Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T19:59:25.498Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T19:59:32.687Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T19:59:45.364Z","kind":"list","domain":"law","subtopic":"industrial-disputes-act-1947","letter":"*","added":216}
+{"t":"2026-12-07T20:04:53.227Z","kind":"word","outcome":"held","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Casualty benefit","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:05:06.550Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:05:06.551Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:05:06.551Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T20:05:06.552Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T20:05:06.552Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T20:05:06.552Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T20:05:06.552Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T20:05:26.699Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T20:05:26.738Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T20:05:26.767Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T20:06:28.797Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T20:08:45.596Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T20:09:43.977Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T20:11:21.023Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T20:12:07.553Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Advisor","reason":null}
+{"t":"2026-12-07T20:12:07.590Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Balance","reason":null}
+{"t":"2026-12-07T20:12:07.683Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Chamber of commerce","reason":null}
+{"t":"2026-12-07T20:12:07.717Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Commentator","reason":null}
+{"t":"2026-12-07T20:12:07.769Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Country","reason":null}
+{"t":"2026-12-07T20:12:07.811Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Dentist","reason":null}
+{"t":"2026-12-07T20:12:07.844Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Education","reason":null}
+{"t":"2026-12-07T20:12:07.878Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Analyst","reason":null}
+{"t":"2026-12-07T20:12:07.916Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Beginner","reason":null}
+{"t":"2026-12-07T20:12:07.953Z","kind":"word","outcome":"retry","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Change","reason":"law word contains a section number"}
+{"t":"2026-12-07T20:12:07.986Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Commerce","reason":null}
+{"t":"2026-12-07T20:12:08.019Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Cover letter","reason":null}
+{"t":"2026-12-07T20:12:08.052Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Development","reason":null}
+{"t":"2026-12-07T20:12:08.085Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Emigrant","reason":null}
+{"t":"2026-12-07T20:12:08.119Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Applicant","reason":null}
+{"t":"2026-12-07T20:12:08.151Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Bill","reason":null}
+{"t":"2026-12-07T20:12:08.185Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Chief","reason":null}
+{"t":"2026-12-07T20:12:08.217Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Company","reason":null}
+{"t":"2026-12-07T20:12:08.249Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Coworker","reason":null}
+{"t":"2026-12-07T20:12:08.281Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Director","reason":null}
+{"t":"2026-12-07T20:12:08.312Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Engineer","reason":null}
+{"t":"2026-12-07T20:12:08.344Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Associate","reason":null}
+{"t":"2026-12-07T20:12:08.377Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Candidate","reason":null}
+{"t":"2026-12-07T20:12:08.410Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Club","reason":null}
+{"t":"2026-12-07T20:12:08.446Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Consultant","reason":null}
+{"t":"2026-12-07T20:12:08.490Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Curriculum vitae","reason":null}
+{"t":"2026-12-07T20:12:08.523Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Earnings","reason":null}
+{"t":"2026-12-07T20:12:08.561Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Enterprise","reason":null}
+{"t":"2026-12-07T20:12:08.594Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Association","reason":null}
+{"t":"2026-12-07T20:12:08.626Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Career","reason":null}
+{"t":"2026-12-07T20:12:08.661Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Coach","reason":null}
+{"t":"2026-12-07T20:12:08.706Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Correspondent","reason":null}
+{"t":"2026-12-07T20:12:08.738Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Customer","reason":null}
+{"t":"2026-12-07T20:12:08.776Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Economy","reason":null}
+{"t":"2026-12-07T20:12:08.806Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Asylum seeker","reason":null}
+{"t":"2026-12-07T20:12:08.837Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Chairman","reason":null}
+{"t":"2026-12-07T20:12:08.868Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Colleague","reason":null}
+{"t":"2026-12-07T20:12:08.900Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Counselor","reason":null}
+{"t":"2026-12-07T20:12:08.931Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Debit","reason":null}
+{"t":"2026-12-07T20:12:08.964Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Editor","reason":null}
+{"t":"2026-12-07T20:12:08.996Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Artist","reason":null}
+{"t":"2026-12-07T20:12:09.031Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Boss","reason":null}
+{"t":"2026-12-07T20:12:09.061Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Client","reason":null}
+{"t":"2026-12-07T20:12:09.092Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Confirmation","reason":null}
+{"t":"2026-12-07T20:12:09.124Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Culture","reason":null}
+{"t":"2026-12-07T20:12:09.156Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Doctor","reason":null}
+{"t":"2026-12-07T20:12:09.186Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Engineering","reason":null}
+{"t":"2026-12-07T20:12:27.776Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T20:12:27.777Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-07T20:12:48.041Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T20:12:48.041Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:12:52.381Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Change","reason":null}
+{"t":"2026-12-07T20:12:52.434Z","kind":"word","outcome":"published","domain":"law","subtopic":"industrial-disputes-act-1947","term":"Equal","reason":null}
+{"t":"2026-12-07T20:12:52.530Z","kind":"topic-done","domain":"law","subtopic":"industrial-disputes-act-1947","words":100}
+{"t":"2026-12-07T20:12:52.530Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:12:53.576Z","kind":"suggest","domain":"law","topics":["judicial-reform-and-transparency-law"]}
+{"t":"2026-12-07T20:12:58.855Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:13:18.986Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:13:18.986Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T20:13:39.183Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T20:13:39.183Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T20:13:39.461Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T20:13:46.581Z","kind":"list","domain":"law","subtopic":"contempt-of-courts-act-1971","letter":"*","added":3}
+{"t":"2026-12-07T20:13:47.678Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:13:47.679Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:13:47.679Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T20:14:45.614Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-07T20:14:45.614Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:14:55.296Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contumacy","reason":null}
+{"t":"2026-12-07T20:14:55.326Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Scandalizing the court","reason":null}
+{"t":"2026-12-07T20:14:55.355Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Criminal contempt","reason":null}
+{"t":"2026-12-07T20:15:00.725Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:15:20.850Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:15:20.850Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T20:15:41.100Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T20:15:41.100Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T20:15:41.833Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T20:15:52.027Z","kind":"list","domain":"law","subtopic":"contempt-of-courts-act-1971","letter":"*","added":9}
+{"t":"2026-12-07T20:16:01.537Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Ex facie curiae","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:16:05.624Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:16:05.624Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:16:05.624Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T20:16:05.625Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T20:16:05.625Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T20:16:05.625Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T20:16:05.626Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T20:16:28.264Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contumacious","reason":null}
+{"t":"2026-12-07T20:16:28.292Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Summary jurisdiction","reason":null}
+{"t":"2026-12-07T20:16:28.320Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"In facie curiae","reason":null}
+{"t":"2026-12-07T20:16:28.348Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Obstruction of justice","reason":null}
+{"t":"2026-12-07T20:16:28.382Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Publication of defamatory matter","reason":null}
+{"t":"2026-12-07T20:16:28.410Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of fair comment","reason":null}
+{"t":"2026-12-07T20:16:28.438Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Interference with judicial process","reason":null}
+{"t":"2026-12-07T20:16:28.465Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of truth","reason":null}
+{"t":"2026-12-07T20:16:34.116Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:16:54.249Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:16:54.249Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T20:16:55.496Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T20:17:01.885Z","kind":"list","domain":"law","subtopic":"contempt-of-courts-act-1971","letter":"*","added":3}
+{"t":"2026-12-07T20:17:06.186Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:17:06.186Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:17:06.187Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T20:17:09.832Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-07T20:17:09.832Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:18:44.270Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of Congress","reason":null}
+{"t":"2026-12-07T20:18:44.300Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Power to punish for contempt","reason":null}
+{"t":"2026-12-07T20:18:44.330Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Power to punish for contempt of court","reason":null}
+{"t":"2026-12-07T20:18:49.576Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:18:52.300Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T20:18:55.494Z","kind":"list","domain":"law","subtopic":"contempt-of-courts-act-1971","letter":"*","added":41}
+{"t":"2026-12-07T20:19:44.814Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of fair report","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:46.407Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent advancement","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:47.967Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent after","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:49.777Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent ahead","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:50.750Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent assignment","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:52.259Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent carriage","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:53.779Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent circulation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:54.345Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent conveyance","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:55.906Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent delivery","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:19:57.391Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent dispatch","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:00.851Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent distribution","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:02.635Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent following","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:04.205Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent forward","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:04.809Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent forwarding","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:05.731Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent handover","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:07.583Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent journey","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:09.130Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent later","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:10.687Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent mailing","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:12.438Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent motion","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:14.041Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent movement","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:15.681Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent next","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:17.307Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent onward","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:18.917Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent passage","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:20.561Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent post","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:22.162Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent posting","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:23.340Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent progression","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:24.856Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent publication","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:26.625Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent purchase","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:29.107Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent receipt","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:30.789Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent sale","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:32.264Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent sending","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:33.773Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent shipment","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:35.340Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent subsequent","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:36.968Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent transfer","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:38.397Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent transit","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:39.939Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent transmission","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:41.472Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent transport","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:43.018Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent travel","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:20:46.733Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T20:20:46.734Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:20:46.734Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:21:06.828Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:21:06.828Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T20:21:08.283Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of privilege","reason":null}
+{"t":"2026-12-07T20:21:08.320Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of public interest","reason":null}
+{"t":"2026-12-07T20:21:08.351Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Defence of innocent dissemination","reason":null}
+{"t":"2026-12-07T20:21:13.918Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:21:34.038Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:21:34.038Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T20:21:34.257Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T20:21:36.006Z","kind":"list","domain":"law","subtopic":"contempt-of-courts-act-1971","letter":"*","added":4}
+{"t":"2026-12-07T20:21:38.145Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in England and Wales","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:21:39.757Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in the United States","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:21:41.417Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contumax","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:21:41.496Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:21:41.987Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Privilege of Parliament","reason":null}
+{"t":"2026-12-07T20:21:47.570Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T20:22:07.693Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T20:22:07.693Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T20:22:07.887Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T20:22:11.298Z","kind":"list","domain":"law","subtopic":"contempt-of-courts-act-1971","letter":"*","added":22}
+{"t":"2026-12-07T20:22:28.173Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Australia","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:29.648Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Bahamas","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:31.990Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Bangladesh","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:33.452Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Barbados","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:34.969Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Bermuda","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:36.461Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Canada","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:37.975Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Cayman Islands","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:39.455Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Ghana","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:40.948Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Hong Kong","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:44.542Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Jamaica","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:46.086Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Kenya","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:47.566Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Malaysia","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:49.360Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in New Zealand","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:50.874Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Nigeria","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:52.382Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Northern Ireland","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:55.690Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Scotland","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:57.477Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Singapore","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:22:58.985Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in South Africa","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:23:00.626Z","kind":"word","outcome":"held","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Trinidad and Tobago","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T20:23:00.627Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T20:23:00.628Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T20:23:00.628Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T20:23:25.740Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in India","reason":null}
+{"t":"2026-12-07T20:23:25.770Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Ireland","reason":null}
+{"t":"2026-12-07T20:23:25.803Z","kind":"word","outcome":"published","domain":"law","subtopic":"contempt-of-courts-act-1971","term":"Contempt of court in Pakistan","reason":null}
