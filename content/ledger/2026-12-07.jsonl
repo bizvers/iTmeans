@@ -920,3 +920,39 @@
 {"t":"2026-12-07T15:24:43.892Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
 {"t":"2026-12-07T15:24:44.701Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
 {"t":"2026-12-07T15:25:48.594Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T16:06:30.582Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T16:06:35.063Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"list"}
+{"t":"2026-12-07T16:06:59.423Z","kind":"list","domain":"law","subtopic":"maritime-law","letter":"*","added":47}
+{"t":"2026-12-07T16:08:27.406Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Chesapeake rule","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:29.237Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Collision at sea","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:40.537Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement aircraft","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:42.110Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement boat","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:43.642Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement cutter","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:45.235Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement helicopter","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:46.664Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement officer","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:48.191Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement patrol aircraft","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:49.717Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement patrol boat","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:51.259Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement patrol cutter","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:52.789Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement patrol helicopter","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:54.299Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement patrol ship","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:55.861Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement patrol vessel","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:57.400Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement ship","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:08:58.901Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime law enforcement vessel","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:09:00.714Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime litigation","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:09:06.012Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime salvage","reason":"no trusted source: term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:09:09.724Z","kind":"word","outcome":"held","domain":"law","subtopic":"maritime-law","term":"Maritime tort","reason":"no trusted source: no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-07T16:09:09.726Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T16:09:09.727Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-07T16:09:09.728Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T16:09:09.729Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T16:09:09.729Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-07T16:09:09.730Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T16:09:09.730Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T16:09:30.084Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T16:09:30.084Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T16:09:30.103Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-07T16:13:09.731Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T16:13:09.731Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T16:16:09.756Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T16:19:12.433Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T16:21:12.919Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
