@@ -3964,3 +3964,11 @@
 {"t":"2026-12-07T23:11:19.506Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Finite element method","reason":null}
 {"t":"2026-12-07T23:11:19.529Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Cell array","reason":null}
 {"t":"2026-12-07T23:11:19.553Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Parallel Computing Toolbox","reason":null}
+{"t":"2026-12-07T23:11:25.703Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T23:11:28.216Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T23:11:29.444Z","kind":"list","domain":"programming-languages","subtopic":"matlab","letter":"*","added":1}
+{"t":"2026-12-07T23:11:30.027Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T23:11:50.136Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T23:11:50.136Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T23:12:10.246Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T23:12:10.246Z","kind":"limits","term":"Computer simulation","message":"no model available for writer (excluded: Google,NVIDIA,Alibaba,Zhipu AI,Mistral AI,Meta) groq/openai/gpt-oss-20b: groq HTTP 429; groq/openai/gpt-oss-120b: groq HTTP 429"}
