@@ -3842,3 +3842,8 @@
 {"t":"2026-12-07T23:02:19.457Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
 {"t":"2026-12-07T23:02:20.808Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"haskell","term":"Haskell 98 Report","reason":null}
 {"t":"2026-12-07T23:02:20.831Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"haskell","term":"GHCJS","reason":null}
+{"t":"2026-12-07T23:02:27.661Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T23:02:47.772Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T23:02:47.772Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T23:03:07.889Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T23:03:07.889Z","kind":"limits","term":"Haskell Platform","message":"no model available for writer (excluded: Alibaba,Google,NVIDIA,Zhipu AI,Meta,Mistral AI) groq/openai/gpt-oss-20b: groq HTTP 429; groq/openai/gpt-oss-120b: groq HTTP 429"}
