@@ -3952,3 +3952,15 @@
 {"t":"2026-12-07T23:09:57.798Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Digital signal processing","reason":null}
 {"t":"2026-12-07T23:09:57.823Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"MATLAB Compiler","reason":null}
 {"t":"2026-12-07T23:09:57.847Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"matlab","term":"Parallel Computing Toolbox","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-07T23:10:04.140Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-07T23:10:24.298Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-07T23:10:24.298Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-07T23:10:26.816Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-07T23:10:28.879Z","kind":"list","domain":"programming-languages","subtopic":"matlab","letter":"*","added":2}
+{"t":"2026-12-07T23:10:34.005Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"matlab","term":"Command window","reason":"no trusted source: no MDN page for this term; term not found in the Wikipedia page; no matching Wikipedia page in search"}
+{"t":"2026-12-07T23:10:34.007Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T23:10:34.007Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T23:10:34.008Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T23:11:19.506Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Finite element method","reason":null}
+{"t":"2026-12-07T23:11:19.529Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Cell array","reason":null}
+{"t":"2026-12-07T23:11:19.553Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"matlab","term":"Parallel Computing Toolbox","reason":null}
