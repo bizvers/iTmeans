@@ -475,3 +475,99 @@
 {"t":"2026-12-07T06:12:13.508Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Fetch API","reason":"Hindi field_meaning contains untranslated English words ('Network requests ke liye browser aphai')."}
 {"t":"2026-12-07T06:12:13.508Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Figma","reason":"back-translation mismatch (score 80)"}
 {"t":"2026-12-07T06:12:13.508Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Filter","reason":"back-translation mismatch (score 65)"}
+{"t":"2026-12-07T06:13:45.399Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-07T06:13:51.254Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T06:13:55.124Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T06:14:18.532Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T06:14:39.921Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-07T06:14:55.492Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-07T06:14:57.959Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-07T06:15:37.239Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-07T06:15:37.429Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-07T06:15:38.567Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Event bubbling","revised":false}
+{"t":"2026-12-07T06:15:39.357Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Favicon","revised":false}
+{"t":"2026-12-07T06:15:39.358Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T06:16:00.662Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-07T06:16:20.783Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T06:16:20.784Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-07T06:16:30.160Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-07T06:17:00.322Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-07T06:17:02.916Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-07T06:19:02.464Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-07T06:19:24.270Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-07T06:19:44.433Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T06:19:44.433Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-07T06:19:45.859Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Entity","reason":"Field definition is too narrow, conflating 'Entity' with character entity rather than the broader concept of a data object in frontend contexts."}
+{"t":"2026-12-07T06:19:46.713Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"ESLint","revised":true}
+{"t":"2026-12-07T06:19:46.713Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Fetch API","reason":"Field meaning mixes Hindi and English, not fully translated; this causes mismatch with the English version, violating the hi_en_same requirement."}
+{"t":"2026-12-07T06:19:47.995Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-07T06:20:08.142Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-07T06:20:08.142Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-07T06:20:28.306Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-07T06:20:28.306Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T06:20:32.303Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T06:20:36.394Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-07T06:20:38.689Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-07T06:20:40.039Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-07T06:21:57.431Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-07T06:21:58.095Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-07T06:22:18.469Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-07T06:22:18.469Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-07T06:22:26.702Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Figma","revised":false}
+{"t":"2026-12-07T06:22:27.474Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Filter","revised":false}
+{"t":"2026-12-07T06:22:28.215Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Firefox","revised":false}
+{"t":"2026-12-07T06:22:28.215Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:22:29.450Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:22:31.444Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-07T06:24:37.271Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-07T06:25:10.583Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-07T06:25:32.280Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-07T06:25:33.285Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-07T06:25:34.557Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"First contentful paint","revised":true}
+{"t":"2026-12-07T06:25:34.557Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"First input delay","reason":"The Hindi definition in 'field_meaning' is too brief and does not capture the full explanation provided in the English version (specifically the 'time duration between... and browser's ability' part)."}
+{"t":"2026-12-07T06:25:35.812Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:25:39.207Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:25:41.487Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 2652 (line 1 column 2653)"}
+{"t":"2026-12-07T06:25:41.487Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T06:26:17.509Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T06:29:06.203Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-07T06:29:10.669Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-07T06:32:10.669Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-07T06:32:10.669Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-07T06:32:47.430Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Flash"}
+{"t":"2026-12-07T06:32:47.430Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Flash of unstyled content"}
+{"t":"2026-12-07T06:32:47.430Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Flexbox"}
+{"t":"2026-12-07T06:32:47.430Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Floating-point"}
+{"t":"2026-12-07T06:32:47.430Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Font Awesome"}
+{"t":"2026-12-07T06:32:48.736Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:32:50.920Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:32:53.374Z","kind":"expand","outcome":"bad-reply","reason":"Expected double-quoted property name in JSON at position 1589 (line 1 column 1590)"}
+{"t":"2026-12-07T06:32:53.374Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-07T06:33:26.842Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T06:35:45.641Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-07T06:35:50.165Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-07T06:36:20.367Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Form"}
+{"t":"2026-12-07T06:36:20.367Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Framework"}
+{"t":"2026-12-07T06:36:20.367Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Function"}
+{"t":"2026-12-07T06:36:20.367Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Garbage collection"}
+{"t":"2026-12-07T06:36:20.367Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Gatsby (JavaScript framework)"}
+{"t":"2026-12-07T06:36:21.713Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:36:28.407Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:36:30.731Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:36:31.972Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-07T06:37:17.654Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-07T06:37:22.225Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-07T06:37:44.795Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Gecko"}
+{"t":"2026-12-07T06:37:44.795Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"GET"}
+{"t":"2026-12-07T06:37:44.795Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"GIF"}
+{"t":"2026-12-07T06:37:44.795Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Git"}
+{"t":"2026-12-07T06:37:44.795Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"GitHub"}
+{"t":"2026-12-07T06:37:46.619Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-07T06:39:13.376Z","kind":"expand","outcome":"bad-reply","reason":"Expected double-quoted property name in JSON at position 1082 (line 1 column 1083)"}
+{"t":"2026-12-07T06:39:13.376Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:39:16.143Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-07T06:39:18.706Z","kind":"expand","outcome":"bad-reply","reason":"Expected double-quoted property name in JSON at position 1492 (line 1 column 1493)"}
+{"t":"2026-12-07T06:39:18.706Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-07T06:39:23.013Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or ']' after array element in JSON at position 880 (line 24 column 10)"}
+{"t":"2026-12-07T06:39:23.013Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-07T06:39:43.821Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or ']' after array element in JSON at position 902 (line 24 column 10)"}
