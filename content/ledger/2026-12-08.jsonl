@@ -3366,3 +3366,52 @@
 {"t":"2026-12-08T22:01:03.811Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Template"}
 {"t":"2026-12-08T22:01:03.811Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Template literal"}
 {"t":"2026-12-08T22:02:44.586Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-08T22:02:50.948Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:02:53.860Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:02:56.327Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:02:58.086Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T22:03:18.301Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:03:18.301Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-08T22:03:19.577Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-08T22:04:51.464Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-08T22:04:51.941Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-08T22:04:53.434Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Static site generator","revised":false}
+{"t":"2026-12-08T22:04:54.264Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Strict mode","revised":false}
+{"t":"2026-12-08T22:04:55.039Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Stylus","revised":false}
+{"t":"2026-12-08T22:04:55.855Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Tabindex","revised":false}
+{"t":"2026-12-08T22:04:56.645Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Table","revised":false}
+{"t":"2026-12-08T22:04:57.927Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:05:46.787Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:05:49.235Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:05:50.450Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T22:06:10.683Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:06:10.683Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-08T22:06:30.850Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:06:30.850Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-08T22:07:27.854Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T22:07:48.117Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:07:48.119Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-08T22:08:08.369Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:08:48.153Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T22:09:08.365Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:09:08.366Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Tag"}
+{"t":"2026-12-08T22:09:08.366Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Template"}
+{"t":"2026-12-08T22:09:08.366Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Template literal"}
+{"t":"2026-12-08T22:09:08.366Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Ternary operator"}
+{"t":"2026-12-08T22:09:08.367Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:09:09.395Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-08T22:09:30.621Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-08T22:10:08.960Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Test-driven development","reason":"The 'example' field in Hindi and English describes different scenarios. The English example describes checking for an error *before* writing code (which is not strictly TDD, as TDD involves writing a failing test first), while the Hindi example describes checking if the button throws an error before writing the code to make it work. More critically, the English example is technically inaccurate for TDD (you don't just 'check if it throws an error', you write a test that asserts expected behavior which fails initially). The Hindi example is also vague. They do not convey the same specific TDD workflow (Red-Green-Refactor) clearly or identically."}
+{"t":"2026-12-08T22:10:10.240Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:10:12.834Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:10:15.471Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T22:10:16.693Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-08T22:10:36.864Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:10:36.864Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-08T22:12:12.809Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-08T22:12:33.027Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T22:12:33.027Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Thread"}
+{"t":"2026-12-08T22:12:33.027Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Thunk"}
+{"t":"2026-12-08T22:12:33.027Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Token"}
+{"t":"2026-12-08T22:12:33.027Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Tooltip"}
+{"t":"2026-12-08T22:12:33.027Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Transform"}
