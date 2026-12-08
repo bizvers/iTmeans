@@ -89,6 +89,8 @@ export function extractTerms(text) {
 // a model that failed this often today (and more often than it answered) is tried only after the others:
 // 19 Nov 2026 four broken models (402 / timeouts) came first in every request and ate most of each run
 const SICK_MIN_FAILS = 3;
+const MAX_BUSY = 4;  // 429s of one model in one run before it is dropped for the run
+const MAX_WAITS = 2; // rests one request waits through before giving up
 
 /**
  * Model pool: picks a row for a role, skipping excluded companies and rows whose daily call limit
@@ -96,11 +98,15 @@ const SICK_MIN_FAILS = 3;
  */
 export class Pool {
   // balance: the least-used row (by share of its daily limit) goes first, so every AI gets its turn. Off = list order (old behaviour).
-  constructor(rows, { mock, dryRun = false, balance = false } = {}) {
-    this.rows = rows; this.mock = mock; this.dryRun = dryRun; this.balance = balance;
+  // restMs: a model that says "too many requests" (HTTP 429, per-minute limit) rests this long and is then asked again, instead of
+  // being dropped for the whole run (7 Dec 2026: runs stopped for "no checker" while only a third of the day's free calls was used)
+  constructor(rows, { mock, dryRun = false, balance = false, restMs = 60000 } = {}) {
+    this.rows = rows; this.mock = mock; this.dryRun = dryRun; this.balance = balance; this.restMs = restMs;
     this.used = {};
     this.failed = {}; // failed calls today per model (from the ledger)
     this.benched = new Set(); // models that failed (timeout, server error, refused) in this run: skipped for the rest of the run
+    this.resting = new Map(); // model -> time until which it rests after a 429
+    this.busyHits = {}; // 429s per model in this run; after MAX_BUSY it is benched (a used-up DAILY quota also answers 429)
     for (const e of ledgerRead()) {
       const k = `${e.service}/${e.model}`;
       if (e.kind === "call") this.used[k] = (this.used[k] ?? 0) + 1;
@@ -112,28 +118,40 @@ export class Pool {
     const k = `${r.service}/${r.model}`, f = this.failed[k] ?? 0;
     return f >= SICK_MIN_FAILS && f * 2 > (this.used[k] ?? 0);
   }
-  available(role, excludeCompanies = []) {
+  available(role, excludeCompanies = [], { withResting = false } = {}) {
     const load = (r) => (r.daily_limit ? (this.used[`${r.service}/${r.model}`] ?? 0) / r.daily_limit : 0);
     const sorted = this.balance ? [...this.rows].sort((a, b) => load(a) - load(b)) : this.rows;
     const rows = [...sorted.filter((r) => !this.sick(r)), ...sorted.filter((r) => this.sick(r))]; // broken-today models last, still tried
+    const now = Date.now();
     // "paused": true in config/models.json = the owner switched this model off until further notice (never called)
     return rows.filter((r) => !r.paused && r.role.includes(role) && !excludeCompanies.includes(r.company) && !this.benched.has(`${r.service}/${r.model}`) &&
+      (withResting || !((this.resting.get(`${r.service}/${r.model}`) ?? 0) > now)) &&
       (r.daily_limit == null || (this.used[`${r.service}/${r.model}`] ?? 0) < r.daily_limit) &&
       (r.service === "mock" || process.env[r.secret]));
   }
-  /** Calls the first available row; on error falls through to the next one. Returns {text,row}. */
+  /**
+   * Calls the first available row; on error falls through to the next one. Returns {text,row}.
+   * When the only models left are resting after a 429, waits for the first to be free (at most MAX_WAITS times per request).
+   */
   async ask(role, prompt, excludeCompanies = []) {
     const tried = [];
-    for (const row of this.available(role, excludeCompanies)) {
-      const k = `${row.service}/${row.model}`;
-      this.used[k] = (this.used[k] ?? 0) + 1;
-      if (!this.dryRun) ledgerAppend({ kind: "call", service: row.service, model: row.model, role });
-      try { return { text: await callModel(row, prompt, { mock: this.mock }), row }; }
-      catch (e) {
-        tried.push(`${k}: ${e.message}`);
-        this.benched.add(k); // a slow or failing model is not tried again in this run (the next run tries it afresh)
-        if (!this.dryRun) ledgerAppend({ kind: "call-failed", service: row.service, model: row.model, role, message: String(e.message).slice(0, 160) });
+    for (let waits = 0; ; waits++) {
+      for (const row of this.available(role, excludeCompanies)) {
+        const k = `${row.service}/${row.model}`;
+        this.used[k] = (this.used[k] ?? 0) + 1;
+        if (!this.dryRun) ledgerAppend({ kind: "call", service: row.service, model: row.model, role });
+        try { return { text: await callModel(row, prompt, { mock: this.mock }), row }; }
+        catch (e) {
+          tried.push(`${k}: ${e.message}`);
+          const busy = /HTTP 429/.test(e.message) && (this.busyHits[k] = (this.busyHits[k] ?? 0) + 1) < MAX_BUSY;
+          if (busy) this.resting.set(k, Date.now() + this.restMs); // per-minute limit: rest, then ask again
+          else this.benched.add(k); // a slow or failing model is not tried again in this run (the next run tries it afresh)
+          if (!this.dryRun) ledgerAppend({ kind: "call-failed", service: row.service, model: row.model, role, message: String(e.message).slice(0, 160) });
+        }
       }
+      const rest = this.available(role, excludeCompanies, { withResting: true }).map((r) => this.resting.get(`${r.service}/${r.model}`) ?? 0);
+      if (!rest.length || waits >= MAX_WAITS) break;
+      await new Promise((s) => setTimeout(s, Math.max(0, Math.min(...rest) - Date.now())));
     }
     throw new Error(`no model available for ${role} (excluded: ${excludeCompanies.join(",") || "none"}) ${tried.join("; ")}`);
   }

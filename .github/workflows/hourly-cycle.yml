@@ -146,8 +146,9 @@ jobs:
           timeout $(( LEFT + 6 ))m node agent/cycle/expand.mjs --auto --minutes=$LEFT --batch=2 --group=5 | tee /tmp/expand-out.txt || true
           node scripts/tidy-queue.mjs
           node scripts/validate-content.mjs && git add content && { git diff --cached --quiet || { git commit -m "detail: $(date -u +%Y-%m-%dT%H:%MZ)"; git push origin ai-words; }; }
-          # stopped by the clock while it was still making words (not by a used-up free limit): start the next run at once
-          if tail -n 1 /tmp/expand-out.txt | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const r=JSON.parse(s);process.exit(r.expanded>0&&r.timeup>0&&!r.stopped?0:1)}catch{process.exit(1)}})'; then echo "MORE=yes" >> "$GITHUB_ENV"; fi
+          # it made words and then stopped (time up, or no checker for a while): start the next run at once instead of waiting
+          # 1-3 hours for GitHub's timer (7 Dec 2026). A run that made NO word (free limits really used up) does not restart.
+          if tail -n 1 /tmp/expand-out.txt | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const r=JSON.parse(s);process.exit(r.expanded>0&&(r.timeup>0||r.stopped>0)?0:1)}catch{process.exit(1)}})'; then echo "MORE=yes" >> "$GITHUB_ENV"; fi
       - name: Summary
         if: always()
         run: node agent/cycle/summary.mjs
