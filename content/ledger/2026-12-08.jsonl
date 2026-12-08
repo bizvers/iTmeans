@@ -3318,3 +3318,50 @@
 {"t":"2026-12-08T21:48:08.747Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Test-driven development"}
 {"t":"2026-12-08T21:48:08.747Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Thread"}
 {"t":"2026-12-08T21:48:08.747Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Thunk"}
+{"t":"2026-12-08T21:49:26.509Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-08T21:49:31.365Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T21:49:33.660Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T21:49:36.016Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 1218 (line 1 column 1219)"}
+{"t":"2026-12-08T21:49:36.016Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T21:49:38.003Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T21:49:58.094Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:50:58.094Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T21:51:18.194Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:52:18.199Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T21:52:38.304Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:52:38.304Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-08T21:54:02.921Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T21:54:23.032Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:54:23.032Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-08T21:55:23.042Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T21:55:43.170Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:56:43.175Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T21:57:03.281Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:57:03.282Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Static site generator"}
+{"t":"2026-12-08T21:57:03.282Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Strict mode"}
+{"t":"2026-12-08T21:57:03.282Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Stylus"}
+{"t":"2026-12-08T21:57:03.282Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T21:57:04.530Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T21:57:24.622Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:57:24.622Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-08T21:58:08.694Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T21:58:10.261Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-08T21:58:30.512Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-08T21:58:30.513Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-08T21:58:50.715Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-08T21:58:50.715Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-08T21:58:51.846Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-08T21:58:53.783Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-08T21:59:02.849Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"SSR","revised":true}
+{"t":"2026-12-08T21:59:03.341Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"State management","revised":true}
+{"t":"2026-12-08T21:59:04.552Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T21:59:10.251Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T21:59:14.492Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T21:59:15.923Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T21:59:36.026Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T21:59:36.026Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-08T22:01:03.811Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Tabindex"}
+{"t":"2026-12-08T22:01:03.811Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Table"}
+{"t":"2026-12-08T22:01:03.811Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Tag"}
+{"t":"2026-12-08T22:01:03.811Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Template"}
+{"t":"2026-12-08T22:01:03.811Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Template literal"}
