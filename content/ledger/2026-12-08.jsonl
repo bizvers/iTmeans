@@ -2587,3 +2587,71 @@
 {"t":"2026-12-08T14:04:10.093Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Opacity","reason":"Caution translation/meaning discrepancy: Hindi says opacity affects parent elements, not child elements (which is incorrect for CSS opacity, as opacity affects child elements too; English says it doesn't affect child elements, which is also confusingly phrased or incorrect depending on context, but crucially the Hindi and English caution texts do not match)."}
 {"t":"2026-12-08T14:04:10.093Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Open Source","reason":"literal meaning only repeats the term"}
 {"t":"2026-12-08T14:04:10.093Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"OpenID Connect","reason":"OpenID Connect is primarily an authentication/authorization protocol and is not strictly a Frontend subtopic."}
+{"t":"2026-12-08T14:05:41.384Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-08T14:05:47.210Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T14:05:49.348Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T14:05:50.790Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T14:05:52.683Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-08T14:05:53.685Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-08T14:09:53.685Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-08T14:09:53.685Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-08T14:09:54.748Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T14:10:14.877Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:10:14.877Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-08T14:10:22.777Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-08T14:10:27.125Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"frontend","term":"Opacity","revised":false}
+{"t":"2026-12-08T14:10:27.126Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:10:31.214Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:10:35.323Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:10:57.416Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:11:17.568Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:12:17.570Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:12:37.717Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:13:37.717Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T14:13:57.886Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:13:57.886Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-08T14:14:02.416Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-08T14:14:05.925Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-08T14:15:21.444Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Open Source","reason":"literal meaning only repeats the term"}
+{"t":"2026-12-08T14:15:21.444Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"OpenID Connect","reason":"related field lacks Hindi translation"}
+{"t":"2026-12-08T14:15:21.444Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"OpenLayers","reason":"literal meaning only repeats the term"}
+{"t":"2026-12-08T14:15:21.444Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"frontend","term":"Operating system","reason":"Operating system is a general computer science term, not specific to the Frontend subtopic of Web Development."}
+{"t":"2026-12-08T14:15:22.817Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T14:15:25.230Z","kind":"expand","outcome":"bad-reply","reason":"no JSON in model reply"}
+{"t":"2026-12-08T14:15:25.230Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:15:27.798Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:15:47.923Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:16:47.970Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T14:17:08.154Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:17:08.154Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-08T14:17:16.650Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-08T14:17:22.509Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-08T14:17:22.509Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-08T14:17:36.640Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-08T14:17:36.640Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-08T14:18:12.490Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T14:18:32.701Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:18:32.701Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-08T14:18:52.925Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:18:52.925Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-08T14:19:13.141Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-08T14:19:13.141Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-08T14:20:24.384Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-08T14:20:44.587Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:20:44.587Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-08T14:21:04.790Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:21:04.791Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-08T14:21:25.146Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-08T14:21:25.146Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-08T14:21:45.374Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-08T14:21:45.374Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-08T14:22:05.612Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-08T14:22:05.614Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-08T14:22:25.862Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-08T14:22:25.864Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-08T14:22:46.128Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-08T14:22:46.128Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Optimization"}
+{"t":"2026-12-08T14:22:46.128Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Ordered list"}
+{"t":"2026-12-08T14:22:46.129Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Origin"}
+{"t":"2026-12-08T14:22:46.129Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Outline"}
+{"t":"2026-12-08T14:22:46.129Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"frontend","term":"Overflow"}
