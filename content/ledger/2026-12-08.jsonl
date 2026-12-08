@@ -480,3 +480,20 @@
 {"t":"2026-12-08T01:48:21.335Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Graph theory","reason":null}
 {"t":"2026-12-08T01:48:21.360Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Bayesian statistics","reason":null}
 {"t":"2026-12-08T01:48:21.386Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Game development","reason":null}
+{"t":"2026-12-08T01:48:28.727Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-08T01:48:31.225Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-08T01:48:32.803Z","kind":"list","domain":"programming-languages","subtopic":"julia","letter":"*","added":0}
+{"t":"2026-12-08T01:48:34.768Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T01:48:34.768Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T01:48:34.769Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-08T01:48:34.769Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T01:48:34.770Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-08T01:48:34.770Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-08T01:48:55.093Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-08T01:48:55.170Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T01:48:55.484Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-08T01:48:55.513Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Combinatorics","reason":null}
+{"t":"2026-12-08T01:48:55.537Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"julia","term":"Chemoinformatics","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-08T01:48:55.561Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Econometrics","reason":null}
+{"t":"2026-12-08T01:48:55.585Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Operations research","reason":null}
+{"t":"2026-12-08T01:48:55.610Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Reinforcement learning","reason":null}
