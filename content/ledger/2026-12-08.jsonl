@@ -439,3 +439,14 @@
 {"t":"2026-12-08T01:24:36.819Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"julia","term":"Julia (programming language) LLVM","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term | no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
 {"t":"2026-12-08T01:24:37.998Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
 {"t":"2026-12-08T01:24:38.631Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Julia (programming language) package ecosystem","reason":null}
+{"t":"2026-12-08T01:26:07.844Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-08T01:26:09.092Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-08T01:26:18.429Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-08T01:26:18.429Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-08T01:30:18.430Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-08T01:30:18.430Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"list"}
+{"t":"2026-12-08T01:30:38.633Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"list","message":"groq HTTP 429"}
+{"t":"2026-12-08T01:30:38.633Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"list"}
+{"t":"2026-12-08T01:30:40.441Z","kind":"list","domain":"programming-languages","subtopic":"julia","letter":"*","added":1}
+{"t":"2026-12-08T01:30:41.154Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T01:30:41.447Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"julia","term":"Software testing","reason":null}
