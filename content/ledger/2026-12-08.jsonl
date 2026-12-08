@@ -580,3 +580,25 @@
 {"t":"2026-12-08T02:12:54.958Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"dplyr","reason":null}
 {"t":"2026-12-08T02:12:54.988Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"R (programming language) data visualization","reason":null}
 {"t":"2026-12-08T02:12:55.019Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"R project","reason":null}
+{"t":"2026-12-08T02:13:02.525Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"list"}
+{"t":"2026-12-08T02:13:25.040Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-08T02:13:53.576Z","kind":"list","domain":"programming-languages","subtopic":"r","letter":"*","added":9}
+{"t":"2026-12-08T02:14:02.416Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"r","term":"Data.table","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-08T02:14:05.103Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"r","term":"Lattice (R package)","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term | no trusted source: no MDN page for this term; Wikipedia page is a disambiguation page; no matching Wikipedia page in search"}
+{"t":"2026-12-08T02:14:07.208Z","kind":"word","outcome":"held","domain":"programming-languages","subtopic":"r","term":"Roxygen2","reason":"no trusted source: no MDN page for this term; no Wikipedia page for this term; no matching Wikipedia page in search"}
+{"t":"2026-12-08T02:14:09.617Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-08T02:14:09.617Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-08T02:14:09.618Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-08T02:14:09.618Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T02:14:09.618Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-08T02:14:09.619Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-08T02:14:09.619Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-08T02:14:29.726Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T02:14:29.726Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-08T02:14:49.833Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T02:14:49.869Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"Caret (R package)","reason":null}
+{"t":"2026-12-08T02:14:49.898Z","kind":"word","outcome":"retry","domain":"programming-languages","subtopic":"r","term":"Sweave","reason":"field_meaning.hi first sentence over 60 chars"}
+{"t":"2026-12-08T02:14:49.928Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"Rserve","reason":null}
+{"t":"2026-12-08T02:14:49.957Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"Plyr (R package)","reason":null}
+{"t":"2026-12-08T02:14:49.986Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"Bioconductor","reason":null}
+{"t":"2026-12-08T02:14:50.016Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"r","term":"R Markdown","reason":null}
