@@ -930,3 +930,13 @@
 {"t":"2026-12-08T03:36:39.781Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"dart","term":"Positional parameters","reason":null}
 {"t":"2026-12-08T03:36:39.806Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"dart","term":"Skia Graphics Engine","reason":null}
 {"t":"2026-12-08T03:36:39.835Z","kind":"word","outcome":"published","domain":"programming-languages","subtopic":"dart","term":"Future and promise","reason":null}
+{"t":"2026-12-08T03:36:46.206Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"list"}
+{"t":"2026-12-08T03:39:46.209Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"list","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-08T03:39:46.209Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list"}
+{"t":"2026-12-08T03:40:00.253Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"list","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-08T03:40:00.253Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"list"}
+{"t":"2026-12-08T03:40:01.818Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"list"}
+{"t":"2026-12-08T03:42:50.894Z","kind":"list","domain":"programming-languages","subtopic":"dart","letter":"*","added":1}
+{"t":"2026-12-08T03:42:51.753Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-08T03:43:11.852Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-08T03:43:11.852Z","kind":"limits","term":"Type soundness","message":"no model available for writer (excluded: NVIDIA,Mistral AI,OpenAI,Meta,Google) groq/qwen/qwen3.8-27b: groq HTTP 429"}
