@@ -36,7 +36,7 @@ export function shortWords(domain, sub, tries = {}) {
     .sort((a, b) => a.w.term.localeCompare(b.w.term));
 }
 
-function merge(short, e) {
+export function merge(short, e) {
   return { ...short, level: e.level, term_hi: e.term_hi ?? null, literal_meaning: e.literal_meaning,
     field_meaning: { hi: short.field_meaning.hi, en: e.field_meaning_en }, effect: e.effect, effect_flow: e.effect_flow,
     usage: e.usage, example: e.example, caution: e.caution, related: e.related };

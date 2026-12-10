@@ -21,6 +21,12 @@ export interface Account {
   /** The reader's own choices (today's-words subjects), so they follow the reader to every device. */
   getPrefs(): Promise<Prefs>;
   setPrefs(p: Prefs): Promise<void>;
+  /** One detail entry written by the contributor's own AI on the "contribute" page (only the page's automatic run calls this). */
+  contribute(c: Contribution): Promise<void>;
+  /** The reader's AI key, already LOCKED (encrypted) in the browser, so the hourly cycle can go on without the page. */
+  getSavedKey(): Promise<SavedKey | null>;
+  saveKey(enc: string, on: boolean): Promise<void>;
+  deleteSavedKey(): Promise<void>;
   // ---- admin only (Firestore rules decide; a non-admin gets an error or false) ----
   isAdmin(): Promise<boolean>;
   getConfig(): Promise<Record<string, any> | null>;
@@ -29,6 +35,10 @@ export interface Account {
   setReportStatus(id: string, status: "new" | "done"): Promise<void>;
 }
 export interface Prefs { subjects?: string[] }
+/** ai = "google-ai-studio/<model>"; entry = the write-full.md fields (checked again in the hourly cycle). */
+/** status: set by the hourly cycle ("ok" | "bad-key" | "limit"); day/sent: words it sent for checking on that UTC day. */
+export interface SavedKey { on: boolean; at: number; status?: string; day?: string; sent?: number }
+export interface Contribution { wordId: string; term: string; topic: string; ai: string; entry: Record<string, unknown> }
 export interface Report { id: string; name: string; email: string; wordId: string; t: string; p: string; text: string; at: number; status: string }
 
 const env = import.meta.env;
@@ -84,6 +94,20 @@ async function firebaseAccount(): Promise<Account> {
     },
     getPrefs: async () => { const d = await F.getDoc(F.doc(db, "users", me().uid, "prefs", "main")); return d.exists() ? (d.data() as Prefs) : {}; },
     setPrefs: async (p) => { await F.setDoc(F.doc(db, "users", me().uid, "prefs", "main"), { subjects: (p.subjects ?? []).slice(0, 40), at: Date.now() }, { merge: true }); },
+    contribute: async (c) => {
+      // id <uid>__<UTC day>__<n>: the rules allow only these 100 ids a day per account and never an overwrite (a taken id
+      // answers "permission-denied"), so try the next n. The hourly cycle also counts each contributor's words per day.
+      const uid = me().uid, data = { uid, ...c, entry: JSON.stringify(c.entry), at: Date.now(), status: "new" };
+      const day = Math.floor(Date.now() / 86400000), K = `itmeans-contrib-n-${day}`;
+      for (let n = Number(localStorage.getItem(K) ?? 0); n < 100; n++) {
+        try { await F.setDoc(F.doc(db, "contributions", `${uid}__${day}__${n}`), data); localStorage.setItem(K, String(n + 1)); return; }
+        catch (e: any) { if (e?.code !== "permission-denied") throw e; }
+      }
+      throw new Error("daily-limit");
+    },
+    getSavedKey: async () => { const d = await F.getDoc(F.doc(db, "contrib_keys", me().uid)); if (!d.exists()) return null; const { enc, ...rest } = d.data() as any; return rest; },
+    saveKey: async (enc, on) => { await F.setDoc(F.doc(db, "contrib_keys", me().uid), { enc, ai: "google-ai-studio", on, at: Date.now() }); },
+    deleteSavedKey: async () => { await F.deleteDoc(F.doc(db, "contrib_keys", me().uid)); },
     isAdmin: async () => { try { return (await F.getDoc(F.doc(db, "admins", me().uid))).exists(); } catch { return false; } },
     getConfig: async () => { const d = await F.getDoc(F.doc(db, "config", "settings")); return d.exists() ? (d.data() as any) : null; },
     saveConfig: async (data) => { await F.setDoc(F.doc(db, "config", "settings"), { ...data, savedAt: Date.now(), savedBy: me().uid }); },
@@ -118,6 +142,10 @@ function mockAccount(): Account {
     report: async (id, meta, text) => { const r = get<any[]>("reports", []); const u = get<AUser | null>("user", null); r.push({ id: "r" + (r.length + 1), wordId: id, ...meta, name: u?.name ?? "", email: u?.email ?? "", text, at: Date.now(), status: "new" }); set("reports", r); },
     getPrefs: async () => get<Prefs>("prefs", {}),
     setPrefs: async (p) => set("prefs", p),
+    getSavedKey: async () => { const k = get<any>("savedkey", null); if (!k) return null; const { enc, ...rest } = k; return rest; },
+    saveKey: async (enc, on) => set("savedkey", { enc, on, at: Date.now(), status: "ok" }),
+    deleteSavedKey: async () => set("savedkey", null),
+    contribute: async (c) => { const r = get<any[]>("contributions", []); r.push({ ...c, at: Date.now() }); set("contributions", r.slice(-200)); },
     isAdmin: async () => get<boolean>("admin", true),
     getConfig: async () => get<Record<string, any> | null>("config", null),
     saveConfig: async (data) => set("config", { ...data, savedAt: Date.now() }),

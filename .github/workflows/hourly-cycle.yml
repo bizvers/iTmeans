@@ -123,6 +123,41 @@ jobs:
             if [ $(( $(date +%s) - START )) -gt 2400 ]; then MORE=yes; break; fi
           done
           echo "MORE=$MORE" >> "$GITHUB_ENV"
+      # User's decision, 10 Dec 2026: detail written on the "contribute" page by readers' own AI waits in Firestore; bring it
+      # into content/prewritten/*__contrib.json so the step below checks it (needs secret FIREBASE_SERVICE_ACCOUNT, else a note).
+      # Readers who chose "keep going after I close the page" saved their own key, locked; it is opened only here, in memory.
+      - name: Write detail with readers' saved keys (contribute page, "keep going")
+        if: always()
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          CONTRIB_PRIVATE_KEY: ${{ secrets.CONTRIB_PRIVATE_KEY }}
+        run: timeout 12m node agent/cycle/contrib-writers.mjs --minutes=10 --per-key=20 || true
+      - name: Bring in detail sent from the contribute page
+        if: always()
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node scripts/pull-contributions.mjs
+      # User's decision, 8 Dec 2026 (trial): detail written by Claude in a chat session waits in content/prewritten/; here the free
+      # models only CHECK it (two companies other than Anthropic, same checks as every full word). Few requests: it goes first.
+      - name: Check detail written by Claude (content/prewritten), if any
+        if: always() && hashFiles('content/prewritten/*.json') != ''
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+        run: |
+          set -o pipefail
+          timeout 15m node agent/cycle/prewritten.mjs --group=5 | tee /tmp/prewritten-out.txt || true
+          { echo '### Claude-written detail'; echo '```'; cat /tmp/prewritten-out.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          node scripts/validate-content.mjs && git add content && { git diff --cached --quiet || { git commit -m "detail (Claude-written): $(date -u +%Y-%m-%dT%H:%MZ)"; git push origin ai-words; }; }
       # User's decision, 6 Dec 2026: a new topic gets its 100 popular words once; ALL the rest of the free limits goes to the
       # detail (26 fields) of words already published, topic after topic (agent/cycle/expand.mjs --auto, same checks as every full word).
       # New words come first: this step runs only when the step above did not stop for lack of time.
