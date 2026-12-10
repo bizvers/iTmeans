@@ -1,0 +1,115 @@
+---
+// "Contribute" page (user's decision, 10 Dec 2026): a signed-in reader lets their OWN AI write detail entries automatically.
+// The AI key stays in the reader's browser; the reader cannot write or change any text (only the automatic run sends entries).
+import fs from "node:fs";
+import path from "node:path";
+import Base from "../../../layouts/Base.astro";
+import { languages } from "../../../lib/content";
+import { tr } from "../../../lib/ui";
+import { safeJson } from "../../../lib/safe-json";
+export function getStaticPaths() { return languages.map((l) => ({ params: { lang: l.code } })); }
+const { lang } = Astro.params as { lang: string };
+const hi = lang === "hi";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const prompt = fs.readFileSync(path.resolve(process.cwd(), "..", "agent", "prompts", "write-full.md"), "utf8");
+const T = hi ? {
+  title: "योगदान करें", lead: "अपने AI से शब्दों के विस्तृत अर्थ लिखवाएँ। हर शब्द दो अलग AI कंपनियों की जाँच के बाद ही छपता है।",
+  s1: "Sign in करें", s1in: "आप sign-in हैं", limit: "आज की सीमा: {n} शब्द",
+  s2: "अपनी AI चाबी", keyNote: "चाबी सिर्फ़ आपके ब्राउज़र में रहती है; हमें कभी नहीं भेजी जाती।", getKey: "मुफ़्त चाबी कैसे बनाएँ",
+  forget: "चाबी भूलें", s3: "शुरू करें", start: "शुरू करें", stop: "रोकें",
+  runNote: "tab खुला रहने तक काम चलेगा; आपके AI की सीमा ख़त्म होने पर अपने-आप रुकेगा।",
+  now: "अभी का काम", written: "आज लिखे", sent: "जाँच के लिए भेजे", published: "अब तक छपे",
+  needKey: "पहले चाबी डालें", noWords: "अभी लिखने के लिए शब्द नहीं हैं; कल फिर आइए।", done: "आज की सीमा पूरी हुई। धन्यवाद!",
+  aiLimit: "आपके AI की सीमा ख़त्म हुई; बाद में फिर शुरू करें।", badKey: "चाबी सही नहीं लगती; दोबारा जाँचें।",
+  st: { writing: "लिख रहा", retry: "दोबारा लिखवा रहे", sent: "भेजा", fail: "छोड़ा", wait: "बारी" },
+  keep: "पेज बंद होने पर भी चलता रहे", keepNote: "चाबी आपके ब्राउज़र में ही ताले (encryption) में बंद होकर हमारे पास रखी जाएगी; उसे सिर्फ़ हमारा घंटेवार चक्र खोल सकता है। हर घंटे रोज़ की सीमा तक काम चलेगा। सिर्फ़ मुफ़्त (बिना billing वाली) चाबी डालें।",
+  noKeep: "चाबी सिर्फ़ आपके ब्राउज़र में रहेगी; काम तभी चलेगा जब यह पेज खुला रहे।",
+  savedOn: "चालू: आपकी चाबी से हर घंटे काम चल रहा है। आप पेज बंद कर सकते हैं।", savedOff: "बंद",
+  savedBad: "आपकी चाबी काम नहीं कर रही; नई चाबी डालकर फिर शुरू करें।", savedLimit: "आपके AI की आज की सीमा ख़त्म हुई; कल अपने-आप फिर चलेगा।",
+} : {
+  title: "Contribute", lead: "Let your own AI write detailed entries. Every entry is published only after two different AI companies check it.",
+  s1: "Sign in", s1in: "You are signed in", limit: "Today's limit: {n} words",
+  s2: "Your AI key", keyNote: "Your key stays in your browser; we never receive it.", getKey: "Get a free key",
+  forget: "Forget key", s3: "Start", start: "Start", stop: "Stop",
+  runNote: "Runs while this tab is open; stops by itself at your AI's limit.",
+  now: "Now working on", written: "Written today", sent: "Sent for checking", published: "Published so far",
+  needKey: "Add your key first", noWords: "No words to write right now; please come back tomorrow.", done: "Today's limit is reached. Thank you!",
+  aiLimit: "Your AI's limit is used up; start again later.", badKey: "The key does not seem right; please check it.",
+  st: { writing: "Writing…", retry: "Rewriting", sent: "Sent", fail: "Skipped", wait: "Queued" },
+  keep: "Keep going after I close the page", keepNote: "Your key is locked (encrypted) in your browser and kept with us; only our hourly cycle can open it. Work runs every hour up to the daily limit. Please use a free key (no billing).",
+  noKeep: "Your key stays only in your browser; work runs only while this page is open.",
+  savedOn: "On: your key works every hour. You can close this page.", savedOff: "Off",
+  savedBad: "Your key does not work; add a new key and start again.", savedLimit: "Your AI's limit for today is used up; it goes on by itself tomorrow.",
+};
+const publicKey = fs.readFileSync(path.resolve(process.cwd(), "..", "config", "contrib-public-key.txt"), "utf8").trim();
+---
+<Base lang={lang} title={`${T.title} — iTmeans`} rest="contribute/">
+  <div class="home contrib" id="contrib">
+    <h1>{T.title}</h1>
+    <p>{T.lead}</p>
+
+    <section class="cstep">
+      <h2><span class="cnum">1</span><span id="c-s1">{T.s1}</span></h2>
+      <div id="c-out"><button type="button" class="btn p" data-open-signin>{tr(lang, "signIn")}</button></div>
+      <p id="c-in" class="cmut" hidden><span id="c-email"></span> · <span id="c-limit"></span></p>
+    </section>
+
+    <section class="cstep">
+      <h2><span class="cnum">2</span>{T.s2}</h2>
+      <div class="crow">
+        <select id="c-ai" aria-label={T.s2}><option value="google">Google Gemini</option></select>
+        <input id="c-key" type="password" autocomplete="off" spellcheck="false" placeholder="AIza…" aria-label={T.s2} />
+        <button type="button" class="btn" id="c-forget">{T.forget}</button>
+      </div>
+      <label class="ckeep"><input type="checkbox" id="c-keep" checked /> {T.keep}</label>
+      <p class="cmut" id="c-keepnote">{T.keepNote}</p>
+      <p class="cmut"><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">{T.getKey}</a></p>
+    </section>
+
+    <section class="cstep">
+      <h2><span class="cnum">3</span>{T.s3}</h2>
+      <button type="button" class="btn p cgo" id="c-go">▶ {T.start}</button>
+      <p class="cmut" id="c-msg">{T.runNote}</p>
+    </section>
+
+    <section class="cstep">
+      <h2>{T.now}</h2>
+      <ul id="c-list" class="clist"></ul>
+    </section>
+
+    <div class="cstats">
+      <div class="acc"><small>{T.written}</small><b id="c-n-written">0</b></div>
+      <div><small>{T.sent}</small><b id="c-n-sent">0</b></div>
+      <div class="ok"><small>{T.published}</small><b id="c-n-pub">0</b></div>
+    </div>
+    <script type="application/json" id="c-data" set:html={safeJson({ data: `${base}/contribute/data.json`, prompt, T, limit: 100, publicKey })} />
+  </div>
+  <style is:global>
+    /* global (all under .contrib): the list rows are added by the page script */
+    .contrib .cstep { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 0 0 12px; }
+    .contrib h2 { font: 600 16px var(--head); margin: 0 0 10px; display: flex; align-items: center; }
+    .contrib .cnum { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; background: var(--accbg); color: var(--acc); font-size: 12px; align-items: center; justify-content: center; margin-right: 8px; }
+    .contrib .cmut { color: var(--mut); font-size: 13px; margin: 8px 0 0; }
+    .contrib .cmut a { color: var(--acc); }
+    .contrib .crow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto; gap: 8px; }
+    .contrib select, .contrib input { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--field); color: var(--ink); font: inherit; min-width: 0; }
+    .contrib .ckeep { display: flex; gap: 8px; align-items: center; margin: 12px 0 0; font-size: 14px; cursor: pointer; }
+    .contrib .ckeep input { accent-color: var(--acc); width: 16px; height: 16px; }
+    .contrib .cgo { background: var(--acc); border-color: var(--acc); color: var(--onacc); }
+    .contrib .cgo.on { background: var(--btn); border-color: var(--btn); }
+    .contrib .clist { list-style: none; margin: 0; padding: 0; }
+    .contrib .clist li { display: flex; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .contrib .clist li:last-child { border: 0; }
+    .contrib .pill { font-size: 12px; padding: 2px 10px; border-radius: 20px; background: var(--warnbg); color: var(--ink2); white-space: nowrap; }
+    .contrib .pill.sent { background: #eaf3de; color: #27500a; }
+    .contrib .pill.writing, .contrib .pill.retry { background: var(--accbg); color: var(--acc); }
+    .contrib .cstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+    .contrib .cstats div { background: var(--warnbg); border-radius: 8px; padding: 12px; }
+    .contrib .cstats .acc { background: var(--accbg); }
+    .contrib .cstats .ok { background: #eaf3de; }
+    .contrib .cstats small { display: block; color: var(--mut); font-size: 13px; }
+    .contrib .cstats b { font-size: 24px; }
+    @media (max-width: 560px) { .contrib .crow { grid-template-columns: 1fr; } }
+  </style>
+  <script>import "../../../scripts/contribute-page.ts";</script>
+</Base>

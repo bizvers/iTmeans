@@ -61,5 +61,36 @@ service cloud.firestore {
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["status"]);
       allow delete: if false;
     }
+
+    // "Contribute" page (user's decision, 10 Dec 2026): detail written by a signed-in reader's own AI, waiting for the hourly cycle.
+    // Id = <uid>__<UTC day number>__<0-99>: create-only, so one account can add at most 100 a day. Nobody reads them from the
+    // site; the hourly cycle reads and deletes them with its own service account (which these rules do not limit).
+    match /contributions/{id} {
+      allow create: if request.auth != null
+        && id.matches(request.auth.uid + '__' + string(int(request.time.toMillis() / 86400000)) + '__[0-9]{1,2}')
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(["uid", "wordId", "term", "topic", "ai", "entry", "at", "status"])
+        && request.resource.data.wordId is string && request.resource.data.wordId.size() <= 64
+        && request.resource.data.term is string && request.resource.data.term.size() <= 200
+        && request.resource.data.topic is string && request.resource.data.topic.size() <= 200
+        && request.resource.data.ai is string && request.resource.data.ai.matches('google-ai-studio/gemini-[a-z0-9.-]{1,40}')
+        && request.resource.data.entry is string && request.resource.data.entry.size() <= 9000
+        && request.resource.data.status == "new";
+      allow read: if isAdmin();
+      allow update, delete: if false;
+    }
+
+    // "Contribute" without keeping the page open (user's decision, 10 Dec 2026): the reader's AI key, LOCKED in their browser
+    // with iTmeans' public key (config/contrib-public-key.txt); only the hourly cycle holds the private key (GitHub secret
+    // CONTRIB_PRIVATE_KEY), so this document is useless to anyone else, admins included. The owner may save, read the status of,
+    // and delete their own; the cycle writes status/day/sent with its service account.
+    match /contrib_keys/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(["enc", "ai", "on", "at", "status", "day", "sent"])
+        && request.resource.data.enc is string && request.resource.data.enc.size() <= 1200
+        && request.resource.data.ai == "google-ai-studio"
+        && request.resource.data.on is bool;
+    }
   }
 }
