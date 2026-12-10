@@ -2,304 +2,54 @@
   "writer": "anthropic/claude-opus-5-5",
   "entries": [
     {
-      "id": "w-nxnitfz8", "term": "Polyfill", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "कई चीज़ों से भरने वाला; दरार भरने वाला मसाला", "en": "something that fills in many gaps, like filler paste in a crack" },
-      "field_meaning_en": "It brings new features to older browsers.",
-      "effect": { "hi": "पुराने browser में भी नई सुविधा वाला पेज ठीक से चलता है और उपयोगकर्ता को टूटा हुआ हिस्सा नहीं दिखता।", "en": "A page that uses a new feature still works in an old browser, and the user does not see a broken part." },
-      "effect_flow": [
-        { "hi": "पेज जाँचता है कि browser में वह सुविधा है या नहीं।", "en": "The page checks whether the browser has the feature." },
-        { "hi": "सुविधा न होने पर polyfill का कोड उसी नाम से वह काम करने लगता है।", "en": "If it is missing, the polyfill code does that job under the same name." },
-        { "hi": "बाक़ी कोड बिना बदलाव के हर browser में चलता है।", "en": "The rest of the code runs unchanged in every browser." }
-      ],
-      "usage": { "hi": "जब साइट को पुराने browser वाले उपयोगकर्ताओं तक भी पहुँचना हो, तब इसका प्रयोग होता है।", "en": "Used when a site must also reach people on older browsers." },
-      "example": { "hi": "एक बैंक की साइट ने पुराने browser वाले ग्राहकों के लिए polyfill जोड़ा ताकि नया फ़ॉर्म उनके यहाँ भी चले।", "en": "A bank site added a polyfill so its new form also worked for customers on old browsers." },
-      "caution": { "hi": "ज़रूरत से ज़्यादा polyfill जोड़ने से नए browser वालों के लिए भी पेज भारी और धीमा हो जाता है।", "en": "Adding more polyfills than needed makes the page heavy and slow even for people on new browsers." },
-      "related": ["Transpiler", "Browser compatibility", "Progressive enhancement", "Feature detection"]
-    },
-    {
-      "id": "w-jbem2biw", "term": "Progressive enhancement", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "धीरे-धीरे आगे बढ़ता हुआ सुधार", "en": "improvement that is added step by step" },
+      "id": "w-jbem2biw",
+      "term": "Progressive enhancement",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "धीरे-धीरे आगे बढ़ता हुआ सुधार",
+        "en": "improvement that is added step by step"
+      },
       "field_meaning_en": "Progressive enhancement means improving step by step.",
-      "effect": { "hi": "हर उपयोगकर्ता को पेज का मूल काम मिलता है, और अच्छे browser वालों को उसके ऊपर बेहतर अनुभव भी मिलता है।", "en": "Every user gets the page's basic job done, and people with better browsers also get a richer experience on top." },
+      "effect": {
+        "hi": "हर उपयोगकर्ता को पेज का मूल काम मिलता है, और अच्छे browser वालों को उसके ऊपर बेहतर अनुभव भी मिलता है।",
+        "en": "Every user gets the page's basic job done, and people with better browsers also get a richer experience on top."
+      },
       "effect_flow": [
-        { "hi": "पहले सादा HTML बनाया जाता है जो हर जगह खुलता है।", "en": "First, plain HTML is built that opens everywhere." },
-        { "hi": "फिर CSS से रूप और JavaScript से सुविधाएँ ऊपर जोड़ी जाती हैं।", "en": "Then CSS adds the look and JavaScript adds features on top." },
-        { "hi": "कोई परत न चले तो भी नीचे वाली परत काम करती रहती है।", "en": "If one layer fails, the layer below keeps working." }
+        {
+          "hi": "पहले सादा HTML बनाया जाता है जो हर जगह खुलता है।",
+          "en": "First, plain HTML is built that opens everywhere."
+        },
+        {
+          "hi": "फिर CSS से रूप और JavaScript से सुविधाएँ ऊपर जोड़ी जाती हैं।",
+          "en": "Then CSS adds the look and JavaScript adds features on top."
+        },
+        {
+          "hi": "कोई परत न चले तो भी नीचे वाली परत काम करती रहती है।",
+          "en": "If one layer fails, the layer below keeps working."
+        }
       ],
-      "usage": { "hi": "सरकारी, समाचार और दुकान वाली साइटों में, जहाँ हर तरह के फ़ोन और नेटवर्क वाले लोग आते हैं।", "en": "In government, news and shopping sites, where people come with every kind of phone and network." },
-      "example": { "hi": "धीमे नेटवर्क पर JavaScript न आने पर भी रेलवे की साइट का सादा खोज-फ़ॉर्म टिकट ढूँढ देता है।", "en": "On a slow network, the railway site's plain search form still finds tickets even when JavaScript does not load." },
-      "caution": { "hi": "इसे graceful degradation से न मिलाएँ; वहाँ पूरा अनुभव पहले बनता है और कमी बाद में सँभाली जाती है।", "en": "Do not confuse it with graceful degradation, where the full experience is built first and gaps are handled later." },
-      "related": ["Graceful degradation", "Polyfill", "Web accessibility", "Responsive design"]
-    },
-    {
-      "id": "w-yizi255n", "term": "Promise (JavaScript)", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "वादा; आगे कुछ देने का वचन", "en": "a pledge to give something later" },
-      "field_meaning_en": "It represents the result of an asynchronous operation.",
-      "effect": { "hi": "धीमा काम पूरा होने तक पेज रुकता नहीं, और नतीजा आने पर ही अगला कदम चलता है।", "en": "The page does not freeze while slow work finishes, and the next step runs only when the result arrives." },
-      "effect_flow": [
-        { "hi": "कोड कोई धीमा काम शुरू करता है, जैसे server से डेटा माँगना।", "en": "The code starts slow work, such as asking a server for data." },
-        { "hi": "उसी समय एक Promise लौटता है जो अभी अधूरा है।", "en": "A Promise comes back at once, still unfinished." },
-        { "hi": "काम सफल या असफल होने पर उससे जुड़ा अगला कोड चलता है।", "en": "When the work succeeds or fails, the code attached to it runs." }
+      "usage": {
+        "hi": "सरकारी, समाचार और दुकान वाली साइटों में, जहाँ हर तरह के फ़ोन और नेटवर्क वाले लोग आते हैं।",
+        "en": "In government, news and shopping sites, where people come with every kind of phone and network."
+      },
+      "example": {
+        "hi": "धीमे नेटवर्क पर JavaScript न आने पर भी रेलवे की साइट का सादा खोज-फ़ॉर्म टिकट ढूँढ देता है।",
+        "en": "On a slow network, the railway site's plain search form still finds tickets even when JavaScript does not load."
+      },
+      "caution": {
+        "hi": "इसे graceful degradation से न मिलाएँ; वहाँ पूरा अनुभव पहले बनता है और कमी बाद में सँभाली जाती है।",
+        "en": "Do not confuse it with graceful degradation, where the full experience is built first and gaps are handled later."
+      },
+      "related": [
+        "Graceful degradation",
+        "Polyfill",
+        "Web accessibility",
+        "Responsive design"
       ],
-      "usage": { "hi": "server से डेटा लाने, फ़ाइल पढ़ने या टाइमर जैसे इंतज़ार वाले कामों में।", "en": "In waiting tasks such as fetching data from a server, reading a file or timers." },
-      "example": { "hi": "मौसम ऐप शहर का तापमान आने तक घूमता निशान दिखाता है और Promise पूरा होते ही तापमान दिखा देता है।", "en": "A weather app shows a spinner until the city's temperature arrives, then shows it as soon as the Promise completes." },
-      "caution": { "hi": "असफलता को न पकड़ा जाए तो गड़बड़ी चुपचाप छूट जाती है और उपयोगकर्ता को खाली स्क्रीन दिखती है।", "en": "If failure is not caught, the error slips by silently and the user sees a blank screen." },
-      "related": ["Async/await", "Callback function", "Fetch API", "Event loop"]
-    },
-    {
-      "id": "w-s7a47tun", "term": "Pseudo-class", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "नक़ली या दिखावटी वर्ग", "en": "a false or apparent class" },
-      "field_meaning_en": "A pseudo-class is a special selector in CSS.",
-      "effect": { "hi": "तत्व की हालत बदलते ही उसका रूप अपने-आप बदल जाता है, बिना अलग class जोड़े।", "en": "An element's look changes by itself when its state changes, without adding a separate class." },
-      "effect_flow": [
-        { "hi": "CSS में किसी हालत के लिए नियम लिखा जाता है, जैसे माउस ऊपर होना।", "en": "A CSS rule is written for a state, such as the mouse being over it." },
-        { "hi": "उपयोगकर्ता के काम से तत्व उस हालत में आता है।", "en": "The user's action puts the element in that state." },
-        { "hi": "browser तुरंत वह नियम लागू कर देता है।", "en": "The browser applies that rule at once." }
-      ],
-      "usage": { "hi": "बटन पर माउस, देखे गए लिंक, भरे-अधूरे फ़ॉर्म या सूची की पहली पंक्ति को अलग दिखाने में।", "en": "To style a hovered button, a visited link, a valid or invalid form field, or the first item of a list." },
-      "example": { "hi": "दुकान की साइट पर 'ख़रीदें' बटन पर माउस ले जाते ही उसका रंग गहरा हो जाता है।", "en": "On a shop site, the Buy button turns darker as soon as the mouse moves over it." },
-      "caution": { "hi": "इसे pseudo-element से न मिलाएँ; pseudo-class हालत चुनता है, नया हिस्सा नहीं बनाता।", "en": "Do not confuse it with a pseudo-element; a pseudo-class picks a state and does not create a new part." },
-      "related": ["Pseudo-element", "CSS selector", "Hover", "Focus"]
-    },
-    {
-      "id": "w-6xqckjq8", "term": "Pseudo-element", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "नक़ली या दिखावटी तत्व", "en": "a false or apparent element" },
-      "field_meaning_en": "It creates a partial element in CSS.",
-      "effect": { "hi": "HTML बदले बिना किसी तत्व के एक हिस्से को अलग सजाया जा सकता है या उसमें सजावटी चीज़ जोड़ी जा सकती है।", "en": "One part of an element can be styled on its own, or a decoration added to it, without changing the HTML." },
-      "effect_flow": [
-        { "hi": "CSS में तत्व के किसी हिस्से के लिए नियम लिखा जाता है, जैसे पहला अक्षर।", "en": "A CSS rule is written for one part of an element, such as its first letter." },
-        { "hi": "browser उस हिस्से को एक अलग तत्व की तरह मानता है।", "en": "The browser treats that part like a separate element." },
-        { "hi": "पेज पर वह हिस्सा अलग रूप में दिखता है।", "en": "That part shows on the page with its own look." }
-      ],
-      "usage": { "hi": "पैराग्राफ़ का बड़ा पहला अक्षर, लिंक के आगे छोटा निशान या उद्धरण चिह्न जोड़ने में।", "en": "For a large first letter of a paragraph, a small icon before a link, or quote marks." },
-      "example": { "hi": "एक कहानी वाली साइट हर अध्याय का पहला अक्षर बड़ा और रंगीन दिखाती है।", "en": "A story website shows the first letter of each chapter large and in colour." },
-      "caution": { "hi": "इससे जोड़ा गया लिखा हुआ पाठ हर screen reader नहीं पढ़ता, इसलिए ज़रूरी जानकारी इसमें न रखें।", "en": "Text added this way is not read by every screen reader, so do not put important information in it." },
-      "related": ["Pseudo-class", "CSS selector", "Cascading Style Sheets"]
-    },
-    {
-      "id": "w-xaze7gnq", "term": "querySelector", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "पूछकर चुनने वाला", "en": "a picker that finds by asking" },
-      "field_meaning_en": "It picks the first element in the DOM that matches a CSS selector.",
-      "effect": { "hi": "JavaScript पेज के किसी एक तत्व तक सीधे पहुँचकर उसे बदल पाता है।", "en": "JavaScript can reach one element of the page directly and change it." },
-      "effect_flow": [
-        { "hi": "कोड CSS जैसा पता देता है, जैसे किसी class का नाम।", "en": "The code gives a CSS-style address, such as a class name." },
-        { "hi": "browser पेज में ऊपर से नीचे खोजता है।", "en": "The browser searches the page from top to bottom." },
-        { "hi": "पहला मिलता तत्व लौटता है, या कुछ न मिले तो खाली जवाब।", "en": "The first matching element comes back, or an empty answer if nothing matches." }
-      ],
-      "usage": { "hi": "बटन, फ़ॉर्म या किसी डिब्बे को पकड़कर उसका पाठ, रंग या व्यवहार बदलने में।", "en": "To grab a button, form or box and change its text, colour or behaviour." },
-      "example": { "hi": "फ़ॉर्म भेजने के बाद कोड पेज पर संदेश वाला डिब्बा ढूँढकर उसमें 'धन्यवाद' लिख देता है।", "en": "After a form is sent, the code finds the message box on the page and writes Thank you in it." },
-      "caution": { "hi": "यह सिर्फ़ पहला मिलता तत्व देता है; सभी चाहिए हों तो querySelectorAll लगता है।", "en": "It returns only the first match; to get all of them, querySelectorAll is needed." },
-      "related": ["querySelectorAll", "Document Object Model", "CSS selector", "getElementById"]
-    },
-    {
-      "id": "w-x4q8mh9a", "term": "Reflow", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "फिर से बहना; दोबारा जमना", "en": "flowing again; settling again" },
-      "field_meaning_en": "The browser recalculating an element's position.",
-      "effect": { "hi": "बार-बार होने पर पेज अटकता है और scroll या animation झटके से चलते हैं।", "en": "When it happens again and again, the page stutters and scrolling or animation becomes jerky." },
-      "effect_flow": [
-        { "hi": "कोड किसी तत्व का आकार, जगह या पाठ बदलता है।", "en": "The code changes an element's size, place or text." },
-        { "hi": "browser उस तत्व और उससे जुड़े तत्वों की जगह दोबारा गिनता है।", "en": "The browser works out again where that element and the ones linked to it go." },
-        { "hi": "फिर पेज का वह भाग दोबारा बनाया जाता है।", "en": "Then that part of the page is drawn again." }
-      ],
-      "usage": { "hi": "वेब पेज को तेज़ बनाने और उसकी धीमी जगहें ढूँढने में।", "en": "In making web pages fast and finding where they slow down." },
-      "example": { "hi": "एक सूची में सौ चीज़ें एक-एक कर जोड़ने से पेज अटका, पर सब एक साथ जोड़ने पर वह सहज चला।", "en": "Adding a hundred items to a list one by one made the page stutter, but adding them all together ran smoothly." },
-      "caution": { "hi": "एक के बाद एक माप पढ़ना और बदलना मिलाकर करने से browser को बार-बार हिसाब लगाना पड़ता है।", "en": "Mixing reading sizes and changing them one after another forces the browser to recalculate again and again." },
-      "related": ["Repaint (web browser)", "Rendering", "Layout", "Document Object Model"]
-    },
-    {
-      "id": "w-xbsyj8cs", "term": "Repaint (web browser)", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "फिर से रंगना", "en": "painting again" },
-      "field_meaning_en": "The browser drawing the page's visuals again.",
-      "effect": { "hi": "बदला हुआ रंग या छाया screen पर दिखती है; बहुत ज़्यादा होने पर पेज धीमा लगता है।", "en": "A changed colour or shadow appears on screen; when it happens too much, the page feels slow." },
-      "effect_flow": [
-        { "hi": "कोड किसी तत्व का रंग, छाया या दिखना बदलता है।", "en": "The code changes an element's colour, shadow or visibility." },
-        { "hi": "browser उस हिस्से के pixel फिर से भरता है।", "en": "The browser fills that area's pixels again." },
-        { "hi": "नया रूप screen पर आ जाता है, जगह बदले बिना।", "en": "The new look appears on screen without anything moving." }
-      ],
-      "usage": { "hi": "पेज की गति जाँचने और animation को सहज बनाने में।", "en": "In checking page speed and making animations smooth." },
-      "example": { "hi": "बटन पर माउस आने पर सिर्फ़ उसका रंग बदलता है, इसलिए browser केवल उसे दोबारा रंगता है।", "en": "When the mouse moves over a button, only its colour changes, so the browser just paints it again." },
-      "caution": { "hi": "बड़ी धुँधली छाया या भारी फ़िल्टर वाले हिस्सों का बार-बार दोबारा रंगना पुराने फ़ोन पर पेज धीमा कर देता है।", "en": "Painting large blurred shadows or heavy filters again and again makes the page slow on old phones." },
-      "related": ["Reflow", "Rendering", "Compositing", "Performance optimization"]
-    },
-    {
-      "id": "w-u27nx7up", "term": "requestAnimationFrame", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "चलचित्र के अगले चित्र के लिए अनुरोध", "en": "a request for the next picture of a moving image" },
-      "field_meaning_en": "A browser API that keeps animation in sync.",
-      "effect": { "hi": "animation screen के ताज़ा होने के साथ चलता है, इसलिए वह सहज दिखता है और छिपे tab में बैटरी बचती है।", "en": "Animation runs in step with the screen refresh, so it looks smooth and saves battery in hidden tabs." },
-      "effect_flow": [
-        { "hi": "कोड browser से कहता है कि अगली बार screen बनाने से पहले यह काम चलाओ।", "en": "The code asks the browser to run a task before the screen is next drawn." },
-        { "hi": "browser सही पल पर वह काम चलाता है।", "en": "The browser runs that task at the right moment." },
-        { "hi": "काम फिर से अनुरोध करता है और animation लगातार चलता रहता है।", "en": "The task asks again, and the animation keeps going." }
-      ],
-      "usage": { "hi": "खेल, चलते चार्ट, scroll के साथ बदलते असर और JavaScript से बने animation में।", "en": "In games, moving charts, scroll effects and animations made with JavaScript." },
-      "example": { "hi": "एक बच्चों के खेल में गेंद का उछलना इसी से चलाया गया ताकि वह हर फ़ोन पर सहज दिखे।", "en": "In a children's game, the bouncing ball was driven this way so it looked smooth on every phone." },
-      "caution": { "hi": "हर बार चलने वाले काम में भारी गणना रखने से animation फिर भी अटक जाता है।", "en": "Putting heavy work inside each run still makes the animation stutter." },
-      "related": ["CSS animation", "Event loop", "Repaint (web browser)", "Web Workers"]
-    },
-    {
-      "id": "w-f5zirke7", "term": "Shadow DOM", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "छाया वाला दस्तावेज़-ढाँचा", "en": "a shadow version of the document structure" },
-      "field_meaning_en": "An encapsulated DOM inside a web component.",
-      "effect": { "hi": "component के अंदर का रूप पेज की बाक़ी CSS से नहीं बिगड़ता, और उसकी CSS बाहर नहीं फैलती।", "en": "A component's inside look is not spoiled by the rest of the page's CSS, and its own CSS does not leak out." },
-      "effect_flow": [
-        { "hi": "component अपने अंदर एक अलग छिपा ढाँचा बनाता है।", "en": "The component creates a separate hidden structure inside itself." },
-        { "hi": "उस ढाँचे की CSS और तत्व बाहर से अलग रहते हैं।", "en": "The CSS and elements of that structure stay apart from the outside." },
-        { "hi": "component किसी भी पेज पर एक जैसा दिखता है।", "en": "The component looks the same on any page." }
-      ],
-      "usage": { "hi": "दोबारा इस्तेमाल होने वाले बटन, video player या chat-खिड़की जैसे component बनाने में।", "en": "In building reusable components such as buttons, video players or chat windows." },
-      "example": { "hi": "एक chat-खिड़की कई अलग साइटों पर लगी, फिर भी हर जगह उसका रूप वैसा ही रहा।", "en": "A chat window was placed on many different sites, yet it looked the same everywhere." },
-      "caution": { "hi": "बाहर से इसके अंदर की styling बदलना कठिन होता है; इसके लिए पहले से रास्ते रखने पड़ते हैं।", "en": "Styling its inside from outside is hard; ways to do it must be planned in advance." },
-      "related": ["Web components", "Document Object Model", "Custom element", "Encapsulation"]
-    },
-    {
-      "id": "w-v6kmygsx", "term": "Single-page application", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "एक ही पन्ने वाला ऐप", "en": "an app made of just one page" },
-      "field_meaning_en": "All navigation runs on one page without reloading.",
-      "effect": { "hi": "एक हिस्से से दूसरे में जाना तेज़ लगता है, क्योंकि पूरा पेज बार-बार नहीं आता।", "en": "Moving from one part to another feels fast, because the whole page is not loaded again." },
-      "effect_flow": [
-        { "hi": "पहली बार ऐप का ढाँचा और कोड एक साथ आता है।", "en": "The first time, the app's frame and code arrive together." },
-        { "hi": "आगे क्लिक करने पर सिर्फ़ ज़रूरी डेटा server से आता है।", "en": "On later clicks, only the needed data comes from the server." },
-        { "hi": "JavaScript पेज का वही हिस्सा बदल देता है।", "en": "JavaScript changes just that part of the page." }
-      ],
-      "usage": { "hi": "ईमेल, नक़्शे, dashboard और सोशल मीडिया जैसे ऐप जैसे चलने वाले वेब उत्पादों में।", "en": "In app-like web products such as email, maps, dashboards and social media." },
-      "example": { "hi": "ईमेल की साइट में एक मेल से दूसरी मेल खोलने पर पूरा पेज दोबारा नहीं खुलता।", "en": "On an email site, opening one mail after another does not reload the whole page." },
-      "caution": { "hi": "पहली बार खुलने में देर लग सकती है, और खोज इंजन को पेज पढ़ने में दिक़्क़त हो सकती है।", "en": "The first load can be slow, and search engines may have trouble reading the pages." },
-      "related": ["Server-side rendering", "React", "Client-side routing", "Progressive web app"]
-    },
-    {
-      "id": "w-n2qcyr5d", "term": "Source map", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "मूल स्रोत का नक़्शा", "en": "a map back to the original source" },
-      "field_meaning_en": "It links minified code back to the original.",
-      "effect": { "hi": "गड़बड़ी होने पर developer को छोटा किया गया उलझा कोड नहीं, अपना असली कोड और सही पंक्ति दिखती है।", "en": "When an error happens, the developer sees their real code and the right line, not the squeezed, tangled code." },
-      "effect_flow": [
-        { "hi": "build tool कोड को छोटा करते समय एक नक़्शा-फ़ाइल भी बनाता है।", "en": "While shrinking the code, the build tool also makes a map file." },
-        { "hi": "browser के developer tools उस फ़ाइल को पढ़ते हैं।", "en": "The browser's developer tools read that file." },
-        { "hi": "हर गड़बड़ी मूल फ़ाइल की सही जगह से जुड़कर दिखती है।", "en": "Each error is shown linked to the right place in the original file." }
-      ],
-      "usage": { "hi": "छपी हुई साइट की गड़बड़ी ढूँढने और error रिपोर्ट करने वाले औज़ारों में।", "en": "In finding bugs on a live site and in error-reporting tools." },
-      "example": { "hi": "ऐप टूटने पर developer ने source map की मदद से असली फ़ाइल में ग़लत पंक्ति तुरंत ढूँढ ली।", "en": "When the app broke, the developer used the source map to find the wrong line in the real file at once." },
-      "caution": { "hi": "इसे सबके लिए खुला छोड़ने से कोई भी आपका पूरा मूल कोड पढ़ सकता है।", "en": "Leaving it open to everyone lets anyone read your full original code." },
-      "related": ["Minification", "Bundle", "Debugging", "Transpiler"]
-    },
-    {
-      "id": "w-53wm6an8", "term": "Tree shaking", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "पेड़ को झकझोरना, ताकि सूखे पत्ते गिर जाएँ", "en": "shaking a tree so the dead leaves fall off" },
-      "field_meaning_en": "The process of removing unused code from the bundle.",
-      "effect": { "hi": "उपयोगकर्ता तक जाने वाली फ़ाइल हल्की होती है, इसलिए पेज जल्दी खुलता है।", "en": "The file sent to users becomes lighter, so the page opens sooner." },
-      "effect_flow": [
-        { "hi": "build tool देखता है कि कौन-सा कोड सच में इस्तेमाल हुआ।", "en": "The build tool looks at which code is really used." },
-        { "hi": "जिस कोड तक कोई रास्ता नहीं जाता, उसे छोड़ देता है।", "en": "It leaves out code that nothing reaches." },
-        { "hi": "बची हुई फ़ाइल ही browser को भेजी जाती है।", "en": "Only what remains is sent to the browser." }
-      ],
-      "usage": { "hi": "बड़ी library से थोड़े-से हिस्से इस्तेमाल करने वाली साइटों को हल्का बनाने में।", "en": "In keeping sites light when they use only a few parts of a big library." },
-      "example": { "hi": "तारीख़ वाली library से सिर्फ़ दो सुविधाएँ ली गईं, तो बाक़ी सारी library अंतिम फ़ाइल से हट गई।", "en": "Only two features were taken from a date library, so the rest of it was dropped from the final file." },
-      "caution": { "hi": "जो कोड लोड होते ही अपने-आप कुछ करता है, उसे ग़लती से हटाया जा सकता है या वह हटता ही नहीं।", "en": "Code that does something by itself on load may be removed by mistake, or may not be removed at all." },
-      "related": ["Bundle", "Module", "Dead code elimination", "Minification"]
-    },
-    {
-      "id": "w-xbk5c8r7", "term": "Type coercion", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "प्रकार पर ज़बरदस्ती; किस्म को ज़ोर से बदलना", "en": "forcing a type; changing a kind by force" },
-      "field_meaning_en": "It is the automatic change of a data type in JavaScript.",
-      "effect": { "hi": "अलग-अलग किस्म के मान मिलने पर भी कोड चलता रहता है, पर नतीजा कभी-कभी चौंकाने वाला होता है।", "en": "Code keeps running when different kinds of values meet, but the result is sometimes surprising." },
-      "effect_flow": [
-        { "hi": "कोड दो अलग किस्म के मान मिलाता या तुलना करता है।", "en": "The code joins or compares two values of different kinds." },
-        { "hi": "JavaScript एक मान को दूसरी किस्म में बदल देता है।", "en": "JavaScript turns one value into the other kind." },
-        { "hi": "बदले हुए मान से काम पूरा होता है।", "en": "The work is done with the changed value." }
-      ],
-      "usage": { "hi": "फ़ॉर्म से आए पाठ को अंक की तरह जोड़ते या तुलना करते समय यह अपने-आप होता है।", "en": "It happens by itself when text from a form is added or compared like a number." },
-      "example": { "hi": "दुकान की कार्ट में मात्रा पाठ के रूप में आई, इसलिए जोड़ने पर अंक जुड़ने की जगह आपस में चिपक गए।", "en": "In a shop cart the quantity arrived as text, so adding stuck the digits together instead of summing them." },
-      "caution": { "hi": "ढीली बराबरी वाली तुलना से ग़लत मेल हो सकता है; सख़्त बराबरी वाली तुलना सुरक्षित है।", "en": "Loose equality comparison can give a false match; strict equality is safer." },
-      "related": ["JavaScript", "Type checking", "TypeScript", "Strict mode"]
-    },
-    {
-      "id": "w-djk86p8p", "term": "Vendor prefix", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "विक्रेता का आगे लगा निशान", "en": "a seller's mark placed at the front" },
-      "field_meaning_en": "Browser-specific forms of a CSS property.",
-      "effect": { "hi": "नई CSS सुविधा मानक बनने से पहले ही किसी ख़ास browser में आज़माई जा सकती है।", "en": "A new CSS feature can be tried in a particular browser before it becomes a standard." },
-      "effect_flow": [
-        { "hi": "browser कंपनी नई सुविधा को अपने नाम के छोटे निशान के साथ जारी करती है।", "en": "A browser maker releases a new feature with a short mark of its own name." },
-        { "hi": "developer वही नियम निशान के साथ और बिना निशान के, दोनों लिखते हैं।", "en": "Developers write the same rule with the mark and without it." },
-        { "hi": "हर browser अपना समझा हुआ रूप लेता है और बाक़ी छोड़ देता है।", "en": "Each browser takes the form it understands and skips the rest." }
-      ],
-      "usage": { "hi": "पुराने या अलग-अलग browser में नई CSS सुविधा को ठीक दिखाने में।", "en": "In making a new CSS feature show correctly in older or different browsers." },
-      "example": { "hi": "एक टीम ने गोल किनारे पुराने Safari में भी दिखाने के लिए नियम निशान के साथ दोबारा लिखा।", "en": "A team wrote the rule again with the mark so rounded corners also showed in old Safari." },
-      "caution": { "hi": "आज इन्हें हाथ से लिखने के बजाय tool से जुड़वाना बेहतर है; हाथ से लिखे निशान पुराने होकर फ़ालतू बचे रहते हैं।", "en": "Today it is better to let a tool add them than to write them by hand; hand-written ones go stale and linger." },
-      "related": ["Cascading Style Sheets", "Browser compatibility", "PostCSS", "Polyfill"]
-    },
-    {
-      "id": "w-nkj4ikwk", "term": "Viewport", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "देखने का झरोखा", "en": "a window for looking through" },
-      "field_meaning_en": "The area of the web page that is visible in the browser.",
-      "effect": { "hi": "पेज का लेआउट उसी हिस्से के आकार के हिसाब से बनता है, इसलिए फ़ोन और कंप्यूटर पर अलग दिख सकता है।", "en": "The page layout is built to the size of that area, so it can look different on a phone and a computer." },
-      "effect_flow": [
-        { "hi": "browser अपनी खिड़की या screen का दिखने वाला हिस्सा नापता है।", "en": "The browser measures the visible part of its window or screen." },
-        { "hi": "CSS के नियम उसी नाप को देखकर लागू होते हैं।", "en": "CSS rules apply by looking at that size." },
-        { "hi": "पेज उस हिस्से में फ़िट होकर दिखता है।", "en": "The page shows fitted to that area." }
-      ],
-      "usage": { "hi": "मोबाइल पर ठीक दिखने वाली साइट बनाने और responsive design में।", "en": "In making sites that look right on mobile and in responsive design." },
-      "example": { "hi": "फ़ोन घुमाने पर दिखने वाला हिस्सा चौड़ा हो गया और समाचार साइट ने दो कॉलम दिखा दिए।", "en": "Turning the phone made the visible area wider, and the news site showed two columns." },
-      "caution": { "hi": "मोबाइल के लिए viewport की meta tag भूल जाने पर पेज छोटा-सा दिखता है और उपयोगकर्ता को ज़ूम करना पड़ता है।", "en": "Forgetting the viewport meta tag for mobile makes the page look tiny and forces users to zoom." },
-      "related": ["Responsive design", "Media query", "Visual viewport", "Meta tag"]
-    },
-    {
-      "id": "w-tprwuwaj", "term": "Virtual DOM", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "आभासी दस्तावेज़-ढाँचा", "en": "a virtual copy of the document structure" },
-      "field_meaning_en": "A memory model that speeds up the real DOM.",
-      "effect": { "hi": "पेज में सिर्फ़ बदले हुए हिस्से असली पेज पर बदलते हैं, इसलिए बड़े ऐप भी सहज चलते हैं।", "en": "Only the changed parts are updated on the real page, so even large apps run smoothly." },
-      "effect_flow": [
-        { "hi": "डेटा बदलने पर library memory में पेज का नया हल्का रूप बनाती है।", "en": "When data changes, the library builds a new light copy of the page in memory." },
-        { "hi": "वह पुराने और नए रूप की तुलना करती है।", "en": "It compares the old copy with the new one." },
-        { "hi": "असली पेज में सिर्फ़ अंतर वाले हिस्से बदले जाते हैं।", "en": "Only the differences are changed on the real page." }
-      ],
-      "usage": { "hi": "React और Vue जैसी library में, जहाँ पेज डेटा के साथ बार-बार बदलता है।", "en": "In libraries such as React and Vue, where the page keeps changing with the data." },
-      "example": { "hi": "चैट ऐप में नया संदेश आने पर सिर्फ़ वही संदेश जुड़ा, पूरी बातचीत दोबारा नहीं बनी।", "en": "When a new message arrived in a chat app, only that message was added and the whole conversation was not rebuilt." },
-      "caution": { "hi": "यह अपने-आप हर हाल में तेज़ नहीं होता; छोटे पेज पर सीधे बदलाव भी उतने ही तेज़ हो सकते हैं।", "en": "It is not faster in every case by itself; on small pages direct changes can be just as fast." },
-      "related": ["Document Object Model", "React", "Reconciliation", "Shadow DOM"]
-    },
-    {
-      "id": "w-qa23usb4", "term": "Void element", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "ख़ाली तत्व", "en": "an empty element" },
-      "field_meaning_en": "An HTML tag that does not take a closing tag.",
-      "effect": { "hi": "ऐसे tag के अंदर कुछ नहीं रखा जा सकता, इसलिए वह अकेला ही पूरा काम करता है।", "en": "Nothing can be placed inside such a tag, so it does its whole job on its own." },
-      "effect_flow": [
-        { "hi": "लेखक चित्र या नई पंक्ति जैसा tag लिखता है।", "en": "The author writes a tag such as an image or a line break." },
-        { "hi": "browser जानता है कि इसका कोई अंदर का हिस्सा नहीं होता।", "en": "The browser knows it has no inside part." },
-        { "hi": "वह बंद करने वाले tag का इंतज़ार किए बिना तत्व पूरा मान लेता है।", "en": "It treats the element as complete without waiting for a closing tag." }
-      ],
-      "usage": { "hi": "चित्र, नई पंक्ति, आड़ी रेखा, इनपुट-ख़ाने और meta जानकारी जोड़ने में।", "en": "For images, line breaks, horizontal rules, input boxes and meta information." },
-      "example": { "hi": "संपर्क फ़ॉर्म के नाम वाले ख़ाने का tag अकेला लिखा गया, उसका कोई बंद करने वाला tag नहीं था।", "en": "The tag for the name box of a contact form was written alone, with no closing tag." },
-      "caution": { "hi": "इनके लिए बंद करने वाला tag लिखना ग़लत HTML है और कुछ जाँच-औज़ार इसे गड़बड़ी बताते हैं।", "en": "Writing a closing tag for them is invalid HTML, and some checking tools report it as an error." },
-      "related": ["HTML element", "Tag", "HTML"]
-    },
-    {
-      "id": "w-m476ahf3", "term": "Web Workers", "level": "advanced", "term_hi": null,
-      "literal_meaning": { "hi": "वेब के कामगार", "en": "workers of the web" },
-      "field_meaning_en": "A feature for running scripts in the background in the browser.",
-      "effect": { "hi": "भारी गणना चलते हुए भी पेज क्लिक और scroll पर तुरंत जवाब देता रहता है।", "en": "The page keeps responding at once to clicks and scrolling even while heavy calculation runs." },
-      "effect_flow": [
-        { "hi": "मुख्य पेज एक अलग worker बनाकर उसे भारी काम सौंपता है।", "en": "The main page creates a separate worker and hands it the heavy job." },
-        { "hi": "worker अलग रास्ते पर वह काम करता है, पेज को रोके बिना।", "en": "The worker does that job on a separate path, without blocking the page." },
-        { "hi": "काम पूरा होने पर worker संदेश भेजकर नतीजा लौटाता है।", "en": "When done, the worker sends a message with the result." }
-      ],
-      "usage": { "hi": "चित्र सुधारने, बड़ी फ़ाइलें पढ़ने, आँकड़ों की गणना और ऑफ़लाइन काम में।", "en": "In image editing, reading large files, data calculations and offline work." },
-      "example": { "hi": "फ़ोटो ऐप ने फ़िल्टर लगाने का काम worker को दिया, इसलिए बटन दबाते रहने पर भी पेज नहीं अटका।", "en": "A photo app gave the filter work to a worker, so the page did not freeze while buttons were pressed." },
-      "caution": { "hi": "worker पेज के तत्वों को सीधे नहीं छू सकता; उसे हर बदलाव संदेश से मुख्य पेज को बताना पड़ता है।", "en": "A worker cannot touch page elements directly; it must tell the main page about every change by message." },
-      "related": ["Thread", "Service worker", "requestAnimationFrame", "Event loop"]
-    },
-    {
-      "id": "w-n5amehw8", "term": "Z-index", "level": "basic", "term_hi": null,
-      "literal_meaning": { "hi": "गहराई वाली धुरी का क्रमांक", "en": "the order number on the depth axis" },
-      "field_meaning_en": "The layer order number of elements in CSS.",
-      "effect": { "hi": "एक-दूसरे पर चढ़े तत्वों में तय होता है कि कौन ऊपर दिखेगा और कौन नीचे छिपेगा।", "en": "Among overlapping elements, it decides which shows on top and which is hidden below." },
-      "effect_flow": [
-        { "hi": "दो तत्व पेज पर एक ही जगह आ जाते हैं।", "en": "Two elements end up in the same place on the page." },
-        { "hi": "browser दोनों के परत-क्रम की तुलना करता है।", "en": "The browser compares their layer order." },
-        { "hi": "ऊँचे क्रम वाला तत्व ऊपर दिखाया जाता है।", "en": "The element with the higher order is shown on top." }
-      ],
-      "usage": { "hi": "पॉप-अप खिड़की, ड्रॉप-डाउन मेनू, ऊपर चिपकी पट्टी और सूचना-डिब्बों में।", "en": "In pop-up windows, drop-down menus, sticky top bars and notice boxes." },
-      "example": { "hi": "लॉग-इन की पॉप-अप खिड़की पेज के ऊपर दिखी, क्योंकि उसका परत-क्रम सबसे ऊँचा रखा गया था।", "en": "The login pop-up showed over the page because its layer order was set the highest." },
-      "caution": { "hi": "यह सिर्फ़ जगह तय किए गए तत्वों पर चलता है, और अलग परत-समूहों के बीच ऊँचा मान भी काम नहीं आता।", "en": "It works only on positioned elements, and a higher value does not help across separate stacking groups." },
-      "related": ["Stacking context", "Position (CSS)", "Z-order", "Overflow"]
+      "_objections": [
+        "field_meaning is too vague and merely rephrases the literal meaning ('improving step by step') instead of properly defining the frontend development strategy (building core HTML content first and adding CSS/JS features progressively on top)."
+      ]
     }
   ]
 }
