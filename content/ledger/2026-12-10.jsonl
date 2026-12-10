@@ -2128,3 +2128,6 @@
 {"t":"2026-12-10T23:19:46.705Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"backend","term":"TimescaleDB","reason":"field_meaning Hindi and English versions do not say the same thing (Hindi is a short descriptor, English includes optimization and data-point management details)."}
 {"t":"2026-12-10T23:19:46.705Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"backend","term":"Tornado (web server)","reason":"back-translation mismatch (score 75)"}
 {"t":"2026-12-10T23:21:25.184Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-10T23:21:29.983Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-10T23:21:45.779Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-10T23:21:47.076Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The field_meaning is generic and circular, repeating the literal translation rather than defining the frontend web development strategy of layering content (HTML), presentation (CSS), and behavior (JS)."}
