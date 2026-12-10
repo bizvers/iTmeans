@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 const real = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "itmeans-prewritten-"));
-for (const d of ["content/taxonomy", "content/settings", "agent/prompts"]) fs.cpSync(path.join(real, d), path.join(tmp, d), { recursive: true });
+for (const d of ["content/taxonomy", "content/settings", "agent/prompts", "config"]) fs.cpSync(path.join(real, d), path.join(tmp, d), { recursive: true });
 process.env.ITMEANS_ROOT = tmp;
 const { checkFile } = await import("./prewritten.mjs");
 const { saveWord, wordsInTopic } = await import("./lib.mjs");
@@ -47,4 +47,27 @@ test("Claude-written detail: checked by two other companies, passing words saved
   const left = JSON.parse(fs.readFileSync(file, "utf8")).entries;
   assert.deepEqual(left.map((e) => e.term), ["Lever"]); // the unknown id is reported, not kept
   assert.ok(left[0]._objections.length);
+});
+
+test("a contribution written with Gemini: Google never checks it, a failed one is dropped, the label is kept as written_by", async () => {
+  saveWord(short("Pulley", "w-pppppppc"));
+  saveWord(short("Ratchet", "w-pppppppd"));
+  const { writerRow } = await import("./prewritten.mjs");
+  const label = "contrib-abc123/google-ai-studio/gemini-3.5-flash";
+  assert.equal(writerRow(label).company, "Google");
+  assert.equal(writerRow("anthropic/claude-x").company, "Anthropic");
+  const file = path.join(tmp, "content/prewritten/web-development__frontend__contrib.json");
+  fs.writeFileSync(file, JSON.stringify({ keepFailed: false, entries: [
+    { ...entry("w-pppppppc", "Pulley", "A right meaning."), _writer: label }, { ...entry("w-pppppppd", "Ratchet", "A wrong meaning."), _writer: label }] }));
+  const calls = [];
+  const pool = { async ask(role, prompt, exclude = []) {
+    calls.push({ prompt, exclude });
+    const row = MOCK_ROWS.find((r) => r.role.includes(role) && !exclude.includes(r.company));
+    return { row, text: mockModel(row, prompt) };
+  } };
+  const out = await checkFile(file, { pool, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  assert.deepEqual(Object.fromEntries(out.map((r) => [r.term, r.status])), { Pulley: "expanded", Ratchet: "failed" });
+  for (const c of calls.filter((c) => /ENTRIES: /.test(c.prompt))) assert.ok(c.exclude.includes("Google"));
+  assert.equal(wordsInTopic("web-development", "frontend").find((x) => x.w.id === "w-pppppppc").w.written_by, label);
+  assert.equal(fs.existsSync(file), false); // nothing left: the failed one is dropped
 });

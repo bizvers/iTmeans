@@ -123,6 +123,22 @@ jobs:
             if [ $(( $(date +%s) - START )) -gt 2400 ]; then MORE=yes; break; fi
           done
           echo "MORE=$MORE" >> "$GITHUB_ENV"
+      # User's decision, 10 Dec 2026: detail written on the "contribute" page by readers' own AI waits in Firestore; bring it
+      # into content/prewritten/*__contrib.json so the step below checks it (needs secret FIREBASE_SERVICE_ACCOUNT, else a note).
+      # Readers who chose "keep going after I close the page" saved their own key, locked; it is opened only here, in memory.
+      - name: Write detail with readers' saved keys (contribute page, "keep going")
+        if: always()
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          CONTRIB_PRIVATE_KEY: ${{ secrets.CONTRIB_PRIVATE_KEY }}
+        run: timeout 12m node agent/cycle/contrib-writers.mjs --minutes=10 --per-key=20 || true
+      - name: Bring in detail sent from the contribute page
+        if: always()
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node scripts/pull-contributions.mjs
       # User's decision, 8 Dec 2026 (trial): detail written by Claude in a chat session waits in content/prewritten/; here the free
       # models only CHECK it (two companies other than Anthropic, same checks as every full word). Few requests: it goes first.
       - name: Check detail written by Claude (content/prewritten), if any

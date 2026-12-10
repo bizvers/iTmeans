@@ -18,26 +18,41 @@ import { checkGroup } from "./expand.mjs";
 export const DIR = path.join(REPO, "content/prewritten");
 const isLimits = (e) => String(e.message).startsWith("no model available");
 
+/**
+ * "anthropic/claude-opus-5-5" or "contrib-<hash>/google-ai-studio/gemini-3.5-flash" -> the row checkGroup uses.
+ * written_by becomes the whole label; the COMPANY (never a checker) comes from config/models.json by service and model.
+ */
+export function writerRow(label = "anthropic/claude") {
+  const parts = String(label).split("/");
+  const real = parts[0].startsWith("contrib-") ? parts.slice(1) : parts;
+  const [service, ...rest] = real, model = rest.join("/");
+  const rows = readJson(P.models, { models: [] }).models ?? [];
+  const company = service === "anthropic" ? "Anthropic"
+    : rows.find((r) => r.service === service && r.model === model)?.company ?? rows.find((r) => r.service === service)?.company ?? `unknown:${service}`;
+  const i = String(label).lastIndexOf("/");
+  return { service: String(label).slice(0, i), model: String(label).slice(i + 1), company, label: String(label) };
+}
+
 /** Checks and publishes the entries of one input file. Returns [{term, status, reasons?}]. */
 export async function checkFile(file, { pool, group = 5, dry = false, resolve = resolveSource, reread = readSource }) {
-  const [domainId, subId] = path.basename(file, ".json").split("__");
+  const [domainId, subId] = path.basename(file, ".json").split("__"); // <domain>__<subtopic>[__<tag>].json
   const taxonomy = readJson(P.taxonomy), settings = readJson(P.settings);
   const domain = taxonomy.domains.find((d) => d.id === domainId), sub = domain?.subtopics.find((s) => s.id === subId);
   if (!sub) throw new Error(`unknown domain/subtopic ${domainId}/${subId}`);
   const input = readJson(file);
-  const [service, ...rest] = String(input.writer ?? "anthropic/claude").split("/");
-  const row = { service, model: rest.join("/") || "claude", company: "Anthropic" };
+  const keepFailed = input.keepFailed !== false; // contributions: a failed entry is dropped (nobody revises it); Claude's stay for revision
   const ctx = { taxonomy, domain, sub, sources: new Map(), passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
   const byId = new Map(wordsInTopic(domainId, subId).map((x) => [x.w.id, x]));
   const results = [], keep = [];
-  const log = (e) => { if (!dry) ledgerAppend({ kind: "expand", domain: domainId, subtopic: subId, writer: input.writer, ...e }); };
+  const log = (e, writer) => { if (!dry) ledgerAppend({ kind: "expand", domain: domainId, subtopic: subId, writer, ...e }); };
 
-  const todo = [];
+  const todo = [], seen = new Set();
   for (const e of input.entries ?? []) {
     const x = byId.get(e.id);
     if (!x || x.w.term !== e.term) { results.push({ term: e.term, status: "failed", reasons: ["no short word with this id and term in the topic"] }); continue; }
-    if (hasDetail(x.w)) { results.push({ term: e.term, status: "skipped", reasons: ["already has detail"] }); continue; }
-    todo.push({ x, e });
+    if (hasDetail(x.w) || seen.has(e.id)) { results.push({ term: e.term, status: "skipped", reasons: ["already has detail"] }); continue; }
+    seen.add(e.id);
+    todo.push({ x, e, row: writerRow(e._writer ?? input.writer) });
   }
   try {
     for (let i = 0; i < todo.length; i += group) {
@@ -45,23 +60,23 @@ export async function checkFile(file, { pool, group = 5, dry = false, resolve = 
       for (const it of todo.slice(i, i + group)) {
         let s = it.x.w.source_url ? await reread(it.x.w.source_url, it.x.w.term) : { ok: false };
         if (!s.ok) s = await resolve(it.x.w.term, domainId, fetch, [sub.en, domain.en]);
-        if (s.ok) { ctx.sources.set(it.x.w.id, s); ready.push({ ...it, row }); }
-        else { keep.push({ ...it.e, _objections: [`source: ${s.reason}`] }); results.push({ term: it.e.term, status: "failed", reasons: [`source: ${s.reason}`] }); log({ outcome: "failed", term: it.e.term, reason: `source: ${s.reason}` }); }
+        if (s.ok) { ctx.sources.set(it.x.w.id, s); ready.push(it); }
+        else { if (keepFailed) keep.push({ ...it.e, _objections: [`source: ${s.reason}`] }); results.push({ term: it.e.term, status: "failed", reasons: [`source: ${s.reason}`] }); log({ outcome: "failed", term: it.e.term, reason: `source: ${s.reason}` }, it.row.label); }
       }
       if (!ready.length) continue;
       const checked = await checkGroup(pool, ready, ctx);
       checked.forEach((r, k) => {
-        const { x, e } = ready[k];
+        const { x, e, row } = ready[k];
         if (r.ok) {
           r.word.created_at = x.w.created_at ?? r.word.created_at;
           r.word.related = resolveRelated(r.word.related, { domain: domainId, sub: subId, selfId: x.w.id, write: !dry });
           if (!dry) saveWord(r.word);
-          log({ outcome: "expanded", term: e.term });
+          log({ outcome: "expanded", term: e.term }, row.label);
           results.push({ term: e.term, status: "expanded" });
         } else {
           const { _objections, ...clean } = e;
-          keep.push({ ...clean, _objections: r.reasons });
-          log({ outcome: r.waiting ? "waiting" : "failed", term: e.term, reason: r.reasons[0] });
+          if (keepFailed || r.waiting) keep.push({ ...clean, _objections: r.reasons });
+          log({ outcome: r.waiting ? "waiting" : "failed", term: e.term, reason: r.reasons[0] }, row.label);
           results.push({ term: e.term, status: r.waiting ? "waiting" : "failed", reasons: r.reasons });
         }
       });

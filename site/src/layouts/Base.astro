@@ -68,7 +68,7 @@ const extraFont = own && own !== "Noto Sans Devanagari" && own !== "Mukta" ? own
   </header>
   <main id="main"><slot /></main>
   <footer class="foot">
-    <span>iTmeans · <a href={`${base}/${lang}/privacy/`}>{tr(lang, "privacy")}</a></span>
+    <span>iTmeans · <a href={`${base}/${lang}/privacy/`}>{tr(lang, "privacy")}</a> · <a href={`${base}/${lang}/contribute/`}>{tr(lang, "contribute")}</a></span>
     <a href={REPORT_URL} rel="noopener">{tr(lang, "report")}</a>
   </footer>
   <dialog id="authdlg" aria-labelledby="authtitle">
