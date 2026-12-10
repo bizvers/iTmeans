@@ -1620,3 +1620,24 @@
 {"t":"2026-12-10T16:20:39.988Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"backend","term":"Puma (web server)"}
 {"t":"2026-12-10T16:20:39.988Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"backend","term":"Puppet (software)"}
 {"t":"2026-12-10T16:21:59.967Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-10T16:22:05.391Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-10T16:22:06.712Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-10T16:22:06.712Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-10T16:22:09.958Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-10T16:22:14.007Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-10T16:24:28.414Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-10T16:24:28.744Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-10T16:24:29.417Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"back-translation mismatch (score 0)"}
+{"t":"2026-12-10T16:24:29.978Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"expanded","term":"Promise (JavaScript)"}
+{"t":"2026-12-10T16:24:30.492Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"expanded","term":"Pseudo-element"}
+{"t":"2026-12-10T16:24:30.977Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"expanded","term":"requestAnimationFrame"}
+{"t":"2026-12-10T16:24:31.474Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"expanded","term":"Vendor prefix"}
+{"t":"2026-12-10T16:24:31.532Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-10T16:24:51.632Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-10T16:24:51.633Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-10T16:24:52.130Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-10T16:26:18.994Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-10T16:26:39.495Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-10T16:26:59.605Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-10T16:26:59.605Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-10T16:27:08.341Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"expanded","term":"Virtual DOM"}
