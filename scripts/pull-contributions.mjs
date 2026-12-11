@@ -15,6 +15,19 @@ const FIELDS = ["term", "level", "term_hi", "literal_meaning", "field_meaning_en
 const AI = /^google-ai-studio\/gemini-[a-z0-9.-]{1,40}$/;
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, "utf8").replace(/^﻿/, "")); } catch { return d; } };
 
+/**
+ * What the last run of a contribution step did, in content/settings/contrib-status.json (public: notes, counts and contributor
+ * hashes only, never a key), so a problem can be seen without the GitHub log. part = "writers" | "pull".
+ */
+export function noteStatus(part, info) {
+  const f = path.join(REPO, "content/settings/contrib-status.json");
+  const cur = readJson(f, {});
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  fs.writeFileSync(f, JSON.stringify({ ...cur, [part]: { at: new Date().toISOString(), ...info } }, null, 1) + "\n");
+}
+
+const say = (o) => { console.log(JSON.stringify(o)); noteStatus("pull", o); };
+
 /** Short, stable, not reversible: the only thing that ties a published word to a contributor. */
 export const contributorHash = (uid) => crypto.createHash("sha256").update(String(uid)).digest("hex").slice(0, 12);
 
@@ -70,9 +83,9 @@ export const plain = (f) => Object.fromEntries(Object.entries(f ?? {}).map(([k, 
 
 async function main() {
   const raw = process.env.FIREBASE_SERVICE_ACCOUNT;
-  if (!raw) { console.log(JSON.stringify({ note: "FIREBASE_SERVICE_ACCOUNT not set; contributions not pulled", added: 0 })); return; }
+  if (!raw) { say({ note: "FIREBASE_SERVICE_ACCOUNT not set; contributions not pulled", added: 0 }); return; }
   const settings = readJson(path.join(REPO, "content/settings/settings.json"), {});
-  if (settings.stop_all) { console.log(JSON.stringify({ note: "stop all is on", added: 0 })); return; }
+  if (settings.stop_all) { say({ note: "stop all is on", added: 0 }); return; }
   const sa = JSON.parse(raw), t = await token(sa), H = { authorization: `Bearer ${t}` };
   const base = `https://firestore.googleapis.com/v1/projects/${sa.project_id}/databases/(default)/documents`;
   const docs = [];
@@ -96,9 +109,9 @@ async function main() {
     const r = await fetch(`${base.replace(/\/documents$/, "")}/documents:commit`, { method: "POST", headers: { ...H, "content-type": "application/json" }, body: JSON.stringify({ writes }) });
     if (r.ok) deleted += writes.length; else console.error(`delete answered ${r.status}`);
   }
-  console.log(JSON.stringify({ waiting_in_firestore: docs.length, added, refused: out.refused.length, deleted, today: out.counts.total }));
+  say({ waiting_in_firestore: docs.length, added, refused: out.refused.length, deleted, today: out.counts.total });
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
-  main().catch((e) => { console.log(JSON.stringify({ note: `contributions not pulled: ${e.message}`, added: 0 })); });
+  main().catch((e) => { say({ note: `contributions not pulled: ${e.message}`, added: 0 }); });
 }

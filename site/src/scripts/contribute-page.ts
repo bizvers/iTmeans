@@ -131,7 +131,8 @@ const parse = (t: string) => { try { return JSON.parse(t.replace(/^```(json)?|``
     store.set(KEY, key);
     if (keep.checked) {
       if (!(await keyWorks(key))) return msg(T.badKey);
-      await acc!.saveKey(await lock(key, cfg.publicKey), true);
+      try { await acc!.saveKey(await lock(key, cfg.publicKey), true); }
+      catch (e: any) { return msg(`${T.saveFail} (${e?.code ?? e?.message ?? "error"})`); }
       saved = { on: true, at: Date.now(), status: "ok" };
       return showSaved();
     }
@@ -194,7 +195,8 @@ const parse = (t: string) => { try { return JSON.parse(t.replace(/^```(json)?|``
       }
     } catch (err) {
       if (err instanceof AiError) return stop(err.kind === "limit" ? T.aiLimit : err.kind === "key" ? T.badKey : T.runNote);
-      stop((err as Error)?.message === "daily-limit" ? T.done : T.runNote);
+      const e = err as any;
+      stop(e?.message === "daily-limit" ? T.done : `${T.saveFail} (${e?.code ?? e?.message ?? "error"})`);
     }
   }
 })();
