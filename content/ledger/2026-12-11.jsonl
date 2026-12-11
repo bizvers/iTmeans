@@ -623,3 +623,6 @@
 {"t":"2026-12-11T03:22:52.693Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
 {"t":"2026-12-11T03:22:58.308Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Apache Accumulo","reason":"literal meaning only repeats the term"}
 {"t":"2026-12-11T03:24:30.152Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-11T03:24:34.481Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-11T03:24:55.145Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T03:24:56.132Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The Hindi field_meaning is circular and tautological: 'Progressive enhancement क्रमिक सुधार है' merely translates the term back to itself without explaining the concept."}
