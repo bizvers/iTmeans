@@ -24,3 +24,6 @@
 {"t":"2026-12-11T00:08:01.963Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
 {"t":"2026-12-11T00:08:14.460Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"backend","term":"Unix time","reason":"back-translation mismatch (score 40)"}
 {"t":"2026-12-11T00:09:32.968Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-11T00:09:37.204Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-11T00:10:19.776Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-11T00:10:21.797Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"Hindi field_meaning is circular: uses the English term 'Progressive enhancement' instead of explaining in Hindi."}
