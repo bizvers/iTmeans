@@ -1234,3 +1234,124 @@
 {"t":"2026-12-11T12:28:19.085Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Cloud database"}
 {"t":"2026-12-11T12:28:19.085Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Clustered index"}
 {"t":"2026-12-11T12:28:19.085Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Column (database)"}
+{"t":"2026-12-11T12:29:36.192Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-11T12:29:39.970Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-11T12:29:40.553Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:29:41.561Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The Hindi field_meaning is circular and tautological ('Progressive enhancement is progressive enhancement'), failing to explain the concept in Hindi as required."}
+{"t":"2026-12-11T12:29:46.290Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:29:51.544Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:30:14.393Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:30:36.708Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:30:40.115Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T12:32:46.085Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-11T12:32:46.508Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-11T12:32:47.369Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Autocommit","revised":false}
+{"t":"2026-12-11T12:32:47.370Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:32:49.085Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:32:51.743Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:33:13.851Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:33:34.008Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-11T12:34:34.013Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:34:54.234Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-11T12:35:54.284Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:35:55.670Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:35:56.014Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-11T12:35:56.014Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T12:37:56.905Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:37:57.920Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Azure SQL Database","reason":"literal meaning only repeats the term"}
+{"t":"2026-12-11T12:37:57.920Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Bandwidth","reason":"Bandwidth is a networking/hardware concept, not a Database term."}
+{"t":"2026-12-11T12:37:57.920Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Binary","reason":"effect has a number or percentage"}
+{"t":"2026-12-11T12:37:57.920Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Binary search","reason":"Topic mismatch: Binary search is a general algorithm/computer science concept, not specific to databases."}
+{"t":"2026-12-11T12:37:59.167Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:38:02.283Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:38:22.403Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-11T12:39:22.457Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:39:27.863Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-11T12:39:47.983Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-11T12:39:47.983Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T12:41:54.037Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T12:43:28.655Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:43:34.233Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:43:34.865Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:43:36.476Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Bitmap index","revised":false}
+{"t":"2026-12-11T12:43:36.477Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T12:45:20.814Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T12:49:00.904Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T12:51:42.554Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T12:54:37.552Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T12:54:38.923Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-11T12:54:59.164Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T12:54:59.164Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-11T12:55:19.419Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T12:55:19.419Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-11T12:55:39.599Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T12:55:39.599Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T12:55:41.497Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T12:55:46.673Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T12:55:55.074Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Bit","reason":"Topic mismatch: Bit is a fundamental computing concept, not specific to databases."}
+{"t":"2026-12-11T12:55:55.074Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Bitwise operator","reason":"Topic mismatch: Bitwise operators are general programming constructs, not specific to databases."}
+{"t":"2026-12-11T12:55:55.074Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Block","reason":"Incorrect definition: The Hindi definition unnecessarily restricts 'Block' to 'KDB+', whereas a database block is a universal storage concept."}
+{"t":"2026-12-11T12:55:55.696Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Bloom filter","revised":true}
+{"t":"2026-12-11T12:55:56.959Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T12:57:47.551Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T13:00:47.369Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T13:03:39.465Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 1544 (line 1 column 1545)"}
+{"t":"2026-12-11T13:03:39.465Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-11T13:03:45.008Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T13:03:46.435Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-11T13:04:06.667Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:04:06.668Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-11T13:04:26.906Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:04:26.906Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-11T13:04:47.106Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:04:47.106Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T13:05:06.681Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-11T13:05:26.941Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:05:26.943Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-11T13:05:47.165Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:05:47.165Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Boolean data type"}
+{"t":"2026-12-11T13:05:47.166Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Boyce–Codd normal form"}
+{"t":"2026-12-11T13:05:47.166Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"BSON"}
+{"t":"2026-12-11T13:05:47.166Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:05:48.704Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:05:50.157Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T13:07:46.991Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T13:07:47.900Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T13:07:48.178Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T13:07:48.527Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Bolt (database)","reason":"Hindi meaning in field_meaning incorrectly describes Bolt as a 'fast in-memory graph database system'; Bolt is a key-value store or communication protocol, not a graph database."}
+{"t":"2026-12-11T13:07:48.527Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Cardinality (data modeling)","reason":"back-translation mismatch (score 80)"}
+{"t":"2026-12-11T13:07:49.771Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:07:51.495Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:07:53.420Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:07:54.368Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T13:09:18.904Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T13:09:20.009Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T13:09:20.281Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T13:09:21.380Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Change data capture","revised":false}
+{"t":"2026-12-11T13:09:21.380Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:09:22.647Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:09:23.811Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:09:25.252Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:09:46.480Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-11T13:11:34.070Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-11T13:11:37.234Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T13:11:37.860Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T13:11:39.239Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"ClickHouse","revised":true}
+{"t":"2026-12-11T13:11:39.932Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Cloud database","revised":true}
+{"t":"2026-12-11T13:11:40.605Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Clustered index","revised":true}
+{"t":"2026-12-11T13:11:40.605Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Column (database)","reason":"Field meaning imprecise: 'holds a specific data type' should be 'holds values of a specific data type' or 'represents a specific attribute'; data type is a property of the column, not the content it holds."}
+{"t":"2026-12-11T13:11:41.888Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-11T13:11:44.804Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or ']' after array element in JSON at position 1837 (line 1 column 1838)"}
+{"t":"2026-12-11T13:11:44.804Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-11T13:13:17.507Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-11T13:14:40.280Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 3183 (line 1 column 3184)"}
+{"t":"2026-12-11T13:14:40.280Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-11T13:14:42.837Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 2510 (line 1 column 2511)"}
+{"t":"2026-12-11T13:14:42.837Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer"}
+{"t":"2026-12-11T13:15:03.096Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:15:03.096Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-11T13:15:23.313Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:15:23.313Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer"}
+{"t":"2026-12-11T13:15:43.605Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-11T13:16:23.326Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer"}
+{"t":"2026-12-11T13:16:43.503Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"writer","message":"cloudflare-workers-ai HTTP 429"}
