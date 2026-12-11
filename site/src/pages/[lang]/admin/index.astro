@@ -95,6 +95,7 @@ const companies = [...new Set(models.map((m) => m.company))].map((company) => {
 });
 const otherWriters = Object.entries(written).filter(([k]) => !models.some((m) => `${m.service}/${m.model}` === k)); // e.g. Claude, contributors, older models
 
+const contribStatus = readOr("settings/contrib-status.json", null);
 const t = (k: string) => tr(lang, k);
 const home = `${base}/${lang}/`;
 const controls = [
@@ -322,6 +323,14 @@ const jobs = [
           </div>
         ))}
         <p class="hint"><a href={`${REPO_URL}/actions`} target="_blank" rel="noopener">{t("autoAllRuns")} ↗</a></p>
+        <!-- "Contribute" page: what the last hourly run did with readers' saved keys and sent entries (content/settings/contrib-status.json,
+             read live from the ai-words branch, else the copy of this build). Never a key: only notes, counts and short hashes. -->
+        <div class="set cst" id="cst" data-live={`https://raw.githubusercontent.com/bizvers/iTmeans/ai-words/content/settings/contrib-status.json`} data-lang={lang}>
+          <b>{lang === "en" ? "Contributors (contribute page)" : "योगदानकर्ता (योगदान पेज)"}</b>
+          <p class="desc">{lang === "en" ? "What the last hourly run did with readers' saved AI keys and the entries they sent." : "पिछले घंटेवार चक्र ने योगदानकर्ताओं की सेव की हुई AI चाबियों और भेजे शब्दों के साथ क्या किया।"}</p>
+          <div id="cst-out" class="desc">{lang === "en" ? "Loading…" : "लोड हो रहा है…"}</div>
+          <script type="application/json" id="cst-build" set:html={safeJson(contribStatus)} />
+        </div>
       </section>
 
       <section id="p-languages" class="panel" role="tabpanel" aria-labelledby="tab-languages" hidden>
@@ -341,6 +350,21 @@ const jobs = [
   </div>
   <script>import "../../../scripts/admin-page.ts";</script>
   <script>import "../../../scripts/admin-detail.ts";</script>
+  <script>import "../../../scripts/admin-contrib.ts";</script>
+  <style is:global>
+    /* contributors box in the automation panel (filled by admin-contrib.ts) */
+    #cst { display: block; }
+    #cst .cst-part { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+    #cst h4 { font: 600 14px var(--head); margin: 0 0 6px; }
+    #cst .cst-note { color: var(--acc); }
+    #cst .cst-nums { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+    #cst .cst-nums span { background: var(--warnbg); border-radius: 8px; padding: 6px 10px; min-width: 96px; }
+    #cst .cst-nums small { display: block; color: var(--mut); font-size: 12px; }
+    #cst .cst-nums b { font-size: 18px; }
+    #cst table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 6px; }
+    #cst th, #cst td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    #cst td.bad { color: var(--acc); font-weight: 600; }
+  </style>
   <style>
     .wk-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 14px 0; }
     .wk-cards div { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
