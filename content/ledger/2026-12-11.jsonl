@@ -460,3 +460,6 @@
 {"t":"2026-12-11T02:35:25.887Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"backend","term":"Yaws","reason":"literal meaning only repeats the term"}
 {"t":"2026-12-11T02:35:25.887Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"backend","term":"Yesod (web framework)","reason":"effect: The English version mentions 'strong type checking' which is not in the Hindi version."}
 {"t":"2026-12-11T02:37:12.675Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-11T02:37:17.530Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-11T02:37:18.842Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T02:37:20.456Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The Hindi field_meaning is circular and uninformative: it repeats the English term 'Progressive enhancement' and provides a generic translation ('step by step improvement') that fails to explain the specific web development strategy of starting with core content and adding enhancements."}
