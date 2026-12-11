@@ -185,3 +185,8 @@
 {"t":"2026-12-11T00:57:45.184Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
 {"t":"2026-12-11T00:57:49.711Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"backend","term":"VoltDB","reason":"back-translation mismatch (score 70)"}
 {"t":"2026-12-11T00:59:07.688Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-11T00:59:11.426Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T00:59:12.859Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-11T00:59:37.148Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-11T00:59:37.148Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-11T01:00:46.204Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"Hindi field_meaning is circular, uses English term instead of explaining in Hindi."}
