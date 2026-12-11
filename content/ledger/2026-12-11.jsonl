@@ -327,3 +327,6 @@
 {"t":"2026-12-11T01:48:01.045Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
 {"t":"2026-12-11T01:48:37.779Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"backend","term":"X-Forwarded-Proto","reason":"field_meaning: Hindi translation omits details present in English (client-to-proxy connection, backend server awareness)"}
 {"t":"2026-12-11T01:50:08.342Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-11T01:50:13.269Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-11T01:50:14.642Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-11T01:50:53.065Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The Hindi field_meaning is circular as noted in the review_objections, failing to define the term in Hindi without using the English term itself."}
