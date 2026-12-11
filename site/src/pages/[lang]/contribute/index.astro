@@ -25,6 +25,7 @@ const T = hi ? {
   keep: "पेज बंद होने पर भी चलता रहे", keepNote: "चाबी आपके ब्राउज़र में ही ताले (encryption) में बंद होकर हमारे पास रखी जाएगी; उसे सिर्फ़ हमारा घंटेवार चक्र खोल सकता है। हर घंटे रोज़ की सीमा तक काम चलेगा। सिर्फ़ मुफ़्त (बिना billing वाली) चाबी डालें।",
   noKeep: "चाबी सिर्फ़ आपके ब्राउज़र में रहेगी; काम तभी चलेगा जब यह पेज खुला रहे।",
   savedOn: "चालू: आपकी चाबी से हर घंटे काम चल रहा है। आप पेज बंद कर सकते हैं।", savedOff: "बंद",
+  saveFail: "चाबी सेव नहीं हो पाई; थोड़ी देर बाद फिर कोशिश करें या \"ग़लती बताएँ\" से हमें बताएँ।",
   savedBad: "आपकी चाबी काम नहीं कर रही; नई चाबी डालकर फिर शुरू करें।", savedLimit: "आपके AI की आज की सीमा ख़त्म हुई; कल अपने-आप फिर चलेगा।",
 } : {
   title: "Contribute", lead: "Let your own AI write detailed entries. Every entry is published only after two different AI companies check it.",
@@ -39,6 +40,7 @@ const T = hi ? {
   keep: "Keep going after I close the page", keepNote: "Your key is locked (encrypted) in your browser and kept with us; only our hourly cycle can open it. Work runs every hour up to the daily limit. Please use a free key (no billing).",
   noKeep: "Your key stays only in your browser; work runs only while this page is open.",
   savedOn: "On: your key works every hour. You can close this page.", savedOff: "Off",
+  saveFail: "Your key could not be saved; please try again later or tell us via \"Report a mistake\".",
   savedBad: "Your key does not work; add a new key and start again.", savedLimit: "Your AI's limit for today is used up; it goes on by itself tomorrow.",
 };
 const publicKey = fs.readFileSync(path.resolve(process.cwd(), "..", "config", "contrib-public-key.txt"), "utf8").trim();

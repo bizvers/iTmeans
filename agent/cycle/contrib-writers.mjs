@@ -14,7 +14,9 @@ import { P, REPO, readJson } from "./lib.mjs";
 import { extractJson } from "./providers.mjs";
 import { codeCheck, detailQualityCheck } from "./checks.mjs";
 import { merge, shortWords } from "./expand.mjs";
-import { token, plain, contributorHash, writeFiles, COUNT, DIR } from "../../scripts/pull-contributions.mjs";
+import { token, plain, contributorHash, writeFiles, noteStatus, COUNT, DIR } from "../../scripts/pull-contributions.mjs";
+
+const say = (o) => { console.log(JSON.stringify(o)); noteStatus("writers", o); };
 
 export const MODELS = ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"];
 const FIELDS = ["term", "level", "term_hi", "literal_meaning", "field_meaning_en", "effect", "effect_flow", "usage", "example", "caution", "related"];
@@ -70,10 +72,13 @@ export function openTopics(taxonomy, waitingIds) {
  * `take` hands out the next group of words (shared by all keys of the run, so two keys never write the same word).
  */
 export async function writeWithKey(key, { hash, budget, take, taxonomy, ask = askGemini, gapMs = 4000 }) {
-  const entries = {}; let sent = 0, status = "ok", model = 0;
+  const entries = {}; let sent = 0, written = 0, status = "ok", model = 0, error = "";
+  const reasons = new Map(); // why entries failed the code check: the report shows the commonest
   const call = async (p) => { const r = await ask(key, p, model); model = MODELS.indexOf(r.model); await sleep(gapMs); return r; };
   try {
     while (sent < budget) {
+      // nothing passes at all: stop, so a fault of ours does not use up the reader's AI limit
+      if (written >= 15 && sent === 0) { error = `nothing passed the code check: ${[...reasons].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([r, n]) => `${r} (${n})`).join("; ")}`; break; }
       const g = take(Math.min(5, budget - sent));
       if (!g) break;
       const { domain, sub, words } = g;
@@ -90,7 +95,8 @@ export async function writeWithKey(key, { hash, budget, take, taxonomy, ask = as
           const again = await call(prompt(domain, sub, [w], `A checker objected to your previous version of this entry. Fix these: ${bad.join("; ")}\nYour previous version: ${JSON.stringify(e ?? {})}`));
           e = parse(again.text)[0]; bad = check(w, e); used = again.model;
         }
-        if (bad.length) continue;
+        written++;
+        if (bad.length) { for (const b of bad) { const k = String(b).slice(0, 80); reasons.set(k, (reasons.get(k) ?? 0) + 1); } continue; }
         const clean = Object.fromEntries(FIELDS.filter((f) => f in e).map((f) => [f, e[f]]));
         (entries[`${domain.id}__${sub.id}__contrib.json`] ??= []).push({ id: w.id, ...clean, term: w.term, _writer: `contrib-${hash}/google-ai-studio/${used}` });
         sent++;
@@ -99,16 +105,17 @@ export async function writeWithKey(key, { hash, budget, take, taxonomy, ask = as
   } catch (err) {
     if (!(err instanceof KeyError)) throw err;
     status = err.kind === "other" ? "ok" : err.kind;
+    error ||= `${err.kind}: ${String(err.message).slice(0, 100)}`;
   }
-  return { entries, sent, status };
+  return { entries, sent, status, written, ...(error ? { error } : {}) };
 }
 
 async function main() {
   const arg = (k, d) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=")[1] ?? d;
   const raw = process.env.FIREBASE_SERVICE_ACCOUNT, pem = process.env.CONTRIB_PRIVATE_KEY;
-  if (!raw || !pem) { console.log(JSON.stringify({ note: "FIREBASE_SERVICE_ACCOUNT or CONTRIB_PRIVATE_KEY not set; saved keys not used", sent: 0 })); return; }
+  if (!raw || !pem) { say({ note: "FIREBASE_SERVICE_ACCOUNT or CONTRIB_PRIVATE_KEY not set; saved keys not used", sent: 0 }); return; }
   const settings = readJson(P.settings, {});
-  if (settings.stop_all || readJson(P.pause, { paused: false }).paused) { console.log(JSON.stringify({ note: "stop all / paused", sent: 0 })); return; }
+  if (settings.stop_all || readJson(P.pause, { paused: false }).paused) { say({ note: "stop all / paused", sent: 0 }); return; }
   const deadline = Date.now() + Number(arg("minutes", 10)) * 60000;
   const perRun = Number(arg("per-key", 20)), perUser = settings.contribute?.per_user_daily ?? 100, total = settings.contribute?.total_daily ?? 1000;
   const sa = JSON.parse(raw), H = { authorization: `Bearer ${await token(sa)}` };
@@ -116,9 +123,9 @@ async function main() {
   const r = await fetch(`${base}/contrib_keys?pageSize=300`, { headers: H });
   if (!r.ok) throw new Error(`Firestore answered ${r.status}`);
   const date = new Date().toISOString().slice(0, 10);
-  const keys = ((await r.json()).documents ?? []).map((d) => ({ name: d.name, uid: d.name.split("/").pop(), ...plain(d.fields), on: d.fields?.on?.booleanValue === true }))
-    .filter((k) => k.on && k.status !== "bad-key" && !(k.status === "limit" && k.day === date))
-    .sort(() => Math.random() - 0.5);
+  try { crypto.createPrivateKey(pem); } catch { say({ note: "CONTRIB_PRIVATE_KEY is not a valid private key (check the GitHub secret: whole text, BEGIN to END lines)", sent: 0 }); return; }
+  const all = ((await r.json()).documents ?? []).map((d) => ({ name: d.name, uid: d.name.split("/").pop(), ...plain(d.fields), on: d.fields?.on?.booleanValue === true }));
+  const keys = all.filter((k) => k.on && k.status !== "bad-key" && !(k.status === "limit" && k.day === date)).sort(() => Math.random() - 0.5);
   const counts = (() => { const c = readJson(COUNT, {}); return c.date === date ? c : { date, total: 0, by: {} }; })();
   const taxonomy = readJson(P.taxonomy);
   const waiting = new Set(fs.existsSync(DIR) ? fs.readdirSync(DIR).filter((f) => f.endsWith(".json")).flatMap((f) => (readJson(path.join(DIR, f), {}).entries ?? []).map((e) => e.id)) : []);
@@ -136,7 +143,9 @@ async function main() {
     const hash = contributorHash(k.uid), left = Math.min(perRun, perUser - (counts.by[hash] ?? 0), total - counts.total);
     if (left <= 0) continue;
     let key;
-    try { key = unlock(k.enc, pem); } catch { report.push({ hash, status: "bad-key", sent: 0 }); await patch(base, H, k.name, { status: "bad-key" }); continue; }
+    // a key that will not open is OUR problem (the secret, or a page built with another public key), not the reader's:
+    // it is reported, never marked "bad-key" (that would stop the reader's key for good)
+    try { key = unlock(k.enc, pem); } catch (e) { report.push({ hash, status: "unlock-failed", sent: 0, error: String(e.message).slice(0, 120) }); continue; }
     const out = await writeWithKey(key, { hash, budget: left, take, taxonomy });
     key = null;
     writeFiles(out.entries);
@@ -144,9 +153,10 @@ async function main() {
     fs.writeFileSync(COUNT, JSON.stringify(counts, null, 1) + "\n");
     const sentToday = (k.day === date ? Number(k.sent ?? 0) : 0) + out.sent;
     await patch(base, H, k.name, { status: out.status, day: date, sent: sentToday });
-    report.push({ hash, status: out.status, sent: out.sent });
+    report.push({ hash, status: out.status, sent: out.sent, written: out.written, ...(out.error ? { error: out.error } : {}) });
   }
-  console.log(JSON.stringify({ keys: keys.length, sent: report.reduce((a, x) => a + x.sent, 0), today: counts.total, report }));
+  say({ keys_saved: all.length, keys_used: keys.length, skipped: all.length - keys.length, topics_open: topics.length,
+    sent: report.reduce((a, x) => a + x.sent, 0), today: counts.total, report });
 }
 
 async function patch(base, H, name, fields) {
@@ -158,5 +168,5 @@ async function patch(base, H, name, fields) {
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
-  main().catch((e) => { console.log(JSON.stringify({ note: `saved keys not used: ${e.message}`, sent: 0 })); });
+  main().catch((e) => { say({ note: `saved keys not used: ${e.message}`, sent: 0 }); });
 }
