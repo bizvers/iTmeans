@@ -1724,3 +1724,10 @@
 {"t":"2026-12-12T20:55:25.681Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Vertica"}
 {"t":"2026-12-12T20:55:25.681Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"View (database)"}
 {"t":"2026-12-12T20:56:42.248Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-12T20:56:45.828Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-12T20:56:47.321Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-12T21:00:47.322Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-12T21:00:47.322Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-12T21:01:07.737Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-12T21:01:07.737Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-12T21:01:08.192Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The Hindi field_meaning is circular and tautological, merely transliterating the English term and stating it is 'step by step improvement' without explaining the technical concept of layering functionality on a core HTML base."}
