@@ -558,3 +558,8 @@
 {"t":"2026-12-12T06:32:19.864Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Log shipping","revised":true}
 {"t":"2026-12-12T06:32:20.752Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Log-structured merge-tree","revised":true}
 {"t":"2026-12-12T06:33:33.055Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-12T06:33:36.878Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-12T06:33:38.349Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-12T06:33:58.631Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-12T06:33:58.631Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-12T06:34:27.847Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The field definition ('improving step by step' / 'क्रमिक सुधार है') is circular and too generic; it fails to define the web development strategy of building baseline HTML functionality first before adding CSS/JS layers."}
