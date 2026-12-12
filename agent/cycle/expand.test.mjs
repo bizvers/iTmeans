@@ -94,6 +94,30 @@ test("no checker left: the group waits, nothing is counted against its words, th
   assert.equal(tries["w-eeeeeeee"], undefined);
 });
 
+test("a word that waited for a checker is not written again: its kept entry is checked in the next run", async () => {
+  const calls = [];
+  const out = await expand({ domainId: "web-development", subId: "frontend", pool: fakePool(calls), reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  assert.equal(out.results.find((r) => r.term === "Sprocket")?.status, "expanded");
+  const firstWrite = calls.filter((c) => c.prompt.includes("You write the FULL entries") && !c.prompt.includes("A checker objected"));
+  assert.ok(firstWrite.every((c) => !c.prompt.includes('"Sprocket"'))); // kept from the run above
+  const pending = JSON.parse(fs.readFileSync(path.join(tmp, "content/settings/expand-pending.json"), "utf8"));
+  assert.equal(pending["w-eeeeeeee"], undefined); // checked now: no longer kept
+});
+
+test("back-translation mismatch: the revision is told what the Hindi says in English", async () => {
+  saveWord(short("Grommet", "w-gggggggg"));
+  const calls = [];
+  const base = fakePool(calls);
+  const pool = { async ask(role, prompt, exclude = []) {
+    if (/PAIRS: /.test(prompt) && !calls.some((c) => c.prompt.includes("A checker objected"))) { calls.push({ role, prompt }); return { row: MOCK_ROWS[1], text: JSON.stringify({ results: JSON.parse(prompt.split("PAIRS: ")[1].split("\n")[0]).map(() => ({ same: false, score: 40 })) }) }; }
+    return base.ask(role, prompt, exclude);
+  } };
+  await expand({ domainId: "web-development", subId: "frontend", pool, reread: async (url, term) => ({ ok: true, url, text: `${term} page` }) });
+  const revision = calls.find((c) => c.prompt.includes("A checker objected") && c.prompt.includes('"Grommet"'));
+  assert.ok(revision, "Grommet was revised");
+  assert.match(revision.prompt, /put back into English, reads: "/);
+});
+
 test("a checker that rewrites the term is matched by position", async () => {
   saveWord(short("Flange", "w-ffffffff"));
   const base = fakePool([]);

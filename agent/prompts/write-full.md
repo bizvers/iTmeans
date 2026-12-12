@@ -6,7 +6,7 @@ Terms:
 Rules:
 - Use ONLY facts you are sure of. Short, plain sentences. Technical terms stay in English even inside Hindi text.
 - All "hi" text in Devanagari; all "en" text in English. Every field filled. No invented Hindi translation of the term: "term_hi" is null unless a Hindi word is really used.
-- "field_meaning_en": English meaning of the term in this field, saying the same as the given Hindi meaning (at most two sentences).
+- "field_meaning_en": a faithful English translation of the GIVEN Hindi meaning: the same facts, in the same number of sentences, nothing added and nothing left out (no extra explanation, even if true). It is checked by translating the Hindi back into English and comparing.
 - "literal_meaning": what the WORDS of the term mean in everyday language, part by part (e.g. "Abstract syntax tree" -> "सार रूप में वाक्य-रचना का पेड़" / "a tree of the sentence structure, in summary form"). NEVER just the term again or its Hindi pronunciation.
 - "effect" and "effect_flow": NO numbers, NO percentages. "effect" says what changes because of it (a result), NOT the meaning again. "effect_flow" is exactly 3 short steps showing how the effect happens.
 - "usage": where or when it is used. "example": one short real-life example as a SENTENCE (not code); "example.hi" and "example.en" say exactly the same thing. "caution": one common mistake or risk.
