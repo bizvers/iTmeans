@@ -20,6 +20,10 @@ import { detailStatus } from "./detail-status.mjs";
 const TRIES = path.join(REPO, "content/settings/expand-tries.json"); // {id: failures}
 const WHY = path.join(REPO, "content/settings/expand-why.json"); // {id: last failure reason}, shown in the admin page
 const DOUBTFUL = path.join(REPO, "content/settings/doubtful-sources.json"); // words that wait until their source is put right
+// 12 Dec 2026: entries that were written but found no free checker are KEPT here and checked first in a later run, instead of
+// being written again (about 190 a day were thrown away, each costing writer requests). {id: {e, row, at}}; kept 7 days at most.
+const PENDING = path.join(REPO, "content/settings/expand-pending.json");
+const PENDING_DAYS = 7;
 const Q = ["belongs_to_subtopic", "literal_ok", "field_ok", "effect_usage_ok", "hi_en_same", "level_ok"];
 const prompt = (name, vars) => {
   let t = fs.readFileSync(path.join(REPO, "agent/prompts", name), "utf8");
@@ -148,7 +152,10 @@ export async function checkGroup(pool, items, ctx) {
   catch (e) { return wait(e); }
   let verdicts = [];
   try { verdicts = extractJson(cmp.text).results ?? []; } catch { /* mismatch below */ }
-  his.forEach((r, i) => { const v = verdicts[i]; if (!(back[i] && v?.same === true && v.score >= ctx.backPassScore)) { r.ok = false; r.reasons.push(`back-translation mismatch (score ${v?.score})`); } });
+  his.forEach((r, i) => { const v = verdicts[i]; if (!(back[i] && v?.same === true && v.score >= ctx.backPassScore)) { r.ok = false; r.reasons.push(`back-translation mismatch (score ${v?.score})`);
+    // 12 Dec 2026: the Hindi meaning is fixed (published short word), so the revision gets a clear target for the English
+    // (before this, about 85 a day failed here twice, because the reviser only saw a score)
+    if (back[i]) r.reasons.push(`the fixed Hindi meaning, put back into English, reads: "${String(back[i]).slice(0, 300)}". Rewrite field_meaning_en to say the same thing as this, no more and no less (it may be worded better)`); } });
 
   for (const r of live()) Object.assign(r.word, { source_url: r.url, written_by: `${r.row.service}/${r.row.model}`, checked_by: r.checkers, checked_at: today() });
   return res;
@@ -158,17 +165,20 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
   const taxonomy = readJson(P.taxonomy), settings = readJson(P.settings);
   const domain = taxonomy.domains.find((d) => d.id === domainId), sub = domain?.subtopics.find((s) => s.id === subId);
   if (!sub) throw new Error(`unknown domain/subtopic ${domainId}/${subId}`);
-  const tries = readJson(TRIES, {}), why = readJson(WHY, {});
+  const tries = readJson(TRIES, {}), why = readJson(WHY, {}), pending = readJson(PENDING, {});
+  const fresh = (p) => p?.e && p.row?.company && (Date.now() - Date.parse(p.at ?? 0)) / 86400000 <= PENDING_DAYS;
   const todo = shortWords(domainId, subId, tries).slice(0, max);
   const ctx = { taxonomy, domain, sub, sources: new Map(), passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
   const results = [];
   const fail = (w, reason, counts = true) => {
-    if (counts) { tries[w.id] = (tries[w.id] ?? 0) + 1; why[w.id] = String(reason).slice(0, 200); }
+    if (counts) { tries[w.id] = (tries[w.id] ?? 0) + 1; why[w.id] = String(reason).slice(0, 200); delete pending[w.id]; }
     results.push({ term: w.term, status: "failed", reason });
     if (!dry) ledgerAppend({ kind: "expand", outcome: "failed", domain: domainId, subtopic: subId, term: w.term, reason });
   };
-  const save = () => { if (!dry) { writeJson(TRIES, tries); writeJson(WHY, why); } };
+  const save = () => { if (!dry) { writeJson(TRIES, tries); writeJson(WHY, why); writeJson(PENDING, pending); } };
+  const keep = (x, e, row) => { pending[x.w.id] = { e, row: { service: row.service, model: row.model, company: row.company }, at: pending[x.w.id]?.at ?? new Date().toISOString() }; };
   const publish = (r, x, revised) => {
+    delete pending[x.w.id];
     r.word.created_at = x.w.created_at ?? r.word.created_at; // the word is not new; only its detail is
     r.word.related = resolveRelated(r.word.related, { domain: domainId, sub: subId, selfId: x.w.id, write: !dry });
     if (!dry) { saveWord(r.word); ledgerAppend({ kind: "expand", outcome: "expanded", domain: domainId, subtopic: subId, term: x.w.term, revised }); }
@@ -189,13 +199,17 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
       if (!ready.length) continue;
 
       const first = Object.assign(() => "", { bad: noteBad });
-      const { out, lost } = await writeAll(pool, domain, sub, ready, batch, first);
+      // entries already written in an earlier run (they only waited for a checker) are not written again
+      const kept = ready.filter((x) => fresh(pending[x.w.id])).map((x) => ({ x, e: pending[x.w.id].e, row: pending[x.w.id].row }));
+      const toWrite = ready.filter((x) => !kept.some((k) => k.x === x));
+      const { out: written, lost } = toWrite.length ? await writeAll(pool, domain, sub, toWrite, batch, first) : { out: [], lost: [] };
+      const out = [...kept, ...written];
       for (const l of lost) fail(l.x.w, l.reason, !l.writerTrouble); // writer trouble is not the word's fault
       if (!out.length) { save(); continue; }
 
       const checked = await checkGroup(pool, out, ctx);
       const again = [];
-      checked.forEach((r, k) => (r.ok ? publish(r, out[k].x, false) : r.waiting ? waiting(out[k].x.w) : again.push({ x: out[k].x, e: out[k].e, reasons: r.reasons })));
+      checked.forEach((r, k) => (r.ok ? publish(r, out[k].x, false) : r.waiting ? (keep(out[k].x, out[k].e, out[k].row), waiting(out[k].x.w)) : again.push({ x: out[k].x, e: out[k].e, reasons: r.reasons })));
       save(); // what is known is kept at once: a run cut off later loses nothing of this group
       // no checker left at all: writing more groups would only spend the writers' limits on words that cannot be checked today
       if (checked.every((r) => r.waiting && r.reasons.includes("no checker available now"))) throw new Error("no model available for checker (the group waits)");
