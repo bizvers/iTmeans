@@ -1,0 +1,260 @@
+{
+  "keepFailed": false,
+  "entries": [
+    {
+      "id": "w-6qum3xfz",
+      "term": "Active learning (machine learning)",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सक्रिय रूप से ज्ञान प्राप्त करना (मशीन द्वारा सीखना)",
+        "en": "gaining knowledge actively (learning by machine)"
+      },
+      "field_meaning_en": "In Active learning, the model learns by selecting data.",
+      "effect": {
+        "hi": "यह मॉडल के प्रशिक्षण समय और आवश्यक लेबल वाले डेटा की मात्रा को कम करता है।",
+        "en": "It reduces the model training time and the amount of required labeled data."
+      },
+      "effect_flow": [
+        {
+          "hi": "मॉडल अनलेबल डेटा की समीक्षा करता है।",
+          "en": "The model reviews unlabeled data."
+        },
+        {
+          "hi": "मॉडल सबसे अनिश्चित डेटा बिंदुओं को चुनता है।",
+          "en": "The model selects the most uncertain data points."
+        },
+        {
+          "hi": "मानव विशेषज्ञ केवल चुने हुए डेटा को लेबल करते हैं।",
+          "en": "Human experts label only the selected data."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग legal e-Discovery में प्रासंगिक दस्तावेज़ों को तेज़ी से खोजने के लिए किया जाता है।",
+        "en": "It is used in legal e-Discovery to find relevant documents quickly."
+      },
+      "example": {
+        "hi": "एक e-Discovery सॉफ्टवेयर ने वकील से केवल उन अनुच्छेदों की समीक्षा करने को कहा जहाँ भ्रम सबसे अधिक था।",
+        "en": "An e-Discovery software asked the lawyer to review only those clauses where confusion was highest."
+      },
+      "caution": {
+        "hi": "यदि शुरुआती चुना गया डेटा गलत है, तो मॉडल गलत निष्कर्ष सीख सकता है।",
+        "en": "If the initial selected data is wrong, the model may learn incorrect conclusions."
+      },
+      "related": [
+        "Technology Assisted Review",
+        "Supervised learning",
+        "e-Discovery",
+        "Machine learning"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-yhe9sucv",
+      "term": "Adversarial machine learning",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "विरोधी या शत्रुतापूर्ण मशीन शिक्षण",
+        "en": "adversarial or hostile machine learning"
+      },
+      "field_meaning_en": "Changing data to deceive an AI model.",
+      "effect": {
+        "hi": "AI सिस्टम गलत निर्णय या वर्गीकरण करने लगता है।",
+        "en": "The AI system starts making incorrect decisions or classifications."
+      },
+      "effect_flow": [
+        {
+          "hi": "हमलावर डेटा में सूक्ष्म बदलाव करता है।",
+          "en": "An attacker makes subtle changes to the data."
+        },
+        {
+          "hi": "AI मॉडल इन बदलावों का सही पता नहीं लगा पाता।",
+          "en": "The AI model fails to correctly detect these changes."
+        },
+        {
+          "hi": "मॉडल गलत या हानिकारक आउटपुट देता है।",
+          "en": "The model produces an incorrect or harmful output."
+        }
+      ],
+      "usage": {
+        "hi": "AI सुरक्षा और कानूनी डेटा की सुरक्षा जांचने में इसका उपयोग होता है।",
+        "en": "It is used in testing AI security and safeguarding legal data."
+      },
+      "example": {
+        "hi": "दस्तावेज़ में अदृश्य पाठ जोड़कर जालसाज़ ने AI अनुबंध समीक्षा को धोखा दिया।",
+        "en": "A fraudster tricked the AI contract review by adding invisible text to the document."
+      },
+      "caution": {
+        "hi": "सुरक्षा परीक्षण न करने पर AI आधारित कानूनी प्रणालियों में हेरफेर किया जा सकता है।",
+        "en": "Without security testing, AI-based legal systems can be manipulated."
+      },
+      "related": [
+        "Algorithmic bias",
+        "AI ethics",
+        "Data poisoning",
+        "Model robustness"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-dg9kh7t9",
+      "term": "AI alignment",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "कृत्रिम बुद्धिमत्ता को एक सीध या सामंजस्य में लाना",
+        "en": "bringing artificial intelligence into alignment or harmony"
+      },
+      "field_meaning_en": "Making AI systems aligned with human values.",
+      "effect": {
+        "hi": "AI सिस्टम बिना नुकसान पहुंचाए मानवीय कानूनी और नैतिक दिशानिर्देशों का पालन करते हैं।",
+        "en": "AI systems follow human legal and ethical guidelines without causing harm."
+      },
+      "effect_flow": [
+        {
+          "hi": "मानवीय मूल्यों और नियमों को निर्धारित किया जाता है।",
+          "en": "Human values and rules are defined."
+        },
+        {
+          "hi": "इन नियमों को AI के प्रशिक्षण में शामिल किया जाता है।",
+          "en": "These rules are integrated into AI training."
+        },
+        {
+          "hi": "AI सुरक्षित और निष्पक्ष परिणाम प्रदान करता है।",
+          "en": "The AI provides safe and fair outcomes."
+        }
+      ],
+      "usage": {
+        "hi": "कानूनी निर्णयों में सहायता करने वाले AI टूल के विकास में इसका उपयोग होता है।",
+        "en": "It is used in developing AI tools that assist in judicial decision-making."
+      },
+      "example": {
+        "hi": "डेवलपर्स ने यह सुनिश्चित किया कि AI जमानत अनुशंसा टूल भेदभाव रहित हो।",
+        "en": "Developers ensured that the AI bail recommendation tool was free from bias."
+      },
+      "caution": {
+        "hi": "मानवीय मूल्यों की गलत व्याख्या से AI खतरनाक या अनुचित व्यवहार कर सकता है।",
+        "en": "Misinterpretation of human values can cause AI to behave hazardously or unfairly."
+      },
+      "related": [
+        "Algorithmic accountability",
+        "AI ethics",
+        "Explainable AI",
+        "Algorithmic bias"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-i9jzed6w",
+      "term": "Akoma Ntoso",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अकान भाषा में 'जुड़े हुए दिल' (संसदीय और कानूनी दस्तावेज़ों का प्रारूप)",
+        "en": "'linked hearts' in Akan language (format for parliamentary and legal documents)"
+      },
+      "field_meaning_en": "An XML standard for legal documents.",
+      "effect": {
+        "hi": "विभिन्न देशों के कानूनी दस्तावेज़ों का आदान-प्रदान और डिजिटल प्रसंस्करण आसान हो जाता है।",
+        "en": "Exchange and digital processing of legal documents across different countries becomes easy."
+      },
+      "effect_flow": [
+        {
+          "hi": "कानूनी दस्तावेज़ को मानक प्रारूप में टैग किया जाता है।",
+          "en": "The legal document is tagged in a standard format."
+        },
+        {
+          "hi": "सॉफ्टवेयर दस्तावेज़ की संरचना को स्वचालित रूप से समझता है।",
+          "en": "Software automatically understands the document structure."
+        },
+        {
+          "hi": "विभिन्न प्रणालियां दस्तावेज़ को आसानी से साझा करती हैं।",
+          "en": "Different systems share the document seamlessly."
+        }
+      ],
+      "usage": {
+        "hi": "ई-विधानसभा और डिजिटल अदालतों में दस्तावेज़ मानकीकरण के लिए इसका उपयोग किया जाता है।",
+        "en": "It is used for document standardization in digital parliaments and e-courts."
+      },
+      "example": {
+        "hi": "संसद ने अपने नए कानूनों को ऑनलाइन प्रकाशित करने के लिए Akoma Ntoso प्रारूप का उपयोग किया।",
+        "en": "Parliament used the Akoma Ntoso format to publish its new laws online."
+      },
+      "caution": {
+        "hi": "गलत XML टैगिंग से कानूनी दस्तावेज़ों की खोज और विश्लेषण में त्रुटियां आ सकती हैं।",
+        "en": "Incorrect XML tagging can lead to errors in legal document searching and analysis."
+      },
+      "related": [
+        "Legal tech",
+        "Open data",
+        "Metadata",
+        "e-Courts"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-cqugvumz",
+      "term": "Algorithmic accountability",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एल्गोरिदम का उत्तरदायित्व या जवाबदेही",
+        "en": "responsibility or accountability of an algorithm"
+      },
+      "field_meaning_en": "Measuring the accountability of AI systems.",
+      "effect": {
+        "hi": "AI द्वारा लिए गए निर्णयों की ऑडिटिंग और पारदर्शिता संभव होती है।",
+        "en": "Auditing and transparency of decisions made by AI become possible."
+      },
+      "effect_flow": [
+        {
+          "hi": "AI मॉडल के निर्णयों का रिकॉर्ड रखा जाता है।",
+          "en": "Decisions of the AI model are recorded."
+        },
+        {
+          "hi": "विशेषज्ञ मॉडल की निष्पक्षता और सटीकता की जांच करते हैं।",
+          "en": "Experts check the model for fairness and accuracy."
+        },
+        {
+          "hi": "गलत निर्णय होने पर जवाबदेही तय की जाती है।",
+          "en": "Responsibility is fixed if wrong decisions occur."
+        }
+      ],
+      "usage": {
+        "hi": "सरकारी और न्यायिक AI प्रणालियों के नियमन में इसका उपयोग होता है।",
+        "en": "It is used in regulating government and judicial AI systems."
+      },
+      "example": {
+        "hi": "अदालत ने पुलिस द्वारा उपयोग किए जाने वाले चेहरे की पहचान वाले AI सिस्टम की जवाबदेही की समीक्षा की।",
+        "en": "The court reviewed the accountability of the facial recognition AI system used by the police."
+      },
+      "caution": {
+        "hi": "पारदर्शिता की कमी होने पर AI के गलत फैसलों को चुनौती देना कठिन हो जाता है।",
+        "en": "Without transparency, it becomes difficult to challenge incorrect AI decisions."
+      },
+      "related": [
+        "AI alignment",
+        "Explainable AI",
+        "Algorithmic bias",
+        "AI ethics"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    }
+  ]
+}
