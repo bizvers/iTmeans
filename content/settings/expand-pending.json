@@ -1,1 +1,271 @@
-{}
+{
+  "w-h7edfd8c": {
+    "e": {
+      "term": "Web Storage API",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वेब पर डेटा रखने का इंटरफ़ेस",
+        "en": "An interface for keeping data on the web"
+      },
+      "field_meaning_en": "An API to keep data locally in the browser.",
+      "effect": {
+        "hi": "ब्राउज़र बंद होने के बाद भी डेटा सुरक्षित रहता है।",
+        "en": "Data remains secure even after the browser is closed."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा को ब्राउज़र में लिखा जाता है।",
+          "en": "Data is written into the browser."
+        },
+        {
+          "hi": "ब्राउज़र इसे डिस्क पर सहेजता है।",
+          "en": "The browser saves it on the disk."
+        },
+        {
+          "hi": "अगली बार खोलने पर डेटा लोड होता है।",
+          "en": "Data loads upon the next opening."
+        }
+      ],
+      "usage": {
+        "hi": "उपयोगकर्ता की प्राथमिकताओं को याद रखने के लिए।",
+        "en": "To remember user preferences."
+      },
+      "example": {
+        "hi": "डार्क मोड की सेटिंग को याद रखना।",
+        "en": "Remembering the dark mode setting."
+      },
+      "caution": {
+        "hi": "संवेदनशील जानकारी को इसमें न रखें।",
+        "en": "Do not store sensitive information in it."
+      },
+      "related": [
+        "Cookies",
+        "IndexedDB",
+        "SessionStorage",
+        "LocalStorage"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-12T23:05:34.159Z"
+  },
+  "w-qqhppe9c": {
+    "e": {
+      "term": "Wide-column store",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "चौड़े कॉलम वाला भंडारण",
+        "en": "Storage with wide columns"
+      },
+      "field_meaning_en": "It is a type of NoSQL database.",
+      "effect": {
+        "hi": "बड़ी मात्रा में डेटा को तेजी से पढ़ा जा सकता है।",
+        "en": "Large amounts of data can be read quickly."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा को कॉलम के रूप में व्यवस्थित किया जाता है।",
+          "en": "Data is organized as columns."
+        },
+        {
+          "hi": "संबंधित कॉलम एक साथ स्टोर होते हैं।",
+          "en": "Related columns are stored together."
+        },
+        {
+          "hi": "क्वेरी के दौरान कम डेटा पढ़ना पड़ता है।",
+          "en": "Less data needs to be read during queries."
+        }
+      ],
+      "usage": {
+        "hi": "बड़े पैमाने पर डेटा विश्लेषण के लिए।",
+        "en": "For large-scale data analysis."
+      },
+      "example": {
+        "hi": "उपयोगकर्ता के व्यवहार का लॉग रखना।",
+        "en": "Keeping a log of user behavior."
+      },
+      "caution": {
+        "hi": "जटिल संबंधों वाले डेटा के लिए यह उपयुक्त नहीं है।",
+        "en": "It is not suitable for data with complex relationships."
+      },
+      "related": [
+        "NoSQL",
+        "Cassandra",
+        "HBase",
+        "Key-value store"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-12T23:05:34.159Z"
+  },
+  "w-m3bwxezx": {
+    "e": {
+      "term": "Wikibase",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "विकि का आधार",
+        "en": "a base for wiki"
+      },
+      "field_meaning_en": "A software that stores structured data.",
+      "effect": {
+        "hi": "सभी विकि परियोजनाओं में संरचित डेटा साझा करने की अनुमति देता है",
+        "en": "Allows sharing structured data across multiple wiki projects"
+      },
+      "effect_flow": [
+        {
+          "hi": "विकिबेस स्थापित किया जाता है",
+          "en": "Wikibase is set up"
+        },
+        {
+          "hi": "संरचित डेटा जोड़ा जाता है",
+          "en": "Structured data is added"
+        },
+        {
+          "hi": "सभी जुड़ी विकि पर उपलब्ध होता है",
+          "en": "Becomes available to all connected wikis"
+        }
+      ],
+      "usage": {
+        "hi": "बड़ी विकि परियोजनाओं में संरचित डेटा प्रबंधन के लिए",
+        "en": "For structured data management in large wiki projects"
+      },
+      "example": {
+        "hi": "एक समाचार वेबसाइट विकिबेस का उपयोग करके भाषा संस्करणों के बीच संरचित डेटा संग्रहीत करती है पुन: उपयोग के लिए",
+        "en": "A news website uses Wikibase to store structured data that can be reused across language versions"
+      },
+      "caution": {
+        "hi": "विकिबेस और विकिडेटा को एक समझना, क्योंकि ये संबंधित लेकिन अलग-अलग उपकरण हैं",
+        "en": "Mistaking Wikibase for Wikidata, as they are related but distinct tools"
+      },
+      "related": [
+        "Wikidata",
+        "MediaWiki",
+        "Linked Data"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-12T23:05:34.159Z"
+  },
+  "w-qunv3ji8": {
+    "e": {
+      "term": "WiredTiger",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "तारों वाला tiger",
+        "en": "a tiger with wires"
+      },
+      "field_meaning_en": "MongoDB's storage engine.",
+      "effect": {
+        "hi": "डेटा संग्रहण और पुनर्प्राप्ति की विधि बदल जाती है",
+        "en": "The method of data storage and retrieval changes"
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा WiredTiger इंजन में लिखा जाता है",
+          "en": "Data is written into the WiredTiger engine"
+        },
+        {
+          "hi": "डेटा फ़ाइल्स में संग्रहीत किया जाता है",
+          "en": "Data is stored in files"
+        },
+        {
+          "hi": "डेटा आवश्यकता अनुसार पुनर्प्राप्त किया जाता है",
+          "en": "Data is retrieved as needed"
+        }
+      ],
+      "usage": {
+        "hi": "MongoDB डेटाबेस के लिए स्टोरेज इंजन के रूप में",
+        "en": "As the storage engine for MongoDB databases"
+      },
+      "example": {
+        "hi": "एक डेवलपर MongoDB डेटाबेस सेटअप करते समय WiredTiger चुनता है बेहतर प्रदर्शन के लिए",
+        "en": "A developer chooses WiredTiger when setting up a MongoDB database for better performance"
+      },
+      "caution": {
+        "hi": "समझना कि WiredTiger इकलौता स्टोरेज इंजन है, जबकि MongoDB InMemory भी समर्थन करता है",
+        "en": "Assuming WiredTiger is the only storage engine, when MongoDB supports InMemory too"
+      },
+      "related": [
+        "MongoDB",
+        "InMemory",
+        "RocksDB"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-12T23:05:34.159Z"
+  },
+  "w-ge5vnpbt": {
+    "e": {
+      "term": "Workload",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "काम का बोझ",
+        "en": "the amount of work that has to be done"
+      },
+      "field_meaning_en": "The total load or work placed on the system.",
+      "effect": {
+        "hi": "अधिक वर्कलोड प्रतिक्रिया समय को धीमा कर सकता है और संसाधन उपयोग बढ़ा सकता है।",
+        "en": "Higher workload can slow response time and increase resource usage."
+      },
+      "effect_flow": [
+        {
+          "hi": "अनुरोध आते हैं और वर्कलोड बढ़ाते हैं।",
+          "en": "Requests arrive and increase workload."
+        },
+        {
+          "hi": "सिस्टम अधिक CPU और मेमोरी आवंटित करता है।",
+          "en": "System allocates more CPU and memory."
+        },
+        {
+          "hi": "क्षमता पार होने पर प्रदर्शन गिरता है।",
+          "en": "Performance drops when capacity is exceeded."
+        }
+      ],
+      "usage": {
+        "hi": "डेटाबेस सर्वर के प्रदर्शन की निगरानी करते समय उपयोग किया जाता है।",
+        "en": "Used when monitoring database server performance."
+      },
+      "example": {
+        "hi": "सेल के दौरान, डेटाबेस वर्कलोड दोगुना हो गया।",
+        "en": "During the sale, the database workload doubled."
+      },
+      "caution": {
+        "hi": "वर्कलोड स्पाइक्स को नज़रअंदाज़ करने से आउटेज हो सकते हैं।",
+        "en": "Ignoring workload spikes can cause outages."
+      },
+      "related": [
+        "Query",
+        "Index",
+        "Transaction",
+        "Connection pool",
+        "Throughput"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-12T23:05:34.159Z"
+  }
+}
