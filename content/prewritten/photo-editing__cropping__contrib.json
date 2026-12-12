@@ -1,0 +1,105 @@
+{
+  "keepFailed": false,
+  "entries": [
+    {
+      "id": "w-ka88hq2k",
+      "term": "Computer vision",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "कंप्यूटर की दृष्टि या देखने की क्षमता",
+        "en": "the vision or ability to see of a computer"
+      },
+      "field_meaning_en": "Auto-cropping by recognizing objects in the image.",
+      "effect": {
+        "hi": "सॉफ्टवेयर मुख्य विषय की पहचान करके फोटो को अपने आप क्रॉप कर देता है।",
+        "en": "The software automatically crops the photo by identifying the main subject."
+      },
+      "effect_flow": [
+        {
+          "hi": "इमेज पिक्सल का विश्लेषण करना।",
+          "en": "Analyze image pixels."
+        },
+        {
+          "hi": "मुख्य विषय और आकृतियों को पहचानना।",
+          "en": "Detect the main subject and shapes."
+        },
+        {
+          "hi": "विषय के चारों ओर उपयुक्त क्रॉप फ्रेम लागू करना।",
+          "en": "Apply appropriate crop frame around the subject."
+        }
+      ],
+      "usage": {
+        "hi": "स्मार्टफोन गैलरी और ऑटोमेटेड फोटो एडिटिंग ऐप्स में उपयोग होता है।",
+        "en": "Used in smartphone galleries and automated photo editing apps."
+      },
+      "example": {
+        "hi": "ऐप ने कंप्यूटर विजन का उपयोग करके चेहरे को केंद्र में रखकर फोटो क्रॉप कर दी।",
+        "en": "The app cropped the photo keeping the face in the center using computer vision."
+      },
+      "caution": {
+        "hi": "यह कभी-कभी मुख्य विषय की गलत पहचान करके अवांछित हिस्सा क्रॉप कर सकता है।",
+        "en": "It may sometimes misidentify the main subject and crop the unwanted part."
+      },
+      "related": [
+        "Smart crop",
+        "Subject detection",
+        "Aspect ratio"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-u5bszm3x",
+      "term": "Contact sheet",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "संपर्क की शीट",
+        "en": "a sheet of contact"
+      },
+      "field_meaning_en": "A sheet of small versions of photos.",
+      "effect": {
+        "hi": "एक ही जगह पर कई तस्वीरों का संक्षिप्त रूप दिखाई देता है, जिससे तुलना करना आसान हो जाता है।",
+        "en": "Provides a quick view of multiple photos in one place, making comparison easy."
+      },
+      "effect_flow": [
+        {
+          "hi": "कई फोटो को एक साथ चुनना।",
+          "en": "Select multiple photos together."
+        },
+        {
+          "hi": "ग्रिड लेआउट में छोटे थंबनेल बनाना।",
+          "en": "Generate small thumbnails in a grid layout."
+        },
+        {
+          "hi": "समीक्षा और क्रॉपिंग का फैसला करने के लिए पेज प्रिंट करना।",
+          "en": "Print the page to review and decide cropping."
+        }
+      ],
+      "usage": {
+        "hi": "फोटोग्राफी प्रोजेक्ट में बेस्ट फोटो चुनने और फ्रेमिंग तय करने के लिए इस्तेमाल होता है।",
+        "en": "Used in photography projects to select best photos and decide framing."
+      },
+      "example": {
+        "hi": "फोटोग्राफर ने फोटो क्रॉप करने से पहले क्लाइंट को चुनने के लिए कॉन्टैक्ट शीट भेजी।",
+        "en": "The photographer sent a contact sheet to the client for selection before cropping photos."
+      },
+      "caution": {
+        "hi": "तस्वीरें बहुत छोटी होने के कारण फोकस और शार्पनेस की कमी का पता नहीं चल पाता।",
+        "en": "Lack of focus and sharpness may be missed because the images are very small."
+      },
+      "related": [
+        "Thumbnail",
+        "Batch processing",
+        "Proof sheet"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    }
+  ]
+}
