@@ -1558,3 +1558,6 @@
 {"t":"2026-12-12T20:18:53.904Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"UNNEST","reason":"Hindi field meaning contains typo 'अरे' instead of 'एरे', making it incorrect."}
 {"t":"2026-12-12T20:18:54.504Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"Unnormalized form","revised":true}
 {"t":"2026-12-12T20:20:06.340Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-12T20:20:10.114Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-12T20:20:11.423Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-12T20:20:13.481Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"Hindi field_meaning uses English term, circular definition."}
