@@ -1049,3 +1049,6 @@
 {"t":"2026-12-12T12:22:02.086Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Query (SQL)"}
 {"t":"2026-12-12T12:22:02.086Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"database","term":"Query by example"}
 {"t":"2026-12-12T12:23:30.428Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-12T12:23:35.062Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-12T12:23:36.852Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-12T12:23:37.314Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"failed","term":"Progressive enhancement","reason":"The Hindi field_meaning is circular and tautological ('Progressive enhancement is progressive enhancement'), failing to explain the concept in Hindi as required."}
