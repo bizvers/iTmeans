@@ -1,0 +1,44 @@
+# Relay (12 Dec 2026, user: "सुचारू रूप से काम चलता रहे"). GitHub's timers skip for hours (10-11 Dec: gaps of 5-6 hours), and a
+# word run that ended because the free limits were used up does not start the next one, so nothing ran again after the limits
+# came back. This relay does not depend on the timer: it stays awake for about 5.5 hours, and once an hour starts a word run if
+# none is going; then it hands over to a new relay. No AI, no content change. The timer below is only a spare start in case the
+# hand-over chain ever breaks. The repo is public, so these waiting minutes cost nothing.
+name: relay
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "41 */3 * * *"
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: relay # one relay at a time; a spare start waits behind the running one
+  cancel-in-progress: false
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Once an hour for about 5.5 hours, start a word run if none is going
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CYCLE_ENABLED: ${{ vars.CYCLE_ENABLED }}
+        run: |
+          END=$(( $(date +%s) + 330 * 60 ))
+          while [ "$(date +%s)" -lt "$END" ]; do
+            if [ "$CYCLE_ENABLED" != "true" ]; then echo "$(date -u +%H:%M) CYCLE_ENABLED is not true: nothing started"
+            else
+              BUSY=$(gh run list --workflow hourly-cycle.yml --limit 10 --json status -q '[.[] | select(.status != "completed")] | length' || echo 1)
+              if [ "$BUSY" = "0" ]; then gh workflow run hourly-cycle.yml --ref main && echo "$(date -u +%H:%M) no word run going: started one"
+              else echo "$(date -u +%H:%M) a word run is going or waiting: nothing to do"; fi
+            fi
+            LEFT=$(( END - $(date +%s) ))
+            [ "$LEFT" -gt 3600 ] && sleep 3600 || { [ "$LEFT" -gt 0 ] && sleep "$LEFT"; break; }
+          done
+      - name: Hand over to the next relay
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run relay.yml --ref main || echo "could not start the next relay; the spare timer starts one"
