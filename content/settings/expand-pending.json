@@ -1,1 +1,809 @@
-{}
+{
+  "w-naj3n58j": {
+    "e": {
+      "term": "Resource allocation",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "संसाधनों का वितरण या आवंटन",
+        "en": "the distribution or assignment of resources"
+      },
+      "field_meaning_en": "Distributing cloud resources.",
+      "effect": {
+        "hi": "एप्लिकेशन को जरूरत के अनुसार सर्वर क्षमता मिलती है।",
+        "en": "The application gets server capacity according to its need."
+      },
+      "effect_flow": [
+        {
+          "hi": "सिस्टम मांग का आकलन करता है।",
+          "en": "The system assesses the demand."
+        },
+        {
+          "hi": "उपलब्ध सर्वर क्षमता जांची जाती है।",
+          "en": "Available server capacity is checked."
+        },
+        {
+          "hi": "जरूरत के अनुसार संसाधन आवंटित किए जाते हैं।",
+          "en": "Resources are assigned as needed."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड सर्वर पर नए ऐप्स डिप्लॉय करते समय इसका उपयोग होता है।",
+        "en": "It is used when deploying new apps on cloud servers."
+      },
+      "example": {
+        "hi": "क्लाउड प्लेटफॉर्म ने हमारी वेबसाइट के लिए अतिरिक्त रैम और सीपीयू आवंटित किया।",
+        "en": "The cloud platform allocated extra RAM and CPU for our website."
+      },
+      "caution": {
+        "hi": "गलत आवंटन से या तो संसाधन बर्बाद होते हैं या ऐप धीमा हो जाता है।",
+        "en": "Wrong allocation either wastes resources or slows down the app."
+      },
+      "related": [
+        "Auto scaling",
+        "Load balancing",
+        "Virtual machine"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:39:52.031Z"
+  },
+  "w-czham3gp": {
+    "e": {
+      "term": "Resource contention",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "संसाधनों के लिए विवाद या खिंचाव",
+        "en": "dispute or tension for resources"
+      },
+      "field_meaning_en": "Multiple processes fighting for the same resource.",
+      "effect": {
+        "hi": "सिस्टम की गति धीमी हो जाती है और प्रोसेसिंग में देरी होती है।",
+        "en": "System speed slows down and processing gets delayed."
+      },
+      "effect_flow": [
+        {
+          "hi": "कई प्रोसेस एक ही समय पर एक ही रिसोर्स की मांग करते हैं।",
+          "en": "Multiple processes request the same resource at the same time."
+        },
+        {
+          "hi": "रिसोर्स सीमित होने के कारण कतार बन जाती है।",
+          "en": "A queue forms because the resource is limited."
+        },
+        {
+          "hi": "प्रोसेस को रिसोर्स मिलने का इंतजार करना पड़ता है।",
+          "en": "Processes have to wait to get the resource."
+        }
+      ],
+      "usage": {
+        "hi": "हाई-ट्रैफिक क्लाउड सर्वर की मॉनिटरिंग और डिबगिंग के दौरान इसे देखा जाता है।",
+        "en": "It is observed during the monitoring and debugging of high-traffic cloud servers."
+      },
+      "example": {
+        "hi": "दो वर्चुअल मशीनों द्वारा एक ही स्टोरेज डिस्क का उपयोग करने पर रिसोर्स कॉन्टेन्शन हुआ।",
+        "en": "Resource contention occurred when two virtual machines used the same storage disk."
+      },
+      "caution": {
+        "hi": "इसे नजरअंदाज करने से एप्लिकेशन क्रैश हो सकता है।",
+        "en": "Ignoring this can cause the application to crash."
+      },
+      "related": [
+        "Resource allocation",
+        "Virtualization",
+        "CPU throttling"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:39:52.031Z"
+  },
+  "w-uk4ffeda": {
+    "e": {
+      "term": "Secure Shell",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सुरक्षित आवरण",
+        "en": "A protected outer layer or casing."
+      },
+      "field_meaning_en": "Secure remote login protocol.",
+      "effect": {
+        "hi": "सर्वर तक सुरक्षित पहुँच मिलती है।",
+        "en": "Secure access to the server is obtained."
+      },
+      "effect_flow": [
+        {
+          "hi": "क्लाइंट कनेक्शन का अनुरोध करता है।",
+          "en": "The client requests a connection."
+        },
+        {
+          "hi": "डेटा एन्क्रिप्ट किया जाता है।",
+          "en": "Data is encrypted."
+        },
+        {
+          "hi": "सर्वर कमांड निष्पादित करता है।",
+          "en": "The server executes commands."
+        }
+      ],
+      "usage": {
+        "hi": "रिमोट सर्वर को प्रबंधित करने के लिए उपयोग किया जाता है।",
+        "en": "Used to manage remote servers."
+      },
+      "example": {
+        "hi": "डेवलपर अपने लैपटॉप से क्लाउड सर्वर में लॉग इन करता है।",
+        "en": "The developer logs into the cloud server from their laptop."
+      },
+      "caution": {
+        "hi": "कमजोर पासवर्ड का उपयोग करना जोखिम भरा है।",
+        "en": "Using weak passwords is risky."
+      },
+      "related": [
+        "Virtual Private Server",
+        "Public Key Infrastructure",
+        "Firewall"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:39:52.031Z"
+  },
+  "w-9asgt4s4": {
+    "e": {
+      "term": "Service-level agreement",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सेवा-स्तर का समझौता",
+        "en": "An agreement regarding the level of service."
+      },
+      "field_meaning_en": "This is an official contract of service quality.",
+      "effect": {
+        "hi": "सेवा प्रदाता की जवाबदेही तय होती है।",
+        "en": "The accountability of the service provider is fixed."
+      },
+      "effect_flow": [
+        {
+          "hi": "दोनों पक्ष शर्तों पर सहमत होते हैं।",
+          "en": "Both parties agree on terms."
+        },
+        {
+          "hi": "प्रदर्शन के मानक निर्धारित किए जाते हैं।",
+          "en": "Performance standards are set."
+        },
+        {
+          "hi": "अनुपालन की निगरानी की जाती है।",
+          "en": "Compliance is monitored."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड होस्टिंग सेवाओं के लिए अनुबंध करते समय।",
+        "en": "When contracting for cloud hosting services."
+      },
+      "example": {
+        "hi": "कंपनी क्लाउड प्रदाता के साथ अपटाइम की गारंटी पर हस्ताक्षर करती है।",
+        "en": "The company signs a contract with the cloud provider for uptime guarantees."
+      },
+      "caution": {
+        "hi": "अस्पष्ट शर्तों को नजरअंदाज करना महंगा पड़ सकता है।",
+        "en": "Ignoring vague terms can be costly."
+      },
+      "related": [
+        "Cloud Availability",
+        "Latency",
+        "Data Redundancy"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:39:52.031Z"
+  },
+  "w-fmd5vhnz": {
+    "e": {
+      "term": "Service-oriented architecture",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सेवा-उन्मुख वास्तुकला",
+        "en": "a service-oriented structure or design of a system"
+      },
+      "field_meaning_en": "A software design model that connects services.",
+      "effect": {
+        "hi": "अलग-अलग सिस्टम एक दूसरे के साथ आसानी से बात करते हैं और नई ऐप्स जल्दी बनती हैं।",
+        "en": "Different systems easily talk with each other and new apps are built quickly."
+      },
+      "effect_flow": [
+        {
+          "hi": "बड़ी ऐप्स को छोटी स्वतंत्र सेवाओं में बांटा जाता है।",
+          "en": "Large apps are split into small independent services."
+        },
+        {
+          "hi": "ये सेवाएं नेटवर्क के माध्यम से आपस में संदेश भेजती हैं।",
+          "en": "These services send messages to each other over a network."
+        },
+        {
+          "hi": "जरूरत पड़ने पर नए फीचर्स को तेजी से जोड़ा जाता है।",
+          "en": "New features are quickly added when needed."
+        }
+      ],
+      "usage": {
+        "hi": "माइक्रोसर्विस ऐप्स और बड़े एंटरप्राइजेज सिस्टम बनाते समय इसका उपयोग किया जाता है।",
+        "en": "It is used when building microservice apps and large enterprise systems."
+      },
+      "example": {
+        "hi": "एक ऑनलाइन स्टोर भुगतान सेवा और शिपिंग सेवा को जोड़कर पूरा आर्डर प्रोसेस पूरा करता है।",
+        "en": "An online store connects the payment service and the shipping service to complete the order process."
+      },
+      "caution": {
+        "hi": "गलत डिजाइन से सिस्टम की जटिलता और नेटवर्क की देरी बहुत बढ़ जाती है।",
+        "en": "Poor design greatly increases system complexity and network latency."
+      },
+      "related": [
+        "Microservices",
+        "API gateway",
+        "RESTful API"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:39:52.032Z"
+  },
+  "w-t6k2ctx5": {
+    "e": {
+      "term": "Shared resource",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बांटा गया साधन",
+        "en": "A distributed or divided asset"
+      },
+      "field_meaning_en": "Resources shared by multiple users.",
+      "effect": {
+        "hi": "लागत में कमी आती है।",
+        "en": "Cost reduction occurs."
+      },
+      "effect_flow": [
+        {
+          "hi": "बुनियादी ढांचे का उपयोग कई लोग करते हैं।",
+          "en": "Multiple people use the infrastructure."
+        },
+        {
+          "hi": "रखरखाव का खर्च बंट जाता है।",
+          "en": "Maintenance costs get divided."
+        },
+        {
+          "hi": "प्रति उपयोगकर्ता लागत कम हो जाती है।",
+          "en": "Cost per user decreases."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड कंप्यूटिंग में सर्वर स्पेस देते समय।",
+        "en": "When providing server space in cloud computing."
+      },
+      "example": {
+        "hi": "एक ही सर्वर पर कई वेबसाइटें होस्ट करना।",
+        "en": "Hosting multiple websites on a single server."
+      },
+      "caution": {
+        "hi": "एक यूजर की गतिविधि दूसरों को प्रभावित कर सकती है।",
+        "en": "One user's activity can affect others."
+      },
+      "related": [
+        "Virtualization",
+        "Multi-tenancy",
+        "Cloud storage"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:42:31.514Z"
+  },
+  "w-3bmw4dur": {
+    "e": {
+      "term": "TCP",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "संचरण नियंत्रण प्रोटोकॉल",
+        "en": "Transmission control protocol"
+      },
+      "field_meaning_en": "Reliable data transfer protocol.",
+      "effect": {
+        "hi": "डेटा का सही क्रम बना रहता है।",
+        "en": "Correct data order is maintained."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा को छोटे पैकेट में बांटा जाता है।",
+          "en": "Data is divided into small packets."
+        },
+        {
+          "hi": "पैकेट गंतव्य पर फिर से जुड़ते हैं।",
+          "en": "Packets reassemble at the destination."
+        },
+        {
+          "hi": "त्रुटिहीन डेटा प्राप्त होता है।",
+          "en": "Error-free data is received."
+        }
+      ],
+      "usage": {
+        "hi": "इंटरनेट पर डेटा भेजते समय।",
+        "en": "When sending data over the internet."
+      },
+      "example": {
+        "hi": "वेब पेज लोड करते समय डेटा का सही पहुंचना।",
+        "en": "The correct arrival of data while loading a web page."
+      },
+      "caution": {
+        "hi": "धीमी गति के कारण यह रीयल-टाइम वीडियो के लिए भारी हो सकता है।",
+        "en": "It can be heavy for real-time video due to slow speed."
+      },
+      "related": [
+        "IP",
+        "UDP",
+        "Network layer",
+        "Handshake"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:42:31.514Z"
+  },
+  "w-khibchry": {
+    "e": {
+      "term": "TCP ACK",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ट्रांसमिशन कंट्रोल प्रोटोकॉल की पुष्टि",
+        "en": "Transmission Control Protocol acknowledgment"
+      },
+      "field_meaning_en": "TCP acknowledgment packet",
+      "effect": {
+        "hi": "प्राप्तकर्ता डेटा प्राप्ति की पुष्टि करता है, जिससे प्रेषक आगे बढ़ सकता है",
+        "en": "Receiver confirms receipt of data, allowing sender to continue"
+      },
+      "effect_flow": [
+        {
+          "hi": "प्रेषक डेटा खंड भेजता है",
+          "en": "Sender transmits a data segment"
+        },
+        {
+          "hi": "प्राप्तकर्ता खंड प्राप्त करता है और TCP ACK लौटाता है",
+          "en": "Receiver gets the segment and returns a TCP ACK"
+        },
+        {
+          "hi": "प्रेषक ACK देखता है और अगला खंड भेजता है",
+          "en": "Sender sees the ACK and sends the next segment"
+        }
+      ],
+      "usage": {
+        "hi": "टीसीपी संचार में, विश्वसनीय डेटा स्थानांतरण के लिए",
+        "en": "In TCP communication, for reliable data transfer"
+      },
+      "example": {
+        "hi": "जब ब्राउज़र वेब पेज का भाग प्राप्त करता है, तो वह सर्वर को TCP ACK वापस भेजता है।",
+        "en": "When the browser receives a web page segment, it sends a TCP ACK back to the server."
+      },
+      "caution": {
+        "hi": "खोए हुए ACK को नज़रअंदाज़ करने से पुनः प्रसारण में देरी हो सकती है।",
+        "en": "Ignoring lost ACKs can cause retransmission delays."
+      },
+      "related": [
+        "TCP SYN",
+        "TCP FIN",
+        "Sliding Window",
+        "Retransmission",
+        "Congestion Control"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T13:42:31.514Z"
+  },
+  "w-bcxtawet": {
+    "e": {
+      "term": "Throughput",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "जो गुजरता है उसकी मात्रा",
+        "en": "The amount that passes through"
+      },
+      "field_meaning_en": "The rate of data processed by the system.",
+      "effect": {
+        "hi": "अधिक थ्रूपुट का अर्थ है प्रति इकाई समय में अधिक डेटा स्थानांतरित होना",
+        "en": "Higher throughput means more data transferred per unit time"
+      },
+      "effect_flow": [
+        {
+          "hi": "सिस्टम डेटा को संसाधित करना शुरू करता है",
+          "en": "System starts processing data"
+        },
+        {
+          "hi": "समय के साथ संसाधित डेटा की मात्रा मापी जाती है",
+          "en": "Amount of processed data is measured over time"
+        },
+        {
+          "hi": "मापा गया मान थ्रूपुट के रूप में रिपोर्ट किया जाता है",
+          "en": "Measured value is reported as throughput"
+        }
+      ],
+      "usage": {
+        "hi": "नेटवर्क या सिस्टम प्रदर्शन मापने के लिए",
+        "en": "To measure network or system performance"
+      },
+      "example": {
+        "hi": "वीडियो स्ट्रीमिंग सेवा बफ़रिंग से बचने के लिए थ्रूपुट की निगरानी करती है।",
+        "en": "The video streaming service monitors throughput to avoid buffering."
+      },
+      "caution": {
+        "hi": "विलंबता पर विचार किए बिना थ्रूपुट मापना भ्रामक तस्वीर दे सकता है।",
+        "en": "Measuring throughput without considering latency can give a misleading picture."
+      },
+      "related": [
+        "Bandwidth",
+        "Latency",
+        "Packet Loss",
+        "Jitter",
+        "Goodput"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T13:42:31.514Z"
+  },
+  "w-43ag63q2": {
+    "e": {
+      "term": "Unified Communications as a Service",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एकीकृत संचार एक सेवा के रूप में",
+        "en": "Integrated communication as a service"
+      },
+      "field_meaning_en": "Integration of cloud-based communication services.",
+      "effect": {
+        "hi": "यह विभिन्न संचार उपकरणों को एक ही क्लाउड प्लेटफॉर्म पर लाता है।",
+        "en": "It brings various communication tools onto a single cloud platform."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता क्लाउड से जुड़ते हैं।",
+          "en": "Users connect to the cloud."
+        },
+        {
+          "hi": "संचार उपकरण एकीकृत होते हैं।",
+          "en": "Communication tools are integrated."
+        },
+        {
+          "hi": "डेटा का आदान-प्रदान सुव्यवस्थित होता है।",
+          "en": "Data exchange becomes streamlined."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग व्यावसायिक संचार प्रणालियों को प्रबंधित करने के लिए किया जाता है।",
+        "en": "It is used to manage business communication systems."
+      },
+      "example": {
+        "hi": "एक कंपनी अपनी कॉलिंग और मैसेजिंग को एक ही क्लाउड ऐप पर चलाती है।",
+        "en": "A company runs its calling and messaging on a single cloud app."
+      },
+      "caution": {
+        "hi": "इंटरनेट कनेक्शन टूटने पर संचार पूरी तरह बंद हो सकता है।",
+        "en": "Communication can stop completely if the internet connection breaks."
+      },
+      "related": [
+        "Software as a Service",
+        "Infrastructure as a Service",
+        "Voice over IP",
+        "Cloud Telephony"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:45:23.020Z"
+  },
+  "w-na3yaa7d": {
+    "e": {
+      "term": "User account",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "उपयोगकर्ता का खाता",
+        "en": "The account of the user"
+      },
+      "field_meaning_en": "An identification profile for logging into a system.",
+      "effect": {
+        "hi": "यह सिस्टम तक पहुँच को नियंत्रित करता है।",
+        "en": "It controls access to the system."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता क्रेडेंशियल दर्ज करता है।",
+          "en": "The user enters credentials."
+        },
+        {
+          "hi": "सिस्टम पहचान की पुष्टि करता है।",
+          "en": "The system verifies the identity."
+        },
+        {
+          "hi": "पहुँच प्रदान की जाती है।",
+          "en": "Access is granted."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड डैशबोर्ड में लॉगिन करते समय।",
+        "en": "When logging into a cloud dashboard."
+      },
+      "example": {
+        "hi": "मैंने क्लाउड सर्वर प्रबंधित करने के लिए अपना यूज़र अकाउंट बनाया।",
+        "en": "I created my user account to manage the cloud server."
+      },
+      "caution": {
+        "hi": "कमजोर पासवर्ड का उपयोग करना असुरक्षित है।",
+        "en": "Using a weak password is insecure."
+      },
+      "related": [
+        "Authentication",
+        "Authorization",
+        "Identity management"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:50:13.665Z"
+  },
+  "w-tbf7hciu": {
+    "e": {
+      "term": "Utility computing",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "उपयोगिता गणना",
+        "en": "Computing based on utility"
+      },
+      "field_meaning_en": "Payment for cloud resources based on usage.",
+      "effect": {
+        "hi": "यह आईटी लागत को लचीला बनाता है।",
+        "en": "It makes IT costs flexible."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता संसाधन का उपयोग करता है।",
+          "en": "The user consumes resources."
+        },
+        {
+          "hi": "सिस्टम खपत को मापता है।",
+          "en": "The system measures consumption."
+        },
+        {
+          "hi": "उपयोग के अनुसार बिल बनता है।",
+          "en": "The bill is generated based on usage."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड इंफ्रास्ट्रक्चर के लिए भुगतान करते समय।",
+        "en": "When paying for cloud infrastructure."
+      },
+      "example": {
+        "hi": "यूटिलिटी कंप्यूटिंग के कारण मुझे केवल उपयोग किए गए डेटा के लिए भुगतान करना पड़ा।",
+        "en": "Due to utility computing, I only had to pay for the data used."
+      },
+      "caution": {
+        "hi": "अनियंत्रित उपयोग से बिल बढ़ सकता है।",
+        "en": "Uncontrolled usage can increase the bill."
+      },
+      "related": [
+        "Pay-as-you-go",
+        "Cloud billing",
+        "Resource allocation"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T13:50:13.665Z"
+  },
+  "w-3gbkajw5": {
+    "e": {
+      "term": "Varnish (cache)",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वार्निश का अर्थ एक सुरक्षात्मक लेप है; कैश का अर्थ छिपा हुआ भंडार है।",
+        "en": "Varnish means a protective coating; cache means a hidden store."
+      },
+      "field_meaning_en": "A cache that serves web content quickly.",
+      "effect": {
+        "hi": "कैश की गई सामग्री मेमोरी से डिलीवर होने के कारण वेब पेज तेज़ी से लोड होते हैं।",
+        "en": "Web pages load faster because cached content is delivered from memory."
+      },
+      "effect_flow": [
+        {
+          "hi": "अनुरोध सर्वर पर आता है।",
+          "en": "A request arrives at the server."
+        },
+        {
+          "hi": "वार्निश कैश में अनुरोधित सामग्री खोजता है।",
+          "en": "Varnish looks for the requested content in its cache."
+        },
+        {
+          "hi": "यदि मिल जाए, तो वार्निश सीधे कैश्ड प्रतिक्रिया लौटाता है और बैकएंड को बायपास करता है।",
+          "en": "If found, Varnish returns the cached response directly, bypassing the backend."
+        }
+      ],
+      "usage": {
+        "hi": "वेब सर्वर के सामने HTTP ट्रैफ़िक को तेज़ करने के लिए उपयोग किया जाता है।",
+        "en": "Used in front of web servers to accelerate HTTP traffic."
+      },
+      "example": {
+        "hi": "एक ई‑कॉमर्स साइट फ्लैश सेल के दौरान उत्पाद पृष्ठों को तुरंत परोसने के लिए वार्निश का उपयोग करती है।",
+        "en": "An e‑commerce site uses Varnish to serve product pages instantly during a flash sale."
+      },
+      "caution": {
+        "hi": "गलत कैश नियम पुराना या निजी डेटा गलत उपयोगकर्ताओं को परोस सकते हैं।",
+        "en": "Incorrect cache rules can serve stale or private data to the wrong users."
+      },
+      "related": [
+        "CDN",
+        "Reverse proxy",
+        "Edge cache",
+        "HTTP accelerator",
+        "Cache invalidation"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T13:50:13.665Z"
+  },
+  "w-uek2qmtc": {
+    "e": {
+      "term": "VDI",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "Virtual – आभासी; Desktop – डेस्कटॉप (कार्यक्षेत्र); Infrastructure – बुनियादी ढांचा।",
+        "en": "Virtual means simulated; Desktop means a work area; Infrastructure means underlying framework."
+      },
+      "field_meaning_en": "It is a virtual desktop service.",
+      "effect": {
+        "hi": "उपयोगकर्ता नेटवर्क पर किसी भी डिवाइस से पूर्ण डेस्कटॉप वातावरण तक पहुँच सकते हैं।",
+        "en": "Users can access a full desktop environment from any device over the network."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता VDI गेटवे से जुड़ता है।",
+          "en": "The user connects to the VDI gateway."
+        },
+        {
+          "hi": "गेटवे एक वर्चुअल डेस्कटॉप इंस्टेंस बनाता या असाइन करता है।",
+          "en": "The gateway creates or assigns a virtual desktop instance."
+        },
+        {
+          "hi": "डेस्कटॉप स्ट्रीम उपयोगकर्ता के डिवाइस पर भेजी जाती है ताकि वह इंटरैक्ट कर सके।",
+          "en": "The desktop stream is sent to the user's device for interaction."
+        }
+      ],
+      "usage": {
+        "hi": "संगठन कर्मचारियों को रिमोट डेस्कटॉप एक्सेस देने के लिए उपयोग करते हैं।",
+        "en": "Used by organizations to provide remote desktop access to employees."
+      },
+      "example": {
+        "hi": "एक कंपनी कर्मचारियों को डेटा सेंटर में होस्ट किए गए VDI डेस्कटॉप में लॉग इन करके घर से काम करने देती है।",
+        "en": "A company lets staff work from home by logging into a VDI desktop hosted in the data center."
+      },
+      "caution": {
+        "hi": "अपर्याप्त नेटवर्क बैंडविड्थ डेस्कटॉप अनुभव को धीमा बना देती है।",
+        "en": "Insufficient network bandwidth leads to a laggy desktop experience."
+      },
+      "related": [
+        "Virtual machine",
+        "Remote Desktop Protocol (RDP)",
+        "Desktop as a Service (DaaS)",
+        "Hypervisor",
+        "Thin client"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T13:50:13.665Z"
+  },
+  "w-4s6n5ai8": {
+    "e": {
+      "term": "Virtual appliance",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "आभासी उपकरण",
+        "en": "a simulated device"
+      },
+      "field_meaning_en": "It is a virtual machine based software package.",
+      "effect": {
+        "hi": "यह एप्लिकेशन को बिना मैन्युअल इंस्टॉलेशन के पूर्व‑कॉन्फ़िगर वातावरण में चलाने की अनुमति देता है।",
+        "en": "It lets applications run in a pre‑configured environment without manual installation."
+      },
+      "effect_flow": [
+        {
+          "hi": "वर्चुअल अप्लायंस इमेज डाउनलोड की जाती है।",
+          "en": "The virtual appliance image is downloaded."
+        },
+        {
+          "hi": "इसे हाइपरवाइज़र पर तैनात किया जाता है।",
+          "en": "It is deployed on a hypervisor."
+        },
+        {
+          "hi": "एप्लिकेशन सभी निर्भरताओं के साथ शुरू होती है।",
+          "en": "The application starts with all dependencies ready."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड मार्केटप्लेस में तैयार‑टू‑रन एप्लिकेशन देने के लिए उपयोग किया जाता है।",
+        "en": "Used in cloud marketplaces to deliver ready‑to‑run applications."
+      },
+      "example": {
+        "hi": "एक कंपनी AWS पर डेटाबेस सर्वर के लिए एक वर्चुअल अप्लायंस तैनात करती है।",
+        "en": "A company deploys a virtual appliance for a database server on AWS."
+      },
+      "caution": {
+        "hi": "यदि नियमित रूप से अपडेट न किया जाए तो अप्लायंस पुराना हो सकता है।",
+        "en": "The appliance may become outdated if not regularly updated."
+      },
+      "related": [
+        "Virtual machine",
+        "Hypervisor",
+        "Container",
+        "Cloud marketplace",
+        "Image"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T13:50:13.665Z"
+  }
+}
