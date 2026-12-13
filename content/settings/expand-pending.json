@@ -53,113 +53,6 @@
     },
     "at": "2026-12-13T10:03:29.509Z"
   },
-  "w-je6ggxvf": {
-    "e": {
-      "term": "Packet",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "छोटा बंडल या पैकेट",
-        "en": "Small bundle or package"
-      },
-      "field_meaning_en": "A piece of data sent in a network.",
-      "effect": {
-        "hi": "नेटवर्क पर डेटा को कुशलतापूर्वक स्थानांतरित करने में मदद करता है।",
-        "en": "Helps in transferring data efficiently over a network."
-      },
-      "effect_flow": [
-        {
-          "hi": "बड़ी फाइल को छोटे टुकड़ों में तोड़ा जाता है।",
-          "en": "Large file is broken into small pieces."
-        },
-        {
-          "hi": "प्रत्येक टुकड़ा स्वतंत्र रूप से यात्रा करता है।",
-          "en": "Each piece travels independently."
-        },
-        {
-          "hi": "गंतव्य पर सभी टुकड़े फिर से जुड़ जाते हैं।",
-          "en": "All pieces reassemble at the destination."
-        }
-      ],
-      "usage": {
-        "hi": "इंटरनेट पर डेटा ट्रांसफर के दौरान इसका उपयोग होता है।",
-        "en": "It is used during data transfer over the internet."
-      },
-      "example": {
-        "hi": "जब आप एक ईमेल भेजते हैं, तो वह कई पैकेटों में विभाजित हो जाता है।",
-        "en": "When you send an email, it is divided into many packets."
-      },
-      "caution": {
-        "hi": "नेटवर्क में भीड़ होने पर पैकेट खो सकते हैं।",
-        "en": "Packets can be lost if there is network congestion."
-      },
-      "related": [
-        "TCP",
-        "IP",
-        "Router",
-        "Bandwidth"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T10:03:29.509Z"
-  },
-  "w-5p788hwe": {
-    "e": {
-      "term": "Parallel computing",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "समानांतर कंप्यूटिंग या एक साथ कई गणनाएं करना",
-        "en": "computing done in a parallel or simultaneous manner"
-      },
-      "field_meaning_en": "A technique to perform multiple calculations at the same time.",
-      "effect": {
-        "hi": "बड़े कार्यों को तेजी से पूरा किया जाता है",
-        "en": "large tasks are completed faster"
-      },
-      "effect_flow": [
-        {
-          "hi": "बड़े कार्य को छोटे भागों में बांटा जाता है।",
-          "en": "A large task is split into smaller parts."
-        },
-        {
-          "hi": "विभिन्न प्रोसेसर पर गणनाएं एक साथ चलाई जाती हैं।",
-          "en": "Calculations run simultaneously on different processors."
-        },
-        {
-          "hi": "परिणामों को मिलाकर अंतिम उत्तर बनता है।",
-          "en": "Results are combined to form the final answer."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड सर्वर पर भारी डेटा विश्लेषण और रेंडरिंग के समय उपयोग होता है।",
-        "en": "Used during heavy data analysis and rendering on cloud servers."
-      },
-      "example": {
-        "hi": "मौसम का पूर्वानुमान लगाने के लिए एक साथ कई प्रोसेसर का उपयोग किया जाता है।",
-        "en": "Multiple processors are used simultaneously to forecast the weather."
-      },
-      "caution": {
-        "hi": "कार्य को सही से विभाजित न करने पर गति धीमी हो सकती है।",
-        "en": "Failing to divide the work correctly can slow down the speed."
-      },
-      "related": [
-        "Load balancing",
-        "Microservices",
-        "Virtual machine"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.5-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T10:03:29.509Z"
-  },
   "w-ca2xfyws": {
     "e": {
       "term": "Patch",
@@ -372,5 +265,494 @@
       "company": "NVIDIA"
     },
     "at": "2026-12-13T10:33:34.402Z"
+  },
+  "w-p68uj787": {
+    "e": {
+      "term": "Public cloud",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सार्वजनिक बादल",
+        "en": "a cloud that is public"
+      },
+      "field_meaning_en": "A shared Cloud computing service on the Internet.",
+      "effect": {
+        "hi": "संगठन बिना हार्डवेयर खरीदे स्केलेबल कंप्यूटिंग संसाधनों का उपयोग कर सकते हैं।",
+        "en": "Organizations can use scalable computing resources without buying hardware."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता प्रदाता से संसाधनों का अनुरोध करता है।",
+          "en": "The user requests resources from the provider."
+        },
+        {
+          "hi": "प्रदाता साझा इन्फ्रास्ट्रक्चर आवंटित करता है।",
+          "en": "The provider allocates shared infrastructure."
+        },
+        {
+          "hi": "उपयोगकर्ता उन संसाधनों पर एप्लिकेशन चलाता है।",
+          "en": "The user runs applications on those resources."
+        }
+      ],
+      "usage": {
+        "hi": "जब किसी कंपनी को डेटा सेंटर चलाए बिना ऑन‑डिमांड कंप्यूट और स्टोरेज चाहिए।",
+        "en": "When a company needs on‑demand compute and storage without running data centers."
+      },
+      "example": {
+        "hi": "एक स्टार्टअप अपनी वेबसाइट को AWS जैसे पब्लिक क्लाउड प्रदाता पर होस्ट करता है।",
+        "en": "A startup hosts its website on a public cloud provider like AWS."
+      },
+      "caution": {
+        "hi": "साझा हार्डवेयर पर डेटा रहने से अनुपालन जोखिम हो सकता है।",
+        "en": "Data residing on shared hardware can create compliance risks."
+      },
+      "related": [
+        "Private cloud",
+        "Hybrid cloud",
+        "IaaS",
+        "PaaS",
+        "Multi-cloud"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T10:50:20.129Z"
+  },
+  "w-uiv5zsrv": {
+    "e": {
+      "term": "Qlik",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक नाम जिसे Qlik कहते हैं।",
+        "en": "A name known as Qlik."
+      },
+      "field_meaning_en": "a data visualization tool",
+      "effect": {
+        "hi": "डेटा समझने में आसानी होती है।",
+        "en": "it becomes easier to understand data."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा चुना जाता है",
+          "en": "data is selected"
+        },
+        {
+          "hi": "टूल विज़ुअलाइज़ेशन बनाता है",
+          "en": "tool creates visualization"
+        },
+        {
+          "hi": "उपयोगकर्ता अंतर्दृष्टि देखता है",
+          "en": "user sees insights"
+        }
+      ],
+      "usage": {
+        "hi": "डेटा विश्लेषण के लिए।",
+        "en": "for data analysis."
+      },
+      "example": {
+        "hi": "एक व्यक्ति Qlik का उपयोग डेटा समझने के लिए करता है।",
+        "en": "A person uses Qlik to understand data."
+      },
+      "caution": {
+        "hi": "डेटा स्रोत गलत चुनना।",
+        "en": "choosing the wrong data source."
+      },
+      "related": [
+        "Tableau",
+        "Power BI",
+        "Data warehouse"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T10:56:34.025Z"
+  },
+  "w-pw4euha7": {
+    "e": {
+      "term": "QlikView",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "Qlik का दृश्य",
+        "en": "a view by Qlik"
+      },
+      "field_meaning_en": "Software for data analysis and reporting.",
+      "effect": {
+        "hi": "संगठन डेटा को तेज़ी से देख और विश्लेषण कर सकते हैं।",
+        "en": "Organizations can visualize and analyze data quickly."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा QlikView में लोड किया जाता है।",
+          "en": "Data is loaded into QlikView."
+        },
+        {
+          "hi": "इंजन सहयोगी मॉडल बनाता है।",
+          "en": "The engine builds an associative model."
+        },
+        {
+          "hi": "उपयोगकर्ता डैशबोर्ड बनाते हैं और अंतर्दृष्टि प्राप्त करते हैं।",
+          "en": "Users create dashboards and gain insights."
+        }
+      ],
+      "usage": {
+        "hi": "व्यावसायिक बुद्धिमत्ता परियोजनाओं, डेटा खोज, रिपोर्टिंग में।",
+        "en": "In business intelligence projects, data discovery, and reporting."
+      },
+      "example": {
+        "hi": "मार्केटिंग टीम ने QlikView में बिक्री डैशबोर्ड बनाकर तिमाही प्रदर्शन को ट्रैक किया।",
+        "en": "The marketing team built a sales dashboard in QlikView to track quarterly performance."
+      },
+      "caution": {
+        "hi": "बड़े डेटा सेट गलत मॉडलिंग से प्रदर्शन समस्याएँ पैदा कर सकते हैं।",
+        "en": "Large data sets may cause performance issues if not modeled correctly."
+      },
+      "related": [
+        "Power BI",
+        "Tableau",
+        "Data Warehouse",
+        "ETL",
+        "Dashboard"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T10:56:34.025Z"
+  },
+  "w-xjrn3u4x": {
+    "e": {
+      "term": "QNAP",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "गुणवत्ता नेटवर्क उपकरण प्रदाता",
+        "en": "Quality Network Appliance Provider"
+      },
+      "field_meaning_en": "It makes NAS storage devices.",
+      "effect": {
+        "hi": "उपयोगकर्ताओं को नेटवर्क पर पहुँच योग्य केंद्रीकृत फ़ाइल संग्रहण मिलता है।",
+        "en": "Users get centralized file storage accessible over the network."
+      },
+      "effect_flow": [
+        {
+          "hi": "डिवाइस LAN से जुड़ा होता है।",
+          "en": "The device is connected to the LAN."
+        },
+        {
+          "hi": "ड्राइव RAID में कॉन्फ़िगर किए जाते हैं।",
+          "en": "Drives are configured in RAID."
+        },
+        {
+          "hi": "क्लाइंट शेयर माउंट करते हैं और फ़ाइलें संग्रहीत करते हैं।",
+          "en": "Clients mount shares and store files."
+        }
+      ],
+      "usage": {
+        "hi": "छोटे कार्यालयों, घरेलू लैब, मीडिया सर्वर में।",
+        "en": "In small offices, home labs, and media servers."
+      },
+      "example": {
+        "hi": "स्टार्टअप ने सभी प्रोजेक्ट फ़ाइलों को QNAP NAS पर संग्रहीत किया ताकि टीम आसानी से पहुँच सके।",
+        "en": "The startup stored all project files on a QNAP NAS for easy team access."
+      },
+      "caution": {
+        "hi": "नियमित बैकअप के बिना, ड्राइव विफलता से डेटा खो सकता है।",
+        "en": "Without regular backups, a drive failure can lose data."
+      },
+      "related": [
+        "Synology",
+        "RAID",
+        "SMB",
+        "iSCSI",
+        "Network Attached Storage"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T10:56:34.025Z"
+  },
+  "w-y6qynv5w": {
+    "e": {
+      "term": "Qualys",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "क्वाल गुण का अर्थ है, लिस प्रणाली की ओर इंगित करता है गुण प्रणाली",
+        "en": "Qual means quality, ys denotes systems, quality systems"
+      },
+      "field_meaning_en": "It is a cloud security platform.",
+      "effect": {
+        "hi": "सुरक्षा कमजोरियों का पता लगाया गया और उनका समाधान किया गया।",
+        "en": "security vulnerabilities are identified and resolved"
+      },
+      "effect_flow": [
+        {
+          "hi": "क्वालिस क्लाउड वातावरण को स्कैन करता है।",
+          "en": "Qualys scans the cloud environment"
+        },
+        {
+          "hi": "इसमें सुरक्षा कमजोरियों की पहचान की जाती है।",
+          "en": "It identifies security weaknesses"
+        },
+        {
+          "hi": "समाधान की सिफारिशें प्रदान की जाती हैं।",
+          "en": "Remediation recommendations are provided"
+        }
+      ],
+      "usage": {
+        "hi": "आईटी सुरक्षा टीमों द्वारा क्लाउड आधारित बुनियादी ढांचे का आकलन करने के लिए उपयोग किया जाता है।",
+        "en": "used by IT security teams to assess cloud infrastructure"
+      },
+      "example": {
+        "hi": "एक कंपनी Qualys का उपयोग करके वेब सर्वर पर missing security updates खोजती है।",
+        "en": "A company uses Qualys to find missing security updates on its web servers"
+      },
+      "caution": {
+        "hi": "स्कैन दायरे की गलत सेटिंग से संवेदनशील क्षेत्र उजागर हो सकते हैं।",
+        "en": "misconfiguring scan scope may expose sensitive areas"
+      },
+      "related": [
+        "Vulnerability scanner",
+        "Web application firewall",
+        "SIEM"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T11:01:06.294Z"
+  },
+  "w-kvtbq2ue": {
+    "e": {
+      "term": "Quantcast",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "क्वांट मात्रा का अर्थ है, कास्ट प्रसारण का अर्थ है मात्रा प्रसारण",
+        "en": "Quant refers to quantity, cast means broadcasting, quantity broadcasting"
+      },
+      "field_meaning_en": "Web traffic data and audience analysis service.",
+      "effect": {
+        "hi": "ऑडियंस अंतर्दृष्टि विपणन रणनीतियों को प्रभावित करती है।",
+        "en": "audience insights influence marketing strategies"
+      },
+      "effect_flow": [
+        {
+          "hi": "क्वांटकास्ट वेब ट्रैफ़िक डेटा एकत्र करता है।",
+          "en": "Quantcast collects web traffic data"
+        },
+        {
+          "hi": "इसमें ऑडियंस व्यवहार पैटर्न का विश्लेषण किया जाता है।",
+          "en": "It analyzes audience behavior patterns"
+        },
+        {
+          "hi": "मार्केटर्स लक्षित अभियानों के लिए अंतर्दृष्टि का उपयोग करते हैं।",
+          "en": "Marketers use insights for targeted campaigns"
+        }
+      ],
+      "usage": {
+        "hi": "डिजिटल मार्केटर्स द्वारा ऑडियंस जनसांख्यिकी समझने के लिए उपयोग किया जाता है।",
+        "en": "used by digital marketers to understand audience demographics"
+      },
+      "example": {
+        "hi": "एक मार्केटिंग टीम Quantcast जांचती है कि उनकी वेबसाइट पर कौन आता है।",
+        "en": "A marketing team checks Quantcast to see who visits their website"
+      },
+      "caution": {
+        "hi": " केवल Quantcast पर निर्भर करने से cross-platform ऑडियंस डेटा छूट सकता है।",
+        "en": "relying solely on Quantcast may miss cross-platform audience data"
+      },
+      "related": [
+        "Web analytics",
+        "Audience segmentation",
+        "Data management platform"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T11:01:06.294Z"
+  },
+  "w-r8xw4uxz": {
+    "e": {
+      "term": "Qumulo",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "क्यूमूलो एक बनाया गया ब्रांड नाम है जिसका कोई शाब्दिक अर्थ नहीं है।",
+        "en": "Qumulo is a coined brand name with no literal meaning."
+      },
+      "field_meaning_en": "Provider of high-performance network storage solutions.",
+      "effect": {
+        "hi": "संगठनों को बड़े डेटा वर्कलोड के लिए स्केलेबल उच्च-प्रदर्शन फ़ाइल स्टोरेज मिलता है।",
+        "en": "Organizations get scalable high-performance file storage for large data workloads."
+      },
+      "effect_flow": [
+        {
+          "hi": "क्यूमूलो क्लस्टर तैनात किया जाता है।",
+          "en": "A Qumulo cluster is deployed."
+        },
+        {
+          "hi": "डेटा वितरित फ़ाइल सिस्टम में लिखा जाता है।",
+          "en": "Data is written to the distributed file system."
+        },
+        {
+          "hi": "एप्लिकेशन कम विलंबता के साथ पढ़ते और लिखते हैं।",
+          "en": "Applications read and write with low latency."
+        }
+      ],
+      "usage": {
+        "hi": "बड़े पैमाने पर फ़ाइल स्टोरेज की आवश्यकता वाले उद्यमों, मीडिया उत्पादन, जीनोमिक्स और एनालिटिक्स में उपयोग किया जाता है।",
+        "en": "Used in enterprises, media production, genomics, and analytics that need large-scale file storage."
+      },
+      "example": {
+        "hi": "वीडियो प्रोडक्शन स्टूडियो 4K फुटेज को तेज़ संपादन के लिए क्यूमूलो क्लस्टर पर संग्रहीत करता है।",
+        "en": "The video production studio stores 4K footage on a Qumulo cluster for fast editing."
+      },
+      "caution": {
+        "hi": "इसे पारंपरिक NAS की तरह मानना बिना स्केल-आउट आर्किटेक्चर की योजना के।",
+        "en": "Treating it like traditional NAS without planning for scale-out architecture."
+      },
+      "related": [
+        "Scale-out storage",
+        "Distributed file system",
+        "NAS",
+        "Object storage",
+        "High-performance computing"
+      ]
+    },
+    "row": {
+      "service": "openrouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T11:01:06.294Z"
+  },
+  "w-exphb9wy": {
+    "e": {
+      "term": "Real-time computing",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वास्तविक समय में कंप्यूटिंग",
+        "en": "Computing in actual time"
+      },
+      "field_meaning_en": "A computing system that processes data instantly.",
+      "effect": {
+        "hi": "सिस्टम घटनाओं पर तुरंत प्रतिक्रिया दे सकते हैं, जिससे समय-संवेदनशील एप्लिकेशन संभव होते हैं।",
+        "en": "Systems can react to events immediately, enabling time-sensitive applications."
+      },
+      "effect_flow": [
+        {
+          "hi": "सेंसर डेटा उत्पन्न करते हैं।",
+          "en": "Sensors generate data."
+        },
+        {
+          "hi": "रियल-टाइम इंजन डेटा को सख्त समय सीमा के भीतर प्रोसेस करता है।",
+          "en": "Real-time engine processes data within a strict deadline."
+        },
+        {
+          "hi": "आउटपुट तुरंत कार्रवाई को ट्रिगर करता है।",
+          "en": "Output triggers action instantly."
+        }
+      ],
+      "usage": {
+        "hi": "ऑटोमोटिव कंट्रोल, वित्तीय ट्रेडिंग, औद्योगिक ऑटोमेशन और गेमिंग जैसे क्षेत्रों में उपयोग किया जाता है।",
+        "en": "Used in automotive control, financial trading, industrial automation, and gaming."
+      },
+      "example": {
+        "hi": "स्वायत्त कार का ब्रेकिंग सिस्टम रियल-टाइम कंप्यूटिंग का उपयोग करके मिलीसेकंड में प्रतिक्रिया करता है।",
+        "en": "The autonomous car's braking system reacts in milliseconds using real-time computing."
+      },
+      "caution": {
+        "hi": "सबसे खराब स्थिति की विलंबता को नज़रअंदाज़ करने से समय सीमा छूट सकती है।",
+        "en": "Ignoring worst-case latency can cause missed deadlines."
+      },
+      "related": [
+        "Real-time operating system",
+        "Stream processing",
+        "Event-driven architecture",
+        "Latency",
+        "Deterministic scheduling"
+      ]
+    },
+    "row": {
+      "service": "openrouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T11:01:06.294Z"
+  },
+  "w-88pu8u6k": {
+    "e": {
+      "term": "Recovery",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फिर से पाने की क्रिया",
+        "en": "the act of getting back or restoring"
+      },
+      "field_meaning_en": "Restoring the system after data loss.",
+      "effect": {
+        "hi": "सिस्टम डेटा के साथ फिर से कार्यशील स्थिति में आ जाता है।",
+        "en": "The system returns to a working state with data restored."
+      },
+      "effect_flow": [
+        {
+          "hi": "बैकअप से डेटा की पहचान की जाती है।",
+          "en": "Data is identified from backup."
+        },
+        {
+          "hi": "पहचाने गए डेटा को सिस्टम में पुनर्स्थापित किया जाता है।",
+          "en": "Identified data is restored to the system."
+        },
+        {
+          "hi": "सिस्टम सेवाओं को पुनः आरंभ करके सत्यापित किया जाता है।",
+          "en": "System services are restarted and verified."
+        }
+      ],
+      "usage": {
+        "hi": "आपदा पुनर्प्राप्ति योजनाओं और बैकअप रणनीतियों में उपयोग किया जाता है।",
+        "en": "Used in disaster recovery plans and backup strategies."
+      },
+      "example": {
+        "hi": "सर्वर क्रैश के बाद, टीम ने डेटाबेस को फिर से ऑनलाइन लाने के लिए रिकवरी की।",
+        "en": "After the server crash, the team performed a recovery to bring the database back online."
+      },
+      "caution": {
+        "hi": "पुराने बैकअप पर भरोसा करने से डेटा हानि हो सकती है।",
+        "en": "Relying on outdated backups can cause data loss."
+      },
+      "related": [
+        "Backup",
+        "Disaster Recovery",
+        "High Availability",
+        "Failover",
+        "Snapshot"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T11:01:06.294Z"
   }
 }
