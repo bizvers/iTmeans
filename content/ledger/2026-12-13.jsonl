@@ -1920,3 +1920,73 @@
 {"t":"2026-12-13T15:12:37.399Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"VDI"}
 {"t":"2026-12-13T15:12:37.399Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual appliance"}
 {"t":"2026-12-13T15:48:24.658Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T15:48:33.185Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T15:48:35.631Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T15:48:36.724Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T15:52:36.725Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-13T15:52:36.725Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T15:55:28.809Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T15:55:29.065Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T15:55:29.782Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Unified Communications as a Service","revised":false}
+{"t":"2026-12-13T15:55:29.783Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T15:55:30.835Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T15:55:31.934Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T15:55:52.011Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T15:55:52.011Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-13T15:55:54.240Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-13T15:55:56.364Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T15:55:57.523Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T15:55:58.789Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Ubiquitous computing","reason":"Topic mismatch: Ubiquitous computing is a general computing paradigm, not specific to cloud computing."}
+{"t":"2026-12-13T15:55:58.789Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"UDP hole punching","reason":"Topic mismatch: UDP hole punching is a general NAT traversal technique, not specific to cloud computing."}
+{"t":"2026-12-13T15:55:58.789Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"TCP ACK","reason":"Topic mismatch: TCP ACK is a general networking mechanism, not specific to cloud computing."}
+{"t":"2026-12-13T15:55:58.789Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Throughput","reason":"Topic mismatch: Throughput is a general performance metric, not specific to cloud computing."}
+{"t":"2026-12-13T15:56:00.090Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T15:56:21.748Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T15:56:26.519Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T15:56:27.126Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T15:56:28.402Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"User account","revised":false}
+{"t":"2026-12-13T15:56:28.898Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"VDI","revised":false}
+{"t":"2026-12-13T15:56:29.368Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Virtual appliance","revised":false}
+{"t":"2026-12-13T15:56:29.369Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T15:56:50.567Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T15:57:10.646Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T15:58:10.654Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T15:58:30.749Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T15:59:30.754Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T15:59:50.851Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T15:59:50.851Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T15:59:51.993Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T15:59:54.225Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T16:01:12.707Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Utility computing","reason":"The field_meaning conflates the service delivery model (on-demand availability) with the billing model (usage-based payment), as noted in the review_objections."}
+{"t":"2026-12-13T16:01:12.707Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Varnish (cache)","reason":"Term 'Varnish (cache)' is a specific web caching software/reverse proxy, not a Cloud Computing concept; it belongs to Web Performance or CDN subtopic."}
+{"t":"2026-12-13T16:01:14.031Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T16:01:34.135Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:01:34.135Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T16:01:54.242Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:01:54.242Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T16:01:56.598Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T16:01:59.513Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T16:02:01.751Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T16:04:19.551Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T16:04:39.662Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:04:39.662Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T16:04:59.769Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:04:59.769Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T16:05:19.958Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:05:19.959Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T16:05:40.099Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:05:40.099Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T16:06:00.276Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:06:00.277Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T16:06:20.380Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:06:20.380Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T16:06:40.483Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:06:40.485Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T16:07:00.637Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:07:00.637Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T16:07:20.766Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual desktop"}
+{"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual desktop infrastructure"}
+{"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual LAN"}
+{"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual machine escape"}
+{"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"WAN optimization"}

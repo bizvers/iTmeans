@@ -1,436 +1,270 @@
 {
-  "w-43ag63q2": {
+  "w-hynsf4y7": {
     "e": {
-      "term": "Unified Communications as a Service",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "एकीकृत संचार एक सेवा के रूप में",
-        "en": "Integrated communication as a service"
-      },
-      "field_meaning_en": "Integration of cloud-based communication services.",
-      "effect": {
-        "hi": "यह विभिन्न संचार उपकरणों को एक ही क्लाउड प्लेटफॉर्म पर लाता है।",
-        "en": "It brings various communication tools onto a single cloud platform."
-      },
-      "effect_flow": [
-        {
-          "hi": "उपयोगकर्ता क्लाउड से जुड़ते हैं।",
-          "en": "Users connect to the cloud."
-        },
-        {
-          "hi": "संचार उपकरण एकीकृत होते हैं।",
-          "en": "Communication tools are integrated."
-        },
-        {
-          "hi": "डेटा का आदान-प्रदान सुव्यवस्थित होता है।",
-          "en": "Data exchange becomes streamlined."
-        }
-      ],
-      "usage": {
-        "hi": "इसका उपयोग व्यावसायिक संचार प्रणालियों को प्रबंधित करने के लिए किया जाता है।",
-        "en": "It is used to manage business communication systems."
-      },
-      "example": {
-        "hi": "एक कंपनी अपनी कॉलिंग और मैसेजिंग को एक ही क्लाउड ऐप पर चलाती है।",
-        "en": "A company runs its calling and messaging on a single cloud app."
-      },
-      "caution": {
-        "hi": "इंटरनेट कनेक्शन टूटने पर संचार पूरी तरह बंद हो सकता है।",
-        "en": "Communication can stop completely if the internet connection breaks."
-      },
-      "related": [
-        "Software as a Service",
-        "Infrastructure as a Service",
-        "Voice over IP",
-        "Cloud Telephony"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:45:23.020Z"
-  },
-  "w-na3yaa7d": {
-    "e": {
-      "term": "User account",
+      "term": "Virtual desktop",
       "level": "basic",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "उपयोगकर्ता का खाता",
-        "en": "The account of the user"
+        "hi": "आभासी डेस्कटॉप",
+        "en": "A simulated or non-physical desktop environment"
       },
-      "field_meaning_en": "An identification profile for logging into a system.",
+      "field_meaning_en": "A virtual computer hosted on a server.",
       "effect": {
-        "hi": "यह सिस्टम तक पहुँच को नियंत्रित करता है।",
-        "en": "It controls access to the system."
+        "hi": "उपयोगकर्ता किसी भी डिवाइस से अपने काम तक पहुँच सकते हैं।",
+        "en": "Users can access their work from any device."
       },
       "effect_flow": [
         {
-          "hi": "उपयोगकर्ता क्रेडेंशियल दर्ज करता है।",
-          "en": "The user enters credentials."
+          "hi": "सर्वर पर डेस्कटॉप चलता है।",
+          "en": "The desktop runs on a server."
         },
         {
-          "hi": "सिस्टम पहचान की पुष्टि करता है।",
-          "en": "The system verifies the identity."
+          "hi": "डेटा नेटवर्क के जरिए भेजा जाता है।",
+          "en": "Data is sent over the network."
         },
         {
-          "hi": "पहुँच प्रदान की जाती है।",
-          "en": "Access is granted."
+          "hi": "उपयोगकर्ता के डिवाइस पर स्क्रीन दिखाई देती है।",
+          "en": "The screen appears on the user's device."
         }
       ],
       "usage": {
-        "hi": "क्लाउड डैशबोर्ड में लॉगिन करते समय।",
-        "en": "When logging into a cloud dashboard."
+        "hi": "रिमोट काम करने के लिए इसका उपयोग किया जाता है।",
+        "en": "It is used for remote work."
       },
       "example": {
-        "hi": "मैंने क्लाउड सर्वर प्रबंधित करने के लिए अपना यूज़र अकाउंट बनाया।",
-        "en": "I created my user account to manage the cloud server."
+        "hi": "एक कर्मचारी घर से अपने ऑफिस के कंप्यूटर का उपयोग करता है।",
+        "en": "An employee uses their office computer from home."
       },
       "caution": {
-        "hi": "कमजोर पासवर्ड का उपयोग करना असुरक्षित है।",
-        "en": "Using a weak password is insecure."
+        "hi": "इंटरनेट कनेक्शन धीमा होने पर काम में रुकावट आ सकती है।",
+        "en": "Work can be interrupted if the internet connection is slow."
       },
       "related": [
-        "Authentication",
-        "Authorization",
-        "Identity management"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:50:13.665Z"
-  },
-  "w-tbf7hciu": {
-    "e": {
-      "term": "Utility computing",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "उपयोगिता गणना",
-        "en": "Computing based on utility"
-      },
-      "field_meaning_en": "Payment for cloud resources based on usage.",
-      "effect": {
-        "hi": "यह आईटी लागत को लचीला बनाता है।",
-        "en": "It makes IT costs flexible."
-      },
-      "effect_flow": [
-        {
-          "hi": "उपयोगकर्ता संसाधन का उपयोग करता है।",
-          "en": "The user consumes resources."
-        },
-        {
-          "hi": "सिस्टम खपत को मापता है।",
-          "en": "The system measures consumption."
-        },
-        {
-          "hi": "उपयोग के अनुसार बिल बनता है।",
-          "en": "The bill is generated based on usage."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड इंफ्रास्ट्रक्चर के लिए भुगतान करते समय।",
-        "en": "When paying for cloud infrastructure."
-      },
-      "example": {
-        "hi": "यूटिलिटी कंप्यूटिंग के कारण मुझे केवल उपयोग किए गए डेटा के लिए भुगतान करना पड़ा।",
-        "en": "Due to utility computing, I only had to pay for the data used."
-      },
-      "caution": {
-        "hi": "अनियंत्रित उपयोग से बिल बढ़ सकता है।",
-        "en": "Uncontrolled usage can increase the bill."
-      },
-      "related": [
-        "Pay-as-you-go",
-        "Cloud billing",
-        "Resource allocation"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:50:13.665Z"
-  },
-  "w-3gbkajw5": {
-    "e": {
-      "term": "Varnish (cache)",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "वार्निश का अर्थ एक सुरक्षात्मक लेप है; कैश का अर्थ छिपा हुआ भंडार है।",
-        "en": "Varnish means a protective coating; cache means a hidden store."
-      },
-      "field_meaning_en": "A cache that serves web content quickly.",
-      "effect": {
-        "hi": "कैश की गई सामग्री मेमोरी से डिलीवर होने के कारण वेब पेज तेज़ी से लोड होते हैं।",
-        "en": "Web pages load faster because cached content is delivered from memory."
-      },
-      "effect_flow": [
-        {
-          "hi": "अनुरोध सर्वर पर आता है।",
-          "en": "A request arrives at the server."
-        },
-        {
-          "hi": "वार्निश कैश में अनुरोधित सामग्री खोजता है।",
-          "en": "Varnish looks for the requested content in its cache."
-        },
-        {
-          "hi": "यदि मिल जाए, तो वार्निश सीधे कैश्ड प्रतिक्रिया लौटाता है और बैकएंड को बायपास करता है।",
-          "en": "If found, Varnish returns the cached response directly, bypassing the backend."
-        }
-      ],
-      "usage": {
-        "hi": "वेब सर्वर के सामने HTTP ट्रैफ़िक को तेज़ करने के लिए उपयोग किया जाता है।",
-        "en": "Used in front of web servers to accelerate HTTP traffic."
-      },
-      "example": {
-        "hi": "एक ई‑कॉमर्स साइट फ्लैश सेल के दौरान उत्पाद पृष्ठों को तुरंत परोसने के लिए वार्निश का उपयोग करती है।",
-        "en": "An e‑commerce site uses Varnish to serve product pages instantly during a flash sale."
-      },
-      "caution": {
-        "hi": "गलत कैश नियम पुराना या निजी डेटा गलत उपयोगकर्ताओं को परोस सकते हैं।",
-        "en": "Incorrect cache rules can serve stale or private data to the wrong users."
-      },
-      "related": [
-        "CDN",
-        "Reverse proxy",
-        "Edge cache",
-        "HTTP accelerator",
-        "Cache invalidation"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T13:50:13.665Z"
-  },
-  "w-uek2qmtc": {
-    "e": {
-      "term": "VDI",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "Virtual – आभासी; Desktop – डेस्कटॉप (कार्यक्षेत्र); Infrastructure – बुनियादी ढांचा।",
-        "en": "Virtual means simulated; Desktop means a work area; Infrastructure means underlying framework."
-      },
-      "field_meaning_en": "It is a virtual desktop service.",
-      "effect": {
-        "hi": "उपयोगकर्ता नेटवर्क पर किसी भी डिवाइस से पूर्ण डेस्कटॉप वातावरण तक पहुँच सकते हैं।",
-        "en": "Users can access a full desktop environment from any device over the network."
-      },
-      "effect_flow": [
-        {
-          "hi": "उपयोगकर्ता VDI गेटवे से जुड़ता है।",
-          "en": "The user connects to the VDI gateway."
-        },
-        {
-          "hi": "गेटवे एक वर्चुअल डेस्कटॉप इंस्टेंस बनाता या असाइन करता है।",
-          "en": "The gateway creates or assigns a virtual desktop instance."
-        },
-        {
-          "hi": "डेस्कटॉप स्ट्रीम उपयोगकर्ता के डिवाइस पर भेजी जाती है ताकि वह इंटरैक्ट कर सके।",
-          "en": "The desktop stream is sent to the user's device for interaction."
-        }
-      ],
-      "usage": {
-        "hi": "संगठन कर्मचारियों को रिमोट डेस्कटॉप एक्सेस देने के लिए उपयोग करते हैं।",
-        "en": "Used by organizations to provide remote desktop access to employees."
-      },
-      "example": {
-        "hi": "एक कंपनी कर्मचारियों को डेटा सेंटर में होस्ट किए गए VDI डेस्कटॉप में लॉग इन करके घर से काम करने देती है।",
-        "en": "A company lets staff work from home by logging into a VDI desktop hosted in the data center."
-      },
-      "caution": {
-        "hi": "अपर्याप्त नेटवर्क बैंडविड्थ डेस्कटॉप अनुभव को धीमा बना देती है।",
-        "en": "Insufficient network bandwidth leads to a laggy desktop experience."
-      },
-      "related": [
-        "Virtual machine",
-        "Remote Desktop Protocol (RDP)",
-        "Desktop as a Service (DaaS)",
-        "Hypervisor",
+        "Cloud computing",
+        "Remote server",
         "Thin client"
       ]
     },
     "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
     },
-    "at": "2026-12-13T13:50:13.665Z"
+    "at": "2026-12-13T16:07:20.766Z"
   },
-  "w-4s6n5ai8": {
+  "w-4e5s5645": {
     "e": {
-      "term": "Virtual appliance",
+      "term": "Virtual desktop infrastructure",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "आभासी डेस्कटॉप का बुनियादी ढांचा",
+        "en": "The underlying framework for virtual desktops"
+      },
+      "field_meaning_en": "Desktop access system from the cloud.",
+      "effect": {
+        "hi": "आईटी प्रबंधन और सुरक्षा आसान हो जाती है।",
+        "en": "IT management and security become easier."
+      },
+      "effect_flow": [
+        {
+          "hi": "सर्वर पर कई डेस्कटॉप बनाए जाते हैं।",
+          "en": "Multiple desktops are created on a server."
+        },
+        {
+          "hi": "प्रणाली संसाधनों को प्रबंधित करती है।",
+          "en": "The system manages the resources."
+        },
+        {
+          "hi": "उपयोगकर्ताओं को सुरक्षित एक्सेस मिलता है।",
+          "en": "Users receive secure access."
+        }
+      ],
+      "usage": {
+        "hi": "बड़े संगठनों में डेस्कटॉप को नियंत्रित करने के लिए उपयोग होता है।",
+        "en": "Used in large organizations to control desktops."
+      },
+      "example": {
+        "hi": "एक कंपनी अपने सभी कर्मचारियों के लिए एक ही सर्वर से डेस्कटॉप प्रदान करती है।",
+        "en": "A company provides desktops to all its employees from a single server."
+      },
+      "caution": {
+        "hi": "इसे सेटअप करना बहुत महंगा और जटिल हो सकता है।",
+        "en": "Setting this up can be very expensive and complex."
+      },
+      "related": [
+        "Hypervisor",
+        "Server virtualization",
+        "Cloud storage"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T16:07:20.766Z"
+  },
+  "w-83kuz6y3": {
+    "e": {
+      "term": "Virtual LAN",
       "level": "basic",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "आभासी उपकरण",
-        "en": "a simulated device"
+        "hi": "आभासी स्थानीय क्षेत्र नेटवर्क",
+        "en": "virtual local area network"
       },
-      "field_meaning_en": "It is a virtual machine based software package.",
+      "field_meaning_en": "A technique to divide networks into logical groups.",
       "effect": {
-        "hi": "यह एप्लिकेशन को बिना मैन्युअल इंस्टॉलेशन के पूर्व‑कॉन्फ़िगर वातावरण में चलाने की अनुमति देता है।",
-        "en": "It lets applications run in a pre‑configured environment without manual installation."
+        "hi": "इससे एक ही भौतिक नेटवर्क पर अलग-अलग तार्किक नेटवर्क बन जाते हैं और ट्रैफिक अलग रहता है।",
+        "en": "This creates separate logical networks on the same physical network and keeps traffic isolated."
       },
       "effect_flow": [
         {
-          "hi": "वर्चुअल अप्लायंस इमेज डाउनलोड की जाती है।",
-          "en": "The virtual appliance image is downloaded."
+          "hi": "नेटवर्क एडमिनिस्ट्रेटर स्विच पर वर्चुअल ग्रुप बनाता है।",
+          "en": "Network administrators create virtual groups on the switch."
         },
         {
-          "hi": "इसे हाइपरवाइज़र पर तैनात किया जाता है।",
-          "en": "It is deployed on a hypervisor."
+          "hi": "पोर्ट्स या डिवाइस को उनके ग्रुप के अनुसार टैग किया जाता है।",
+          "en": "Ports or devices are tagged according to their group."
         },
         {
-          "hi": "एप्लिकेशन सभी निर्भरताओं के साथ शुरू होती है।",
-          "en": "The application starts with all dependencies ready."
+          "hi": "अलग-अलग ग्रुप के पैकेट आपस में सीधे नहीं मिलते।",
+          "en": "Packets from different groups do not mix directly."
         }
       ],
       "usage": {
-        "hi": "क्लाउड मार्केटप्लेस में तैयार‑टू‑रन एप्लिकेशन देने के लिए उपयोग किया जाता है।",
-        "en": "Used in cloud marketplaces to deliver ready‑to‑run applications."
+        "hi": "इसे बड़े क्लाउड डेटा सेंटर में अलग-अलग ग्राहकों के ट्रैफिक को अलग रखने के लिए उपयोग करते हैं।",
+        "en": "It is used in large cloud data centers to keep the traffic of different customers separate."
       },
       "example": {
-        "hi": "एक कंपनी AWS पर डेटाबेस सर्वर के लिए एक वर्चुअल अप्लायंस तैनात करती है।",
-        "en": "A company deploys a virtual appliance for a database server on AWS."
+        "hi": "कंपनी अपनी एचआर टीम और आईटी टीम के कंप्यूटरों को नेटवर्क पर अलग रखती है।",
+        "en": "The company keeps its HR team and IT team computers separate on the network."
       },
       "caution": {
-        "hi": "यदि नियमित रूप से अपडेट न किया जाए तो अप्लायंस पुराना हो सकता है।",
-        "en": "The appliance may become outdated if not regularly updated."
+        "hi": "गलत टैग कॉन्फ़िगरेशन से दो अलग नेटवर्क का डेटा आपस में मिल सकता है।",
+        "en": "Incorrect tag configuration can cause data from two separate networks to mix."
       },
       "related": [
-        "Virtual machine",
+        "Subnet",
+        "Virtual switch",
+        "Network security group",
+        "Cloud firewall"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T16:07:20.766Z"
+  },
+  "w-nc839hmc": {
+    "e": {
+      "term": "Virtual machine escape",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "आभासी मशीन से बच निकलना",
+        "en": "escaping from a virtual machine"
+      },
+      "field_meaning_en": "Breaching from a VM to the host system.",
+      "effect": {
+        "hi": "इससे हमलावर वर्चुअल मशीन से निकलकर मुख्य हाइपरवाइज़र और बाकी मशीनों तक पहुँच जाता है।",
+        "en": "This allows an attacker to break out of the virtual machine and reach the main hypervisor and other machines."
+      },
+      "effect_flow": [
+        {
+          "hi": "हमलावर वर्चुअल मशीन के अंदर किसी सॉफ्टवेयर की कमजोरी ढूंढता है।",
+          "en": "An attacker finds a software weakness inside the virtual machine."
+        },
+        {
+          "hi": "वह उस कमजोरी का फायदा उठाकर हाइपरवाइज़र तक पहुँच जाता है।",
+          "en": "They exploit that weakness to reach the hypervisor."
+        },
+        {
+          "hi": "वह पूरे होस्ट सर्वर का नियंत्रण अपने हाथ में ले लेता है।",
+          "en": "They take control of the entire host server."
+        }
+      ],
+      "usage": {
+        "hi": "यह सुरक्षा परीक्षण और क्लाउड सुरक्षा ऑडिट के दौरान एक गंभीर खतरे के रूप में देखा जाता है।",
+        "en": "This is evaluated as a critical threat during security testing and cloud security audits."
+      },
+      "example": {
+        "hi": "हैकर्स ने वर्चुअल मशीन की कमजोरी का फायदा उठाकर होस्ट सर्वर का डेटा चुरा लिया।",
+        "en": "Hackers exploited a virtual machine vulnerability to steal data from the host server."
+      },
+      "caution": {
+        "hi": "हाइपरवाइज़र और गेस्ट सॉफ्टवेयर को अपडेट न करने से यह खतरा बढ़ जाता है।",
+        "en": "Failing to update hypervisor and guest software increases this risk."
+      },
+      "related": [
         "Hypervisor",
-        "Container",
-        "Cloud marketplace",
-        "Image"
+        "Container isolation",
+        "Cloud security posture",
+        "Privilege escalation"
       ]
     },
     "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
     },
-    "at": "2026-12-13T13:50:13.665Z"
+    "at": "2026-12-13T16:07:20.766Z"
   },
-  "w-eq5eg9kv": {
+  "w-5nan2uzt": {
     "e": {
-      "term": "Ubiquitous computing",
+      "term": "WAN optimization",
       "level": "advanced",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "सर्वत्र मौजूद कंप्यूटिंग",
-        "en": "computing that is present everywhere"
+        "hi": "विस्तृत क्षेत्र नेटवर्क का अनुकूलन",
+        "en": "Optimization of the wide area network"
       },
-      "field_meaning_en": "Provides computing everywhere.",
+      "field_meaning_en": "Increasing the speed and efficiency of data transfer over a WAN.",
       "effect": {
-        "hi": "पर्यावरण में डिवाइस सहज रूप से जुड़ते हैं और उपयोगकर्ता कहीं भी सेवाएँ प्राप्त कर सकते हैं।",
-        "en": "Devices blend into the environment and users can obtain services anywhere."
+        "hi": "नेटवर्क बैंडविड्थ का बेहतर उपयोग होता है।",
+        "en": "Better utilization of network bandwidth occurs."
       },
       "effect_flow": [
         {
-          "hi": "पर्यावरण में सेंसर और एम्बेडेड डिवाइस स्थापित होते हैं।",
-          "en": "Sensors and embedded devices are placed in the environment."
+          "hi": "डेटा को संकुचित किया जाता है।",
+          "en": "Data is compressed."
         },
         {
-          "hi": "डेटा को प्रोसेसर तक भेजा जाता है और संदर्भ विश्लेषित किया जाता है।",
-          "en": "Data is sent to processors where context is analyzed."
+          "hi": "अनावश्यक डेटा को हटाया जाता है।",
+          "en": "Redundant data is removed."
         },
         {
-          "hi": "उपयोगकर्ता को आवश्यक सेवा तुरंत प्रदान की जाती है।",
-          "en": "The required service is delivered to the user instantly."
+          "hi": "ट्रांसफर की गति बढ़ जाती है।",
+          "en": "Transfer speed increases."
         }
       ],
       "usage": {
-        "hi": "स्मार्ट घर, औद्योगिक IoT, सार्वजनिक सूचना कियोस्क आदि में उपयोग होता है।",
-        "en": "Used in smart homes, industrial IoT, public information kiosks, etc."
+        "hi": "जब कंपनियां दूरस्थ कार्यालयों के बीच बड़े डेटा का आदान-प्रदान करती हैं।",
+        "en": "When companies exchange large data between remote offices."
       },
       "example": {
-        "hi": "एक स्मार्ट फ्रिज उपयोगकर्ता के खाने की आदतों को समझकर स्वचालित रूप से ग्रोसरी ऑर्डर करता है।",
-        "en": "A smart fridge understands the user's eating habits and automatically orders groceries."
+        "hi": "एक कंपनी अपने मुख्यालय और शाखा कार्यालय के बीच फ़ाइल ट्रांसफर को तेज़ करने के लिए इसका उपयोग करती है।",
+        "en": "A company uses this to speed up file transfers between its headquarters and branch office."
       },
       "caution": {
-        "hi": "अधिक सेंसर डेटा से गोपनीयता का जोखिम बढ़ सकता है।",
-        "en": "Excess sensor data can increase privacy risk."
+        "hi": "यह एन्क्रिप्टेड डेटा पर कम प्रभावी हो सकता है।",
+        "en": "It can be less effective on encrypted data."
       },
       "related": [
-        "Internet of Things",
-        "Ambient intelligence",
-        "Context-aware computing",
-        "Edge computing"
+        "Latency",
+        "Throughput",
+        "Load balancing",
+        "Content Delivery Network"
       ]
     },
     "row": {
-      "service": "groq",
-      "model": "openai/gpt-oss-120b",
-      "company": "OpenAI"
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
     },
-    "at": "2026-12-13T15:02:33.685Z"
-  },
-  "w-xkwwgn6g": {
-    "e": {
-      "term": "UDP hole punching",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "UDP छेद बनाना",
-        "en": "creating a hole for UDP"
-      },
-      "field_meaning_en": "A technique for making connections from behind NAT.",
-      "effect": {
-        "hi": "NAT के पीछे स्थित पीयर‑टू‑पीयर डिवाइस सीधे एक‑दूसरे से जुड़ सकते हैं।",
-        "en": "Peer-to-peer devices behind NAT can connect directly to each other."
-      },
-      "effect_flow": [
-        {
-          "hi": "दोनों पीयर एक सार्वजनिक सर्वर को UDP पैकेट भेजते हैं।",
-          "en": "Both peers send UDP packets to a public server."
-        },
-        {
-          "hi": "सर्वर प्रत्येक पीयर का बाहरी IP और पोर्ट साझा करता है।",
-          "en": "The server shares each peer's external IP and port."
-        },
-        {
-          "hi": "पीयर एक‑दूसरे के बाहरी पते पर UDP पैकेट भेजते हैं, जिससे NAT में मैपिंग बनती है।",
-          "en": "Peers send UDP packets to each other's external address, creating NAT mapping."
-        }
-      ],
-      "usage": {
-        "hi": "ऑनलाइन गेम, VoIP कॉल और फ़ाइल‑शेयरिंग एप्लिकेशन में उपयोग होता है।",
-        "en": "Used in online gaming, VoIP calls, and file‑sharing applications."
-      },
-      "example": {
-        "hi": "दो दोस्त अपने घर के राउटर के पीछे रहते हुए भी सीधे वीडियो कॉल कर सकते हैं।",
-        "en": "Two friends can video‑call directly even though both are behind home routers."
-      },
-      "caution": {
-        "hi": "सिमेट्रिक NAT या फ़ायरवॉल के साथ यह विधि अक्सर विफल हो सकती है।",
-        "en": "This method often fails with symmetric NATs or firewalls."
-      },
-      "related": [
-        "NAT traversal",
-        "STUN",
-        "TURN",
-        "ICE",
-        "Peer-to-peer networking"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "openai/gpt-oss-120b",
-      "company": "OpenAI"
-    },
-    "at": "2026-12-13T15:02:33.685Z"
+    "at": "2026-12-13T16:07:20.766Z"
   }
 }
