@@ -1990,3 +1990,69 @@
 {"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual LAN"}
 {"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual machine escape"}
 {"t":"2026-12-13T16:07:20.766Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"WAN optimization"}
+{"t":"2026-12-13T16:08:53.948Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T16:09:03.582Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T16:09:06.020Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 2194 (line 1 column 2195)"}
+{"t":"2026-12-13T16:09:06.020Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T16:09:09.235Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T16:09:29.398Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:09:29.398Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T16:09:49.608Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:09:49.608Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T16:12:17.816Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T16:12:38.194Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:12:38.194Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T16:12:58.399Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:12:58.399Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T16:13:03.077Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T16:13:03.564Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T16:13:08.399Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Virtual desktop infrastructure","revised":false}
+{"t":"2026-12-13T16:13:08.400Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T16:16:29.818Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T16:18:01.966Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T16:21:05.258Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T16:22:37.609Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T16:22:57.918Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:22:57.918Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T16:23:18.149Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:23:18.149Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T16:23:19.202Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T16:23:39.520Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:23:39.520Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T16:23:59.964Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:23:59.964Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T16:24:20.163Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:24:20.163Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T16:24:40.337Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:24:40.338Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T16:25:02.911Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T16:25:03.404Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T16:25:23.581Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:25:23.581Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T16:25:23.923Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T16:25:24.466Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Virtual desktop","reason":"The Hindi field meaning is slightly too vague and misses the remote hosting aspect, as noted in the review objections."}
+{"t":"2026-12-13T16:25:25.266Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Virtual LAN","revised":true}
+{"t":"2026-12-13T16:25:25.266Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Utility computing","reason":"The Hindi definition confuses utility computing (on-demand service model) with usage-based billing (the financial/payment model), as noted in the review objections."}
+{"t":"2026-12-13T16:25:26.011Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Varnish (cache)","revised":true}
+{"t":"2026-12-13T16:25:27.268Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T16:25:47.442Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:25:47.442Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T16:26:32.203Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T16:29:08.819Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T16:29:29.226Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T16:29:29.226Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T16:29:49.420Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:29:49.420Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T16:30:09.631Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:30:09.631Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T16:30:29.796Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:30:29.797Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T16:30:49.431Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T16:31:09.641Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:31:09.642Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T16:31:29.822Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T16:31:29.822Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual machine escape"}
+{"t":"2026-12-13T16:31:29.822Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"WAN optimization"}
+{"t":"2026-12-13T16:31:29.822Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Web analytics"}
+{"t":"2026-12-13T16:31:29.822Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Web application firewall"}
+{"t":"2026-12-13T16:31:29.822Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Web browser"}

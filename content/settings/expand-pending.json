@@ -1,164 +1,4 @@
 {
-  "w-hynsf4y7": {
-    "e": {
-      "term": "Virtual desktop",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "आभासी डेस्कटॉप",
-        "en": "A simulated or non-physical desktop environment"
-      },
-      "field_meaning_en": "A virtual computer hosted on a server.",
-      "effect": {
-        "hi": "उपयोगकर्ता किसी भी डिवाइस से अपने काम तक पहुँच सकते हैं।",
-        "en": "Users can access their work from any device."
-      },
-      "effect_flow": [
-        {
-          "hi": "सर्वर पर डेस्कटॉप चलता है।",
-          "en": "The desktop runs on a server."
-        },
-        {
-          "hi": "डेटा नेटवर्क के जरिए भेजा जाता है।",
-          "en": "Data is sent over the network."
-        },
-        {
-          "hi": "उपयोगकर्ता के डिवाइस पर स्क्रीन दिखाई देती है।",
-          "en": "The screen appears on the user's device."
-        }
-      ],
-      "usage": {
-        "hi": "रिमोट काम करने के लिए इसका उपयोग किया जाता है।",
-        "en": "It is used for remote work."
-      },
-      "example": {
-        "hi": "एक कर्मचारी घर से अपने ऑफिस के कंप्यूटर का उपयोग करता है।",
-        "en": "An employee uses their office computer from home."
-      },
-      "caution": {
-        "hi": "इंटरनेट कनेक्शन धीमा होने पर काम में रुकावट आ सकती है।",
-        "en": "Work can be interrupted if the internet connection is slow."
-      },
-      "related": [
-        "Cloud computing",
-        "Remote server",
-        "Thin client"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T16:07:20.766Z"
-  },
-  "w-4e5s5645": {
-    "e": {
-      "term": "Virtual desktop infrastructure",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "आभासी डेस्कटॉप का बुनियादी ढांचा",
-        "en": "The underlying framework for virtual desktops"
-      },
-      "field_meaning_en": "Desktop access system from the cloud.",
-      "effect": {
-        "hi": "आईटी प्रबंधन और सुरक्षा आसान हो जाती है।",
-        "en": "IT management and security become easier."
-      },
-      "effect_flow": [
-        {
-          "hi": "सर्वर पर कई डेस्कटॉप बनाए जाते हैं।",
-          "en": "Multiple desktops are created on a server."
-        },
-        {
-          "hi": "प्रणाली संसाधनों को प्रबंधित करती है।",
-          "en": "The system manages the resources."
-        },
-        {
-          "hi": "उपयोगकर्ताओं को सुरक्षित एक्सेस मिलता है।",
-          "en": "Users receive secure access."
-        }
-      ],
-      "usage": {
-        "hi": "बड़े संगठनों में डेस्कटॉप को नियंत्रित करने के लिए उपयोग होता है।",
-        "en": "Used in large organizations to control desktops."
-      },
-      "example": {
-        "hi": "एक कंपनी अपने सभी कर्मचारियों के लिए एक ही सर्वर से डेस्कटॉप प्रदान करती है।",
-        "en": "A company provides desktops to all its employees from a single server."
-      },
-      "caution": {
-        "hi": "इसे सेटअप करना बहुत महंगा और जटिल हो सकता है।",
-        "en": "Setting this up can be very expensive and complex."
-      },
-      "related": [
-        "Hypervisor",
-        "Server virtualization",
-        "Cloud storage"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T16:07:20.766Z"
-  },
-  "w-83kuz6y3": {
-    "e": {
-      "term": "Virtual LAN",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "आभासी स्थानीय क्षेत्र नेटवर्क",
-        "en": "virtual local area network"
-      },
-      "field_meaning_en": "A technique to divide networks into logical groups.",
-      "effect": {
-        "hi": "इससे एक ही भौतिक नेटवर्क पर अलग-अलग तार्किक नेटवर्क बन जाते हैं और ट्रैफिक अलग रहता है।",
-        "en": "This creates separate logical networks on the same physical network and keeps traffic isolated."
-      },
-      "effect_flow": [
-        {
-          "hi": "नेटवर्क एडमिनिस्ट्रेटर स्विच पर वर्चुअल ग्रुप बनाता है।",
-          "en": "Network administrators create virtual groups on the switch."
-        },
-        {
-          "hi": "पोर्ट्स या डिवाइस को उनके ग्रुप के अनुसार टैग किया जाता है।",
-          "en": "Ports or devices are tagged according to their group."
-        },
-        {
-          "hi": "अलग-अलग ग्रुप के पैकेट आपस में सीधे नहीं मिलते।",
-          "en": "Packets from different groups do not mix directly."
-        }
-      ],
-      "usage": {
-        "hi": "इसे बड़े क्लाउड डेटा सेंटर में अलग-अलग ग्राहकों के ट्रैफिक को अलग रखने के लिए उपयोग करते हैं।",
-        "en": "It is used in large cloud data centers to keep the traffic of different customers separate."
-      },
-      "example": {
-        "hi": "कंपनी अपनी एचआर टीम और आईटी टीम के कंप्यूटरों को नेटवर्क पर अलग रखती है।",
-        "en": "The company keeps its HR team and IT team computers separate on the network."
-      },
-      "caution": {
-        "hi": "गलत टैग कॉन्फ़िगरेशन से दो अलग नेटवर्क का डेटा आपस में मिल सकता है।",
-        "en": "Incorrect tag configuration can cause data from two separate networks to mix."
-      },
-      "related": [
-        "Subnet",
-        "Virtual switch",
-        "Network security group",
-        "Cloud firewall"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.5-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T16:07:20.766Z"
-  },
   "w-nc839hmc": {
     "e": {
       "term": "Virtual machine escape",
@@ -266,5 +106,168 @@
       "company": "Google"
     },
     "at": "2026-12-13T16:07:20.766Z"
+  },
+  "w-p5prrn9e": {
+    "e": {
+      "term": "Web analytics",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वेब का विश्लेषण",
+        "en": "analysis of the web"
+      },
+      "field_meaning_en": "Analysis of website traffic data.",
+      "effect": {
+        "hi": "यह उपयोगकर्ता व्यवहार और साइट प्रदर्शन में अंतर्दृष्टि प्रदान करता है।",
+        "en": "It provides insights into user behavior and site performance."
+      },
+      "effect_flow": [
+        {
+          "hi": "साइट विज़िट से डेटा एकत्र किया जाता है।",
+          "en": "Data is collected from site visits."
+        },
+        {
+          "hi": "डेटा को प्रोसेस और एग्रीगेट किया जाता है।",
+          "en": "Data is processed and aggregated."
+        },
+        {
+          "hi": "निर्णय लेने के लिए रिपोर्ट बनाई जाती हैं।",
+          "en": "Reports are generated for decision making."
+        }
+      ],
+      "usage": {
+        "hi": "मार्केटिंग, उत्पाद अनुकूलन और UX सुधार में उपयोग किया जाता है।",
+        "en": "Used in marketing, product optimization, and UX improvement."
+      },
+      "example": {
+        "hi": "टीम ने वेब एनालिटिक्स की समीक्षा करके चेकआउट फ्लो को बेहतर बनाया।",
+        "en": "The team reviewed web analytics to improve the checkout flow."
+      },
+      "caution": {
+        "hi": "केवल पेज व्यू पर भरोसा करने से रूपांतरण समस्याएं छिप सकती हैं।",
+        "en": "Relying only on page views can hide conversion problems."
+      },
+      "related": [
+        "Google Analytics",
+        "Event tracking",
+        "Conversion rate",
+        "Heatmap",
+        "Session"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T16:31:29.822Z"
+  },
+  "w-uq7y6vr5": {
+    "e": {
+      "term": "Web application firewall",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वेब एप्लिकेशन के लिए फ़ायरवॉल",
+        "en": "a firewall for web applications"
+      },
+      "field_meaning_en": "Protect web apps from harmful traffic.",
+      "effect": {
+        "hi": "यह दुर्भावनापूर्ण अनुरोधों को एप्लिकेशन तक पहुँचने से पहले रोकता है।",
+        "en": "It blocks malicious requests before they reach the application."
+      },
+      "effect_flow": [
+        {
+          "hi": "आने वाला ट्रैफ़िक निरीक्षण किया जाता है।",
+          "en": "Incoming traffic is inspected."
+        },
+        {
+          "hi": "नियम दुर्भावनापूर्ण पैटर्न की पहचान करते हैं।",
+          "en": "Rules identify malicious patterns."
+        },
+        {
+          "hi": "खराब अनुरोधों को ड्रॉप या लॉग किया जाता है।",
+          "en": "Bad requests are dropped or logged."
+        }
+      ],
+      "usage": {
+        "hi": "उत्पादन वातावरण में वेब ऐप्स को सुरक्षित करने के लिए उपयोग किया जाता है।",
+        "en": "Used in production environments to secure web apps."
+      },
+      "example": {
+        "hi": "WAF ने लॉगिन पेज पर SQL इंजेक्शन प्रयास को रोका।",
+        "en": "The WAF stopped a SQL injection attempt on the login page."
+      },
+      "caution": {
+        "hi": "गलत कॉन्फ़िगर किए गए नियम वैध उपयोगकर्ताओं को ब्लॉक कर सकते हैं।",
+        "en": "Misconfigured rules can block legitimate users."
+      },
+      "related": [
+        "OWASP Top 10",
+        "Rate limiting",
+        "DDoS protection",
+        "API gateway",
+        "Security headers"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T16:31:29.822Z"
+  },
+  "w-8mpx84xg": {
+    "e": {
+      "term": "Web browser",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वेब = वेबसाइट, ब्राउज़र = वेब पेज देखने वाला",
+        "en": "web = website, browser = one who views web pages"
+      },
+      "field_meaning_en": "It displays web pages.",
+      "effect": {
+        "hi": "उपयोगकर्ता वेबसाइटें देख सकते हैं",
+        "en": "users can view websites"
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता ब्राउज़र खोलता है",
+          "en": "user opens the browser"
+        },
+        {
+          "hi": "ब्राउज़र वेब सर्वर से जुड़ता है",
+          "en": "browser connects to web server"
+        },
+        {
+          "hi": "वेब पेज स्क्रीन पर प्रदर्शित होता है",
+          "en": "web page is displayed on screen"
+        }
+      ],
+      "usage": {
+        "hi": "इंटरनेट पर वेबसाइटें देखने के लिए",
+        "en": "to view websites on the internet"
+      },
+      "example": {
+        "hi": "मैं वेब ब्राउज़र का इस्तेमाल करके वेबसाइट खोलता हूँ।",
+        "en": "I use a web browser to open a website."
+      },
+      "caution": {
+        "hi": "ब्राउज़र इतिहास न साफ करने से गोपनीयता खराब होती है",
+        "en": "not clearing browser history can affect privacy"
+      },
+      "related": [
+        "URL",
+        "HTTP",
+        "HTML"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T16:31:29.822Z"
   }
 }
