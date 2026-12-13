@@ -1,0 +1,244 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-j7jjrefz",
+   "term": "accent-color",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "उभार देने वाला रंग",
+    "en": "accent or highlighting color"
+   },
+   "field_meaning_en": "A CSS property to set the main color of UI controls.",
+   "effect": {
+    "hi": "फॉर्म कंट्रोल्स जैसे चेकबॉक्स और रेडियो बटन का मुख्य रंग बदल जाता है।",
+    "en": "The primary theme color of form controls like checkboxes and radio buttons changes."
+   },
+   "effect_flow": [
+    {
+     "hi": "ब्राउज़र एलिमेंट पर लागू accent-color नियम को पढ़ता है।",
+     "en": "The browser reads the accent-color rule applied to the element."
+    },
+    {
+     "hi": "संबंधित यूजर इंटरफेस कंट्रोल्स का पता लगाया जाता है।",
+     "en": "The relevant user interface controls are identified."
+    },
+    {
+     "hi": "कंट्रोल्स का डिफ़ॉल्ट रंग नए चुने गए रंग में बदल जाता है।",
+     "en": "The default color of the controls changes to the newly chosen color."
+    }
+   ],
+   "usage": {
+    "hi": "वेब फॉर्म के इनपुट एलिमेंट्स को वेबसाइट के ब्रांड रंग से मिलाने के लिए उपयोग किया जाता है।",
+    "en": "Used to match input elements of web forms with the brand color of a website."
+   },
+   "example": {
+    "hi": "डेवलपर ने चेकबॉक्स के टिक मार्क का रंग हरा करने के लिए accent-color सेट किया।",
+    "en": "The developer set accent-color to make the checkbox tick mark green."
+   },
+   "caution": {
+    "hi": "यह प्रॉपर्टी केवल कुछ चुनिंदा यूजर इंटरफेस एलिमेंट्स पर ही प्रभाव डालती है।",
+    "en": "This property affects only a select few user interface elements."
+   },
+   "related": [
+    "Color",
+    "Form Control",
+    "CSS Custom Properties"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-2jd6a2d7",
+   "term": "align-content",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "सामग्री को एक सीधी रेखा में व्यवस्थित करना",
+    "en": "arranging content in a straight line"
+   },
+   "field_meaning_en": "Aligns items along the main axis in Flexbox.",
+   "effect": {
+    "hi": "मल्टी-लाइन कंटेनर की पंक्तियों के बीच का स्थान और स्थिति बदल जाती है।",
+    "en": "The spacing and position between rows in a multi-line container changes."
+   },
+   "effect_flow": [
+    {
+     "hi": "ब्राउज़र मल्टी-लाइन लेआउट में पंक्तियों की पहचान करता है।",
+     "en": "The browser identifies rows in a multi-line layout."
+    },
+    {
+     "hi": "सेट किए गए align-content मान के अनुसार अतिरिक्त स्थान बांटा जाता है।",
+     "en": "Extra space is distributed according to the set align-content value."
+    },
+    {
+     "hi": "पंक्तियां नई निर्धारित स्थिति में संरेखित हो जाती हैं।",
+     "en": "The rows become aligned in the newly specified position."
+    }
+   ],
+   "usage": {
+    "hi": "मल्टी-लाइन फ्लेक्स या ग्रिड कंटेनर में पंक्तियों के बीच की दूरी नियंत्रित करने के लिए किया जाता है।",
+    "en": "Used to control space between rows in a multi-line flex or grid container."
+   },
+   "example": {
+    "hi": "डिजाइनर ने कार्ड्स की पंक्तियों को केंद्र में लाने के लिए align-content का उपयोग किया।",
+    "en": "The designer used align-content to center the rows of cards."
+   },
+   "caution": {
+    "hi": "यह प्रॉपर्टी तब तक काम नहीं करती जब तक कंटेनर में कई पंक्तियां न हों।",
+    "en": "This property does not work unless there are multiple lines in the container."
+   },
+   "related": [
+    "Flexbox",
+    "align-items",
+    "justify-content",
+    "CSS Grid"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-srfv3k93",
+   "term": "align-items",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "वस्तुओं को एक पंक्ति में व्यवस्थित करना",
+    "en": "arranging items in a line"
+   },
+   "field_meaning_en": "Aligns the items of a flex container.",
+   "effect": {
+    "hi": "कंटेनर के अंदर मौजूद सभी चाइल्ड आइटम्स का संरेखण बदल जाता है।",
+    "en": "The alignment of all child items inside the container changes."
+   },
+   "effect_flow": [
+    {
+     "hi": "ब्राउज़र पेरेंट कंटेनर में सेट align-items मान को पढ़ता है।",
+     "en": "The browser reads the align-items value set on the parent container."
+    },
+    {
+     "hi": "क्रॉस-एक्सिस दिशा में प्रत्येक आइटम की स्थिति तय की जाती है।",
+     "en": "The position of each item along the cross-axis is determined."
+    },
+    {
+     "hi": "सभी चाइल्ड आइटम्स उस मान के अनुसार संरेखित हो जाते हैं।",
+     "en": "All child items become aligned according to that value."
+    }
+   ],
+   "usage": {
+    "hi": "फ्लेक्स या ग्रिड कंटेनर में सभी बच्चों को एक साथ लंबवत रूप से संरेखित करने के लिए उपयोग किया जाता है।",
+    "en": "Used to align all children vertically at once inside a flex or grid container."
+   },
+   "example": {
+    "hi": "नेविगेशन बार के बटन और टेक्स्ट को बीच में लाने के लिए align-items का उपयोग किया गया।",
+    "en": "align-items was used to center navigation bar buttons and text."
+   },
+   "caution": {
+    "hi": "यह केवल उन्हीं एलिमेंट्स पर काम करता है जिनका डिफ़ॉल्ट पेरेंट फ्लेक्स या ग्रिड कंटेनर हो।",
+    "en": "This works only on elements whose parent is a flex or grid container."
+   },
+   "related": [
+    "align-self",
+    "justify-content",
+    "Flexbox",
+    "CSS Grid"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-d4kdtjss",
+   "term": "align-self",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्वयं को एक पंक्ति में संरेखित करना",
+    "en": "aligning oneself in a line"
+   },
+   "field_meaning_en": "Aligns a flex item individually.",
+   "effect": {
+    "hi": "किसी एक विशिष्ट फ्लेक्स या ग्रिड आइटम की स्थिति बदल जाती है।",
+    "en": "The position of a single specific flex or grid item changes."
+   },
+   "effect_flow": [
+    {
+     "hi": "ब्राउज़र किसी एक आइटम पर लागू align-self नियम का पता लगाता है।",
+     "en": "The browser detects the align-self rule applied to a single item."
+    },
+    {
+     "hi": "यह नियम पेरेंट कंटेनर के सामान्य संरेखण नियम को ओवरराइड करता है।",
+     "en": "This rule overrides the general alignment rule of the parent container."
+    },
+    {
+     "hi": "वही विशेष आइटम अपनी नई चुनी हुई स्थिति में व्यवस्थित हो जाता है।",
+     "en": "That specific item gets arranged in its newly selected position."
+    }
+   ],
+   "usage": {
+    "hi": "किसी एक आइटम को बाकी सभी आइटम्स से अलग संरेखित करने के लिए उपयोग किया जाता है।",
+    "en": "Used to align a single item differently from all other items."
+   },
+   "example": {
+    "hi": "डेवलपर ने आखिरी कार्ड के बटन को नीचे चिपकाने के लिए align-self का प्रयोग किया।",
+    "en": "The developer used align-self to stick the button of the last card to the bottom."
+   },
+   "caution": {
+    "hi": "यह प्रॉपर्टी पेरेंट कंटेनर पर नहीं, बल्कि सीधे चाइल्ड एलिमेंट पर लिखी जाती है।",
+    "en": "This property is written directly on the child element, not on the parent container."
+   },
+   "related": [
+    "align-items",
+    "Flexbox",
+    "justify-self",
+    "CSS Grid"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-khgg9k3u",
+   "term": "all",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "सब कुछ या सभी",
+    "en": "everything or all"
+   },
+   "field_meaning_en": "It resets all CSS properties at once.",
+   "effect": {
+    "hi": "एलिमेंट पर लगी सभी स्टाइल प्रॉपर्टीज की स्थिति बदल जाती है।",
+    "en": "The state of all style properties applied to an element changes."
+   },
+   "effect_flow": [
+    {
+     "hi": "ब्राउज़र एलिमेंट पर लागू all प्रॉपर्टी को पढ़ता है।",
+     "en": "The browser reads the all property applied to the element."
+    },
+    {
+     "hi": "एलिमेंट की सभी सीएसएस स्टाइल सेटिंग्स को रीसेट किया जाता है।",
+     "en": "All CSS style settings of the element are reset."
+    },
+    {
+     "hi": "एलिमेंट अपनी मूल या विरासत में मिली शैलियों को वापस ले लेता है।",
+     "en": "The element takes back its initial or inherited styles."
+    }
+   ],
+   "usage": {
+    "hi": "किसी एलिमेंट पर लगी पुरानी सभी स्टाइल्स को एक साथ हटाकर शुरुआती स्थिति में लाने के लिए उपयोग होता है।",
+    "en": "Used to clear all previous styles on an element at once and reset it to initial state."
+   },
+   "example": {
+    "hi": "विजेट को बाहरी स्टाइल्स से बचाने के लिए डेवलपर ने all प्रॉपर्टी का उपयोग किया।",
+    "en": "The developer used the all property to protect the widget from external styles."
+   },
+   "caution": {
+    "hi": "यह प्रॉपर्टी लेआउट और टेक्स्ट से जुड़ी अधिकांश प्रॉपर्टीज को एक साथ प्रभावित करती है।",
+    "en": "This property affects most layout and text related properties simultaneously."
+   },
+   "related": [
+    "CSS Cascade",
+    "Inheritance",
+    "Initial Value",
+    "CSS Reset"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}

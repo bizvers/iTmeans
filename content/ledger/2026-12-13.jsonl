@@ -185,3 +185,162 @@
 {"t":"2026-12-13T04:11:12.084Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
 {"t":"2026-12-13T04:11:15.461Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"YARN (Hadoop)","reason":"Term does not belong to 'Database' subtopic (YARN is Hadoop resource management framework, not a database term)."}
 {"t":"2026-12-13T04:11:15.461Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Z39.50","reason":"Hindi version missing for 'related' field"}
+{"t":"2026-12-13T04:12:58.565Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T04:15:02.936Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T04:15:23.398Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:15:23.399Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:15:24.745Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-13T04:17:40.981Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:17:42.398Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T04:18:43.396Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"A* search algorithm","reason":"Term belongs to general AI/search algorithms, not specifically Machine Learning subtopic."}
+{"t":"2026-12-13T04:18:43.396Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"AdaGrad","reason":"Hindi translation for 'sparse data' is incorrect: 'स्पर्श डेटा' means 'touch data', should be 'विरल डेटा' or 'स्पार्स डेटा'."}
+{"t":"2026-12-13T04:18:44.347Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"AI winter"}
+{"t":"2026-12-13T04:18:45.182Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Alignment of artificial intelligence"}
+{"t":"2026-12-13T04:18:46.021Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"AlphaZero"}
+{"t":"2026-12-13T04:18:47.381Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T04:18:49.884Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:18:51.328Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T04:20:16.864Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:20:17.364Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T04:21:23.762Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-13T04:21:23.762Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:21:26.955Z","kind":"expand","domain":"law","subtopic":"citizenship-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Assam Accord"}
+{"t":"2026-12-13T04:21:26.955Z","kind":"expand","domain":"law","subtopic":"citizenship-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Asylum","reason":"Term 'Asylum' is not part of the Citizenship Act, 1955 subtopic; it belongs to refugee/international law and the Foreigners Act"}
+{"t":"2026-12-13T04:21:26.955Z","kind":"expand","domain":"law","subtopic":"citizenship-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Autonomous District Council","reason":"Autonomous District Councils are local government bodies established under the Sixth Schedule of the Constitution of India. They are not a term, concept, or provision within the Citizenship Act, 1955. Their inclusion in a dictionary strictly for the Citizenship Act is incorrect."}
+{"t":"2026-12-13T04:21:26.955Z","kind":"expand","domain":"law","subtopic":"citizenship-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bilateral treaty","reason":"Bilateral treaties are instruments of international law. While they can affect citizenship (e.g., dual nationality agreements), the term itself is not part of the Citizenship Act, 1955. It is a general legal term, not specific to this subtopic."}
+{"t":"2026-12-13T04:21:26.956Z","kind":"expand","domain":"law","subtopic":"citizenship-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Birth","reason":"field_meaning states citizenship is received upon birth unconditionally, but the Citizenship Act, 1955 imposes conditions (e.g., parents must not be illegal migrants)"}
+{"t":"2026-12-13T04:21:28.299Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T04:23:02.072Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T04:23:08.716Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T04:23:28.916Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:23:28.916Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T04:23:29.584Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:23:29.769Z","kind":"expand","domain":"law","subtopic":"mediation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"BATNA","reason":"Term is not defined in the Mediation Act, 2023."}
+{"t":"2026-12-13T04:23:29.769Z","kind":"expand","domain":"law","subtopic":"mediation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Best alternative to a negotiated agreement","reason":"Term is not defined in the Mediation Act, 2023."}
+{"t":"2026-12-13T04:23:29.769Z","kind":"expand","domain":"law","subtopic":"mediation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bracketing","reason":"Term is not mentioned in the Mediation Act, 2023."}
+{"t":"2026-12-13T04:23:30.707Z","kind":"expand","domain":"law","subtopic":"mediation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Caucus (mediation)"}
+{"t":"2026-12-13T04:23:31.567Z","kind":"expand","domain":"law","subtopic":"mediation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Chair"}
+{"t":"2026-12-13T04:23:32.875Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T04:24:45.246Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T04:25:05.431Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:25:05.431Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:25:07.077Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:25:07.495Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:25:09.166Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Allegation"}
+{"t":"2026-12-13T04:25:10.005Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Amended complaint"}
+{"t":"2026-12-13T04:25:10.005Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Amended pleading","reason":"In effect_flow step 3, the Hindi text contains a typo 'स्वीकृति' (approval) instead of 'स्वीकृति' (approval) or similar, but more critically, the English says 'Upon me approval' which is a typo for 'Upon the court's approval' or 'Upon approval'. The Hindi says 'Upon approval' (implied). The English typo makes them not strictly the same/correct."}
+{"t":"2026-12-13T04:25:10.005Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Assumpsit","reason":"Term is a historical form of action (cause of action), not a modern pleading; may not fit subtopic 'Pleadings and Replies'."}
+{"t":"2026-12-13T04:25:10.005Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Change of venue","reason":"Term is a procedural motion, not a pleading; may not fit subtopic 'Pleadings and Replies'."}
+{"t":"2026-12-13T04:25:10.410Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T04:27:26.457Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T04:27:29.409Z","kind":"expand","domain":"photo-editing","subtopic":"cropping","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Computer vision","reason":"The term \"Computer vision\" is a broader technology, not a cropping technique itself."}
+{"t":"2026-12-13T04:27:29.409Z","kind":"expand","domain":"photo-editing","subtopic":"cropping","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Contact sheet","reason":"term does not belong to the Cropping subtopic"}
+{"t":"2026-12-13T04:27:30.555Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T04:27:50.697Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:27:50.697Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:27:52.130Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T04:28:38.926Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T04:28:56.881Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:28:57.426Z","kind":"expand","domain":"photo-editing","subtopic":"sharpening","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adaptive filter","reason":"The term is primarily a signal processing concept (often for noise reduction or echo cancellation) rather than a standard 'Sharpening' tool in photo editing. While adaptive sharpening exists, the entry describes it as a general filter that reduces noise, which is more aligned with denoising than sharpening."}
+{"t":"2026-12-13T04:28:58.357Z","kind":"expand","domain":"photo-editing","subtopic":"sharpening","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Blind deconvolution"}
+{"t":"2026-12-13T04:28:58.357Z","kind":"expand","domain":"photo-editing","subtopic":"sharpening","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Canny edge detector","reason":"Canny edge detection is an analysis/segmentation tool, not a sharpening technique. It identifies edges but does not inherently sharpen the image (increase local contrast or high-frequency content) in the way sharpening filters do. It is often used *before* sharpening or for masking, but is not a sharpening method itself."}
+{"t":"2026-12-13T04:28:59.207Z","kind":"expand","domain":"photo-editing","subtopic":"sharpening","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Convolutional neural network"}
+{"t":"2026-12-13T04:29:00.745Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T04:30:08.296Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer"}
+{"t":"2026-12-13T04:30:28.522Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:30:28.522Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T04:30:33.704Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-13T04:30:53.893Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:30:53.893Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T04:30:56.114Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T04:31:01.153Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-13T04:31:01.153Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T04:31:02.783Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T04:31:22.991Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:31:22.991Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:31:24.302Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T04:32:36.202Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T04:32:56.369Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:32:56.369Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T04:33:16.550Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:33:16.550Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T04:33:22.721Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T04:33:24.332Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"database","term":"WiredTiger","revised":false}
+{"t":"2026-12-13T04:33:24.334Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T04:33:44.491Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:33:44.491Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T04:33:46.727Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T04:34:07.943Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T04:34:29.361Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T04:34:49.501Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:35:49.513Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T04:35:50.796Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T04:36:10.997Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:36:10.997Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T04:36:31.243Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:36:31.243Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T04:36:51.414Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:36:51.414Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T04:39:05.591Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T04:39:36.989Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Wrapper","reason":"field_meaning is overly narrow and circular, defining it strictly around databases when wrappers exist broadly for APIs, libraries, and functions."}
+{"t":"2026-12-13T04:39:36.990Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"XBRL","reason":"XBRL is a financial reporting XML standard, not a database term."}
+{"t":"2026-12-13T04:39:36.990Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"XRX (web application architecture)","reason":"literal_meaning does not explain what XRX stands for (XForms, REST, XQuery)."}
+{"t":"2026-12-13T04:39:36.990Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"YANG","reason":"YANG is a network device configuration modeling language (NETCONF/RESTCONF), not a database topic."}
+{"t":"2026-12-13T04:39:38.350Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T04:41:45.791Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-13T04:42:28.441Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T04:42:48.382Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T04:42:51.980Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T04:43:12.217Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:43:12.217Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:43:15.310Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T04:43:16.746Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-13T04:43:36.902Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:43:36.902Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-13T04:43:39.339Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-13T04:43:43.633Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-13T04:43:45.823Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"writer"}
+{"t":"2026-12-13T04:44:08.676Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T04:44:28.895Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T04:44:28.895Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T04:45:21.023Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:45:22.765Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"YARN (Hadoop)","reason":"YARN (Hadoop) is a resource management framework for Hadoop, not a database term; belongs to backend/infrastructure, not Database subtopic."}
+{"t":"2026-12-13T04:45:22.766Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Z39.50","reason":"effect has a number or percentage"}
+{"t":"2026-12-13T04:45:22.766Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Zebra (software)","reason":"Zebra (software) is not a database term; it's label-printing software for Zebra printers."}
+{"t":"2026-12-13T04:45:22.766Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"Zero-copy","reason":"Zero-copy is not a database term; it's a general systems/I/O optimization technique."}
+{"t":"2026-12-13T04:45:22.766Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"ZFS","reason":"ZFS is a filesystem, not a web development database term; belongs to backend/storage infrastructure."}
+{"t":"2026-12-13T04:45:23.025Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T04:45:54.926Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:45:55.376Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:45:56.341Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T04:47:42.713Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:48:03.376Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:48:04.549Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"database","term":"ZIP (file format)","reason":"The term 'ZIP (file format)' is a general file compression format and is not a specific term within the 'Database' subtopic of Web Development. It does not describe database structure, queries, or management systems."}
+{"t":"2026-12-13T04:48:05.880Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T04:48:57.695Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T04:51:17.070Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T04:51:48.033Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:52:08.209Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:52:08.209Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:52:09.278Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T04:52:29.434Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:52:29.434Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T04:52:58.149Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T04:53:02.312Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T04:53:05.363Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Amazon CloudWatch","revised":false}
+{"t":"2026-12-13T04:53:05.364Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T04:54:29.990Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-13T04:54:58.817Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T04:55:31.196Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T04:57:38.960Z","kind":"expand","outcome":"bad-reply","reason":"Expected ':' after property name in JSON at position 276 (line 1 column 277)"}
+{"t":"2026-12-13T04:57:38.960Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T04:57:40.362Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T04:58:00.522Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T04:58:00.522Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T04:58:03.905Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T04:58:26.916Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T04:58:29.133Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T04:58:44.805Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Amazon Aurora","revised":true}
+{"t":"2026-12-13T04:58:45.659Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Amazon EC2","revised":true}
+{"t":"2026-12-13T04:58:45.660Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Amazon S3","reason":"effect has a number or percentage"}
+{"t":"2026-12-13T04:58:45.660Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Apache Mesos","reason":"literal meaning only repeats the term"}
