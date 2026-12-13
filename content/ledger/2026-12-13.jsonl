@@ -1,1 +1,89 @@
 {"t":"2026-12-13T03:28:15.945Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T03:31:49.727Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-13T03:33:28.413Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T03:33:33.541Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T03:33:34.061Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T03:33:35.985Z","kind":"expand","domain":"ai","subtopic":"ai-ethics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Accountability"}
+{"t":"2026-12-13T03:33:36.935Z","kind":"expand","domain":"ai","subtopic":"ai-ethics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"AI capability control"}
+{"t":"2026-12-13T03:33:37.891Z","kind":"expand","domain":"ai","subtopic":"ai-ethics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"AI governance"}
+{"t":"2026-12-13T03:33:38.784Z","kind":"expand","domain":"ai","subtopic":"ai-ethics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"AI law"}
+{"t":"2026-12-13T03:33:39.692Z","kind":"expand","domain":"ai","subtopic":"ai-ethics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"AI policy"}
+{"t":"2026-12-13T03:33:40.932Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T03:35:37.037Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T03:35:57.289Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T03:35:57.289Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T03:36:17.515Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T03:36:17.516Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T03:36:37.646Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T03:36:37.646Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T03:36:40.608Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T03:36:41.372Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T03:36:41.894Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T03:36:44.515Z","kind":"expand","domain":"ai","subtopic":"explainable-ai","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Algorithmic fairness","reason":"NVIDIA: Definition describes process of reducing bias, but algorithmic fairness is the concept/property itself, not the process."}
+{"t":"2026-12-13T03:36:44.515Z","kind":"expand","domain":"ai","subtopic":"explainable-ai","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Association rule learning","reason":"Alibaba: Term not part of Explainable AI subtopic (core ML/data mining concept)"}
+{"t":"2026-12-13T03:36:45.547Z","kind":"expand","domain":"ai","subtopic":"explainable-ai","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Average treatment effect"}
+{"t":"2026-12-13T03:36:45.547Z","kind":"expand","domain":"ai","subtopic":"explainable-ai","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bilevel optimization","reason":"Alibaba: Term not part of Explainable AI subtopic (optimization/ML technique)"}
+{"t":"2026-12-13T03:36:46.497Z","kind":"expand","domain":"ai","subtopic":"explainable-ai","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Black-box testing"}
+{"t":"2026-12-13T03:36:47.468Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T03:38:18.964Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T03:38:25.205Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T03:38:25.876Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T03:38:30.149Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Activation function"}
+{"t":"2026-12-13T03:38:31.116Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Actor-critic"}
+{"t":"2026-12-13T03:38:31.116Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"AdaGrad","reason":"field_meaning inaccurately states AdaGrad changes learning rate 'according to the weight'; it actually adapts based on historical gradient sums."}
+{"t":"2026-12-13T03:38:32.020Z","kind":"expand","domain":"ai","subtopic":"machine-learning","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adversarial machine learning"}
+{"t":"2026-12-13T03:38:33.267Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T03:39:50.612Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T03:39:53.667Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T03:39:54.811Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T03:39:56.500Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T03:39:58.593Z","kind":"expand","domain":"law","subtopic":"disabilities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Ableism"}
+{"t":"2026-12-13T03:39:58.593Z","kind":"expand","domain":"law","subtopic":"disabilities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Accessibility audit","reason":"Field meaning limits scope to buildings only; RPwD Act 2016 and Rules cover transport, ICT, and services as well."}
+{"t":"2026-12-13T03:39:59.460Z","kind":"expand","domain":"law","subtopic":"disabilities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Accessible India Campaign"}
+{"t":"2026-12-13T03:39:59.460Z","kind":"expand","domain":"law","subtopic":"disabilities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Advance Directive","reason":"Term not defined in RPwD Act 2016; it is a concept from the Mental Healthcare Act 2017."}
+{"t":"2026-12-13T03:39:59.460Z","kind":"expand","domain":"law","subtopic":"disabilities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Advance healthcare directive","reason":"Term not defined in RPwD Act 2016; it is a concept from the Mental Healthcare Act 2017."}
+{"t":"2026-12-13T03:40:00.726Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T03:41:13.784Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T03:41:16.258Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T03:41:19.111Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T03:41:22.199Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T03:41:23.812Z","kind":"expand","domain":"law","subtopic":"environment-protection-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Assimilative Capacity"}
+{"t":"2026-12-13T03:41:24.738Z","kind":"expand","domain":"law","subtopic":"environment-protection-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biodegradable waste"}
+{"t":"2026-12-13T03:41:25.625Z","kind":"expand","domain":"law","subtopic":"environment-protection-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biomedical waste"}
+{"t":"2026-12-13T03:41:26.511Z","kind":"expand","domain":"law","subtopic":"environment-protection-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Bioremediation"}
+{"t":"2026-12-13T03:41:27.459Z","kind":"expand","domain":"law","subtopic":"environment-protection-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Carrying Capacity"}
+{"t":"2026-12-13T03:41:28.718Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T03:42:35.246Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T03:42:55.513Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T03:42:55.513Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T03:43:15.700Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T03:43:15.700Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T03:43:35.866Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T03:43:35.866Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T03:43:42.151Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T03:43:44.958Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T03:43:47.170Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Aiding and abetting"}
+{"t":"2026-12-13T03:43:47.170Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"American Bar Association","reason":"field_meaning is vague/inaccurate; it does not clearly define the ABA as a professional organization of lawyers."}
+{"t":"2026-12-13T03:43:48.078Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Appearance of impropriety"}
+{"t":"2026-12-13T03:43:48.956Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Attorney of record"}
+{"t":"2026-12-13T03:43:48.956Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Attorney-in-fact","reason":"literal_meaning inaccurately translates 'attorney-in-fact' as 'lawyer in practice' when it means an agent under power of attorney, not necessarily a lawyer"}
+{"t":"2026-12-13T03:43:50.196Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T03:44:43.932Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T03:44:46.415Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T03:44:48.426Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T03:44:50.919Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T03:44:52.374Z","kind":"expand","domain":"law","subtopic":"legal-technology-and-ai-in-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Active learning (machine learning)"}
+{"t":"2026-12-13T03:44:53.252Z","kind":"expand","domain":"law","subtopic":"legal-technology-and-ai-in-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adversarial machine learning"}
+{"t":"2026-12-13T03:44:54.141Z","kind":"expand","domain":"law","subtopic":"legal-technology-and-ai-in-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"AI alignment"}
+{"t":"2026-12-13T03:44:55.065Z","kind":"expand","domain":"law","subtopic":"legal-technology-and-ai-in-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Akoma Ntoso"}
+{"t":"2026-12-13T03:44:55.937Z","kind":"expand","domain":"law","subtopic":"legal-technology-and-ai-in-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Algorithmic accountability"}
+{"t":"2026-12-13T03:44:56.938Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T03:45:37.003Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T03:45:39.437Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T03:45:42.889Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T03:45:45.733Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T03:45:50.228Z","kind":"expand","domain":"law","subtopic":"limitation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adverse interest","reason":"The term 'Adverse interest' is a general legal concept (often in agency or property law) but is not a specific technical term defined or central to the Limitation Act, 1963. The Act deals with 'adverse possession' or 'cause of action', not 'adverse interest' as a standalone limitation concept."}
+{"t":"2026-12-13T03:45:51.143Z","kind":"expand","domain":"law","subtopic":"limitation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Continuing tort"}
+{"t":"2026-12-13T03:45:51.143Z","kind":"expand","domain":"law","subtopic":"limitation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Discovery doctrine","reason":"As noted in the review objections, 'Discovery doctrine' is not the standard legal term; 'Discovery rule' is the correct terminology. Including it as a distinct entry is redundant and technically inaccurate."}
+{"t":"2026-12-13T03:45:52.018Z","kind":"expand","domain":"law","subtopic":"limitation-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Discovery rule"}
+{"t":"2026-12-13T03:45:53.261Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}

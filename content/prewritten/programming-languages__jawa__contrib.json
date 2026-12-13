@@ -1,0 +1,246 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-vn9uzi3b",
+   "term": "Abstract class",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "अमूर्त श्रेणी या खाका",
+    "en": "an abstract category or blueprint"
+   },
+   "field_meaning_en": "An abstract class cannot be instantiated.",
+   "effect": {
+    "hi": "यह सबक्लास के लिए एक ढांचा तैयार करता है जिससे कोड का पुनरुत्पादन आसान होता है।",
+    "en": "It provides a framework for subclasses, making code reuse easier."
+   },
+   "effect_flow": [
+    {
+     "hi": "डेवलपर Abstract class परिभाषित करता है।",
+     "en": "The developer defines an Abstract class."
+    },
+    {
+     "hi": "सबक्लास इस क्लास को इन्हेरिट करती है।",
+     "en": "A subclass inherits this class."
+    },
+    {
+     "hi": "सबक्लास Abstract मेथड को लागू करती है।",
+     "en": "The subclass implements the abstract methods."
+    }
+   ],
+   "usage": {
+    "hi": "जब कई संबंधित क्लासेज के पास समान कोड और मेथड संरचना होती है।",
+    "en": "When multiple related classes share common code and method structure."
+   },
+   "example": {
+    "hi": "Vehicle नाम की Abstract class से Car और Bike क्लासेज बनाई गईं।",
+    "en": "Car and Bike classes were created from an Abstract class named Vehicle."
+   },
+   "caution": {
+    "hi": "Abstract class का ऑब्जेक्ट new कीवर्ड की मदद से सीधे नहीं बनाया जा सकता।",
+    "en": "An object of an Abstract class cannot be directly created using the new keyword."
+   },
+   "related": [
+    "Interface",
+    "Inheritance",
+    "Polymorphism",
+    "Abstract method"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-jfh24hen",
+   "term": "Abstract data type",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "सार रूप में डेटा का प्रकार",
+    "en": "a type of data in summary form"
+   },
+   "field_meaning_en": "It is a model that defines the behavior of data.",
+   "effect": {
+    "hi": "यह डेटा ऑपरेशन्स को उसके आंतरिक कार्यान्वयन विवरण से अलग करता है।",
+    "en": "It separates data operations from its internal implementation details."
+   },
+   "effect_flow": [
+    {
+     "hi": "टाइप केवल स्वीकार्य ऑपरेशन्स को परिभाषित करता है।",
+     "en": "The type defines only allowed operations."
+    },
+    {
+     "hi": "आंतरिक डेटा संरचना को छुपाकर रखा जाता है।",
+     "en": "The internal data structure is kept hidden."
+    },
+    {
+     "hi": "प्रोग्रामर केवल बाहरी इंटरफेस के जरिए कार्य करता है।",
+     "en": "The programmer works only through the external interface."
+    }
+   ],
+   "usage": {
+    "hi": "Stack, Queue और List जैसी डेटा संरचनाएं डिजाइन करने के लिए।",
+    "en": "To design data structures like Stack, Queue, and List."
+   },
+   "example": {
+    "hi": "Stack एक Abstract data type है जो डेटा जोड़ने और हटाने के नियम तय करता है।",
+    "en": "Stack is an Abstract data type that specifies rules for adding and removing data."
+   },
+   "caution": {
+    "hi": "यह केवल यह बताता है कि क्या करना है, यह नहीं कि कोड में इसे कैसे लागू करना है।",
+    "en": "It only specifies what to do, not how to implement it in code."
+   },
+   "related": [
+    "Stack",
+    "Queue",
+    "List",
+    "Interface",
+    "Encapsulation"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-8d89u968",
+   "term": "Abstract Window Toolkit",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "सार खिड़की औजारों का सेट",
+    "en": "a set of abstract windowing tools"
+   },
+   "field_meaning_en": "Abstract Window Toolkit is a Java GUI library.",
+   "effect": {
+    "hi": "यह जावा एप्लिकेशन को यूजर इंटरफेस कंपोनेंट्स बनाने की सुविधा देता है।",
+    "en": "It enables Java applications to create user interface components."
+   },
+   "effect_flow": [
+    {
+     "hi": "डेवलपर AWT कंपोनेंट्स का उपयोग करके कोड लिखता है।",
+     "en": "The developer writes code using AWT components."
+    },
+    {
+     "hi": "जावा ऑपरेटिंग सिस्टम के नेटिव GUI को कॉल करता है।",
+     "en": "Java calls the native GUI of the operating system."
+    },
+    {
+     "hi": "स्क्रीन पर ग्राफिकल घटक प्रदर्शित होते हैं।",
+     "en": "Graphical components are displayed on the screen."
+    }
+   ],
+   "usage": {
+    "hi": "जावा में बुनियादी डेस्कटॉप यूजर इंटरफेस (GUI) बनाने के लिए।",
+    "en": "To build basic desktop user interfaces (GUI) in Java."
+   },
+   "example": {
+    "hi": "AWT का उपयोग करके एक फॉर्म में बटन और चेकबॉक्स जोड़े गए।",
+    "en": "Buttons and checkboxes were added to a form using AWT."
+   },
+   "caution": {
+    "hi": "AWT कंपोनेंट प्लेटफार्म पर निर्भर होते हैं और दिखने में अलग-अलग OS पर भिन्न हो सकते हैं।",
+    "en": "AWT components are platform-dependent and may look different on different operating systems."
+   },
+   "related": [
+    "Swing",
+    "JavaFX",
+    "GUI",
+    "Event handling"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-hem33nt5",
+   "term": "Abstraction",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "सार निकालना या जटिलता छुपाना",
+    "en": "extracting the essence or hiding complexity"
+   },
+   "field_meaning_en": "Hiding complexity to provide a simple interface.",
+   "effect": {
+    "hi": "इससे कोड को समझना, प्रबंधित करना और सुरक्षित रखना आसान हो जाता है।",
+    "en": "It makes code easier to understand, manage, and secure."
+   },
+   "effect_flow": [
+    {
+     "hi": "सिस्टम की अंदरूनी कार्यप्रणाली को छुपाया जाता है।",
+     "en": "Internal working mechanism of the system is hidden."
+    },
+    {
+     "hi": "उपयोगकर्ता को केवल आवश्यक फीचर्स दिखाई देते हैं।",
+     "en": "Only essential features are exposed to the user."
+    },
+    {
+     "hi": "उपयोगकर्ता बिना जटिल विवरण जाने सिस्टम का उपयोग करता है।",
+     "en": "The user uses the system without knowing complex details."
+    }
+   ],
+   "usage": {
+    "hi": "सॉफ्टवेयर डिज़ाइन में जटिलता कम करने के लिए।",
+    "en": "To reduce complexity in software design."
+   },
+   "example": {
+    "hi": "कार में स्टीयरिंग व्हील Abstraction का उदाहरण है क्योंकि यह इंजन की जटिलता छुपाता है।",
+    "en": "A steering wheel in a car is an example of Abstraction as it hides engine complexity."
+   },
+   "caution": {
+    "hi": "अत्यधिक Abstraction से कोड को डिबग करना और ट्रेस करना कठिन हो सकता है।",
+    "en": "Excessive Abstraction can make code difficult to debug and trace."
+   },
+   "related": [
+    "Encapsulation",
+    "Abstract class",
+    "Interface",
+    "Polymorphism"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-m9nw7aze",
+   "term": "Access modifier",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "पहुंच की स्थिति बदलने वाला शब्द",
+    "en": "a word that modifies access permission"
+   },
+   "field_meaning_en": "A keyword that determines the visibility of a class or method.",
+   "effect": {
+    "hi": "यह डेटा सुरक्षा सुनिश्चित करता है और अवांछित कोड पहुंच को रोकता है।",
+    "en": "It ensures data security and prevents unwanted code access."
+   },
+   "effect_flow": [
+    {
+     "hi": "डेवलपर वेरिएबल या मेथड के आगे मॉडिफायर लगाता है।",
+     "en": "The developer attaches a modifier before a variable or method."
+    },
+    {
+     "hi": "कंपाइलर तय नियमों के अनुसार पहुंच की अनुमति जांचता है।",
+     "en": "The compiler checks access permission according to defined rules."
+    },
+    {
+     "hi": "केवल अधिकृत क्लास ही उस कोड का उपयोग कर पाती है।",
+     "en": "Only authorized classes are able to use that code."
+    }
+   ],
+   "usage": {
+    "hi": "क्लास के सदस्यों की पहुंच और दृश्यता को नियंत्रित करने के लिए।",
+    "en": "To control the access and visibility of class members."
+   },
+   "example": {
+    "hi": "Private Access modifier का उपयोग करके खाता संख्या को सुरक्षित रखा गया।",
+    "en": "The account number was secured using a private Access modifier."
+   },
+   "caution": {
+    "hi": "गलत Access modifier चुनने से संवेदनशील डेटा लीक हो सकता है।",
+    "en": "Choosing the wrong Access modifier can leak sensitive data."
+   },
+   "related": [
+    "Encapsulation",
+    "Public",
+    "Private",
+    "Protected"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
