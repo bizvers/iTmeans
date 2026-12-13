@@ -1,222 +1,4 @@
 {
-  "w-xy6w4ske": {
-    "e": {
-      "term": "Egress filtering",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "बाहर जाने वाले डेटा की छंटाई",
-        "en": "sorting or screening of data going out"
-      },
-      "field_meaning_en": "Controls outbound traffic.",
-      "effect": {
-        "hi": "सुरक्षा में सुधार होता है।",
-        "en": "Security is improved."
-      },
-      "effect_flow": [
-        {
-          "hi": "डेटा बाहर जाने का प्रयास करता है।",
-          "en": "Data attempts to leave."
-        },
-        {
-          "hi": "नियमों के अनुसार जांच होती है।",
-          "en": "Checks occur based on rules."
-        },
-        {
-          "hi": "अनधिकृत डेटा रुक जाता है।",
-          "en": "Unauthorized data is blocked."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड सर्वर से डेटा लीक रोकने के लिए उपयोग होता है।",
-        "en": "Used to prevent data leaks from cloud servers."
-      },
-      "example": {
-        "hi": "एक सर्वर को केवल ज्ञात आईपी पते पर डेटा भेजने की अनुमति देना।",
-        "en": "Allowing a server to send data only to known IP addresses."
-      },
-      "caution": {
-        "hi": "गलत नियमों से वैध सेवाएं बंद हो सकती हैं।",
-        "en": "Incorrect rules can block legitimate services."
-      },
-      "related": [
-        "Firewall",
-        "Ingress filtering",
-        "Network security",
-        "Virtual Private Cloud"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T06:26:41.145Z"
-  },
-  "w-5ijijzp7": {
-    "e": {
-      "term": "Elastic computing",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "लचीली गणना",
-        "en": "flexible or stretchable calculation"
-      },
-      "field_meaning_en": "Dynamically scalable cloud compute.",
-      "effect": {
-        "hi": "संसाधन की उपलब्धता बदलती है।",
-        "en": "Resource availability changes."
-      },
-      "effect_flow": [
-        {
-          "hi": "ट्रैफ़िक में बदलाव आता है।",
-          "en": "Traffic changes occur."
-        },
-        {
-          "hi": "सिस्टम क्षमता को समायोजित करता है।",
-          "en": "The system adjusts capacity."
-        },
-        {
-          "hi": "प्रदर्शन स्थिर रहता है।",
-          "en": "Performance remains stable."
-        }
-      ],
-      "usage": {
-        "hi": "वेबसाइट पर अचानक आने वाले ट्रैफ़िक को संभालने के लिए उपयोग होता है।",
-        "en": "Used to handle sudden spikes in website traffic."
-      },
-      "example": {
-        "hi": "त्योहारों के दौरान ई-कॉमर्स साइट का सर्वर क्षमता बढ़ाना।",
-        "en": "An e-commerce site increasing server capacity during holidays."
-      },
-      "caution": {
-        "hi": "बिना सीमा के यह लागत बहुत बढ़ा सकता है।",
-        "en": "Without limits, this can increase costs significantly."
-      },
-      "related": [
-        "Auto-scaling",
-        "Load balancing",
-        "Cloud infrastructure",
-        "Serverless computing"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T06:26:41.145Z"
-  },
-  "w-2xsnmqa3": {
-    "e": {
-      "term": "Elastic Fabric Adapter",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "लचीला कपड़ा जोड़ने वाला",
-        "en": "a stretchable fabric connector"
-      },
-      "field_meaning_en": "High-speed network adapter for HPC",
-      "effect": {
-        "hi": "एचपीसी वर्कलोड के लिए कम विलंबता और उच्च थ्रूपुट संचार सक्षम करता है।",
-        "en": "Enables low-latency, high-throughput communication for HPC workloads."
-      },
-      "effect_flow": [
-        {
-          "hi": "एडाप्टर नेटवर्क कार्ड में सीधे जुड़ता है।",
-          "en": "The adapter connects directly to the network card."
-        },
-        {
-          "hi": "यह डेटा को CPU को बायपास करके मेमोरी में स्थानांतरित करता है।",
-          "en": "It transfers data to memory bypassing the CPU."
-        },
-        {
-          "hi": "इससे एचपीसी एप्लिकेशन तेजी से संदेश भेज पाते हैं।",
-          "en": "HPC applications can send messages faster."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड में HPC क्लस्टर चलाते समय उपयोग किया जाता है।",
-        "en": "Used when running HPC clusters in the cloud."
-      },
-      "example": {
-        "hi": "कंपनी ने अपने सिमुलेशन के लिए Elastic Fabric Adapter सक्षम किया।",
-        "en": "The company enabled Elastic Fabric Adapter for its simulations."
-      },
-      "caution": {
-        "hi": "सभी इंस्टेंस टाइप इसका समर्थन नहीं करते।",
-        "en": "Not all instance types support it."
-      },
-      "related": [
-        "Virtual Private Cloud",
-        "Load Balancer",
-        "Auto Scaling Group",
-        "Instance",
-        "Security Group"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T06:26:41.145Z"
-  },
-  "w-egt7mj82": {
-    "e": {
-      "term": "Elastic IP address",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "लचीला आईपी पता",
-        "en": "a stretchable IP address"
-      },
-      "field_meaning_en": "Elastic IP address is a static cloud IP.",
-      "effect": {
-        "hi": "एक निश्चित सार्वजनिक आईपी प्रदान करता है जिसे विभिन्न इंस्टेंस पर पुनः मैप किया जा सकता है।",
-        "en": "Provides a fixed public IP that can be remapped to different instances."
-      },
-      "effect_flow": [
-        {
-          "hi": "उपयोगकर्ता Elastic IP आवंटित करता है।",
-          "en": "User allocates an Elastic IP."
-        },
-        {
-          "hi": "इसे एक इंस्टेंस से जोड़ा जाता है।",
-          "en": "It is associated with an instance."
-        },
-        {
-          "hi": "इंस्टेंस बदलने पर IP वही रहता है।",
-          "en": "The IP stays the same when the instance changes."
-        }
-      ],
-      "usage": {
-        "hi": "वेब सर्वर के लिए स्थिर सार्वजनिक आईपी की आवश्यकता होने पर उपयोग किया जाता है।",
-        "en": "Used when a static public IP is needed for a web server."
-      },
-      "example": {
-        "hi": "टीम ने अपने प्रोडक्शन सर्वर के लिए Elastic IP पता आरक्षित किया।",
-        "en": "The team reserved an Elastic IP address for their production server."
-      },
-      "caution": {
-        "hi": "अनअसाइन किए गए Elastic IP पर शुल्क लगता है।",
-        "en": "Unassociated Elastic IPs incur charges."
-      },
-      "related": [
-        "Virtual Private Cloud",
-        "Load Balancer",
-        "Auto Scaling Group",
-        "Instance",
-        "Security Group"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T06:26:41.145Z"
-  },
   "w-vwi36sh4": {
     "e": {
       "term": "Elastic Load Balancing",
@@ -269,5 +51,219 @@
       "company": "NVIDIA"
     },
     "at": "2026-12-13T06:26:41.145Z"
+  },
+  "w-ram2uraf": {
+    "e": {
+      "term": "F5 Networks",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एफ५ (एक नाम) और नेटवर्क्स (जाल-तंत्र)",
+        "en": "F5 (a name) and Networks (systems of interconnected things)"
+      },
+      "field_meaning_en": "This is a company for application delivery networks.",
+      "effect": {
+        "hi": "एप्लीकेशन के ट्रैफिक को बेहतर तरीके से मैनेज किया जाता है।",
+        "en": "Application traffic is managed in a better way."
+      },
+      "effect_flow": [
+        {
+          "hi": "यूजर रिक्वेस्ट भेजता है।",
+          "en": "The user sends a request."
+        },
+        {
+          "hi": "नेटवर्क ट्रैफिक को बैलेंस किया जाता है।",
+          "en": "Network traffic is balanced."
+        },
+        {
+          "hi": "एप्लीकेशन तक डेटा पहुँचता है।",
+          "en": "Data reaches the application."
+        }
+      ],
+      "usage": {
+        "hi": "बड़े वेब सर्वर और डेटा सेंटर में उपयोग होता है।",
+        "en": "Used in large web servers and data centers."
+      },
+      "example": {
+        "hi": "ई-कॉमर्स वेबसाइट पर भारी ट्रैफिक को संभालने के लिए F5 का उपयोग किया जाता है।",
+        "en": "F5 is used to handle heavy traffic on an e-commerce website."
+      },
+      "caution": {
+        "hi": "इसे सही ढंग से कॉन्फ़िगर न करने पर वेबसाइट डाउन हो सकती है।",
+        "en": "Incorrect configuration can cause the website to go down."
+      },
+      "related": [
+        "Load Balancer",
+        "Web Application Firewall",
+        "Content Delivery Network"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T06:55:36.798Z"
+  },
+  "w-r9x4wcz9": {
+    "e": {
+      "term": "Firecracker (virtualization)",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फायरक्रैकर (पटाखा) और वर्चुअलाइज़ेशन (आभासीकरण)",
+        "en": "Firecracker (a firework) and virtualization (making something virtual)"
+      },
+      "field_meaning_en": "Lightweight and secure VM runtime for AWS.",
+      "effect": {
+        "hi": "सर्वर पर बहुत कम संसाधनों के साथ वर्चुअल मशीनें चलती हैं।",
+        "en": "Virtual machines run on servers with very few resources."
+      },
+      "effect_flow": [
+        {
+          "hi": "माइक्रो-वीएम शुरू होता है।",
+          "en": "A micro-VM is started."
+        },
+        {
+          "hi": "मेमोरी का कम उपयोग होता है।",
+          "en": "Memory usage is minimized."
+        },
+        {
+          "hi": "एप्लीकेशन तेजी से लोड होती है।",
+          "en": "The application loads quickly."
+        }
+      ],
+      "usage": {
+        "hi": "सर्वरलेस कंप्यूटिंग और कंटेनर चलाने के लिए उपयोग होता है।",
+        "en": "Used for serverless computing and running containers."
+      },
+      "example": {
+        "hi": "AWS Lambda में फंक्शन्स को चलाने के लिए फायरक्रैकर का उपयोग होता है।",
+        "en": "Firecracker is used to run functions in AWS Lambda."
+      },
+      "caution": {
+        "hi": "यह सामान्य वर्चुअल मशीनों की तुलना में कम फीचर्स प्रदान करता है।",
+        "en": "It provides fewer features compared to standard virtual machines."
+      },
+      "related": [
+        "Virtual Machine",
+        "Serverless Computing",
+        "Containerization"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T06:55:36.798Z"
+  },
+  "w-g5pta4ra": {
+    "e": {
+      "term": "Firestore",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "आग का भंडारण",
+        "en": "storage of fire"
+      },
+      "field_meaning_en": "Google's NoSQL cloud database.",
+      "effect": {
+        "hi": "डेटा को क्लाउड में सिंक करना आसान हो जाता है।",
+        "en": "Syncing data in the cloud becomes easy."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा क्लाउड में भेजा जाता है।",
+          "en": "Data is sent to the cloud."
+        },
+        {
+          "hi": "डेटा सभी डिवाइस पर अपडेट होता है।",
+          "en": "Data updates across all devices."
+        },
+        {
+          "hi": "उपयोगकर्ता को रीयल-टाइम जानकारी मिलती है।",
+          "en": "The user receives real-time information."
+        }
+      ],
+      "usage": {
+        "hi": "मोबाइल और वेब ऐप्स में डेटा स्टोर करने के लिए उपयोग होता है।",
+        "en": "Used to store data in mobile and web apps."
+      },
+      "example": {
+        "hi": "एक चैट ऐप में संदेशों को स्टोर करने के लिए फायरस्टोर का उपयोग किया जाता है।",
+        "en": "Firestore is used to store messages in a chat app."
+      },
+      "caution": {
+        "hi": "गलत डेटाबेस रूल्स से डेटा असुरक्षित हो सकता है।",
+        "en": "Incorrect database rules can make data insecure."
+      },
+      "related": [
+        "Firebase",
+        "NoSQL",
+        "Cloud Storage",
+        "Backend as a Service"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T06:55:36.798Z"
+  },
+  "w-7awmhwxc": {
+    "e": {
+      "term": "Fluent Bit",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "प्रवाह का छोटा हिस्सा",
+        "en": "a small piece of flow"
+      },
+      "field_meaning_en": "An agent that sends logs to the cloud.",
+      "effect": {
+        "hi": "सिस्टम लॉग्स का प्रबंधन सरल हो जाता है।",
+        "en": "Management of system logs becomes simple."
+      },
+      "effect_flow": [
+        {
+          "hi": "एजेंट लॉग फाइलों को पढ़ता है।",
+          "en": "The agent reads log files."
+        },
+        {
+          "hi": "डेटा को क्लाउड सर्वर पर भेजा जाता है।",
+          "en": "Data is sent to the cloud server."
+        },
+        {
+          "hi": "लॉग्स का विश्लेषण किया जाता है।",
+          "en": "Logs are analyzed."
+        }
+      ],
+      "usage": {
+        "hi": "सर्वर और कंटेनर के लॉग्स को इकट्ठा करने के लिए उपयोग होता है।",
+        "en": "Used to collect logs from servers and containers."
+      },
+      "example": {
+        "hi": "सर्वर की त्रुटियों को ट्रैक करने के लिए फ्लुएंट बिट का उपयोग किया जाता है।",
+        "en": "Fluent Bit is used to track server errors."
+      },
+      "caution": {
+        "hi": "गलत कॉन्फ़िगरेशन से लॉग्स का डेटा खो सकता है।",
+        "en": "Incorrect configuration can cause loss of log data."
+      },
+      "related": [
+        "Logging",
+        "Kubernetes",
+        "CloudWatch",
+        "Data Pipeline"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T06:55:36.798Z"
   }
 }
