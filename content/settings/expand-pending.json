@@ -269,5 +269,60 @@
       "company": "NVIDIA"
     },
     "at": "2026-12-13T16:31:29.822Z"
+  },
+  "w-hynsf4y7": {
+    "e": {
+      "term": "Virtual desktop",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "आभासी डेस्कटॉप",
+        "en": "a virtual desktop"
+      },
+      "field_meaning_en": "A virtual computer hosted on a server.",
+      "effect": {
+        "hi": "यह उपयोगकर्ताओं को बिना स्थानीय हार्डवेयर के रिमोटली कंप्यूटर वातावरण तक पहुँचने की सुविधा देता है।",
+        "en": "It allows users to access a computer environment remotely without needing local hardware."
+      },
+      "effect_flow": [
+        {
+          "hi": "सर्वर पर वर्चुअल मशीन चलती है।",
+          "en": "A virtual machine runs on the server."
+        },
+        {
+          "hi": "उपयोगकर्ता नेटवर्क के माध्यम से कनेक्ट होता है।",
+          "en": "The user connects via the network."
+        },
+        {
+          "hi": "उपयोगकर्ता डेस्कटॉप इंटरफ़ेस के साथ इंटरैक्ट करता है।",
+          "en": "The user interacts with the desktop interface."
+        }
+      ],
+      "usage": {
+        "hi": "दूरस्थ कार्य, क्लाउड गेमिंग, वर्चुअल लैब्स में उपयोग किया जाता है।",
+        "en": "Used in remote work, cloud gaming, and virtual labs."
+      },
+      "example": {
+        "hi": "कर्मचारी घर से वर्चुअल डेस्कटॉप में लॉग इन करके काम कर सकते हैं।",
+        "en": "Employees can log into a virtual desktop to work from home."
+      },
+      "caution": {
+        "hi": "रिमोट कनेक्शन की सुरक्षा को अनदेखा करने से डेटा जोखिम में पड़ सकता है।",
+        "en": "Overlooking security of remote connections can expose data."
+      },
+      "related": [
+        "Virtual machine",
+        "Remote desktop",
+        "Desktop as a Service",
+        "Cloud desktop",
+        "VDI"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-13T16:35:00.774Z"
   }
 }
