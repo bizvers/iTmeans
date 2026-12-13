@@ -1,273 +1,4 @@
 {
-  "w-pf32g6j6": {
-    "e": {
-      "term": "Network packet",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "नेटवर्क में पैकेट (टुकड़ा)",
-        "en": "A piece (packet) in the network"
-      },
-      "field_meaning_en": "A piece of data sent in a network.",
-      "effect": {
-        "hi": "डेटा को छोटे हिस्सों में तोड़कर भेजने से संचार अधिक कुशल हो जाता है।",
-        "en": "Sending data in smaller parts makes transmission more efficient."
-      },
-      "effect_flow": [
-        {
-          "hi": "बड़ा डेटा फाइल छोटे पैकेट्स में विभाजित की जाती है।",
-          "en": "The large data file is divided into small packets."
-        },
-        {
-          "hi": "पैकेट्स नेटवर्क के माध्यम से अलग-अलग रास्तों से भेजे जाते हैं।",
-          "en": "Packets are sent through different paths in the network."
-        },
-        {
-          "hi": "गंतव्य पर पैकेट्स को फिर से जोड़कर मूल डेटा बनाया जाता है।",
-          "en": "At the destination, packets are reassembled to form the original data."
-        }
-      ],
-      "usage": {
-        "hi": "इंटरनेट या लो-कल नेटवर्क में डेटा ट्रांसफर के दौरान।",
-        "en": "During data transfer over the internet or local network."
-      },
-      "example": {
-        "hi": "जब आप एक फोटो डाउनलोड करते हैं, तो वह कई नेटवर्क पैकेट्स के रूप में आती है।",
-        "en": "When you download a photo, it arrives as many network packets."
-      },
-      "caution": {
-        "hi": "यदि कोई पैकेट खो जाता है, तो डेटा अधूरा या गलत हो सकता है।",
-        "en": "If a packet is lost, the data may become incomplete or corrupted."
-      },
-      "related": [
-        "IP address",
-        "Bandwidth",
-        "Latency",
-        "DNS"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "qwen/qwen3.8-27b",
-      "company": "Alibaba"
-    },
-    "at": "2026-12-13T09:09:12.038Z"
-  },
-  "w-sxt7s75q": {
-    "e": {
-      "term": "Network protocol",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "नेटवर्क के लिए प्रोटोकॉल (नियम)",
-        "en": "Protocol (rules) for the network"
-      },
-      "field_meaning_en": "A set of rules for data communication.",
-      "effect": {
-        "hi": "यह सुनिश्चित करता है कि अलग-अलग डिवाइस एक-दूसरे के साथ सही ढंग से बातचीत कर सकें।",
-        "en": "It ensures that different devices can communicate with each other correctly."
-      },
-      "effect_flow": [
-        {
-          "hi": "सेंडर प्रोटोकॉल के अनुसार डेटा को फॉर्मेट करता है।",
-          "en": "The sender formats the data according to the protocol."
-        },
-        {
-          "hi": "डेटा नेटवर्क के माध्यम से भेजा जाता है।",
-          "en": "The data is sent through the network."
-        },
-        {
-          "hi": "रिसीवर प्रोटोकॉल का उपयोग करके डेटा को पढ़ता और प्रोसेस करता है।",
-          "en": "The receiver uses the protocol to read and process the data."
-        }
-      ],
-      "usage": {
-        "hi": "वेब ब्राउज़र और सर्वर के बीच संचार के लिए।",
-        "en": "For communication between web browsers and servers."
-      },
-      "example": {
-        "hi": "HTTP प्रोटोकॉल वेब पेज को ब्राउज़र तक पहुँचाने के लिए उपयोग होता है।",
-        "en": "The HTTP protocol is used to deliver web pages to the browser."
-      },
-      "caution": {
-        "hi": "गलत प्रोटोकॉल का उपयोग करने से कनेक्शन विफल हो सकता है।",
-        "en": "Using the wrong protocol can cause the connection to fail."
-      },
-      "related": [
-        "HTTP",
-        "TCP/IP",
-        "SSL",
-        "API"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "qwen/qwen3.8-27b",
-      "company": "Alibaba"
-    },
-    "at": "2026-12-13T09:09:12.038Z"
-  },
-  "w-ecsfsg67": {
-    "e": {
-      "term": "Network security",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "नेटवर्क: एक जाल, सिक्योरिटी: सुरक्षा।",
-        "en": "Network: a connected system, Security: protection."
-      },
-      "field_meaning_en": "It secures network traffic.",
-      "effect": {
-        "hi": "नेटवर्क ट्रैफ़िक सुरक्षित होता है।",
-        "en": "Network traffic is protected."
-      },
-      "effect_flow": [
-        {
-          "hi": "ट्रैफ़िक की निगरानी की जाती है।",
-          "en": "Traffic is monitored."
-        },
-        {
-          "hi": "खतरों का पता लगाया जाता है।",
-          "en": "Threats are detected."
-        },
-        {
-          "hi": "अनधिकृत पहुंच रोकी जाती है।",
-          "en": "Unauthorized access is blocked."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड कंप्यूटिंग में डेटा और संसाधनों की सुरक्षा के लिए।",
-        "en": "In cloud computing to protect data and resources."
-      },
-      "example": {
-        "hi": "प्रशासक ने नेटवर्क सिक्योरिटी सक्षम करके उपयोगकर्ता डेटा की रक्षा।",
-        "en": "The administrator enabled network security to protect user data."
-      },
-      "caution": {
-        "hi": "सुरक्षा नियमों की गलत सेटिंग पोर्ट खुले छोड़ सकती है।",
-        "en": "Misconfiguring security rules can leave ports open."
-      },
-      "related": [
-        "Firewall",
-        "Encryption",
-        "VPN"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T09:09:12.038Z"
-  },
-  "w-5pg5ysce": {
-    "e": {
-      "term": "Network topology",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "नेटवर्क: एक जाल, टोपोलॉजी: व्यवस्था।",
-        "en": "Network: a connected system, Topology: arrangement."
-      },
-      "field_meaning_en": "Layout of connecting network devices.",
-      "effect": {
-        "hi": "डिवाइस के बीच डेटा प्रवाह संगठित होता है।",
-        "en": "Data flow between devices is organized."
-      },
-      "effect_flow": [
-        {
-          "hi": "नेटवर्क लेआउट डिज़ाइन किया जाता है।",
-          "en": "Network layout is designed."
-        },
-        {
-          "hi": "डिवाइस के बीच कनेक्शन लेआउट के अनुसार निर्धारित किए जाते हैं।",
-          "en": "Device connections are defined based on the layout."
-        },
-        {
-          "hi": "डेटा निर्धारित पथों के अनुसार यात्रा करता है।",
-          "en": "Data travels according to defined paths."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड इंफ्रास्ट्रक्चर में नेटवर्क लेआउट डिज़ाइन करने के लिए।",
-        "en": "In cloud infrastructure to design network layouts."
-      },
-      "example": {
-        "hi": "नेटवर्क डिजाइनर ने ऑफिस नेटवर्क के लिए स्टार टोपोलॉजी चुनी।",
-        "en": "The network designer chose a star topology for the office network."
-      },
-      "caution": {
-        "hi": "गलत टोपोलॉजी चुनने से प्रदर्शन की समस्या हो सकती है।",
-        "en": "Choosing the wrong topology can cause performance issues."
-      },
-      "related": [
-        "Star topology",
-        "Mesh topology",
-        "Bus topology"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T09:09:12.038Z"
-  },
-  "w-7adrjcxk": {
-    "e": {
-      "term": "Network traffic",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "नेटवर्क का अर्थ है जुड़े हुए कंप्यूटरों का समूह; ट्रैफ़िक का अर्थ है आवाजाही या प्रवाह।",
-        "en": "Network means a group of connected computers; traffic means movement or flow."
-      },
-      "field_meaning_en": "The flow of data moving over the network.",
-      "effect": {
-        "hi": "यह बैंडविड्थ का उपयोग करता है और विलंब पैदा कर सकता है।",
-        "en": "It consumes bandwidth and can cause latency."
-      },
-      "effect_flow": [
-        {
-          "hi": "डेटा पैकेट नेटवर्क पर भेजे जाते हैं।",
-          "en": "Data packets are sent across the network."
-        },
-        {
-          "hi": "वे लिंक पर बैंडविड्थ घेरते हैं।",
-          "en": "They occupy bandwidth on the links."
-        },
-        {
-          "hi": "अधिक मात्रा विलंब या भीड़ बढ़ाती है।",
-          "en": "High volume increases latency or congestion."
-        }
-      ],
-      "usage": {
-        "hi": "नेटवर्क प्रदर्शन की निगरानी या अनुकूलन करते समय उपयोग किया जाता है।",
-        "en": "Used when monitoring or optimizing network performance."
-      },
-      "example": {
-        "hi": "वीडियो कॉल के दौरान नेटवर्क ट्रैफ़िक बढ़ गया और वीडियो रुक गया।",
-        "en": "During the video call, network traffic increased and the video froze."
-      },
-      "caution": {
-        "hi": "कम ट्रैफ़िक मानकर सुरक्षा जोखिम न समझना।",
-        "en": "Assuming low traffic means no security risk."
-      },
-      "related": [
-        "Bandwidth",
-        "Latency",
-        "Load balancer",
-        "Content delivery network",
-        "Virtual private cloud"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T09:09:12.038Z"
-  },
   "w-efwdmtzs": {
     "e": {
       "term": "PaaS",
@@ -535,5 +266,111 @@
       "company": "Google"
     },
     "at": "2026-12-13T10:03:29.510Z"
+  },
+  "w-gnfwwmq9": {
+    "e": {
+      "term": "Open Virtualization Format",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "खुला = जिसे कोई भी उपयोग कर सकता है, वर्चुअलाइजेशन = असली चीज़ की वर्चुअल प्रति बनाना, फॉर्मेट = रूप-रेखा।",
+        "en": "open = accessible to anyone, virtualization = creating a virtual version of something, format = the way something is structured."
+      },
+      "field_meaning_en": "It is a standard for virtual appliances.",
+      "effect": {
+        "hi": "वर्चुअल अप्लायंसेज एक प्लेटफ़ॉर्म से दूसरे में ले जाए जा सकते हैं।",
+        "en": "Virtual appliances can be moved between different platforms."
+      },
+      "effect_flow": [
+        {
+          "hi": "एक वर्चुअल मशीन बनाई जाती है",
+          "en": "A virtual machine is created"
+        },
+        {
+          "hi": "OVF पैकेज का उपयोग करके इसे बंडल किया जाता है",
+          "en": "It is bundled using the OVF package"
+        },
+        {
+          "hi": "किसी भी संगत hypervisor से इसे आयात और चलाया जा सकता है",
+          "en": "It can be imported and run on any compatible hypervisor"
+        }
+      ],
+      "usage": {
+        "hi": "जब वर्चुअल अप्लायंसेज को एक प्लेटफ़ॉर्म से दूसरे में ले जाया जाता है।",
+        "en": "Used when virtual appliances are moved between different platforms or hypervisors."
+      },
+      "example": {
+        "hi": "एक कंपनी OVF का उपयोग VMware से एक वर्चुअल अप्लायंस निकालकर KVM में आयात करने के लिए करती है।",
+        "en": "A company uses OVF to export a virtual appliance from VMware and import it into KVM."
+      },
+      "caution": {
+        "hi": "मानना कि OVF सभी प्लेटफ़ॉर्म पर बिना संगतता जांचे काम करेगा।",
+        "en": "Assuming OVF works on all platforms without checking compatibility."
+      },
+      "related": [
+        "Hypervisor",
+        "Virtual Machine",
+        "Container"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T10:33:34.402Z"
+  },
+  "w-svqrd2wq": {
+    "e": {
+      "term": "OpenNebula",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "खुला = जिसे कोई भी उपयोग कर सकता है, नेबुला = बादल।",
+        "en": "open = accessible, nebula = cloud."
+      },
+      "field_meaning_en": "OpenNebula is an open-source cloud management platform.",
+      "effect": {
+        "hi": "क्लाउड संसाधनों का प्रबंधन आसान हो जाता है।",
+        "en": "Managing cloud resources becomes easier."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता क्लाउड संसाधन निर्धारित करते हैं",
+          "en": "User defines cloud resources"
+        },
+        {
+          "hi": "OpenNebula संसाधनों का आवंटन करता है",
+          "en": "OpenNebula manages resource allocation"
+        },
+        {
+          "hi": "उपयोगकर्ताओं को आवश्यक क्लाउड सेवाएं मिलती हैं",
+          "en": "Users get the required cloud services"
+        }
+      ],
+      "usage": {
+        "hi": "जब कोई व्यक्ति या संगठन क्लाउड संसाधनों का प्रबंधन करना चाहता है।",
+        "en": "Used when someone or an organization wants to manage cloud resources."
+      },
+      "example": {
+        "hi": "एक सिस्टम एडमिनिस्ट्रेटर एक सर्वर पर निजी क्लाउड सेटअप करने और चलाने के लिए OpenNebula का उपयोग करता है।",
+        "en": "A system administrator uses OpenNebula to set up and run a private cloud on a server."
+      },
+      "caution": {
+        "hi": "मानना कि OpenNebula बिना सही कॉन्फ़िगरेशन के किसी भी आधारभूत संरचना का प्रबंधन कर सकता है।",
+        "en": "Assuming OpenNebula can manage any infrastructure without proper configuration."
+      },
+      "related": [
+        "Hypervisor",
+        "Virtual Machine",
+        "Container"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T10:33:34.402Z"
   }
 }
