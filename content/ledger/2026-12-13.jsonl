@@ -551,3 +551,52 @@
 {"t":"2026-12-13T05:45:30.942Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Cloud brokerage","reason":"The field_meaning is circular as noted in the review_objections, failing to define the function clearly."}
 {"t":"2026-12-13T05:45:31.872Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Cloud storage","revised":true}
 {"t":"2026-12-13T05:47:03.886Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T05:49:14.198Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T05:49:15.274Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T05:49:38.333Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T05:49:38.543Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-13T05:49:38.543Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-13T05:50:58.322Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-13T05:50:58.322Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T05:51:01.401Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T05:51:01.838Z","kind":"expand","domain":"programming-languages","subtopic":"php","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Andi Gutmans","reason":"back-translation mismatch (score 40)"}
+{"t":"2026-12-13T05:51:03.097Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T05:51:25.547Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T05:51:26.976Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe RGB","reason":"Term is related to Color Science, not Cutting."}
+{"t":"2026-12-13T05:51:26.976Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alpha channel","reason":"Term is related to Compositing/Color, not Cutting."}
+{"t":"2026-12-13T05:51:26.976Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anamorphic lens","reason":"Term is related to Cinematography/Lenses, not Cutting."}
+{"t":"2026-12-13T05:51:26.976Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Aperture","reason":"Term is related to Cinematography/Exposure, not Cutting."}
+{"t":"2026-12-13T05:51:26.976Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Autofocus","reason":"Term is related to Cinematography/Camera, not Cutting."}
+{"t":"2026-12-13T05:51:28.219Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T05:51:48.334Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T05:51:48.334Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T05:52:08.477Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T05:52:08.477Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T05:53:35.371Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T05:53:55.531Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T05:53:55.531Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T05:54:15.716Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T05:54:15.716Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T05:56:58.888Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T05:56:59.202Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T05:57:20.780Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Back-face culling"}
+{"t":"2026-12-13T05:57:20.780Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bidirectional reflectance distribution function","reason":"literal meaning repeats the term rather than explaining"}
+{"t":"2026-12-13T05:57:20.780Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Blu-ray","reason":"term not part of Rendering subtopic"}
+{"t":"2026-12-13T05:57:20.780Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Buffer underrun","reason":"term not part of Rendering subtopic"}
+{"t":"2026-12-13T05:57:21.541Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Cache"}
+{"t":"2026-12-13T05:57:21.762Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T05:57:41.875Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T05:57:41.875Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T05:57:43.234Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T05:58:19.438Z","kind":"expand","domain":"web-development","subtopic":"database","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Web Storage API","reason":"The term 'Web Storage API' is a frontend browser technology, not a database technology. It does not belong to the 'Database' subtopic."}
+{"t":"2026-12-13T05:58:19.616Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T05:58:39.750Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T05:58:39.750Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T05:59:48.415Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T06:00:08.588Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T06:00:08.588Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T06:00:28.719Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T06:00:28.719Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T06:00:29.286Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T06:00:30.912Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T06:00:32.278Z","kind":"expand","domain":"web-development","subtopic":"frontend","writer":"anthropic/claude-opus-5-5","outcome":"expanded","term":"Progressive enhancement"}
