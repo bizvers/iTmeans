@@ -709,3 +709,30 @@
 {"t":"2026-12-13T06:32:07.432Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"F5 Networks","reason":"effect has a number or percentage"}
 {"t":"2026-12-13T06:32:07.432Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Firecracker (virtualization)","reason":"Caution field mismatch: Hindi text ('leading to a misconception') differs from English text ('leading to unexpected resource usage')."}
 {"t":"2026-12-13T06:33:25.180Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T06:34:55.644Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T06:34:58.087Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T06:34:59.832Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T06:37:12.919Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-13T06:37:33.195Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-13T06:37:33.195Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T06:37:33.355Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T06:37:54.159Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adopter"}
+{"t":"2026-12-13T06:37:54.635Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biological parent"}
+{"t":"2026-12-13T06:37:55.126Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Child adoption"}
+{"t":"2026-12-13T06:37:55.126Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Child support","reason":"The Hindu Adoptions and Maintenance Act, 1956 does not use the term 'Child support'. It uses 'Maintenance' (under Section 18). 'Child support' is a term more commonly associated with family law in other jurisdictions or modern colloquial usage, not the specific terminology of this 1956 Act."}
+{"t":"2026-12-13T06:37:55.127Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Dependant","reason":"The Hindu Adoptions and Maintenance Act, 1956 does not define or use the term 'Dependant'. It uses terms like 'Hindu', 'Wife', 'Legitimate children', 'Unmarried daughter', 'Dependent parent', etc. 'Dependant' is a general legal concept, not a specific term of art in this Act."}
+{"t":"2026-12-13T06:37:56.482Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T06:38:16.558Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T06:38:16.558Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T06:38:36.666Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T06:38:36.666Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T06:39:26.811Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T06:39:46.903Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T06:39:46.903Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T06:40:06.994Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T06:40:06.994Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T06:40:27.606Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe RGB","reason":"Term belongs to 'color' subtopic, not 'cutting'"}
+{"t":"2026-12-13T06:40:27.606Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alpha channel","reason":"Term belongs to 'compositing' subtopic, not 'cutting'"}
+{"t":"2026-12-13T06:40:27.606Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anamorphic lens","reason":"Term belongs to 'cinematography' or 'lenses' subtopic, not 'cutting'"}
+{"t":"2026-12-13T06:40:27.606Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Aperture","reason":"Term belongs to 'cinematography' or 'exposure' subtopic, not 'cutting'"}
+{"t":"2026-12-13T06:40:27.606Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Autofocus","reason":"Term belongs to 'cinematography' or 'camera' subtopic, not 'cutting'"}
