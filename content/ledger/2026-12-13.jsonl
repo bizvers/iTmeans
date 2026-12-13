@@ -1779,3 +1779,46 @@
 {"t":"2026-12-13T13:50:13.665Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"VDI"}
 {"t":"2026-12-13T13:50:13.665Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Virtual appliance"}
 {"t":"2026-12-13T14:18:25.737Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T14:18:35.013Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T14:18:36.485Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T14:22:36.486Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-13T14:22:36.486Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T14:23:24.363Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:23:45.722Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:24:07.242Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:24:28.706Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:24:48.857Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T14:25:48.867Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:25:50.176Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:26:10.331Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T14:27:10.362Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:27:30.534Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T14:28:30.543Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T14:28:52.339Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T14:28:55.041Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T14:30:55.287Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T14:31:15.464Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T14:31:15.464Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T14:31:36.625Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-13T14:31:49.161Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Resource allocation","reason":"Content describes OS-level resource allocation (processes, OS scheduler) not cloud resource allocation (VMs, containers, quotas, schedulers like Kubernetes)"}
+{"t":"2026-12-13T14:31:49.803Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Resource contention","revised":true}
+{"t":"2026-12-13T14:31:50.395Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Secure Shell","revised":true}
+{"t":"2026-12-13T14:31:50.958Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Service-level agreement","revised":true}
+{"t":"2026-12-13T14:31:51.533Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Service-oriented architecture","revised":true}
+{"t":"2026-12-13T14:31:52.824Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T14:31:54.093Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T14:32:00.817Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T14:32:21.111Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T14:32:21.111Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T14:32:41.364Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T14:32:41.364Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T14:33:01.554Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T14:33:21.113Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T14:33:41.364Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T14:33:41.365Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T14:34:01.552Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T14:34:01.553Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Shared resource"}
+{"t":"2026-12-13T14:34:01.553Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"TCP"}
+{"t":"2026-12-13T14:34:01.553Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"TCP ACK"}
+{"t":"2026-12-13T14:34:01.553Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Throughput"}
+{"t":"2026-12-13T14:34:01.553Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Tier 1 network"}

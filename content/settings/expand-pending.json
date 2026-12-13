@@ -1,269 +1,4 @@
 {
-  "w-naj3n58j": {
-    "e": {
-      "term": "Resource allocation",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "संसाधनों का वितरण या आवंटन",
-        "en": "the distribution or assignment of resources"
-      },
-      "field_meaning_en": "Distributing cloud resources.",
-      "effect": {
-        "hi": "एप्लिकेशन को जरूरत के अनुसार सर्वर क्षमता मिलती है।",
-        "en": "The application gets server capacity according to its need."
-      },
-      "effect_flow": [
-        {
-          "hi": "सिस्टम मांग का आकलन करता है।",
-          "en": "The system assesses the demand."
-        },
-        {
-          "hi": "उपलब्ध सर्वर क्षमता जांची जाती है।",
-          "en": "Available server capacity is checked."
-        },
-        {
-          "hi": "जरूरत के अनुसार संसाधन आवंटित किए जाते हैं।",
-          "en": "Resources are assigned as needed."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड सर्वर पर नए ऐप्स डिप्लॉय करते समय इसका उपयोग होता है।",
-        "en": "It is used when deploying new apps on cloud servers."
-      },
-      "example": {
-        "hi": "क्लाउड प्लेटफॉर्म ने हमारी वेबसाइट के लिए अतिरिक्त रैम और सीपीयू आवंटित किया।",
-        "en": "The cloud platform allocated extra RAM and CPU for our website."
-      },
-      "caution": {
-        "hi": "गलत आवंटन से या तो संसाधन बर्बाद होते हैं या ऐप धीमा हो जाता है।",
-        "en": "Wrong allocation either wastes resources or slows down the app."
-      },
-      "related": [
-        "Auto scaling",
-        "Load balancing",
-        "Virtual machine"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.5-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:39:52.031Z"
-  },
-  "w-czham3gp": {
-    "e": {
-      "term": "Resource contention",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "संसाधनों के लिए विवाद या खिंचाव",
-        "en": "dispute or tension for resources"
-      },
-      "field_meaning_en": "Multiple processes fighting for the same resource.",
-      "effect": {
-        "hi": "सिस्टम की गति धीमी हो जाती है और प्रोसेसिंग में देरी होती है।",
-        "en": "System speed slows down and processing gets delayed."
-      },
-      "effect_flow": [
-        {
-          "hi": "कई प्रोसेस एक ही समय पर एक ही रिसोर्स की मांग करते हैं।",
-          "en": "Multiple processes request the same resource at the same time."
-        },
-        {
-          "hi": "रिसोर्स सीमित होने के कारण कतार बन जाती है।",
-          "en": "A queue forms because the resource is limited."
-        },
-        {
-          "hi": "प्रोसेस को रिसोर्स मिलने का इंतजार करना पड़ता है।",
-          "en": "Processes have to wait to get the resource."
-        }
-      ],
-      "usage": {
-        "hi": "हाई-ट्रैफिक क्लाउड सर्वर की मॉनिटरिंग और डिबगिंग के दौरान इसे देखा जाता है।",
-        "en": "It is observed during the monitoring and debugging of high-traffic cloud servers."
-      },
-      "example": {
-        "hi": "दो वर्चुअल मशीनों द्वारा एक ही स्टोरेज डिस्क का उपयोग करने पर रिसोर्स कॉन्टेन्शन हुआ।",
-        "en": "Resource contention occurred when two virtual machines used the same storage disk."
-      },
-      "caution": {
-        "hi": "इसे नजरअंदाज करने से एप्लिकेशन क्रैश हो सकता है।",
-        "en": "Ignoring this can cause the application to crash."
-      },
-      "related": [
-        "Resource allocation",
-        "Virtualization",
-        "CPU throttling"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.5-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:39:52.031Z"
-  },
-  "w-uk4ffeda": {
-    "e": {
-      "term": "Secure Shell",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "सुरक्षित आवरण",
-        "en": "A protected outer layer or casing."
-      },
-      "field_meaning_en": "Secure remote login protocol.",
-      "effect": {
-        "hi": "सर्वर तक सुरक्षित पहुँच मिलती है।",
-        "en": "Secure access to the server is obtained."
-      },
-      "effect_flow": [
-        {
-          "hi": "क्लाइंट कनेक्शन का अनुरोध करता है।",
-          "en": "The client requests a connection."
-        },
-        {
-          "hi": "डेटा एन्क्रिप्ट किया जाता है।",
-          "en": "Data is encrypted."
-        },
-        {
-          "hi": "सर्वर कमांड निष्पादित करता है।",
-          "en": "The server executes commands."
-        }
-      ],
-      "usage": {
-        "hi": "रिमोट सर्वर को प्रबंधित करने के लिए उपयोग किया जाता है।",
-        "en": "Used to manage remote servers."
-      },
-      "example": {
-        "hi": "डेवलपर अपने लैपटॉप से क्लाउड सर्वर में लॉग इन करता है।",
-        "en": "The developer logs into the cloud server from their laptop."
-      },
-      "caution": {
-        "hi": "कमजोर पासवर्ड का उपयोग करना जोखिम भरा है।",
-        "en": "Using weak passwords is risky."
-      },
-      "related": [
-        "Virtual Private Server",
-        "Public Key Infrastructure",
-        "Firewall"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:39:52.031Z"
-  },
-  "w-9asgt4s4": {
-    "e": {
-      "term": "Service-level agreement",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "सेवा-स्तर का समझौता",
-        "en": "An agreement regarding the level of service."
-      },
-      "field_meaning_en": "This is an official contract of service quality.",
-      "effect": {
-        "hi": "सेवा प्रदाता की जवाबदेही तय होती है।",
-        "en": "The accountability of the service provider is fixed."
-      },
-      "effect_flow": [
-        {
-          "hi": "दोनों पक्ष शर्तों पर सहमत होते हैं।",
-          "en": "Both parties agree on terms."
-        },
-        {
-          "hi": "प्रदर्शन के मानक निर्धारित किए जाते हैं।",
-          "en": "Performance standards are set."
-        },
-        {
-          "hi": "अनुपालन की निगरानी की जाती है।",
-          "en": "Compliance is monitored."
-        }
-      ],
-      "usage": {
-        "hi": "क्लाउड होस्टिंग सेवाओं के लिए अनुबंध करते समय।",
-        "en": "When contracting for cloud hosting services."
-      },
-      "example": {
-        "hi": "कंपनी क्लाउड प्रदाता के साथ अपटाइम की गारंटी पर हस्ताक्षर करती है।",
-        "en": "The company signs a contract with the cloud provider for uptime guarantees."
-      },
-      "caution": {
-        "hi": "अस्पष्ट शर्तों को नजरअंदाज करना महंगा पड़ सकता है।",
-        "en": "Ignoring vague terms can be costly."
-      },
-      "related": [
-        "Cloud Availability",
-        "Latency",
-        "Data Redundancy"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:39:52.031Z"
-  },
-  "w-fmd5vhnz": {
-    "e": {
-      "term": "Service-oriented architecture",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "सेवा-उन्मुख वास्तुकला",
-        "en": "a service-oriented structure or design of a system"
-      },
-      "field_meaning_en": "A software design model that connects services.",
-      "effect": {
-        "hi": "अलग-अलग सिस्टम एक दूसरे के साथ आसानी से बात करते हैं और नई ऐप्स जल्दी बनती हैं।",
-        "en": "Different systems easily talk with each other and new apps are built quickly."
-      },
-      "effect_flow": [
-        {
-          "hi": "बड़ी ऐप्स को छोटी स्वतंत्र सेवाओं में बांटा जाता है।",
-          "en": "Large apps are split into small independent services."
-        },
-        {
-          "hi": "ये सेवाएं नेटवर्क के माध्यम से आपस में संदेश भेजती हैं।",
-          "en": "These services send messages to each other over a network."
-        },
-        {
-          "hi": "जरूरत पड़ने पर नए फीचर्स को तेजी से जोड़ा जाता है।",
-          "en": "New features are quickly added when needed."
-        }
-      ],
-      "usage": {
-        "hi": "माइक्रोसर्विस ऐप्स और बड़े एंटरप्राइजेज सिस्टम बनाते समय इसका उपयोग किया जाता है।",
-        "en": "It is used when building microservice apps and large enterprise systems."
-      },
-      "example": {
-        "hi": "एक ऑनलाइन स्टोर भुगतान सेवा और शिपिंग सेवा को जोड़कर पूरा आर्डर प्रोसेस पूरा करता है।",
-        "en": "An online store connects the payment service and the shipping service to complete the order process."
-      },
-      "caution": {
-        "hi": "गलत डिजाइन से सिस्टम की जटिलता और नेटवर्क की देरी बहुत बढ़ जाती है।",
-        "en": "Poor design greatly increases system complexity and network latency."
-      },
-      "related": [
-        "Microservices",
-        "API gateway",
-        "RESTful API"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.5-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-13T13:39:52.032Z"
-  },
   "w-t6k2ctx5": {
     "e": {
       "term": "Shared resource",
@@ -805,5 +540,60 @@
       "company": "NVIDIA"
     },
     "at": "2026-12-13T13:50:13.665Z"
+  },
+  "w-qssj2sn7": {
+    "e": {
+      "term": "Tier 1 network",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "स्तर एक जाल",
+        "en": "Level one web"
+      },
+      "field_meaning_en": "The largest and main network of the internet.",
+      "effect": {
+        "hi": "इंटरनेट पर डेटा का वैश्विक प्रवाह सुगम हो जाता है।",
+        "en": "Global data flow on the internet becomes smooth."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा बड़े नेटवर्क में प्रवेश करता है।",
+          "en": "Data enters the large network."
+        },
+        {
+          "hi": "नेटवर्क बिना शुल्क के डेटा का आदान-प्रदान करते हैं।",
+          "en": "Networks exchange data without fees."
+        },
+        {
+          "hi": "डेटा वैश्विक स्तर पर गंतव्य तक पहुँचता है।",
+          "en": "Data reaches the destination globally."
+        }
+      ],
+      "usage": {
+        "hi": "जब इंटरनेट सेवा प्रदाता वैश्विक कनेक्टिविटी के लिए बैकबोन की तलाश करते हैं।",
+        "en": "When internet service providers look for a backbone for global connectivity."
+      },
+      "example": {
+        "hi": "Tier 1 network के बिना दुनिया भर के इंटरनेट ट्रैफ़िक को जोड़ना असंभव होगा।",
+        "en": "Without a Tier 1 network, it would be impossible to connect internet traffic across the world."
+      },
+      "caution": {
+        "hi": "इन नेटवर्क पर निर्भरता के कारण यदि कोई मुख्य नोड विफल होता है तो बड़े पैमाने पर आउटेज हो सकता है।",
+        "en": "Reliance on these networks can cause large-scale outages if a main node fails."
+      },
+      "related": [
+        "Internet Exchange Point",
+        "Backbone",
+        "Latency",
+        "Peering",
+        "Autonomous System"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-13T14:34:01.553Z"
   }
 }
