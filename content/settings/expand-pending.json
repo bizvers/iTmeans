@@ -1,1 +1,537 @@
-{}
+{
+  "w-pf32g6j6": {
+    "e": {
+      "term": "Network packet",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नेटवर्क में पैकेट (टुकड़ा)",
+        "en": "A piece (packet) in the network"
+      },
+      "field_meaning_en": "A piece of data sent in a network.",
+      "effect": {
+        "hi": "डेटा को छोटे हिस्सों में तोड़कर भेजने से संचार अधिक कुशल हो जाता है।",
+        "en": "Sending data in smaller parts makes transmission more efficient."
+      },
+      "effect_flow": [
+        {
+          "hi": "बड़ा डेटा फाइल छोटे पैकेट्स में विभाजित की जाती है।",
+          "en": "The large data file is divided into small packets."
+        },
+        {
+          "hi": "पैकेट्स नेटवर्क के माध्यम से अलग-अलग रास्तों से भेजे जाते हैं।",
+          "en": "Packets are sent through different paths in the network."
+        },
+        {
+          "hi": "गंतव्य पर पैकेट्स को फिर से जोड़कर मूल डेटा बनाया जाता है।",
+          "en": "At the destination, packets are reassembled to form the original data."
+        }
+      ],
+      "usage": {
+        "hi": "इंटरनेट या लो-कल नेटवर्क में डेटा ट्रांसफर के दौरान।",
+        "en": "During data transfer over the internet or local network."
+      },
+      "example": {
+        "hi": "जब आप एक फोटो डाउनलोड करते हैं, तो वह कई नेटवर्क पैकेट्स के रूप में आती है।",
+        "en": "When you download a photo, it arrives as many network packets."
+      },
+      "caution": {
+        "hi": "यदि कोई पैकेट खो जाता है, तो डेटा अधूरा या गलत हो सकता है।",
+        "en": "If a packet is lost, the data may become incomplete or corrupted."
+      },
+      "related": [
+        "IP address",
+        "Bandwidth",
+        "Latency",
+        "DNS"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-13T09:09:12.038Z"
+  },
+  "w-sxt7s75q": {
+    "e": {
+      "term": "Network protocol",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नेटवर्क के लिए प्रोटोकॉल (नियम)",
+        "en": "Protocol (rules) for the network"
+      },
+      "field_meaning_en": "A set of rules for data communication.",
+      "effect": {
+        "hi": "यह सुनिश्चित करता है कि अलग-अलग डिवाइस एक-दूसरे के साथ सही ढंग से बातचीत कर सकें।",
+        "en": "It ensures that different devices can communicate with each other correctly."
+      },
+      "effect_flow": [
+        {
+          "hi": "सेंडर प्रोटोकॉल के अनुसार डेटा को फॉर्मेट करता है।",
+          "en": "The sender formats the data according to the protocol."
+        },
+        {
+          "hi": "डेटा नेटवर्क के माध्यम से भेजा जाता है।",
+          "en": "The data is sent through the network."
+        },
+        {
+          "hi": "रिसीवर प्रोटोकॉल का उपयोग करके डेटा को पढ़ता और प्रोसेस करता है।",
+          "en": "The receiver uses the protocol to read and process the data."
+        }
+      ],
+      "usage": {
+        "hi": "वेब ब्राउज़र और सर्वर के बीच संचार के लिए।",
+        "en": "For communication between web browsers and servers."
+      },
+      "example": {
+        "hi": "HTTP प्रोटोकॉल वेब पेज को ब्राउज़र तक पहुँचाने के लिए उपयोग होता है।",
+        "en": "The HTTP protocol is used to deliver web pages to the browser."
+      },
+      "caution": {
+        "hi": "गलत प्रोटोकॉल का उपयोग करने से कनेक्शन विफल हो सकता है।",
+        "en": "Using the wrong protocol can cause the connection to fail."
+      },
+      "related": [
+        "HTTP",
+        "TCP/IP",
+        "SSL",
+        "API"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-13T09:09:12.038Z"
+  },
+  "w-ecsfsg67": {
+    "e": {
+      "term": "Network security",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नेटवर्क: एक जाल, सिक्योरिटी: सुरक्षा।",
+        "en": "Network: a connected system, Security: protection."
+      },
+      "field_meaning_en": "It secures network traffic.",
+      "effect": {
+        "hi": "नेटवर्क ट्रैफ़िक सुरक्षित होता है।",
+        "en": "Network traffic is protected."
+      },
+      "effect_flow": [
+        {
+          "hi": "ट्रैफ़िक की निगरानी की जाती है।",
+          "en": "Traffic is monitored."
+        },
+        {
+          "hi": "खतरों का पता लगाया जाता है।",
+          "en": "Threats are detected."
+        },
+        {
+          "hi": "अनधिकृत पहुंच रोकी जाती है।",
+          "en": "Unauthorized access is blocked."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड कंप्यूटिंग में डेटा और संसाधनों की सुरक्षा के लिए।",
+        "en": "In cloud computing to protect data and resources."
+      },
+      "example": {
+        "hi": "प्रशासक ने नेटवर्क सिक्योरिटी सक्षम करके उपयोगकर्ता डेटा की रक्षा।",
+        "en": "The administrator enabled network security to protect user data."
+      },
+      "caution": {
+        "hi": "सुरक्षा नियमों की गलत सेटिंग पोर्ट खुले छोड़ सकती है।",
+        "en": "Misconfiguring security rules can leave ports open."
+      },
+      "related": [
+        "Firewall",
+        "Encryption",
+        "VPN"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T09:09:12.038Z"
+  },
+  "w-5pg5ysce": {
+    "e": {
+      "term": "Network topology",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नेटवर्क: एक जाल, टोपोलॉजी: व्यवस्था।",
+        "en": "Network: a connected system, Topology: arrangement."
+      },
+      "field_meaning_en": "Layout of connecting network devices.",
+      "effect": {
+        "hi": "डिवाइस के बीच डेटा प्रवाह संगठित होता है।",
+        "en": "Data flow between devices is organized."
+      },
+      "effect_flow": [
+        {
+          "hi": "नेटवर्क लेआउट डिज़ाइन किया जाता है।",
+          "en": "Network layout is designed."
+        },
+        {
+          "hi": "डिवाइस के बीच कनेक्शन लेआउट के अनुसार निर्धारित किए जाते हैं।",
+          "en": "Device connections are defined based on the layout."
+        },
+        {
+          "hi": "डेटा निर्धारित पथों के अनुसार यात्रा करता है।",
+          "en": "Data travels according to defined paths."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड इंफ्रास्ट्रक्चर में नेटवर्क लेआउट डिज़ाइन करने के लिए।",
+        "en": "In cloud infrastructure to design network layouts."
+      },
+      "example": {
+        "hi": "नेटवर्क डिजाइनर ने ऑफिस नेटवर्क के लिए स्टार टोपोलॉजी चुनी।",
+        "en": "The network designer chose a star topology for the office network."
+      },
+      "caution": {
+        "hi": "गलत टोपोलॉजी चुनने से प्रदर्शन की समस्या हो सकती है।",
+        "en": "Choosing the wrong topology can cause performance issues."
+      },
+      "related": [
+        "Star topology",
+        "Mesh topology",
+        "Bus topology"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T09:09:12.038Z"
+  },
+  "w-7adrjcxk": {
+    "e": {
+      "term": "Network traffic",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नेटवर्क का अर्थ है जुड़े हुए कंप्यूटरों का समूह; ट्रैफ़िक का अर्थ है आवाजाही या प्रवाह।",
+        "en": "Network means a group of connected computers; traffic means movement or flow."
+      },
+      "field_meaning_en": "The flow of data moving over the network.",
+      "effect": {
+        "hi": "यह बैंडविड्थ का उपयोग करता है और विलंब पैदा कर सकता है।",
+        "en": "It consumes bandwidth and can cause latency."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा पैकेट नेटवर्क पर भेजे जाते हैं।",
+          "en": "Data packets are sent across the network."
+        },
+        {
+          "hi": "वे लिंक पर बैंडविड्थ घेरते हैं।",
+          "en": "They occupy bandwidth on the links."
+        },
+        {
+          "hi": "अधिक मात्रा विलंब या भीड़ बढ़ाती है।",
+          "en": "High volume increases latency or congestion."
+        }
+      ],
+      "usage": {
+        "hi": "नेटवर्क प्रदर्शन की निगरानी या अनुकूलन करते समय उपयोग किया जाता है।",
+        "en": "Used when monitoring or optimizing network performance."
+      },
+      "example": {
+        "hi": "वीडियो कॉल के दौरान नेटवर्क ट्रैफ़िक बढ़ गया और वीडियो रुक गया।",
+        "en": "During the video call, network traffic increased and the video froze."
+      },
+      "caution": {
+        "hi": "कम ट्रैफ़िक मानकर सुरक्षा जोखिम न समझना।",
+        "en": "Assuming low traffic means no security risk."
+      },
+      "related": [
+        "Bandwidth",
+        "Latency",
+        "Load balancer",
+        "Content delivery network",
+        "Virtual private cloud"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T09:09:12.038Z"
+  },
+  "w-g33b83e5": {
+    "e": {
+      "term": "Network virtualization",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नेटवर्क का वर्चुअल रूपांतरण",
+        "en": "network's virtual transformation"
+      },
+      "field_meaning_en": "Converting a physical network into a logical network.",
+      "effect": {
+        "hi": "भौतिक नेटवर्क संसाधनों को कई वर्चुअल नेटवर्क में बाँटा जा सकता है।",
+        "en": "Physical network resources can be divided among multiple virtual networks."
+      },
+      "effect_flow": [
+        {
+          "hi": "भौतिक नेटवर्क को एब्स्ट्रैक्ट किया जाता है।",
+          "en": "The physical network is abstracted."
+        },
+        {
+          "hi": "वर्चुअल नेटवर्क टॉपोलॉजी बनाई जाती है।",
+          "en": "Virtual network topologies are created."
+        },
+        {
+          "hi": "वर्चुअल नेटवर्क को एप्लिकेशन से जोड़ा जाता है।",
+          "en": "Virtual networks are connected to applications."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड डेटा सेंटर और मल्टी‑टेनेंट वातावरण में।",
+        "en": "In cloud data centers and multi‑tenant environments."
+      },
+      "example": {
+        "hi": "एक ही सर्वर पर कई ग्राहक अलग‑अलग वर्चुअल नेटवर्क का उपयोग कर रहे हैं।",
+        "en": "Multiple customers on the same server are using separate virtual networks."
+      },
+      "caution": {
+        "hi": "वर्चुअल नेटवर्क की सुरक्षा को भौतिक नेटवर्क से अलग नहीं समझना।",
+        "en": "Not treating virtual network security as separate from physical network security."
+      },
+      "related": [
+        "Software-defined networking",
+        "Virtual private cloud",
+        "Overlay network"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-120b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-13T09:15:14.560Z"
+  },
+  "w-dkrudnt4": {
+    "e": {
+      "term": "Network-attached storage",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नेटवर्क से जुड़ी संग्रहण",
+        "en": "storage attached to a network"
+      },
+      "field_meaning_en": "File storage system on a network.",
+      "effect": {
+        "hi": "फ़ाइलें नेटवर्क के माध्यम से कई क्लाइंट तक पहुँच सकती हैं।",
+        "en": "Files can be accessed by many clients over the network."
+      },
+      "effect_flow": [
+        {
+          "hi": "स्टोरेज डिवाइस को नेटवर्क से जोड़ा जाता है।",
+          "en": "The storage device is connected to the network."
+        },
+        {
+          "hi": "फ़ाइल सिस्टम को नेटवर्क प्रोटोकॉल के साथ एक्सपोज़ किया जाता है।",
+          "en": "The file system is exposed via network protocols."
+        },
+        {
+          "hi": "क्लाइंट फ़ाइलें पढ़ते या लिखते हैं।",
+          "en": "Clients read or write files."
+        }
+      ],
+      "usage": {
+        "hi": "फ़ाइल शेयरिंग और बैकअप समाधान में।",
+        "en": "In file sharing and backup solutions."
+      },
+      "example": {
+        "hi": "कंपनी ने अपने ऑफिस में NAS डिवाइस लगाकर सभी कर्मचारियों को डेटा साझा किया।",
+        "en": "The company installed a NAS device in the office to share data with all employees."
+      },
+      "caution": {
+        "hi": "डेटा सुरक्षा के लिए उचित एक्सेस कंट्रोल न लगाना।",
+        "en": "Not applying proper access controls for data security."
+      },
+      "related": [
+        "Storage area network",
+        "Cloud storage",
+        "File system"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-120b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-13T09:15:14.560Z"
+  },
+  "w-9hg87exz": {
+    "e": {
+      "term": "Object detection",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वस्तु की पहचान",
+        "en": "the act of detecting an object"
+      },
+      "field_meaning_en": "This is a technique for recognizing objects in images.",
+      "effect": {
+        "hi": "छवियों में वस्तुओं की पहचान सक्षम बनाता है",
+        "en": "enables identifying objects in images or videos"
+      },
+      "effect_flow": [
+        {
+          "hi": "छवि इनपुट के रूप में ली जाती है",
+          "en": "an image is taken as input"
+        },
+        {
+          "hi": "मॉडल छवि में पैटर्न और विशेषताओं की खोज करता है",
+          "en": "the model searches for patterns and features in the image"
+        },
+        {
+          "hi": "छवियों में वस्तुओं की पहचान की जाती है",
+          "en": "objects in the image are identified"
+        }
+      ],
+      "usage": {
+        "hi": "स्वायत्त वाहनों और सुरक्षा प्रणालियों में उपयोग किया जाता है",
+        "en": "used in autonomous vehicles and security systems"
+      },
+      "example": {
+        "hi": "एक स्वायत्त कार ऑब्जेक्ट डिटेक्शन का उपयोग करके पैदल यात्रियों को पहचानती है",
+        "en": "a self-driving car uses object detection to spot pedestrians"
+      },
+      "caution": {
+        "hi": "कम रोशनी या अस्पष्ट छवियों में गलत पहचान हो सकती है",
+        "en": "misidentification can occur in low light or ambiguous images"
+      },
+      "related": [
+        "Serverless",
+        "Load balancer",
+        "API"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T09:15:14.560Z"
+  },
+  "w-kfk6b9g6": {
+    "e": {
+      "term": "Object model",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक वस्तु का मॉडल",
+        "en": "a representation of an object's structure"
+      },
+      "field_meaning_en": "Data is structured as objects.",
+      "effect": {
+        "hi": "डेटा को ऑब्जेक्ट्स में व्यवस्थित करना सुविधाजनक बनाता है",
+        "en": "facilitates organizing data into objects"
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा को इकट्ठा किया जाता है",
+          "en": "data is collected"
+        },
+        {
+          "hi": "डेटा को ऑब्जेक्ट्स में विभाजित किया जाता है",
+          "en": "data is divided into objects"
+        },
+        {
+          "hi": "ऑब्जेक्ट्स का उपयोग करके डेटा प्रबंधित किया जाता है",
+          "en": "data is managed using objects"
+        }
+      ],
+      "usage": {
+        "hi": "सॉफ्टवेयर विकास में वस्तुओं का प्रतिनिधित्व करने के लिए उपयोग किया जाता है",
+        "en": "used in software development to represent objects"
+      },
+      "example": {
+        "hi": "एक जावास्क्रिप्ट ऑब्जेक्ट मॉडल उपयोगकर्ता जानकारी संग्रहीत करता है",
+        "en": "a JavaScript object model stores user information"
+      },
+      "caution": {
+        "hi": "ऑब्जेक्ट मॉडल में अतिरेक या circular संदर्भ बन सकते हैं",
+        "en": "redundancy or circular references can occur in an object model"
+      },
+      "related": [
+        "Serverless",
+        "Load balancer",
+        "API"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T09:15:14.560Z"
+  },
+  "w-8mxabdy9": {
+    "e": {
+      "term": "Object pool",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वस्तुओं का समूह",
+        "en": "a group of objects"
+      },
+      "field_meaning_en": "A collection of objects for memory management.",
+      "effect": {
+        "hi": "बार-बार ऑब्जेक्ट बनाने और नष्ट करने का ओवरहेड कम होता है।",
+        "en": "Reduces the overhead of repeatedly creating and destroying objects."
+      },
+      "effect_flow": [
+        {
+          "hi": "ऑब्जेक्ट एक बार बनाए जाते हैं और पूल में संग्रहीत किए जाते हैं।",
+          "en": "Objects are created once and stored in the pool."
+        },
+        {
+          "hi": "ज़रूरत पड़ने पर नया ऑब्जेक्ट बनाने के बजाय पूल से ऑब्जेक्ट लिया जाता है।",
+          "en": "When needed, an object is taken from the pool instead of creating a new one."
+        },
+        {
+          "hi": "उपयोग के बाद ऑब्जेक्ट को पूल में वापस लौटा दिया जाता है ताकि उसका पुनः उपयोग हो सके।",
+          "en": "After use, the object is returned to the pool for reuse."
+        }
+      ],
+      "usage": {
+        "hi": "उच्च-प्रदर्शन एप्लिकेशन जैसे गेम इंजन या कनेक्शन पूल में उपयोग किया जाता है।",
+        "en": "Used in high-performance applications such as game engines or connection pools."
+      },
+      "example": {
+        "hi": "सर्वर डेटाबेस कनेक्शन ऑब्जेक्ट्स को पुनः उपयोग करने के लिए ऑब्जेक्ट पूल का उपयोग करता है।",
+        "en": "The server uses an object pool to reuse database connection objects."
+      },
+      "caution": {
+        "hi": "ऑब्जेक्ट्स को पूल में वापस न करना मेमोरी लीक का कारण बन सकता है।",
+        "en": "Forgetting to return objects to the pool can cause memory leaks."
+      },
+      "related": [
+        "Connection pool",
+        "Resource pooling",
+        "Auto-scaling",
+        "Load balancer"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-13T09:15:14.560Z"
+  }
+}
