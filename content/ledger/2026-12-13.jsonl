@@ -1191,3 +1191,27 @@
 {"t":"2026-12-13T09:15:14.560Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Object model"}
 {"t":"2026-12-13T09:15:14.560Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Object pool"}
 {"t":"2026-12-13T09:18:17.225Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T09:18:26.058Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T09:18:46.319Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T09:18:46.319Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T09:19:06.453Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T09:19:06.453Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T09:19:07.492Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T09:19:27.732Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T09:19:27.732Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T09:19:47.871Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T09:19:47.871Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T09:20:08.094Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T09:20:08.094Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-13T09:20:28.241Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T09:20:28.241Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T09:20:48.455Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T09:20:48.456Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T09:21:08.709Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T09:21:08.709Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T09:21:28.862Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-13T09:21:28.862Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Network packet"}
+{"t":"2026-12-13T09:21:28.862Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Network protocol"}
+{"t":"2026-12-13T09:21:28.862Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Network security"}
+{"t":"2026-12-13T09:21:28.862Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Network topology"}
+{"t":"2026-12-13T09:21:28.862Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Network traffic"}
