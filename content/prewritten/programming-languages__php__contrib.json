@@ -1,245 +1,56 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-ck9pbifc",
-   "term": "Alternative PHP Cache",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "वैकल्पिक पीएचपी डेटा स्टोरेज",
-    "en": "alternative PHP data store"
-   },
-   "field_meaning_en": "Another opcode cache system for PHP.",
-   "effect": {
-    "hi": "PHP स्क्रिप्ट को बार-बार कंपाइल करने की आवश्यकता समाप्त हो जाती है, जिससे पेज लोड तेज होता है।",
-    "en": "Eliminates the need to repeatedly compile PHP scripts, resulting in faster page loads."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "PHP कोड पहली बार निष्पादित होता है।",
-     "en": "PHP code is executed for the first time."
-    },
-    {
-     "hi": "कंपाइल किया गया बाइटकोड मेमोरी में स्टोर होता है।",
-     "en": "Compiled bytecode is stored in memory."
-    },
-    {
-     "hi": "अगले अनुरोध सीधे स्टोर किए गए बाइटकोड का उपयोग करते हैं।",
-     "en": "Subsequent requests directly use the stored bytecode."
+      "id": "w-mihhyw6r",
+      "term": "Andi Gutmans",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "'एंडी' एक नाम है और 'गुटमंस' का शाब्दिक अर्थ 'अच्छा व्यक्ति' होता है।",
+        "en": "'Andi' is a given name and 'Gutmans' literally means 'good man'."
+      },
+      "field_meaning_en": "He is the co-creator of PHP.",
+      "effect": {
+        "hi": "PHP भाषा की प्रदर्शन क्षमता और वास्तुकला में सुधार हुआ।",
+        "en": "The performance and architecture of the PHP language improved."
+      },
+      "effect_flow": [
+        {
+          "hi": "एंडी गुटमंस ने PHP के शुरुआती कोडबेस को फिर से लिखा।",
+          "en": "Andi Gutmans rewrote the initial PHP codebase."
+        },
+        {
+          "hi": "उन्होंने Zend Engine की सह-रचना की।",
+          "en": "He co-created the Zend Engine."
+        },
+        {
+          "hi": "PHP डायनामिक वेब एप्लीकेशन के लिए बहुत लोकप्रिय हो गई।",
+          "en": "PHP became very popular for dynamic web applications."
+        }
+      ],
+      "usage": {
+        "hi": "PHP के इतिहास और Zend Engine के संदर्भ में इस नाम का उल्लेख किया जाता है।",
+        "en": "This name is mentioned in the context of PHP history and the Zend Engine."
+      },
+      "example": {
+        "hi": "एंडी गुटमंस ने PHP 3 के मुख्य डेवलपर के रूप में काम किया।",
+        "en": "Andi Gutmans worked as a core developer of PHP 3."
+      },
+      "caution": {
+        "hi": "उन्हें PHP का एकमात्र निर्माता न समझें, Rasmus Lerdorf ने इसका पहला संस्करण बनाया था।",
+        "en": "Do not consider him the sole creator of PHP, as Rasmus Lerdorf created its first version."
+      },
+      "related": [
+        "Zend Engine",
+        "Rasmus Lerdorf",
+        "Zeev Suraski",
+        "PHP"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "पुराने PHP सर्वर में एप्लिकेशन की गति बढ़ाने के लिए इस्तेमाल किया जाता है।",
-    "en": "Used in older PHP servers to speed up application execution."
-   },
-   "example": {
-    "hi": "डेवलपर ने अपनी भारी PHP वेब साइट की गति बढ़ाने के लिए APC का उपयोग किया।",
-    "en": "The developer used APC to speed up their heavy PHP website."
-   },
-   "caution": {
-    "hi": "यह आधुनिक PHP संस्करणों में अप्रचलित हो चुका है और इसकी जगह OPcache का उपयोग किया जाता है।",
-    "en": "It is deprecated in modern PHP versions and OPcache is used instead."
-   },
-   "related": [
-    "OPcache",
-    "APCu",
-    "Zend Engine",
-    "Memcached"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-xz25bh5i",
-   "term": "Amp (PHP)",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एम्पीयर या एम्प्लीफायर (पीएचपी)",
-    "en": "Ampere or amplifier (PHP)"
-   },
-   "field_meaning_en": "An asynchronous programming library for PHP.",
-   "effect": {
-    "hi": "PHP अनुप्रयोग बिना किसी रुकावट के एक साथ कई कार्य संभाल सकते हैं।",
-    "en": "PHP applications can handle multiple tasks concurrently without blocking."
-   },
-   "effect_flow": [
-    {
-     "hi": "एक नॉन-ब्लॉकिंग I/O ऑपरेशन शुरू किया जाता है।",
-     "en": "A non-blocking I/O operation is initiated."
-    },
-    {
-     "hi": "इवेंट लूप बैकग्राउंड में ऑपरेशन की स्थिति पर नज़र रखता है।",
-     "en": "The event loop tracks the operation status in the background."
-    },
-    {
-     "hi": "कार्य पूरा होने पर संबंधित कॉलबैक निष्पादित होता है।",
-     "en": "The corresponding callback executes when the task completes."
-    }
-   ],
-   "usage": {
-    "hi": "उच्च-कनकरेंसी वाले वेब सर्वर और नेटवर्क सेवाएं बनाने के लिए।",
-    "en": "Used for building high-concurrency web servers and network services."
-   },
-   "example": {
-    "hi": "टीम ने एक रियल-टाइम चैट सर्वर बनाने के लिए Amp लाइब्रेरी का चयन किया।",
-    "en": "The team selected the Amp library to build a real-time chat server."
-   },
-   "caution": {
-    "hi": "पारंपरिक सिंक्रोनस कोड को बिना संशोधन के Amp के साथ मिलाना कठिन हो सकता है।",
-    "en": "Mixing traditional synchronous code with Amp without modifications can be difficult."
-   },
-   "related": [
-    "ReactPHP",
-    "Swoole",
-    "Event Loop",
-    "Promise"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-mihhyw6r",
-   "term": "Andi Gutmans",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "'एंडी' एक नाम है और 'गुटमंस' का शाब्दिक अर्थ 'अच्छा व्यक्ति' होता है।",
-    "en": "'Andi' is a given name and 'Gutmans' literally means 'good man'."
-   },
-   "field_meaning_en": "He is the co-creator of PHP.",
-   "effect": {
-    "hi": "PHP भाषा की प्रदर्शन क्षमता और वास्तुकला में सुधार हुआ।",
-    "en": "The performance and architecture of the PHP language improved."
-   },
-   "effect_flow": [
-    {
-     "hi": "एंडी गुटमंस ने PHP के शुरुआती कोडबेस को फिर से लिखा।",
-     "en": "Andi Gutmans rewrote the initial PHP codebase."
-    },
-    {
-     "hi": "उन्होंने Zend Engine की सह-रचना की।",
-     "en": "He co-created the Zend Engine."
-    },
-    {
-     "hi": "PHP डायनामिक वेब एप्लीकेशन के लिए बहुत लोकप्रिय हो गई।",
-     "en": "PHP became very popular for dynamic web applications."
-    }
-   ],
-   "usage": {
-    "hi": "PHP के इतिहास और Zend Engine के संदर्भ में इस नाम का उल्लेख किया जाता है।",
-    "en": "This name is mentioned in the context of PHP history and the Zend Engine."
-   },
-   "example": {
-    "hi": "एंडी गुटमंस ने PHP 3 के मुख्य डेवलपर के रूप में काम किया।",
-    "en": "Andi Gutmans worked as a core developer of PHP 3."
-   },
-   "caution": {
-    "hi": "उन्हें PHP का एकमात्र निर्माता न समझें, Rasmus Lerdorf ने इसका पहला संस्करण बनाया था।",
-    "en": "Do not consider him the sole creator of PHP, as Rasmus Lerdorf created its first version."
-   },
-   "related": [
-    "Zend Engine",
-    "Rasmus Lerdorf",
-    "Zeev Suraski",
-    "PHP"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-sxpmq3ra",
-   "term": "APCu",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एपीसी यूजर कैश",
-    "en": "APC User cache"
-   },
-   "field_meaning_en": "APCu is a user cache extension for PHP.",
-   "effect": {
-    "hi": "डेटाबेस क्वेरी की आवश्यकता कम हो जाती है, जिससे डेटा एक्सेस तेज होता है।",
-    "en": "Reduces the need for database queries, speeding up data access."
-   },
-   "effect_flow": [
-    {
-     "hi": "एप्लिकेशन डेटा को APCu शेयरड मेमोरी में स्टोर करता है।",
-     "en": "The application stores data in APCu shared memory."
-    },
-    {
-     "hi": "बाद के अनुरोध सीधे मेमोरी से डेटा प्राप्त करते हैं।",
-     "en": "Subsequent requests retrieve data directly from memory."
-    },
-    {
-     "hi": "डेटाबेस का बोझ घट जाता है।",
-     "en": "Database load is reduced."
-    }
-   ],
-   "usage": {
-    "hi": "लोकल सर्वर पर यूजर डेटा और वेरिएबल कैश करने के लिए।",
-    "en": "Used for caching user data and variables on a local server."
-   },
-   "example": {
-    "hi": "डेवलपर ने कॉन्फ़िगरेशन मानों को तेज़ी से पढ़ने के लिए APCu में सहेजा।",
-    "en": "The developer saved configuration values in APCu for fast reading."
-   },
-   "caution": {
-    "hi": "सर्वर या PHP प्रोसेस रीस्टार्ट होने पर APCu का सारा डेटा मिट जाता है।",
-    "en": "All APCu data is lost when the server or PHP process restarts."
-   },
-   "related": [
-    "OPcache",
-    "Alternative PHP Cache",
-    "Memcached",
-    "Redis"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-tsudaz5t",
-   "term": "Behat",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "व्यवहार टोपी",
-    "en": "behavior hat"
-   },
-   "field_meaning_en": "Behat is a PHP testing tool.",
-   "effect": {
-    "hi": "एप्लिकेशन का व्यवहार व्यावसायिक आवश्यकताओं के अनुसार स्वतः जांचा जाता है।",
-    "en": "Application behavior is automatically tested against business requirements."
-   },
-   "effect_flow": [
-    {
-     "hi": "डेवलपर्स Gherkin भाषा में परिदृश्य लिखते हैं।",
-     "en": "Developers write scenarios in Gherkin language."
-    },
-    {
-     "hi": "Behat इन परिदृश्यों को PHP स्टेप कोड से मिलाता है।",
-     "en": "Behat matches these scenarios with PHP step code."
-    },
-    {
-     "hi": "परीक्षण स्वतः चलते हैं और परिणाम दिखाते हैं।",
-     "en": "Tests run automatically and display the results."
-    }
-   ],
-   "usage": {
-    "hi": "PHP प्रोजेक्ट्स में बिहेवियर-ड्रिवन डेवलपमेंट (BDD) निष्पादित करने के लिए।",
-    "en": "To execute Behavior-Driven Development (BDD) in PHP projects."
-   },
-   "example": {
-    "hi": "टीम ने लॉगिन प्रक्रिया का परीक्षण करने के लिए Behat का उपयोग किया।",
-    "en": "The team used Behat to test the login process."
-   },
-   "caution": {
-    "hi": "जटिल और बहुत अधिक परिदृश्य लिखने से परीक्षण चलने में अधिक समय लग सकता है।",
-    "en": "Writing complex and too many scenarios can increase test execution time."
-   },
-   "related": [
-    "PHPUnit",
-    "Gherkin",
-    "BDD",
-    "Codeception"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
