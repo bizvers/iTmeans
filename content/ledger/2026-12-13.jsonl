@@ -1536,3 +1536,121 @@
 {"t":"2026-12-13T11:20:46.936Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Parallel computing"}
 {"t":"2026-12-13T11:20:46.936Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"cloud-computing","term":"Patch"}
 {"t":"2026-12-13T12:18:48.147Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-13T12:18:57.220Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T12:19:01.328Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T12:20:15.069Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T12:20:15.475Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T12:20:17.092Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Open Virtualization Format","revised":false}
+{"t":"2026-12-13T12:20:17.965Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"OpenNebula","revised":false}
+{"t":"2026-12-13T12:20:18.810Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"PaaS","revised":false}
+{"t":"2026-12-13T12:20:18.812Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:20:20.160Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:20:21.451Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T12:20:24.901Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T12:21:32.613Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Parallel computing","reason":"Topic mismatch: Parallel computing is a fundamental computer science concept, not exclusive to cloud computing."}
+{"t":"2026-12-13T12:21:32.613Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Patch","reason":"Topic mismatch: Patching is a general software maintenance practice, not specific to cloud computing."}
+{"t":"2026-12-13T12:21:33.864Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:21:36.681Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T12:21:41.309Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T12:22:19.517Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T12:22:19.694Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T12:22:40.821Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Persistent storage","revised":false}
+{"t":"2026-12-13T12:22:41.683Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Provisioning","revised":false}
+{"t":"2026-12-13T12:22:41.684Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:22:43.173Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:23:04.565Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:23:24.646Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:24:24.646Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:24:46.070Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T12:24:46.807Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T12:25:46.064Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T12:25:46.143Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-13T12:25:46.292Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Public cloud","reason":"literal meaning only repeats the term"}
+{"t":"2026-12-13T12:25:46.292Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Qlik","reason":"Topic mismatch: Qlik is a Business Intelligence/Data Visualization tool rather than a core Cloud Computing term."}
+{"t":"2026-12-13T12:25:47.214Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Private cloud","revised":true}
+{"t":"2026-12-13T12:25:48.482Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:25:52.377Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T12:25:56.197Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T12:26:16.263Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:26:16.263Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T12:27:12.364Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:27:14.133Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:27:34.201Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:28:34.206Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:28:54.282Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:29:54.308Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-13T12:30:14.411Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:30:14.412Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T12:31:34.279Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T12:32:15.808Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T12:34:21.742Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T12:35:14.302Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T12:35:15.391Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T12:35:21.701Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"QlikView","reason":"Topic mismatch: QlikView is a BI tool, not a core cloud computing technology."}
+{"t":"2026-12-13T12:35:21.701Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"QNAP","reason":"Topic mismatch: QNAP is hardware/NAS manufacturer. Literal meaning is just listing letters, not explaining the words."}
+{"t":"2026-12-13T12:35:21.701Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Qualys","reason":"Literal meaning states there is no literal meaning, which does not satisfy the requirement to explain the words of the term."}
+{"t":"2026-12-13T12:35:21.701Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Qlik Sense","reason":"Topic mismatch: Qlik Sense is a BI/Analytics tool, not a core cloud computing term."}
+{"t":"2026-12-13T12:35:21.701Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Quad9","reason":"effect has a number or percentage"}
+{"t":"2026-12-13T12:35:23.027Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:35:24.348Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T12:35:44.429Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:35:44.429Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T12:36:26.075Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T12:36:33.270Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T12:36:34.996Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T12:36:35.840Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-13T12:36:39.646Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Region","revised":false}
+{"t":"2026-12-13T12:36:39.647Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:36:40.544Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:36:42.377Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:36:43.474Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:36:44.476Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T12:38:18.670Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T12:38:38.751Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:38:38.751Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T12:39:14.099Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Quantcast","reason":"Term is a specific web analytics vendor/SaaS product, not a core cloud computing concept or technology."}
+{"t":"2026-12-13T12:39:14.099Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Qumulo","reason":"Term is a specific storage vendor product, not a generic cloud computing concept."}
+{"t":"2026-12-13T12:39:14.099Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Real-time computing","reason":"Term is a general computer science/systems concept, not specific to cloud computing."}
+{"t":"2026-12-13T12:39:14.099Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Recovery","reason":"Term is a general IT/Disaster Recovery concept, not specific to cloud computing."}
+{"t":"2026-12-13T12:39:15.360Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T12:42:16.580Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"writer"}
+{"t":"2026-12-13T12:43:09.655Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T12:43:47.884Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T12:43:49.431Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-13T12:44:09.529Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-13T12:44:09.529Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T12:45:19.958Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T12:47:43.242Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T12:48:26.346Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T12:51:41.079Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T12:52:25.024Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T12:56:05.076Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T12:56:06.474Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T12:56:13.116Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Resource allocation","reason":"Topic mismatch: Resource allocation is a general OS/computing concept, not specific to cloud-computing."}
+{"t":"2026-12-13T12:56:13.116Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Resource contention","reason":"Topic mismatch: Resource contention is a general OS/computing concept, not specific to cloud-computing."}
+{"t":"2026-12-13T12:56:13.116Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Secure Shell","reason":"Topic mismatch: SSH is a general networking protocol, not specific to cloud-computing."}
+{"t":"2026-12-13T12:56:13.116Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Service-level agreement","reason":"Topic mismatch: SLA is a general business/IT contract term, not specific to cloud-computing."}
+{"t":"2026-12-13T12:56:13.117Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Service-oriented architecture","reason":"literal meaning only repeats the term"}
+{"t":"2026-12-13T12:56:14.387Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:56:17.279Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:56:22.392Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 2604 (line 1 column 2605)"}
+{"t":"2026-12-13T12:56:22.392Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"writer"}
+{"t":"2026-12-13T12:57:00.675Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"writer"}
+{"t":"2026-12-13T12:57:51.815Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T12:57:56.782Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T12:59:21.919Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:59:26.813Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:59:27.742Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:59:28.994Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:59:31.541Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-13T12:59:32.587Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-13T13:01:28.298Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-13T13:01:42.759Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-13T13:01:47.187Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-13T13:03:06.220Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"checker"}
+{"t":"2026-12-13T13:03:06.932Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-13T13:03:08.361Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"Shared resource","reason":"Term is a general computing concept, not specific to cloud computing"}
+{"t":"2026-12-13T13:03:09.314Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Simple Storage Service","revised":true}
+{"t":"2026-12-13T13:03:10.163Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Single sign-on","revised":true}
+{"t":"2026-12-13T13:03:11.028Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"cloud-computing","term":"Site reliability engineering","revised":true}
+{"t":"2026-12-13T13:03:11.028Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"cloud-computing","term":"TCP","reason":"Term is a general networking protocol, not specific to cloud computing"}
