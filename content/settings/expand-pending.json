@@ -216,5 +216,276 @@
       "company": "OpenAI"
     },
     "at": "2026-12-13T16:35:00.774Z"
+  },
+  "w-sjbzyxsx": {
+    "e": {
+      "term": "List box",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सूची का बॉक्स",
+        "en": "a box that holds a list"
+      },
+      "field_meaning_en": "A box that shows a list of options in the UI.",
+      "effect": {
+        "hi": "उपयोगकर्ता को विकल्प चुनने की सुविधा मिलती है।",
+        "en": "The user can choose options from a visible list."
+      },
+      "effect_flow": [
+        {
+          "hi": "लिस्ट बॉक्स स्क्रीन पर दिखाई देता है।",
+          "en": "The list box appears on screen."
+        },
+        {
+          "hi": "उपयोगकर्ता विकल्पों को देखता है।",
+          "en": "The user sees the options."
+        },
+        {
+          "hi": "उपयोगकर्ता एक विकल्प चुनता है।",
+          "en": "The user selects an option."
+        }
+      ],
+      "usage": {
+        "hi": "फॉर्म, सेटिंग्स, या ड्रॉपडाउन के विकल्प में।",
+        "en": "In forms, settings, or dropdown alternatives."
+      },
+      "example": {
+        "hi": "पंजीकरण फॉर्म देश चुनने के लिए एक लिस्ट बॉक्स का उपयोग करता है।",
+        "en": "The registration form uses a list box to let users pick their country."
+      },
+      "caution": {
+        "hi": "बहुत सारे विकल्पों के लिए लिस्ट बॉक्स उपयोगकर्ता को भ्रमित कर सकता है।",
+        "en": "Using a list box for many options can overwhelm users."
+      },
+      "related": [
+        "Dropdown",
+        "Combo box",
+        "Select element",
+        "Option group",
+        "Form control"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T09:36:04.244Z"
+  },
+  "w-gk4rkiau": {
+    "e": {
+      "term": "List item",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सूची की प्रविष्टि",
+        "en": "an entry in a list"
+      },
+      "field_meaning_en": "A separate entry in an HTML list.",
+      "effect": {
+        "hi": "हर आइटम सूची में एक अलग डेटा दिखाता है।",
+        "en": "Each item shows a distinct piece of data in the list."
+      },
+      "effect_flow": [
+        {
+          "hi": "HTML सूची पार्स की जाती है।",
+          "en": "The HTML list is parsed."
+        },
+        {
+          "hi": "ब्राउज़र प्रत्येक प्रविष्टि के लिए लिस्ट आइटम नोड बनाता है।",
+          "en": "The browser creates a list item node for each entry."
+        },
+        {
+          "hi": "प्रत्येक आइटम की सामग्री प्रदर्शित होती है।",
+          "en": "The content of each item is displayed."
+        }
+      ],
+      "usage": {
+        "hi": "HTML की <ul>, <ol>, या <menu> टैग में।",
+        "en": "In HTML <ul>, <ol>, or <menu> tags."
+      },
+      "example": {
+        "hi": "नेविगेशन मेनू में प्रत्येक लिस्ट आइटम एक अलग पेज से जुड़ा होता है।",
+        "en": "Each list item in the navigation menu links to a different page."
+      },
+      "caution": {
+        "hi": "<li> टैग बंद न करने से सूची की संरचना टूट जाती है।",
+        "en": "Forgetting to close the <li> tag breaks the list structure."
+      },
+      "related": [
+        "List",
+        "Unordered list",
+        "Ordered list",
+        "List group",
+        "Menu item"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T09:36:04.245Z"
+  },
+  "w-66u8m26h": {
+    "e": {
+      "term": "Logo",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक चिह्न या प्रतीक जो ब्रांड की पहचान दर्शाता है।",
+        "en": "a symbol or emblem representing a brand or organization"
+      },
+      "field_meaning_en": "An icon for brand identity.",
+      "effect": {
+        "hi": "ब्रांड की तुरंत पहचान होना।",
+        "en": "Immediate brand recognition."
+      },
+      "effect_flow": [
+        {
+          "hi": "लोगो देखना।",
+          "en": "Users see the logo."
+        },
+        {
+          "hi": "ब्रांड से जुड़ना।",
+          "en": "They associate it with the brand"
+        },
+        {
+          "hi": "ब्रांड याद रहना।",
+          "en": "The brand is remembered"
+        }
+      ],
+      "usage": {
+        "hi": "वेबपेज पर लोगो इस्तेमाल किया जाता है।",
+        "en": "Used on websites and apps to represent the brand."
+      },
+      "example": {
+        "hi": "लोगो देखकर ब्रांड की पहचान होती है।",
+        "en": "Seeing the logo, one recognizes the brand."
+      },
+      "caution": {
+        "hi": "लोगो बहुत छोटा या जटिल होने से पहचान मुश्किल होती है।",
+        "en": "If the logo is too small or complex, recognition becomes difficult."
+      },
+      "related": [
+        "Brand identity",
+        "Favicon",
+        "Trademark"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T09:36:04.245Z"
+  },
+  "w-w9ivnscv": {
+    "e": {
+      "term": "Masthead",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "मास्त का सिर।",
+        "en": "the head of a mast, used at the top of a webpage"
+      },
+      "field_meaning_en": "The main banner section at the very top of a webpage.",
+      "effect": {
+        "hi": "पेज के शीर्ष पर तुरंत संदर्भ होना।",
+        "en": "Immediate top-of-page navigation context."
+      },
+      "effect_flow": [
+        {
+          "hi": "शीर्ष भाग देखना।",
+          "en": "Users see the top-of-page section."
+        },
+        {
+          "hi": "मुख्य व्यवस्था समझना।",
+          "en": "They understand the site's main layout."
+        },
+        {
+          "hi": "अन्य भागों में जाना।",
+          "en": "They navigate to other sections"
+        }
+      ],
+      "usage": {
+        "hi": "वेबपेज के सबसे ऊपर मुख्य बैनर खंड के रूप में इस्तेमाल किया जाता है।",
+        "en": "Used as the main banner section at the very top of a webpage."
+      },
+      "example": {
+        "hi": "मास्तहेड में साइट का नाम और नेवीगेशन लिंक होते हैं।",
+        "en": "The masthead contains the site name and navigation links."
+      },
+      "caution": {
+        "hi": "मास्तहेड बहुत लंबा होने से पेज भारी लगता है।",
+        "en": "If the masthead is too long, the page feels heavy."
+      },
+      "related": [
+        "Header",
+        "Hero section",
+        "Navigation bar"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T09:36:04.245Z"
+  },
+  "w-dbsc763r": {
+    "e": {
+      "term": "Material Design",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पदार्थ की रचना",
+        "en": "a plan made of physical substance"
+      },
+      "field_meaning_en": "Google's set of UI style rules.",
+      "effect": {
+        "hi": "यह ऐप्स को प्लेटफ़ॉर्म पर एक समान रूप और व्यवहार देता है।",
+        "en": "It gives apps a consistent look and behavior across platforms."
+      },
+      "effect_flow": [
+        {
+          "hi": "डिज़ाइनर मैटेरियल दिशानिर्देशों का पालन करते हैं।",
+          "en": "Designers follow Material guidelines."
+        },
+        {
+          "hi": "घटक साझा पैटर्न और गति का उपयोग करते हैं।",
+          "en": "Components use shared patterns and motion."
+        },
+        {
+          "hi": "उपयोगकर्ता सभी डिवाइस पर परिचित UI देखते हैं।",
+          "en": "Users see a familiar UI on all devices."
+        }
+      ],
+      "usage": {
+        "hi": "एंड्रॉइड ऐप्स, वेब ऐप्स और क्रॉस-प्लेटफ़ॉर्म प्रोजेक्ट्स में उपयोग किया जाता है।",
+        "en": "Used in Android apps, web apps, and cross‑platform projects."
+      },
+      "example": {
+        "hi": "लॉगिन स्क्रीन मैटेरियल डिज़ाइन का पालन करती है जिसमें एक फ्लोटिंग एक्शन बटन और रिपल इफ़ेक्ट होता है।",
+        "en": "The login screen follows Material Design with a floating action button and ripple effect."
+      },
+      "caution": {
+        "hi": "सभी घटकों को मैटेरियल नियमों के अनुसार नहीं बनाने पर UI असंगत हो सकता है।",
+        "en": "If not all components follow Material guidelines, the UI can become inconsistent."
+      },
+      "related": [
+        "Design System",
+        "Component Library",
+        "Human Interface Guidelines",
+        "Flat Design",
+        "Responsive Design"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T09:36:04.245Z"
   }
 }
