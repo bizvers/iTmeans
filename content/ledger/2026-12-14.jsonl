@@ -2371,3 +2371,13 @@
 {"t":"2026-12-14T23:49:44.722Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
 {"t":"2026-12-14T23:50:25.330Z","kind":"article","outcome":"held","domain":"science","subtopic":"chemistry","reason":"NVIDIA: The article claims acid is used to extract aroma from vanilla beans when making ice cream at home, which is inaccurate; typical home methods use alcohol-based extract or direct bean scraping, not acid hydrolysis."}
 {"t":"2026-12-14T23:50:26.785Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-14T23:50:35.832Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-14T23:50:44.352Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-14T23:51:04.561Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-14T23:51:04.561Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-14T23:51:24.698Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-14T23:51:24.698Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Mood board"}
+{"t":"2026-12-14T23:51:24.698Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"On-screen keyboard"}
+{"t":"2026-12-14T23:51:24.698Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pareto principle"}
+{"t":"2026-12-14T23:51:24.698Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Persuasive technology"}
+{"t":"2026-12-14T23:51:24.698Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pointer (user interface)"}
