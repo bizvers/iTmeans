@@ -700,5 +700,169 @@
       "company": "Google"
     },
     "at": "2026-12-14T14:14:49.943Z"
+  },
+  "w-j5b79t8r": {
+    "e": {
+      "term": "Object-oriented programming language",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वस्तु-उन्मुख (object‑oriented) = वस्तु पर केंद्रित; प्रोग्रामिंग (programming) = कोड लिखना; लैंग्वेज (language) = भाषा",
+        "en": "Object‑oriented = focused on objects; programming = writing code; language = a language"
+      },
+      "field_meaning_en": "A language for writing code based on objects.",
+      "effect": {
+        "hi": "कोड को वस्तुओं में व्यवस्थित करता है जिससे पुनः उपयोग और रखरखाव आसान होता है।",
+        "en": "Organizes code into objects, making reuse and maintenance easier."
+      },
+      "effect_flow": [
+        {
+          "hi": "क्लास परिभाषित करें जो डेटा और व्यवहार को समाहित करती है।",
+          "en": "Define classes that encapsulate data and behavior."
+        },
+        {
+          "hi": "क्लास से ऑब्जेक्ट बनाएं जो वास्तविक दुनिया की इकाइयों को दर्शाते हैं।",
+          "en": "Create objects from classes to represent real‑world entities."
+        },
+        {
+          "hi": "मेथड के माध्यम से ऑब्जेक्ट्स परस्पर क्रिया करते हैं, जिससे मॉड्यूलर परिवर्तन संभव होते हैं।",
+          "en": "Objects interact through methods, enabling modular changes."
+        }
+      ],
+      "usage": {
+        "hi": "बड़े एप्लिकेशन बनाते समय उपयोग किया जाता है जिन्हें मॉड्यूलर संरचना की आवश्यकता होती है।",
+        "en": "Used when building large applications that need a modular structure."
+      },
+      "example": {
+        "hi": "टीम ने नए ई‑कॉमर्स प्लेटफॉर्म के लिए जावा, एक ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग लैंग्वेज, चुना।",
+        "en": "The team chose Java, an object-oriented programming language, for the new e‑commerce platform."
+      },
+      "caution": {
+        "hi": "अत्यधिक इनहेरिटेंस कठोर पदानुक्रम बना सकता है।",
+        "en": "Overusing inheritance can create rigid hierarchies."
+      },
+      "related": [
+        "Class",
+        "Interface",
+        "Inheritance",
+        "Polymorphism",
+        "Encapsulation"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T14:47:33.168Z"
+  },
+  "w-uf42ttrd": {
+    "e": {
+      "term": "Object-oriented programming paradigm",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वस्तु-उन्मुख (object‑oriented) = वस्तु पर केंद्रित; प्रोग्रामिंग (programming) = कोड लिखना; पैराडाइम (paradigm) = मॉडल या ढांचा",
+        "en": "Object‑oriented = focused on objects; programming = writing code; paradigm = a model or framework"
+      },
+      "field_meaning_en": "A programming model that binds data and behavior into objects.",
+      "effect": {
+        "hi": "डेवलपर्स को सॉफ़्टवेयर को वस्तुओं के आसपास संरचित करने का मार्गदर्शन करता है, जिससे मॉड्यूलरिटी बढ़ती है।",
+        "en": "Guides developers to structure software around objects, promoting modularity."
+      },
+      "effect_flow": [
+        {
+          "hi": "वास्तविक दुनिया की अवधारणाओं को ऑब्जेक्ट के रूप में पहचानें।",
+          "en": "Identify real‑world concepts as objects."
+        },
+        {
+          "hi": "क्लास परिभाषित करें जो स्थिति (state) और क्रियाओं (actions) को जोड़ती हैं।",
+          "en": "Define classes that combine state and actions."
+        },
+        {
+          "hi": "ऑब्जेक्ट्स को संदेशों के माध्यम से जोड़कर एप्लिकेशन बनाएं।",
+          "en": "Compose applications by linking objects through messages."
+        }
+      ],
+      "usage": {
+        "hi": "उन प्रणालियों के आर्किटेक्चरल डिज़ाइन के दौरान लागू किया जाता है जिन्हें चिंताओं के स्पष्ट पृथक्करण की आवश्यकता होती है।",
+        "en": "Applied during architectural design of systems that require clear separation of concerns."
+      },
+      "example": {
+        "hi": "आर्किटेक्ट्स ने बैंकिंग सिस्टम को मॉडल करने के लिए ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग पैराडाइम अपनाया।",
+        "en": "The architects adopted the object-oriented programming paradigm to model the banking system."
+      },
+      "caution": {
+        "hi": "हर समस्या को वस्तु मानना अनावश्यक जटिलता पैदा कर सकता है।",
+        "en": "Treating every problem as an object can lead to unnecessary complexity."
+      },
+      "related": [
+        "Class",
+        "Object",
+        "Design pattern",
+        "SOLID principles",
+        "Domain-driven design"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T14:47:33.168Z"
+  },
+  "w-5jgmet2b": {
+    "e": {
+      "term": "Object-oriented programming principles",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वस्तु उन्मुख प्रोग्रामिंग के सिद्धांत",
+        "en": "principles of object oriented programming"
+      },
+      "field_meaning_en": "The fundamental rules of OOP such as encapsulation and inheritance.",
+      "effect": {
+        "hi": "कोड अधिक मॉड्यूलर, पुन: उपयोग योग्य और रखरखाव योग्य बनता है।",
+        "en": "Code becomes more modular, reusable, and maintainable."
+      },
+      "effect_flow": [
+        {
+          "hi": "क्लास और ऑब्जेक्ट डिज़ाइन किए जाते हैं।",
+          "en": "Classes and objects are designed."
+        },
+        {
+          "hi": "कैप्सूलेशन और इनहेरिटेंस लागू होते हैं।",
+          "en": "Encapsulation and inheritance are applied."
+        },
+        {
+          "hi": "परिणामस्वरूप कोड संरचना स्पष्ट और विस्तार योग्य होती है।",
+          "en": "Resulting code structure becomes clear and extensible."
+        }
+      ],
+      "usage": {
+        "hi": "सॉफ़्टवेयर डिज़ाइन और वेब एप्लिकेशन विकास में उपयोग किया जाता है।",
+        "en": "Used in software design and web application development."
+      },
+      "example": {
+        "hi": "एक ई-कॉमर्स साइट में उत्पाद क्लास इनहेरिटेंस का उपयोग करके विभिन्न श्रेणियाँ बनाती है।",
+        "en": "An e-commerce site uses inheritance in a product class to create different categories."
+      },
+      "caution": {
+        "hi": "अत्यधिक इनहेरिटेंस से जटिलता बढ़ सकती है।",
+        "en": "Excessive inheritance can increase complexity."
+      },
+      "related": [
+        "Encapsulation",
+        "Inheritance",
+        "Polymorphism",
+        "Abstraction"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T14:47:33.168Z"
   }
 }
