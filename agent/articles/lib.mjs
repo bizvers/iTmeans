@@ -7,13 +7,15 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { P, REPO, readJson, writeJson, loadWords } from "../cycle/lib.mjs";
-import { SECTION } from "../cycle/checks.mjs";
+import { SECTION, hasDetail } from "../cycle/checks.mjs";
 
 export const A = {
   dir: path.join(REPO, "content/articles"),
   inbox: path.join(REPO, "content/articles-inbox"),
 };
-export const DEFAULTS = { paused: true, per_subject: 2, words_per_article: 3, topic_gap_days: 14, candidates: 12 };
+// subjects_per_day (owner, 15 Dec 2026: "रोज़ किसी एक विषय के दो टॉपिक से 2 ही लेख, विषय-वार बारी से"): how many subjects get
+// articles each day, taken in turn (the subject whose last article is oldest goes first). null = every active subject (old way).
+export const DEFAULTS = { paused: true, per_subject: 2, words_per_article: 3, topic_gap_days: 14, candidates: 12, subjects_per_day: null };
 export const rules = (settings = readJson(P.settings, {})) => ({ ...DEFAULTS, ...(settings.articles ?? {}) });
 
 /** Today's date in India (the readers' day), YYYY-MM-DD. */
@@ -47,13 +49,23 @@ export function planDay(date, { taxonomy = readJson(P.taxonomy), settings = read
   const pub = new Map();
   for (const x of words) if (x.w.status === "published") { const k = `${x.domain}/${x.sub}`; (pub.get(k) ?? pub.set(k, []).get(k)).push(x.w); }
   const plan = [];
-  for (const d of taxonomy.domains.filter((x) => x.active).sort((a, b) => a.order - b.order)) {
+  let domains = taxonomy.domains.filter((x) => x.active).sort((a, b) => a.order - b.order);
+  const usable = (d) => d.subtopics.some((s) => (pub.get(`${d.id}/${s.id}`) ?? []).length >= r.words_per_article);
+  if (r.subjects_per_day) { // rotation: a subject already written today stays; then the one waiting longest
+    const lastDay = new Map();
+    for (const a of articles) if (a.date < date && (!lastDay.has(a.domain) || lastDay.get(a.domain) < a.date)) lastDay.set(a.domain, a.date);
+    const today = new Set(articles.filter((a) => a.date === date).map((a) => a.domain));
+    domains = domains.filter(usable).sort((a, b) => Number(today.has(b.id)) - Number(today.has(a.id)) || (lastDay.get(a.id) ?? "").localeCompare(lastDay.get(b.id) ?? "") || a.order - b.order)
+      .slice(0, r.subjects_per_day);
+  }
+  for (const d of domains) {
     const subs = d.subtopics.map((s) => ({ s, k: `${d.id}/${s.id}`, words: pub.get(`${d.id}/${s.id}`) ?? [] })).filter((x) => x.words.length >= r.words_per_article);
     const gapOk = (x) => !lastUsed.has(x.k) || daysBetween(lastUsed.get(x.k), date) >= r.topic_gap_days;
     const order = (a, b) => (lastUsed.get(a.k) ?? "").localeCompare(lastUsed.get(b.k) ?? "") || hash(date + a.k) - hash(date + b.k);
     const fresh = subs.filter(gapOk).sort(order), stale = subs.filter((x) => !gapOk(x)).sort(order);
     for (const x of [...fresh, ...stale].slice(0, r.per_subject)) {
-      const cands = [...x.words].sort((a, b) => (b.created_at ?? "").localeCompare(a.created_at ?? "") || hash(date + a.id) - hash(date + b.id)).slice(0, r.candidates);
+      // words that already have their detail come first (the article and its videos can say more about them)
+      const cands = [...x.words].sort((a, b) => Number(hasDetail(b)) - Number(hasDetail(a)) || (b.created_at ?? "").localeCompare(a.created_at ?? "") || hash(date + a.id) - hash(date + b.id)).slice(0, r.candidates);
       plan.push({ date, domain: d.id, domain_en: d.en, subtopic: x.s.id, subtopic_en: x.s.en, notice: d.notice ?? null, done: doneToday.has(x.k),
         candidates: cands.map((w) => ({ id: w.id, term: w.term, meaning_hi: w.field_meaning?.hi ?? "" })) });
     }

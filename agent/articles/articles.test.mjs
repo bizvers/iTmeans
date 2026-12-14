@@ -46,6 +46,17 @@ test("plan: per subject 2 DIFFERENT topics with enough words; a topic used recen
   assert.ok(next.some((p) => !used.some((u) => u.subtopic === p.subtopic)), "the unused topic comes first");
 });
 
+test("rotation: one subject a day, 2 topics; the subject that waited longest goes next; today's subject stays", () => {
+  const s = { ...readJson(P.settings), articles: { paused: false, per_subject: 2, words_per_article: 3, topic_gap_days: 14, subjects_per_day: 1 } };
+  const first = L.planDay("2026-11-23", { settings: s, articles: [] });
+  assert.equal(new Set(first.map((p) => p.domain)).size, 1);
+  assert.equal(first[0].domain, "web-development"); // nothing written yet: the site's order
+  assert.equal(first.length, 2);
+  const web = first.map((p) => ({ date: "2026-11-23", domain: p.domain, subtopic: p.subtopic }));
+  assert.equal(L.planDay("2026-11-23", { settings: s, articles: web })[0].domain, "web-development", "same day: same subject");
+  assert.deepEqual([...new Set(L.planDay("2026-11-24", { settings: s, articles: web }).map((p) => p.domain))], ["law"], "next day: the subject that waited");
+});
+
 test("code check: 3 words of that topic, all used, titles in both languages, no section numbers in Law", () => {
   const byId = L.publishedById();
   const k = Object.keys(ids)[0];

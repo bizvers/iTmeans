@@ -95,6 +95,18 @@ async function writeAll(pool, domain, sub, list, batch, note) {
  * The two checkers come from companies other than ALL the writers of the group (and the second other than the first).
  */
 export async function checkGroup(pool, items, ctx) {
+  // every checker's verdicts are counted and written to the ledger as {kind:"verdict"} (15 Dec 2026: the admin's daily table of
+  // what each named checker passed and refused); one line per checker per group, not per word
+  const tally = new Map();
+  try { return await checkGroupInner(pool, items, ctx, (row, step, passed) => {
+    const k = `${row.service}/${row.model}/${step}`;
+    const t = tally.get(k) ?? tally.set(k, { service: row.service, model: row.model, step, passed: 0, refused: 0 }).get(k);
+    t[passed ? "passed" : "refused"]++;
+  }); }
+  finally { if (!ctx.dry) for (const t of tally.values()) ledgerAppend({ kind: "verdict", ...t }); }
+}
+
+async function checkGroupInner(pool, items, ctx, count) {
   const res = items.map(({ x, e, row }) => {
     const word = merge(x.w, e), s = ctx.sources.get(x.w.id);
     const bad = [...codeCheck(word, { domain: ctx.domain.id, subtopic: ctx.sub.id, taxonomy: ctx.taxonomy, isNew: false }), ...detailQualityCheck(word), ...copyCheck(word, s.text)];
@@ -118,6 +130,7 @@ export async function checkGroup(pool, items, ctx) {
     return (r) => byTerm.get(lower(r.word.term)) ?? byOrder.get(r);
   };
   const judge = (r, v, c) => {
+    count(c.row, "check", Q.every((q) => v[q] === true) && v.score >= ctx.passScore);
     if (!(Q.every((q) => v[q] === true) && v.score >= ctx.passScore)) { r.ok = false; r.reasons.push(...(v.objections?.length ? v.objections : [`${c.row.model}: failed a question or score ${v.score} < ${ctx.passScore}`])); }
     (r.checkers ??= []).push(`${c.row.service}/${c.row.model}`);
   };
@@ -152,7 +165,7 @@ export async function checkGroup(pool, items, ctx) {
   catch (e) { return wait(e); }
   let verdicts = [];
   try { verdicts = extractJson(cmp.text).results ?? []; } catch { /* mismatch below */ }
-  his.forEach((r, i) => { const v = verdicts[i]; if (!(back[i] && v?.same === true && v.score >= ctx.backPassScore)) { r.ok = false; r.reasons.push(`back-translation mismatch (score ${v?.score})`);
+  his.forEach((r, i) => { const v = verdicts[i]; count(cmp.row, "back", !!(back[i] && v?.same === true && v.score >= ctx.backPassScore)); if (!(back[i] && v?.same === true && v.score >= ctx.backPassScore)) { r.ok = false; r.reasons.push(`back-translation mismatch (score ${v?.score})`);
     // 12 Dec 2026: the Hindi meaning is fixed (published short word), so the revision gets a clear target for the English
     // (before this, about 85 a day failed here twice, because the reviser only saw a score)
     if (back[i]) r.reasons.push(`the fixed Hindi meaning, put back into English, reads: "${String(back[i]).slice(0, 300)}". Rewrite field_meaning_en to say the same thing as this, no more and no less (it may be worded better)`); } });
@@ -168,12 +181,13 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
   const tries = readJson(TRIES, {}), why = readJson(WHY, {}), pending = readJson(PENDING, {});
   const fresh = (p) => p?.e && p.row?.company && (Date.now() - Date.parse(p.at ?? 0)) / 86400000 <= PENDING_DAYS;
   const todo = shortWords(domainId, subId, tries).slice(0, max);
-  const ctx = { taxonomy, domain, sub, sources: new Map(), passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
+  const ctx = { taxonomy, domain, sub, dry, sources: new Map(), passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
   const results = [];
-  const fail = (w, reason, counts = true) => {
+  const label = (row) => (row ? `${row.service}/${row.model}` : undefined); // the writer, for the admin's daily table (15 Dec 2026)
+  const fail = (w, reason, counts = true, row = null) => {
     if (counts) { tries[w.id] = (tries[w.id] ?? 0) + 1; why[w.id] = String(reason).slice(0, 200); delete pending[w.id]; }
     results.push({ term: w.term, status: "failed", reason });
-    if (!dry) ledgerAppend({ kind: "expand", outcome: "failed", domain: domainId, subtopic: subId, term: w.term, reason });
+    if (!dry) ledgerAppend({ kind: "expand", outcome: "failed", domain: domainId, subtopic: subId, term: w.term, reason, writer: label(row) });
   };
   const save = () => { if (!dry) { writeJson(TRIES, tries); writeJson(WHY, why); writeJson(PENDING, pending); } };
   const keep = (x, e, row) => { pending[x.w.id] = { e, row: { service: row.service, model: row.model, company: row.company }, at: pending[x.w.id]?.at ?? new Date().toISOString() }; };
@@ -181,7 +195,7 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
     delete pending[x.w.id];
     r.word.created_at = x.w.created_at ?? r.word.created_at; // the word is not new; only its detail is
     r.word.related = resolveRelated(r.word.related, { domain: domainId, sub: subId, selfId: x.w.id, write: !dry });
-    if (!dry) { saveWord(r.word); ledgerAppend({ kind: "expand", outcome: "expanded", domain: domainId, subtopic: subId, term: x.w.term, revised }); }
+    if (!dry) { saveWord(r.word); ledgerAppend({ kind: "expand", outcome: "expanded", domain: domainId, subtopic: subId, term: x.w.term, revised, writer: label(r.row) }); }
     results.push({ term: x.w.term, status: "expanded", ...(revised ? { revised } : {}) });
   };
   const waiting = (w) => { results.push({ term: w.term, status: "waiting", reason: "no checker available now" }); if (!dry) ledgerAppend({ kind: "expand", outcome: "waiting", domain: domainId, subtopic: subId, term: w.term }); };
@@ -225,7 +239,7 @@ export async function expand({ domainId, subId, max = 40, batch = 2, group = 5, 
         for (const l of fixed.lost) fail(l.x.w, again.find((a) => a.x === l.x).reasons[0]);
         if (fixed.out.length) {
           const rechecked = await checkGroup(pool, fixed.out, ctx);
-          rechecked.forEach((r, k) => (r.ok ? publish(r, fixed.out[k].x, true) : r.waiting ? fail(fixed.out[k].x.w, again.find((a) => a.x === fixed.out[k].x).reasons[0]) : fail(fixed.out[k].x.w, r.reasons[0])));
+          rechecked.forEach((r, k) => (r.ok ? publish(r, fixed.out[k].x, true) : r.waiting ? fail(fixed.out[k].x.w, again.find((a) => a.x === fixed.out[k].x).reasons[0], true, r.row) : fail(fixed.out[k].x.w, r.reasons[0], true, r.row)));
         }
       }
       save();

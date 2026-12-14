@@ -88,7 +88,7 @@ const notes = week.filter((e: any) => ["skip", "limits", "error", "paused", "cal
 const companies = [...new Set(models.map((m) => m.company))].map((company) => {
   const rows = models.filter((m) => m.company === company).map((m) => {
     const k = `${m.service}/${m.model}`, today = callsToday[k] ?? { all: 0, writer: 0, checker: 0, list: 0 };
-    return { service: m.service, model: m.model, limit: m.daily_limit ?? null, today, failed: failedToday[k] ?? { n: 0, last: "" }, week: calls7[k]?.all ?? 0, written: written[k] ?? 0, checked: checked[k] ?? 0,
+    return { name: lang === "hi" ? m.name : m.name_en ?? m.name, service: m.service, model: m.model, limit: m.daily_limit ?? null, today, failed: failedToday[k] ?? { n: 0, last: "" }, week: calls7[k]?.all ?? 0, written: written[k] ?? 0, checked: checked[k] ?? 0,
       pct: m.daily_limit ? Math.min(100, Math.round((today.all * 100) / m.daily_limit)) : 0 };
   });
   return { company, rows, today: rows.reduce((s, r) => s + r.today.all, 0), written: rows.reduce((s, r) => s + r.written, 0), checked: rows.reduce((s, r) => s + r.checked, 0) };
@@ -97,6 +97,34 @@ const otherWriters = Object.entries(written).filter(([k]) => !models.some((m) =>
 
 const contribStatus = readOr("settings/contrib-status.json", null);
 const t = (k: string) => tr(lang, k);
+
+// ---- daily results of every named writer and checker (owner, 15 Dec 2026), last 7 ledger days
+const days = ledgerFiles.slice(-7).map((f) => f.slice(0, 10));
+const dayOf = (e: any) => String(e.t ?? "").slice(0, 10);
+const modelOf = (label: string) => models.find((m) => `${m.service}/${m.model}` === label);
+const who = (label: string) => {
+  if (label.startsWith("contrib-")) return { key: "~contrib", name: t("workContrib"), company: "Google" };
+  if (label.startsWith("anthropic/") || label.startsWith("claude")) return { key: "~claude", name: "Claude", company: "Anthropic" };
+  const m = modelOf(label);
+  return m ? { key: m.name ?? label, name: (lang === "hi" ? m.name : m.name_en ?? m.name) ?? label, company: m.company, model: m.model } : { key: `~${label}`, name: label, company: "" };
+};
+type Cell = { ok: number; bad: number };
+const grid = (list: any[], labelOf: (e: any) => string | undefined, okOf: (e: any) => number, badOf: (e: any) => number) => {
+  const rows = new Map<string, { name: string; company: string; model?: string; cells: Record<string, Cell> }>();
+  for (const e of list) {
+    const label = labelOf(e); if (!label) continue;
+    const w = who(label), r = rows.get(w.key) ?? rows.set(w.key, { ...w, cells: {} }).get(w.key)!;
+    const c = (r.cells[dayOf(e)] ??= { ok: 0, bad: 0 }); c.ok += okOf(e); c.bad += badOf(e);
+  }
+  return [...rows.entries()].sort((a, b) => a[0].localeCompare(b[0], "hi", { numeric: true })).map(([, r]) => r);
+};
+const writerGrid = grid(week.filter((e: any) => e.kind === "expand" && (e.outcome === "expanded" || e.outcome === "failed")), (e) => e.writer,
+  (e) => Number(e.outcome === "expanded"), (e) => Number(e.outcome === "failed"));
+const checkerGrid = grid(week.filter((e: any) => e.kind === "verdict"), (e) => `${e.service}/${e.model}`, (e) => e.passed ?? 0, (e) => e.refused ?? 0);
+const dayTotal = (pred: (e: any) => boolean) => Object.fromEntries(days.map((d) => [d, week.filter((e: any) => dayOf(e) === d && pred(e)).length]));
+const totDetail = dayTotal((e) => e.kind === "expand" && e.outcome === "expanded");
+const totArticles = dayTotal((e) => e.kind === "article" && e.outcome === "published");
+const totWaiting = dayTotal((e) => e.kind === "expand" && e.outcome === "waiting");
 const home = `${base}/${lang}/`;
 const controls = [
   { id: "site", icon: "◉", label: t("ctlSite") },
@@ -275,6 +303,30 @@ const jobs = [
               <div><span>{t("workHeld")}</span><b>{outcome("held")}</b></div>
               <div><span>{t("workLastRun")}</span><b class="sm">{lastRun ? lastRun.slice(0, 16).replace("T", " ") + " UTC" : "—"}</b></div>
             </div>
+            <h3>{t("workDaily")}</h3>
+            <p class="hint">{t("workDailyIntro")}</p>
+            <div class="wk-wrap">
+              <table class="wk wk-day">
+                <thead><tr><th></th>{days.map((d) => <th>{d.slice(5)}</th>)}</tr></thead>
+                <tbody>
+                  <tr class="tot"><th>{t("workDayDetail")}</th>{days.map((d) => <td><b>{totDetail[d]}</b></td>)}</tr>
+                  <tr class="tot"><th>{t("workDayArticles")}</th>{days.map((d) => <td><b>{totArticles[d]}</b></td>)}</tr>
+                  <tr class="tot"><th>{t("workDayWaiting")}</th>{days.map((d) => <td>{totWaiting[d]}</td>)}</tr>
+                </tbody>
+                {[[t("workWriters"), writerGrid], [t("workCheckers"), checkerGrid]].map(([title, rows]: any) => (
+                  <tbody>
+                    <tr class="co"><th colspan={days.length + 1}>{title}</th></tr>
+                    {rows.length === 0 && <tr class="idle"><td colspan={days.length + 1}>—</td></tr>}
+                    {rows.map((r: any) => (
+                      <tr>
+                        <td><b>{r.name}</b><small>{r.company}{r.model ? ` · ${r.model}` : ""}</small></td>
+                        {days.map((d) => { const c = r.cells[d]; return <td>{c ? <><span class="ok">✓{c.ok}</span> <span class={c.bad ? "bad" : ""}>✗{c.bad}</span></> : "—"}</td>; })}
+                      </tr>
+                    ))}
+                  </tbody>
+                ))}
+              </table>
+            </div>
             <div class="wk-wrap">
               <table class="wk">
                 <thead><tr>
@@ -285,7 +337,7 @@ const jobs = [
                     <tr class="co"><th colspan="7">{c.company} <span>· {t("workCallsToday")}: {c.today} · {t("workWritten")}: {c.written} · {t("workChecked")}: {c.checked}</span></th></tr>
                     {c.rows.map((r) => (
                       <tr class={r.today.all ? "" : "idle"}>
-                        <td><b>{r.model}</b><small>{r.service}</small></td>
+                        <td><b>{r.name ?? r.model}</b><small>{r.name ? `${r.model} · ` : ""}{r.service}</small></td>
                         <td><span class="bar" title={`${r.pct}%`}><i style={`width:${r.pct}%`}></i></span>{r.today.all} / {r.limit ?? "—"}</td>
                         <td class={r.failed.n ? "bad" : ""} title={r.failed.last}>{r.failed.n}</td>
                         <td>{r.today.writer} / {r.today.checker} / {r.today.list}</td>
@@ -380,6 +432,11 @@ const jobs = [
     .wk td small { display: block; color: var(--mut); font-size: 11.5px; }
     .wk tr.idle td { color: var(--mut); }
     .wk td.bad { color: var(--acc); font-weight: 700; cursor: help; }
+.wk-day td { text-align: center; }
+.wk-day td:first-child { text-align: left; }
+.wk-day .ok { color: #1a7f37; font-weight: 700; }
+.wk-day span.bad { color: var(--acc); font-weight: 700; }
+.wk-day tr.tot th { font-weight: 600; }
     .wk .bar { display: inline-block; width: 60px; height: 6px; margin-right: 8px; vertical-align: middle; background: var(--line); border-radius: 3px; overflow: hidden; }
     .wk .bar i { display: block; height: 100%; background: var(--acc); }
     .wk-list { margin: 6px 0 14px; padding-left: 18px; font: 400 13.5px var(--body); }

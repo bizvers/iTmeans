@@ -13,12 +13,16 @@ const s = d.subtopics.find((x) => x.id === subtopic)!;
 const words = wordsOf(domain, subtopic);
 const letters = LETTERS.filter((L) => words.some((w) => w.letter === L));
 const chapters = letters.map((L, k) => ({ L, items: words.filter((w) => w.letter === L), prev: letters[k - 1], next: letters[k + 1] }));
+// a green dot beside a word whose full detail is published (owner, 15 Dec 2026; before this only the admin showed it)
+const detailed = (w: any) => ["literal_meaning", "effect", "usage", "example", "caution"].some((f) => w[f] != null);
+const anyDetailed = words.some(detailed);
 const first = (w: (typeof words)[number]) => text(w, "field_meaning", lang).split(/[।.]/)[0];
 const title = `${nameIn(s, lang)} · ${nameIn(d, lang)} — iTmeans`;
 ---
 <Dict lang={lang} title={title} rest={`${domain}/${subtopic}/`} domain={domain} subtopic={subtopic} inPage>
   <div class="crumb"><a href={`${base}/${lang}/${domain}/`}>{nameIn(d, lang)}</a> › {nameIn(s, lang)}</div>
   {d.notice && <p class="notice" style="margin-top:10px">{tr(lang, "notAdvice")}</p>}
+  {anyDetailed && <p class="dd-key"><span class="dd" aria-hidden="true"></span> {tr(lang, "detailedDot")}</p>}
   {chapters.length === 0 ? (
     <h1 style="margin-top:8px">{nameIn(s, lang)}</h1>
     <p class="empty">{tr(lang, "emptySub")}</p>
@@ -28,7 +32,7 @@ const title = `${nameIn(s, lang)} · ${nameIn(d, lang)} — iTmeans`;
       <div class="rows">
         {items.map((w) => (
           <a class="w" href={`${base}/${lang}/${domain}/${subtopic}/${w.slug}/`}>
-            <b>{w.term}<i>/ {pronIn(w, lang)} /</i></b>
+            <b>{w.term}{detailed(w) && <span class="dd" title={tr(lang, "detailedDot")} aria-label={tr(lang, "detailedDot")}></span>}<i>/ {pronIn(w, lang)} /</i></b>
             <p>{first(w)}।</p>
             {w.kind && <span class={`kind k-${w.kind.en.toLowerCase().replace(/[^a-z]+/g, "")}`}>{t2(w.kind, lang)}</span>}
             {w.level && <span class="lv">{tr(lang, w.level)}</span>}

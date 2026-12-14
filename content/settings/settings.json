@@ -3,11 +3,12 @@
   "stop_all": false,
   "entry_stage": "short",
   "articles": {
-    "_note": "आज के शब्द के लेख (पड़ाव 5)। paused = true: मुफ़्त मॉडलों वाला चक्र रुका है, अभी Claude यूज़र के कहने पर लिखता है (23 नवं 2026)। हर विषय से per_subject अलग टॉपिक, हर लेख में words_per_article शब्द; एक टॉपिक topic_gap_days दिन बाद ही दोबारा।",
-    "paused": true,
+    "_note": "आज के शब्द के लेख। 15 दिसं 2026 (यूज़र): मुफ़्त मॉडल रोज़ लिखते हैं, पर सिर्फ़ 2 लेख: हर दिन एक विषय (बारी-बारी, subjects_per_day), उसके 2 अलग टॉपिक (per_subject)। एक टॉपिक topic_gap_days दिन बाद ही दोबारा।",
+    "paused": false,
     "per_subject": 2,
     "words_per_article": 3,
-    "topic_gap_days": 14
+    "topic_gap_days": 14,
+    "subjects_per_day": 1
   },
   "no_daily_cap": true,
   "topic_defaults": {

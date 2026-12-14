@@ -71,9 +71,9 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
         run: node agent/cycle/ingest.mjs --inbox
-      # Today's-words articles: once a day, 2 topics per subject. PAUSED for now (settings.articles.paused): Claude writes them
-      # on the owner's order; then this step only notes "paused" in the ledger. Its files are saved with the next chunk below.
-      - name: Today's-words articles (paused until the owner hands them over)
+      # Today's-words articles (owner, 15 Dec 2026): 2 a day, one subject a day in turn, 2 topics of it (settings.articles).
+      # The first run of the (Indian) day writes them, before the detail uses the free limits. Saved with the next chunk below.
+      - name: Today's-words articles (2 a day, subjects in turn)
         continue-on-error: true
         env:
           CYCLE_ENABLED: ${{ vars.CYCLE_ENABLED }}

@@ -448,3 +448,8 @@ dialog input, .acts textarea, .acts input { display: block; width: 100%; margin-
 }
 .hads > .had.l { justify-self: end; }
 .hads > .had.r { justify-self: start; }
+
+/* green dot: the word's full detail is published (15 Dec 2026) */
+.dd { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #16a34a; margin-left: 6px; vertical-align: middle; }
+.dd-key { margin: 8px 0 0; font-size: 12.5px; color: var(--mut); }
+.dd-key .dd { margin: 0 4px 0 0; }
