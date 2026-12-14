@@ -2301,3 +2301,28 @@
 {"t":"2026-12-14T23:04:05.882Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"Quality assurance","reason":"Quality Assurance is primarily a software engineering/DevOps process, not a UI/UX topic."}
 {"t":"2026-12-14T23:04:05.882Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"Quality of experience","reason":"Literal meaning 'Quality of the experience' merely repeats the term without explanatory value."}
 {"t":"2026-12-14T23:05:57.116Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-14T23:07:39.087Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T23:07:41.650Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T23:07:42.820Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-14T23:08:59.824Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T23:09:22.068Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T23:09:58.308Z","kind":"expand","domain":"law","subtopic":"trade-marks-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Agreement on Trade-Related Aspects of Intellectual Property Rights"}
+{"t":"2026-12-14T23:09:59.165Z","kind":"expand","domain":"law","subtopic":"trade-marks-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Ambush marketing"}
+{"t":"2026-12-14T23:09:59.165Z","kind":"expand","domain":"law","subtopic":"trade-marks-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Color trademark","reason":"field_meaning states 'A color is a trademark' which is categorically incorrect; a color can function as a trademark but is not one inherently."}
+{"t":"2026-12-14T23:10:00.023Z","kind":"expand","domain":"law","subtopic":"trade-marks-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Descriptive trademark"}
+{"t":"2026-12-14T23:10:00.852Z","kind":"expand","domain":"law","subtopic":"trade-marks-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Disclaimer"}
+{"t":"2026-12-14T23:10:02.115Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T23:10:22.234Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-14T23:10:22.234Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T23:10:23.762Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-14T23:11:42.002Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T23:12:02.198Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-14T23:12:02.198Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T23:12:02.973Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T23:12:23.109Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-20b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-14T23:12:23.109Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"checker"}
+{"t":"2026-12-14T23:12:26.471Z","kind":"expand","domain":"law","subtopic":"transfer-of-property-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Abstract of title"}
+{"t":"2026-12-14T23:12:27.341Z","kind":"expand","domain":"law","subtopic":"transfer-of-property-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Acceleration (law)"}
+{"t":"2026-12-14T23:12:28.199Z","kind":"expand","domain":"law","subtopic":"transfer-of-property-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Accession (property law)"}
+{"t":"2026-12-14T23:12:29.052Z","kind":"expand","domain":"law","subtopic":"transfer-of-property-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Actual notice"}
+{"t":"2026-12-14T23:12:29.925Z","kind":"expand","domain":"law","subtopic":"transfer-of-property-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adverse possession"}
