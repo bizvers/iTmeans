@@ -2,6 +2,7 @@
 import Dict from "../../../../layouts/Dict.astro";
 import Poster from "../../../../components/Poster.astro";
 import WordActions from "../../../../components/WordActions.astro";
+import HouseAd from "../../../../components/HouseAd.astro";
 import { languages, domains, wordsOf, nameIn, text, onCloudflare } from "../../../../lib/content";
 import type { Word, Ref } from "../../../../lib/content";
 import { wordPage } from "../../../../lib/r2";
@@ -51,7 +52,10 @@ const href = (x: { slug: string }) => `${base}/${lang}/${domain}/${subtopic}/${x
     <span hidden data-pagefind-meta="wid">{word.id}</span>
     <Poster word={word} lang={lang} domainNotice={!!d!.notice} refs={refs} />
   </div>
-  <WordActions word={word} lang={lang} />
+  <div class="acts-row">
+    <WordActions word={word} lang={lang} />
+    <HouseAd lang={lang} kind="today" shape="rect" />
+  </div>
   <nav class="nav" aria-label="word navigation">
     {prev ? <a class="btn" href={href(prev)} rel="prev">❮ {prev.term}</a> : <span></span>}
     {next ? <a class="btn p" href={href(next)} rel="next">{next.term} ❯</a> : <span></span>}

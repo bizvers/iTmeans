@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import HouseAd from "../../components/HouseAd.astro";
 import { languages, domains, wordsOf, allWords, nameIn } from "../../lib/content";
 import { tr } from "../../lib/ui";
 export function getStaticPaths() { return languages.map((l) => ({ params: { lang: l.code } })); }
@@ -7,6 +8,8 @@ const { lang } = Astro.params as { lang: string };
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 ---
 <Base lang={lang} title={`iTmeans — ${tr(lang, "tagline")}`} rest="" description={tr(lang, "heroSub")} count={allWords().length}>
+  <div class="hads">
+  <HouseAd lang={lang} kind="today" shape="tall" side="l" />
   <div class="home">
     <h1>{tr(lang, "heroTitle")}</h1>
     <p>{tr(lang, "heroSub")}</p>
@@ -20,5 +23,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
         </div>
       </section>
     ))}
+  </div>
+  <HouseAd lang={lang} kind="account" shape="tall" side="r" />
   </div>
 </Base>

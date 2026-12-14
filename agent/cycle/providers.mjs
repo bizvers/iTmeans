@@ -107,6 +107,7 @@ export class Pool {
     this.benched = new Set(); // models that failed (timeout, server error, refused) in this run: skipped for the rest of the run
     this.resting = new Map(); // model -> time until which it rests after a 429
     this.busyHits = {}; // 429s per model in this run; after MAX_BUSY it is benched (a used-up DAILY quota also answers 429)
+    this.nextAt = new Map(); // model -> earliest time of its next call (min_gap_s)
     for (const e of ledgerRead()) {
       const k = `${e.service}/${e.model}`;
       if (e.kind === "call") this.used[k] = (this.used[k] ?? 0) + 1;
@@ -138,6 +139,9 @@ export class Pool {
     for (let waits = 0; ; waits++) {
       for (const row of this.available(role, excludeCompanies)) {
         const k = `${row.service}/${row.model}`;
+        // min_gap_s (15 Dec 2026): calls to one model are spaced out, so its per-minute limit is not hit (Groq refused ~150 a day)
+        const gap = (row.min_gap_s ?? 0) * 1000;
+        if (gap) { const at = Math.max(Date.now(), this.nextAt.get(k) ?? 0); this.nextAt.set(k, at + gap); if (at > Date.now()) await new Promise((s) => setTimeout(s, at - Date.now())); }
         this.used[k] = (this.used[k] ?? 0) + 1;
         if (!this.dryRun) ledgerAppend({ kind: "call", service: row.service, model: row.model, role });
         try { return { text: await callModel(row, prompt, { mock: this.mock }), row }; }

@@ -41,7 +41,7 @@ export async function checkFile(file, { pool, group = 5, dry = false, resolve = 
   if (!sub) throw new Error(`unknown domain/subtopic ${domainId}/${subId}`);
   const input = readJson(file);
   const keepFailed = input.keepFailed !== false; // contributions: a failed entry is dropped (nobody revises it); Claude's stay for revision
-  const ctx = { taxonomy, domain, sub, sources: new Map(), passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
+  const ctx = { taxonomy, domain, sub, dry, sources: new Map(), passScore: settings.checker_pass_score ?? 85, backPassScore: settings.backtranslation_pass_score ?? 70 };
   const byId = new Map(wordsInTopic(domainId, subId).map((x) => [x.w.id, x]));
   const results = [], keep = [];
   const log = (e, writer) => { if (!dry) ledgerAppend({ kind: "expand", domain: domainId, subtopic: subId, writer, ...e }); };
