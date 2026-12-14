@@ -2363,3 +2363,11 @@
 {"t":"2026-12-14T23:21:53.588Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pareto principle"}
 {"t":"2026-12-14T23:21:53.588Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Persuasive technology"}
 {"t":"2026-12-14T23:21:53.588Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pointer (user interface)"}
+{"t":"2026-12-14T23:49:15.318Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-14T23:49:17.777Z","kind":"article","outcome":"error","domain":"science","subtopic":"maths","reason":"Unexpected end of JSON input"}
+{"t":"2026-12-14T23:49:23.320Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-14T23:49:24.432Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T23:49:44.722Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-14T23:49:44.722Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-14T23:50:25.330Z","kind":"article","outcome":"held","domain":"science","subtopic":"chemistry","reason":"NVIDIA: The article claims acid is used to extract aroma from vanilla beans when making ice cream at home, which is inaccurate; typical home methods use alcohol-based extract or direct bean scraping, not acid hydrolysis."}
+{"t":"2026-12-14T23:50:26.785Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
