@@ -2,6 +2,7 @@
 // /<lang>/today/<date>/<domain>--<subtopic>/: one short story about 3 words of one topic. Open to everyone and to search
 // engines whatever subjects a reader picked (the choice only filters the "today" page).
 import Base from "../../../../../layouts/Base.astro";
+import HouseAd from "../../../../../components/HouseAd.astro";
 import { languages, domains, nameIn, pronIn } from "../../../../../lib/content";
 import { tr } from "../../../../../lib/ui";
 import { safeJson } from "../../../../../lib/safe-json";
@@ -27,6 +28,8 @@ const plain = (s.body.hi[0] ?? "").replace(/\{(\d+)\}/g, (_, n) => s.ws[+n]?.ter
 ---
 <Base lang={lang} title={`${title} — iTmeans`} rest={`today/${date}/${key}/`} domain="today" description={plain.slice(0, 160)}>
   <div class="td-prog" id="td-prog"></div>
+  <div class="hads art">
+  <HouseAd lang={lang} kind="brand" shape="tall" side="l" />
   <article class:list={["td-art", subjectClass(s.domain)]} data-pagefind-body>
     <a class="td-back" href={`${base}/${lang}/today/`}>← {tr(lang, "backToday")}</a>
     <header class="td-art-hero">
@@ -54,6 +57,8 @@ const plain = (s.body.hi[0] ?? "").replace(/\{(\d+)\}/g, (_, n) => s.ws[+n]?.ter
       </nav>
     )}
   </article>
+  <HouseAd lang={lang} kind="account" shape="tall" side="r" />
+  </div>
   <script type="application/json" id="td-words" set:html={safeJson(s.ws.map((w) => [w.term, pronIn(w, lang), w.field_meaning?.hi ?? ""]))} />
   <script>import "../../../../../scripts/today.ts";</script>
 </Base>

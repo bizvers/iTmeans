@@ -1,0 +1,22 @@
+---
+// iTmeans's own ad (house ad) in one of the four ad places (docs/design.md "विज्ञापन"): a fixed-size box, always marked "Ad".
+// Every word comes from content/ui: the site's own strings and the approved video outro line (adLine, video/brand/brand.json).
+// kind: today = "Today's words" | account = make an account (shown only to a reader known to be signed out; global.css)
+//       | brand = the dictionary itself
+// shape: tall = 160 x 600 beside the page on a wide screen | rect = 300 x 250 | wide = a strip as wide as the list
+import { tr } from "../lib/ui";
+interface Props { lang: string; kind: "today" | "account" | "brand"; shape: "tall" | "rect" | "wide"; side?: "l" | "r" }
+const { lang, kind, shape, side } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const msg = {
+  today: { h: tr(lang, "today"), p: tr(lang, "todaySub"), cta: tr(lang, "readStory"), href: `${base}/${lang}/today/` },
+  account: { h: tr(lang, "signUp"), p: tr(lang, "signInToTrack"), cta: tr(lang, "signUp"), href: "" },
+  brand: { h: tr(lang, "tagline"), p: tr(lang, "heroSub"), cta: tr(lang, "pickTopic"), href: `${base}/${lang}/` },
+}[kind];
+---
+<aside class:list={["had", shape, side, `had-${kind}`]} aria-label={tr(lang, "ad")}>
+  <span class="had-lab">{tr(lang, "ad")}</span>
+  <div class="had-brand"><span class="logo"><img src={`${base}/brand/itmeans-logo-small.svg`} alt="iTmeans" width="101" height="24" /></span><span class="had-line">{tr(lang, "adLine")}</span></div>
+  <div class="had-msg"><b>{msg.h}</b><p>{msg.p}</p></div>
+  {msg.href ? <a class="btn p" href={msg.href}>{msg.cta}</a> : <button type="button" class="btn p" data-open-signup>{msg.cta}</button>}
+</aside>

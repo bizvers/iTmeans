@@ -413,3 +413,38 @@ dialog input, .acts textarea, .acts input { display: block; width: 100%; margin-
 }
 @media (max-width: 620px) { .td-pair { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .td-flip-in, .td-thumb, .td-poster *, .td-ring i { transition: none !important; } }
+
+/* ---- the four ad places (docs/design.md "विज्ञापन"): iTmeans's own ads for now (components/HouseAd.astro), fixed sizes, always marked as an ad ---- */
+.had { display: flex; flex-direction: column; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--field); color: var(--ink); }
+.had-lab { font: 600 10.5px var(--head); letter-spacing: .1em; text-transform: uppercase; color: var(--mut); }
+.had-brand { display: flex; flex-direction: column; gap: 4px; }
+.had-line { font: 600 13px/1.45 var(--head); color: var(--acc); }
+.had-msg b { display: block; font: var(--tw) 17px/1.3 var(--title); }
+.had-msg p { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink2); }
+.had .btn { align-self: flex-start; cursor: pointer; }
+.had.tall { width: 160px; height: 600px; }
+.had.tall .had-msg { margin-block: auto; }
+.had.rect { flex: none; width: 300px; height: 250px; margin-top: 28px; }
+.had.rect .btn { margin-top: auto; }
+.had.wide { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 22px; min-height: 90px; margin-top: 18px; }
+.had.wide .had-lab { flex-basis: 100%; }
+.had.wide .had-msg { flex: 1 1 240px; min-width: 0; }
+/* "make an account" only for a reader known to be signed out (account-ui.ts sets data-signedin; without accounts it is never "0") */
+:root:not([data-signedin="0"]) .had-account { display: none !important; }
+/* word page: the box sits right beside the "read" box, and goes under it on a narrow screen */
+.acts-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 24px; }
+.acts-row .acts { flex: 1 1 340px; }
+/* side boxes: only where the screen leaves room on both sides of the page (laptop and wider) */
+.hads > .had.tall { display: none; }
+@media (min-width: 1260px) {
+  .hads { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 860px) minmax(0, 1fr); gap: 24px; }
+  .hads > .had.tall { display: flex; margin-top: 44px; }
+  .hads > .home { margin: 0; width: 100%; }
+}
+@media (min-width: 1160px) {
+  .hads.art { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 720px) minmax(0, 1fr); gap: 24px; }
+  .hads.art > .had.tall { display: flex; margin-top: 24px; }
+  .hads > .td-art { margin: 0; width: 100%; }
+}
+.hads > .had.l { justify-self: end; }
+.hads > .had.r { justify-self: start; }

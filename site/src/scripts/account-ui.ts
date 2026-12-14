@@ -35,8 +35,9 @@ const S: Record<string, string> = JSON.parse(document.getElementById("acct-i18n"
     document.documentElement.dataset.signedin = u ? "1" : "0";
   });
   inBtn.addEventListener("click", () => show("in"));
-  document.addEventListener("click", (e) => { // any element marked data-open-signin opens the dialog (used by the word page)
-    if ((e.target as HTMLElement).closest("[data-open-signin]")) show("in");
+  document.addEventListener("click", (e) => { // any element marked data-open-signin opens the dialog (word page); data-open-signup opens it on "make an account" (ad box)
+    const opener = (e.target as HTMLElement).closest("[data-open-signin], [data-open-signup]");
+    if (opener) show(opener.hasAttribute("data-open-signup") ? "up" : "in");
   });
   toggle.addEventListener("click", () => show(mode === "in" ? "up" : "in"));
   outBtn.addEventListener("click", () => acc.signOut());
