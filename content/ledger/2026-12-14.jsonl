@@ -1703,3 +1703,25 @@
 {"t":"2026-12-14T10:41:36.079Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Navigation system"}
 {"t":"2026-12-14T10:41:36.079Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Negative space"}
 {"t":"2026-12-14T10:41:36.079Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Net Promoter Score"}
+{"t":"2026-12-14T11:18:49.018Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-14T11:18:58.507Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-14T11:19:01.036Z","kind":"expand","outcome":"bad-reply","reason":"no JSON in model reply"}
+{"t":"2026-12-14T11:19:01.037Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer"}
+{"t":"2026-12-14T11:20:29.436Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"writer","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-14T11:20:29.436Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-14T11:20:33.114Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T11:20:35.496Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-14T11:20:55.787Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-14T11:20:55.787Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-14T11:21:15.983Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-14T11:21:15.983Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-14T11:21:36.241Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-14T11:21:55.796Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-14T11:22:16.051Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-14T11:22:16.053Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-14T11:22:36.189Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-14T11:22:36.190Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Mobile usability"}
+{"t":"2026-12-14T11:22:36.190Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Motion design"}
+{"t":"2026-12-14T11:22:36.190Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Multimedia"}
+{"t":"2026-12-14T11:22:36.190Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Modal dialog"}
+{"t":"2026-12-14T11:22:36.190Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Mood board"}
