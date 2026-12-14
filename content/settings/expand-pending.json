@@ -107,61 +107,6 @@
     },
     "at": "2026-12-13T16:07:20.766Z"
   },
-  "w-p5prrn9e": {
-    "e": {
-      "term": "Web analytics",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "वेब का विश्लेषण",
-        "en": "analysis of the web"
-      },
-      "field_meaning_en": "Analysis of website traffic data.",
-      "effect": {
-        "hi": "यह उपयोगकर्ता व्यवहार और साइट प्रदर्शन में अंतर्दृष्टि प्रदान करता है।",
-        "en": "It provides insights into user behavior and site performance."
-      },
-      "effect_flow": [
-        {
-          "hi": "साइट विज़िट से डेटा एकत्र किया जाता है।",
-          "en": "Data is collected from site visits."
-        },
-        {
-          "hi": "डेटा को प्रोसेस और एग्रीगेट किया जाता है।",
-          "en": "Data is processed and aggregated."
-        },
-        {
-          "hi": "निर्णय लेने के लिए रिपोर्ट बनाई जाती हैं।",
-          "en": "Reports are generated for decision making."
-        }
-      ],
-      "usage": {
-        "hi": "मार्केटिंग, उत्पाद अनुकूलन और UX सुधार में उपयोग किया जाता है।",
-        "en": "Used in marketing, product optimization, and UX improvement."
-      },
-      "example": {
-        "hi": "टीम ने वेब एनालिटिक्स की समीक्षा करके चेकआउट फ्लो को बेहतर बनाया।",
-        "en": "The team reviewed web analytics to improve the checkout flow."
-      },
-      "caution": {
-        "hi": "केवल पेज व्यू पर भरोसा करने से रूपांतरण समस्याएं छिप सकती हैं।",
-        "en": "Relying only on page views can hide conversion problems."
-      },
-      "related": [
-        "Google Analytics",
-        "Event tracking",
-        "Conversion rate",
-        "Heatmap",
-        "Session"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T16:31:29.822Z"
-  },
   "w-uq7y6vr5": {
     "e": {
       "term": "Web application firewall",
@@ -213,59 +158,6 @@
     "row": {
       "service": "nvidia-nim",
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-13T16:31:29.822Z"
-  },
-  "w-8mpx84xg": {
-    "e": {
-      "term": "Web browser",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "वेब = वेबसाइट, ब्राउज़र = वेब पेज देखने वाला",
-        "en": "web = website, browser = one who views web pages"
-      },
-      "field_meaning_en": "It displays web pages.",
-      "effect": {
-        "hi": "उपयोगकर्ता वेबसाइटें देख सकते हैं",
-        "en": "users can view websites"
-      },
-      "effect_flow": [
-        {
-          "hi": "उपयोगकर्ता ब्राउज़र खोलता है",
-          "en": "user opens the browser"
-        },
-        {
-          "hi": "ब्राउज़र वेब सर्वर से जुड़ता है",
-          "en": "browser connects to web server"
-        },
-        {
-          "hi": "वेब पेज स्क्रीन पर प्रदर्शित होता है",
-          "en": "web page is displayed on screen"
-        }
-      ],
-      "usage": {
-        "hi": "इंटरनेट पर वेबसाइटें देखने के लिए",
-        "en": "to view websites on the internet"
-      },
-      "example": {
-        "hi": "मैं वेब ब्राउज़र का इस्तेमाल करके वेबसाइट खोलता हूँ।",
-        "en": "I use a web browser to open a website."
-      },
-      "caution": {
-        "hi": "ब्राउज़र इतिहास न साफ करने से गोपनीयता खराब होती है",
-        "en": "not clearing browser history can affect privacy"
-      },
-      "related": [
-        "URL",
-        "HTTP",
-        "HTML"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "company": "NVIDIA"
     },
     "at": "2026-12-13T16:31:29.822Z"
@@ -324,5 +216,272 @@
       "company": "OpenAI"
     },
     "at": "2026-12-13T16:35:00.774Z"
+  },
+  "w-kxhmx4f7": {
+    "e": {
+      "term": "Wide area network",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "विस्तृत क्षेत्र का जाल",
+        "en": "A network of a wide area"
+      },
+      "field_meaning_en": "A network that connects a large geographical area.",
+      "effect": {
+        "hi": "दूरस्थ स्थानों के बीच डेटा का आदान-प्रदान संभव होता है।",
+        "en": "Data exchange between remote locations becomes possible."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा को पैकेट में विभाजित किया जाता है।",
+          "en": "Data is divided into packets."
+        },
+        {
+          "hi": "पैकेट लंबी दूरी के संचार माध्यमों से भेजे जाते हैं।",
+          "en": "Packets are sent through long-distance communication media."
+        },
+        {
+          "hi": "प्राप्तकर्ता स्थान पर डेटा फिर से जुड़ जाता है।",
+          "en": "Data is reassembled at the destination location."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग विभिन्न शहरों या देशों में स्थित कार्यालयों को जोड़ने के लिए किया जाता है।",
+        "en": "It is used to connect offices located in different cities or countries."
+      },
+      "example": {
+        "hi": "इंटरनेट दुनिया का सबसे बड़ा वाइड एरिया नेटवर्क है।",
+        "en": "The internet is the world's largest wide area network."
+      },
+      "caution": {
+        "hi": "इसमें डेटा ट्रांसमिशन की गति स्थानीय नेटवर्क की तुलना में धीमी हो सकती है।",
+        "en": "Data transmission speed in this can be slower compared to local networks."
+      },
+      "related": [
+        "Local area network",
+        "Cloud storage",
+        "Virtual private network",
+        "Latency"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-14T04:16:37.637Z"
+  },
+  "w-akujtgpq": {
+    "e": {
+      "term": "World Wide Web Consortium",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "विश्वव्यापी जाल का संघ",
+        "en": "An association of the world-wide web"
+      },
+      "field_meaning_en": "An organization that creates web standards.",
+      "effect": {
+        "hi": "वेबसाइटें सभी ब्राउज़रों पर एक समान तरीके से काम करती हैं।",
+        "en": "Websites work in a uniform way across all browsers."
+      },
+      "effect_flow": [
+        {
+          "hi": "विशेषज्ञ नए वेब नियमों का प्रस्ताव रखते हैं।",
+          "en": "Experts propose new web rules."
+        },
+        {
+          "hi": "संस्था इन नियमों की समीक्षा और पुष्टि करती है।",
+          "en": "The organization reviews and confirms these rules."
+        },
+        {
+          "hi": "ब्राउज़र निर्माता इन मानकों को अपने सॉफ्टवेयर में लागू करते हैं।",
+          "en": "Browser makers implement these standards in their software."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग एचटीएमएल और सीएसएस जैसे वेब प्रोटोकॉल को परिभाषित करने के लिए किया जाता है।",
+        "en": "It is used to define web protocols like HTML and CSS."
+      },
+      "example": {
+        "hi": "वर्ल्ड वाइड वेब कंसोर्टियम यह सुनिश्चित करता है कि वेब सभी के लिए सुलभ रहे।",
+        "en": "The World Wide Web Consortium ensures that the web remains accessible to everyone."
+      },
+      "caution": {
+        "hi": "इन मानकों का पालन न करने पर वेबसाइटें अलग-अलग ब्राउज़रों में खराब दिख सकती हैं।",
+        "en": "Not following these standards can make websites look broken in different browsers."
+      },
+      "related": [
+        "Hypertext Markup Language",
+        "Cascading Style Sheets",
+        "Web accessibility",
+        "Protocol"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-14T04:16:37.637Z"
+  },
+  "w-qmmqw6ec": {
+    "e": {
+      "term": "X Window System",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "X का अर्थ है एक्स, Window का अर्थ है स्क्रीन पर खुलने वाली खिड़की, System का अर्थ है संगठित व्यवस्था।",
+        "en": "X means ex, Window means a screen-opening area, System means an organized setup."
+      },
+      "field_meaning_en": "A graphical display protocol for Unix-based operating systems.",
+      "effect": {
+        "hi": "दूरस्थ Graphical Application को स्थानीय Screen पर प्रदर्शित करना संभव बनाता है।",
+        "en": "It enables displaying Graphical Application from remote machine on local Screen."
+      },
+      "effect_flow": [
+        {
+          "hi": "क्लाइंट X Server को Display request भेजता है",
+          "en": "Client sends Display request to X Server"
+        },
+        {
+          "hi": "Server Display request संसाधित करता है और Graphics रेंडर करता है",
+          "en": "Server processes Display request and renders Graphics"
+        },
+        {
+          "hi": "Display Output को Client Screen पर दिखाया जाता है",
+          "en": "Display Output is shown on Client Screen"
+        }
+      ],
+      "usage": {
+        "hi": "Unix/Linux प्रणालियों पर दूरस्थ Graphical Access के लिए।",
+        "en": "For remote Graphical Access on Unix/Linux systems."
+      },
+      "example": {
+        "hi": "एक उपयोगकर्ता दूरस्थ Terminal चलाता है और अपने Laptop पर Graphical Interface देखता है।",
+        "en": "A user runs a remote Terminal and sees Graphical Interface on their Laptop."
+      },
+      "caution": {
+        "hi": "गलत Configuration से नेटवर्क पर अनधिकृत Display Access हो सकता है।",
+        "en": "Improper Configuration can allow unauthorized Display Access over the network."
+      },
+      "related": [
+        "X Server",
+        "X Client"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T04:16:37.638Z"
+  },
+  "w-p9agkund": {
+    "e": {
+      "term": "XaaS",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "X स्थानापन्न दर्शाता है, aaS का अर्थ है सेवा के रूप में।",
+        "en": "X is a placeholder, aaS means as a service."
+      },
+      "field_meaning_en": "It is the form of every internet-based service.",
+      "effect": {
+        "hi": "सेवाएं इंटरनेट पर मांग पर उपलब्ध कराई जाती हैं।",
+        "en": "Services are delivered over the internet on demand."
+      },
+      "effect_flow": [
+        {
+          "hi": "प्रदाता सेवा को इंटरनेट पर होस्ट करता है",
+          "en": "Provider hosts the service on the internet"
+        },
+        {
+          "hi": "उपयोगकर्ता इंटरनेट के माध्यम से इसे एक्सेस करता है",
+          "en": "User accesses it via the internet"
+        },
+        {
+          "hi": "सेवा स्थानीय स्थापना के बिना चलती है",
+          "en": "Service runs without local installation"
+        }
+      ],
+      "usage": {
+        "hi": "सॉफ्टवेयर, प्लेटफ़ॉर्म या आधारभूत संरचना इंटरनेट पर देने के लिए।",
+        "en": "For delivering Software, Platform, or Infrastructure over the internet."
+      },
+      "example": {
+        "hi": "एक स्टार्टअप अपनी ईमेल सर्वर स्थापित करने के बजाय Gmail का उपयोग करता है।",
+        "en": "A startup uses Gmail instead of installing its own email server."
+      },
+      "caution": {
+        "hi": "XaaS सेवाओं में विलंब या डेटा गोपनीयता की चिंताओं को नज़रअंदाज़ करना आम है।",
+        "en": "Ignoring latency or data privacy concerns in XaaS services is common."
+      },
+      "related": [
+        "SaaS",
+        "PaaS"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T04:16:37.638Z"
+  },
+  "w-btwg983b": {
+    "e": {
+      "term": "Xen",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ज़ेन – ग्रीक \"क्सेनोस\" से लिया गया है जिसका अर्थ \"अजनबी\" या \"पराया\" होता है।",
+        "en": "Xen – from Greek \"xenos\" meaning stranger."
+      },
+      "field_meaning_en": "It is a hypervisor software.",
+      "effect": {
+        "hi": "यह एक ही भौतिक होस्ट पर कई वर्चुअल मशीन चलाने की सुविधा देता है।",
+        "en": "It enables running multiple virtual machines on a single physical host."
+      },
+      "effect_flow": [
+        {
+          "hi": "ज़ेन हाइपरवाइज़र हार्डवेयर पर लोड होता है।",
+          "en": "The Xen hypervisor loads onto the hardware."
+        },
+        {
+          "hi": "यह प्रत्येक VM के लिए अलग डोमेन बनाता है।",
+          "en": "It creates separate domains for each VM."
+        },
+        {
+          "hi": "गेस्ट OS एक साथ चलते हुए संसाधन साझा करते हैं।",
+          "en": "Guest OSes run concurrently sharing resources."
+        }
+      ],
+      "usage": {
+        "hi": "सर्वर वर्चुअलाइज़ेशन और क्लाउड इन्फ्रास्ट्रक्चर में उपयोग होता है।",
+        "en": "Used in server virtualization and cloud infrastructure."
+      },
+      "example": {
+        "hi": "एक कंपनी ज़ेन का उपयोग करके एक भौतिक मशीन पर कई लिनक्स सर्वर होस्ट करती है।",
+        "en": "A company uses Xen to host several Linux servers on one physical machine."
+      },
+      "caution": {
+        "hi": "डोमेन संसाधनों को गलत कॉन्फ़िगर करने से प्रदर्शन विवाद हो सकता है।",
+        "en": "Misconfiguring domain resources can cause performance contention."
+      },
+      "related": [
+        "KVM",
+        "VMware ESXi",
+        "Hyper-V",
+        "Virtual Machine",
+        "Domain 0"
+      ]
+    },
+    "row": {
+      "service": "openrouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T04:16:37.638Z"
   }
 }
