@@ -2113,3 +2113,47 @@
 {"t":"2026-12-14T21:21:35.481Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Motion design"}
 {"t":"2026-12-14T21:21:35.481Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Multimedia"}
 {"t":"2026-12-14T22:19:16.249Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-14T22:21:42.099Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T22:21:44.556Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:21:46.283Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-14T22:22:40.615Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T22:23:00.855Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-14T22:23:00.855Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:23:01.165Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:23:01.587Z","kind":"expand","domain":"law","subtopic":"hindu-minority-guardianship-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Custodial parent","reason":"The term 'Custodial parent' is a concept primarily from family law regarding divorce and custody disputes. The Hindu Minority and Guardianship Act, 1956, deals with the appointment of guardians for Hindus and does not define or regulate 'custody' in the matrimonial sense (which is governed by the Hindu Adoptions and Maintenance Act or personal law principles, but not this specific Act). Therefore, it does not strictly belong to this subtopic."}
+{"t":"2026-12-14T22:23:02.156Z","kind":"expand","domain":"law","subtopic":"hindu-minority-guardianship-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Guardianship hearing"}
+{"t":"2026-12-14T22:23:02.656Z","kind":"expand","domain":"law","subtopic":"hindu-minority-guardianship-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Guardianship proceedings"}
+{"t":"2026-12-14T22:23:03.171Z","kind":"expand","domain":"law","subtopic":"hindu-minority-guardianship-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Legal age"}
+{"t":"2026-12-14T22:23:03.171Z","kind":"expand","domain":"law","subtopic":"hindu-minority-guardianship-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Minority","reason":"The field_meaning defines 'Minority' as 'A person under 18 years of age' (a noun referring to the person). However, the term 'Minority' refers to the *status* or *condition* of being a minor, not the person themselves (who is a 'Minor'). The literal_meaning correctly identifies it as 'state of being a minor', creating a contradiction with the field_meaning."}
+{"t":"2026-12-14T22:23:04.483Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T22:23:06.883Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:23:08.488Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-14T22:24:26.283Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"American Bar Association","reason":"The field_meaning is factually imprecise. The ABA is a professional association, not a government institution or the 'top' institution in a hierarchical sense; it sets model rules, but state bars enforce their own rules."}
+{"t":"2026-12-14T22:24:26.283Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Contingency fee","reason":"Transliteration 'कॉटिन्जेंसी' non-standard (prefer 'कंटिन्जेंसी')"}
+{"t":"2026-12-14T22:24:26.283Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Counsellor at law","reason":"example_hi uses English term 'counsellor at law' instead of Hindi/transliteration"}
+{"t":"2026-12-14T22:24:26.283Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Cumis counsel","reason":"example_hi uses English term 'Cumis counsel' instead of Hindi transliteration 'क्यूमिस काउंसल'"}
+{"t":"2026-12-14T22:24:26.283Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Duty of disclosure","reason":"The field_meaning is misleading. In legal ethics, 'duty of disclosure' usually refers to the duty to disclose conflicts of interest to the client or specific facts to the court (candor), not a blanket duty to disclose 'all relevant information' to the client (which is the duty of competence/information). The review objection correctly identifies this vagueness."}
+{"t":"2026-12-14T22:24:27.602Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T22:24:30.012Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:24:31.353Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-14T22:25:19.767Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T22:25:24.305Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T22:25:44.470Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-14T22:25:44.470Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:25:45.442Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Mobile usability"}
+{"t":"2026-12-14T22:25:45.945Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Modal dialog"}
+{"t":"2026-12-14T22:25:45.945Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Mood board","reason":"The field_meaning is incomplete and repetitive ('Mood board: visual mood') rather than a full definition."}
+{"t":"2026-12-14T22:25:46.444Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Motion design"}
+{"t":"2026-12-14T22:25:46.956Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Multimedia"}
+{"t":"2026-12-14T22:25:49.489Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"checker"}
+{"t":"2026-12-14T22:25:52.016Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:25:53.461Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-14T22:26:51.813Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-14T22:27:12.054Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-14T22:27:12.054Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:27:12.284Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"checker"}
+{"t":"2026-12-14T22:27:13.087Z","kind":"expand","domain":"web-development","subtopic":"web-security","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Access-Control-Allow-Origin"}
+{"t":"2026-12-14T22:27:13.569Z","kind":"expand","domain":"web-development","subtopic":"web-security","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Account takeover"}
+{"t":"2026-12-14T22:27:14.062Z","kind":"expand","domain":"web-development","subtopic":"web-security","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Address space layout randomization"}
+{"t":"2026-12-14T22:27:14.539Z","kind":"expand","domain":"web-development","subtopic":"web-security","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Advanced Persistent Threat"}
+{"t":"2026-12-14T22:27:15.045Z","kind":"expand","domain":"web-development","subtopic":"web-security","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adware"}
