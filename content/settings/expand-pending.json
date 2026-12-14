@@ -217,264 +217,213 @@
     },
     "at": "2026-12-13T16:35:00.774Z"
   },
-  "w-kxhmx4f7": {
+  "w-fdxyxge6": {
     "e": {
-      "term": "Wide area network",
+      "term": "Zero trust architecture",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "शून्य विश्वास वाली संरचना",
+        "en": "a structure with zero belief"
+      },
+      "field_meaning_en": "A security model that verifies every request.",
+      "effect": {
+        "hi": "नेटवर्क सुरक्षा में सुधार होता है।",
+        "en": "Network security improves."
+      },
+      "effect_flow": [
+        {
+          "hi": "हर एक्सेस अनुरोध की जांच होती है।",
+          "en": "Every access request is checked."
+        },
+        {
+          "hi": "पहचान की पुष्टि की जाती है।",
+          "en": "Identity is verified."
+        },
+        {
+          "hi": "अनधिकृत पहुंच को रोका जाता है।",
+          "en": "Unauthorized access is blocked."
+        }
+      ],
+      "usage": {
+        "hi": "कॉर्पोरेट क्लाउड नेटवर्क को सुरक्षित करने के लिए।",
+        "en": "To secure corporate cloud networks."
+      },
+      "example": {
+        "hi": "कंपनी ने अपने सर्वर के लिए जीरो ट्रस्ट आर्किटेक्चर लागू किया है।",
+        "en": "The company has implemented zero trust architecture for its servers."
+      },
+      "caution": {
+        "hi": "इसे लागू करना बहुत जटिल हो सकता है।",
+        "en": "Implementing this can be very complex."
+      },
+      "related": [
+        "Multi-factor authentication",
+        "Identity and access management",
+        "Virtual private network"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-14T04:42:54.524Z"
+  },
+  "w-v3g8stbt": {
+    "e": {
+      "term": "Zero-knowledge proof",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "शून्य-ज्ञान प्रमाण",
+        "en": "proof of zero knowledge"
+      },
+      "field_meaning_en": "Proving the truth without revealing the data.",
+      "effect": {
+        "hi": "गोपनीयता सुरक्षित रखते हुए सुरक्षा सत्यापन संभव होता है।",
+        "en": "Security verification becomes possible while keeping privacy safe."
+      },
+      "effect_flow": [
+        {
+          "hi": "एक पक्ष दूसरे पक्ष को डेटा नहीं दिखाता है।",
+          "en": "One party does not show the data to the other party."
+        },
+        {
+          "hi": "गणितीय रूप से सत्यता की जाँच की जाती है।",
+          "en": "The truth is checked mathematically."
+        },
+        {
+          "hi": "बिना जानकारी साझा किए सत्यापन पूरा होता है।",
+          "en": "Verification completes without sharing information."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड डेटा सुरक्षा और गोपनीयता में इसका उपयोग होता है।",
+        "en": "It is used in cloud data security and privacy."
+      },
+      "example": {
+        "hi": "क्लाउड सर्वर बिना पासवर्ड जाने उपयोगकर्ता की पहचान सत्यापित कर सकता है।",
+        "en": "The cloud server can verify the user's identity without knowing the password."
+      },
+      "caution": {
+        "hi": "इसकी गणितीय प्रक्रिया बहुत जटिल हो सकती है।",
+        "en": "Its mathematical process can be very complex."
+      },
+      "related": [
+        "Cryptography",
+        "Security token",
+        "Data privacy",
+        "Authentication"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-14T04:42:54.524Z"
+  },
+  "w-vrnpif3c": {
+    "e": {
+      "term": "Zig",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "जिग (टेढ़ी-मेढ़ी रेखा या गति)",
+        "en": "a sharp change in direction, like a zigzag"
+      },
+      "field_meaning_en": "This is a system programming language.",
+      "effect": {
+        "hi": "सॉफ्टवेयर विकास में मेमोरी प्रबंधन बेहतर होता है।",
+        "en": "Memory management improves in software development."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर कोड लिखता है।",
+          "en": "The developer writes code."
+        },
+        {
+          "hi": "कंपाइलर कोड को मशीन निर्देश में बदलता है।",
+          "en": "The compiler turns code into machine instructions."
+        },
+        {
+          "hi": "प्रोग्राम बिना रनटाइम क्रैश के चलता है।",
+          "en": "The program runs without runtime crashes."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाउड इंफ्रास्ट्रक्चर और सिस्टम टूल्स बनाने में इसका उपयोग होता है।",
+        "en": "It is used in building cloud infrastructure and system tools."
+      },
+      "example": {
+        "hi": "सिस्टम प्रोग्रामर क्लाउड बैकेंड सेवा लिखने के लिए जिग का उपयोग करता है।",
+        "en": "The system programmer uses Zig to write a cloud backend service."
+      },
+      "caution": {
+        "hi": "इस भाषा का समुदाय अन्य पुरानी भाषाओं जितना बड़ा नहीं है।",
+        "en": "The community for this language is not as large as other older languages."
+      },
+      "related": [
+        "C language",
+        "Rust",
+        "System programming",
+        "Compiler"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-14T04:42:54.524Z"
+  },
+  "w-9dj3v4sa": {
+    "e": {
+      "term": "Accessibility requirements",
       "level": "basic",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "विस्तृत क्षेत्र का जाल",
-        "en": "A network of a wide area"
+        "hi": "पहुँच योग्यता की आवश्यकताएँ",
+        "en": "requirements for accessibility"
       },
-      "field_meaning_en": "A network that connects a large geographical area.",
+      "field_meaning_en": "Rules for design that is usable for all users.",
       "effect": {
-        "hi": "दूरस्थ स्थानों के बीच डेटा का आदान-प्रदान संभव होता है।",
-        "en": "Data exchange between remote locations becomes possible."
+        "hi": "उत्पाद विकलांग लोगों द्वारा उपयोग करने योग्य बनते हैं।",
+        "en": "Products become usable by people with disabilities."
       },
       "effect_flow": [
         {
-          "hi": "डेटा को पैकेट में विभाजित किया जाता है।",
-          "en": "Data is divided into packets."
+          "hi": "टीम दिशानिर्देशों का पालन करती है।",
+          "en": "The team follows the guidelines."
         },
         {
-          "hi": "पैकेट लंबी दूरी के संचार माध्यमों से भेजे जाते हैं।",
-          "en": "Packets are sent through long-distance communication media."
+          "hi": "डिज़ाइन में उचित कंट्रास्ट, लेबल और कीबोर्ड नेविगेशन शामिल होते हैं।",
+          "en": "Design includes proper contrast, labels, and keyboard navigation."
         },
         {
-          "hi": "प्राप्तकर्ता स्थान पर डेटा फिर से जुड़ जाता है।",
-          "en": "Data is reassembled at the destination location."
+          "hi": "विविध क्षमताओं वाले उपयोगकर्ता सफलतापूर्वक इंटरैक्ट कर पाते हैं।",
+          "en": "Users with diverse abilities can interact successfully."
         }
       ],
       "usage": {
-        "hi": "इसका उपयोग विभिन्न शहरों या देशों में स्थित कार्यालयों को जोड़ने के लिए किया जाता है।",
-        "en": "It is used to connect offices located in different cities or countries."
+        "hi": "डिज़ाइन और विकास चरण में, अनुपालन जाँच के दौरान।",
+        "en": "During design and development phases, and compliance checks."
       },
       "example": {
-        "hi": "इंटरनेट दुनिया का सबसे बड़ा वाइड एरिया नेटवर्क है।",
-        "en": "The internet is the world's largest wide area network."
+        "hi": "टीम ने सभी छवियों में ऑल्ट टेक्स्ट जोड़ा ताकि एक्सेसिबिलिटी रिक्वायरमेंट्स पूरी हों।",
+        "en": "The team added alt text to all images to meet accessibility requirements."
       },
       "caution": {
-        "hi": "इसमें डेटा ट्रांसमिशन की गति स्थानीय नेटवर्क की तुलना में धीमी हो सकती है।",
-        "en": "Data transmission speed in this can be slower compared to local networks."
+        "hi": "यह मानना कि केवल दृश्य डिज़ाइन आवश्यकताओं को पूरा करता है।",
+        "en": "Assuming visual design alone satisfies requirements."
       },
       "related": [
-        "Local area network",
-        "Cloud storage",
-        "Virtual private network",
-        "Latency"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-14T04:16:37.637Z"
-  },
-  "w-akujtgpq": {
-    "e": {
-      "term": "World Wide Web Consortium",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "विश्वव्यापी जाल का संघ",
-        "en": "An association of the world-wide web"
-      },
-      "field_meaning_en": "An organization that creates web standards.",
-      "effect": {
-        "hi": "वेबसाइटें सभी ब्राउज़रों पर एक समान तरीके से काम करती हैं।",
-        "en": "Websites work in a uniform way across all browsers."
-      },
-      "effect_flow": [
-        {
-          "hi": "विशेषज्ञ नए वेब नियमों का प्रस्ताव रखते हैं।",
-          "en": "Experts propose new web rules."
-        },
-        {
-          "hi": "संस्था इन नियमों की समीक्षा और पुष्टि करती है।",
-          "en": "The organization reviews and confirms these rules."
-        },
-        {
-          "hi": "ब्राउज़र निर्माता इन मानकों को अपने सॉफ्टवेयर में लागू करते हैं।",
-          "en": "Browser makers implement these standards in their software."
-        }
-      ],
-      "usage": {
-        "hi": "इसका उपयोग एचटीएमएल और सीएसएस जैसे वेब प्रोटोकॉल को परिभाषित करने के लिए किया जाता है।",
-        "en": "It is used to define web protocols like HTML and CSS."
-      },
-      "example": {
-        "hi": "वर्ल्ड वाइड वेब कंसोर्टियम यह सुनिश्चित करता है कि वेब सभी के लिए सुलभ रहे।",
-        "en": "The World Wide Web Consortium ensures that the web remains accessible to everyone."
-      },
-      "caution": {
-        "hi": "इन मानकों का पालन न करने पर वेबसाइटें अलग-अलग ब्राउज़रों में खराब दिख सकती हैं।",
-        "en": "Not following these standards can make websites look broken in different browsers."
-      },
-      "related": [
-        "Hypertext Markup Language",
-        "Cascading Style Sheets",
-        "Web accessibility",
-        "Protocol"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-14T04:16:37.637Z"
-  },
-  "w-qmmqw6ec": {
-    "e": {
-      "term": "X Window System",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "X का अर्थ है एक्स, Window का अर्थ है स्क्रीन पर खुलने वाली खिड़की, System का अर्थ है संगठित व्यवस्था।",
-        "en": "X means ex, Window means a screen-opening area, System means an organized setup."
-      },
-      "field_meaning_en": "A graphical display protocol for Unix-based operating systems.",
-      "effect": {
-        "hi": "दूरस्थ Graphical Application को स्थानीय Screen पर प्रदर्शित करना संभव बनाता है।",
-        "en": "It enables displaying Graphical Application from remote machine on local Screen."
-      },
-      "effect_flow": [
-        {
-          "hi": "क्लाइंट X Server को Display request भेजता है",
-          "en": "Client sends Display request to X Server"
-        },
-        {
-          "hi": "Server Display request संसाधित करता है और Graphics रेंडर करता है",
-          "en": "Server processes Display request and renders Graphics"
-        },
-        {
-          "hi": "Display Output को Client Screen पर दिखाया जाता है",
-          "en": "Display Output is shown on Client Screen"
-        }
-      ],
-      "usage": {
-        "hi": "Unix/Linux प्रणालियों पर दूरस्थ Graphical Access के लिए।",
-        "en": "For remote Graphical Access on Unix/Linux systems."
-      },
-      "example": {
-        "hi": "एक उपयोगकर्ता दूरस्थ Terminal चलाता है और अपने Laptop पर Graphical Interface देखता है।",
-        "en": "A user runs a remote Terminal and sees Graphical Interface on their Laptop."
-      },
-      "caution": {
-        "hi": "गलत Configuration से नेटवर्क पर अनधिकृत Display Access हो सकता है।",
-        "en": "Improper Configuration can allow unauthorized Display Access over the network."
-      },
-      "related": [
-        "X Server",
-        "X Client"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-14T04:16:37.638Z"
-  },
-  "w-p9agkund": {
-    "e": {
-      "term": "XaaS",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "X स्थानापन्न दर्शाता है, aaS का अर्थ है सेवा के रूप में।",
-        "en": "X is a placeholder, aaS means as a service."
-      },
-      "field_meaning_en": "It is the form of every internet-based service.",
-      "effect": {
-        "hi": "सेवाएं इंटरनेट पर मांग पर उपलब्ध कराई जाती हैं।",
-        "en": "Services are delivered over the internet on demand."
-      },
-      "effect_flow": [
-        {
-          "hi": "प्रदाता सेवा को इंटरनेट पर होस्ट करता है",
-          "en": "Provider hosts the service on the internet"
-        },
-        {
-          "hi": "उपयोगकर्ता इंटरनेट के माध्यम से इसे एक्सेस करता है",
-          "en": "User accesses it via the internet"
-        },
-        {
-          "hi": "सेवा स्थानीय स्थापना के बिना चलती है",
-          "en": "Service runs without local installation"
-        }
-      ],
-      "usage": {
-        "hi": "सॉफ्टवेयर, प्लेटफ़ॉर्म या आधारभूत संरचना इंटरनेट पर देने के लिए।",
-        "en": "For delivering Software, Platform, or Infrastructure over the internet."
-      },
-      "example": {
-        "hi": "एक स्टार्टअप अपनी ईमेल सर्वर स्थापित करने के बजाय Gmail का उपयोग करता है।",
-        "en": "A startup uses Gmail instead of installing its own email server."
-      },
-      "caution": {
-        "hi": "XaaS सेवाओं में विलंब या डेटा गोपनीयता की चिंताओं को नज़रअंदाज़ करना आम है।",
-        "en": "Ignoring latency or data privacy concerns in XaaS services is common."
-      },
-      "related": [
-        "SaaS",
-        "PaaS"
-      ]
-    },
-    "row": {
-      "service": "nvidia-nim",
-      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
-      "company": "NVIDIA"
-    },
-    "at": "2026-12-14T04:16:37.638Z"
-  },
-  "w-btwg983b": {
-    "e": {
-      "term": "Xen",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "ज़ेन – ग्रीक \"क्सेनोस\" से लिया गया है जिसका अर्थ \"अजनबी\" या \"पराया\" होता है।",
-        "en": "Xen – from Greek \"xenos\" meaning stranger."
-      },
-      "field_meaning_en": "It is a hypervisor software.",
-      "effect": {
-        "hi": "यह एक ही भौतिक होस्ट पर कई वर्चुअल मशीन चलाने की सुविधा देता है।",
-        "en": "It enables running multiple virtual machines on a single physical host."
-      },
-      "effect_flow": [
-        {
-          "hi": "ज़ेन हाइपरवाइज़र हार्डवेयर पर लोड होता है।",
-          "en": "The Xen hypervisor loads onto the hardware."
-        },
-        {
-          "hi": "यह प्रत्येक VM के लिए अलग डोमेन बनाता है।",
-          "en": "It creates separate domains for each VM."
-        },
-        {
-          "hi": "गेस्ट OS एक साथ चलते हुए संसाधन साझा करते हैं।",
-          "en": "Guest OSes run concurrently sharing resources."
-        }
-      ],
-      "usage": {
-        "hi": "सर्वर वर्चुअलाइज़ेशन और क्लाउड इन्फ्रास्ट्रक्चर में उपयोग होता है।",
-        "en": "Used in server virtualization and cloud infrastructure."
-      },
-      "example": {
-        "hi": "एक कंपनी ज़ेन का उपयोग करके एक भौतिक मशीन पर कई लिनक्स सर्वर होस्ट करती है।",
-        "en": "A company uses Xen to host several Linux servers on one physical machine."
-      },
-      "caution": {
-        "hi": "डोमेन संसाधनों को गलत कॉन्फ़िगर करने से प्रदर्शन विवाद हो सकता है।",
-        "en": "Misconfiguring domain resources can cause performance contention."
-      },
-      "related": [
-        "KVM",
-        "VMware ESXi",
-        "Hyper-V",
-        "Virtual Machine",
-        "Domain 0"
+        "WCAG",
+        "ARIA",
+        "Color contrast",
+        "Keyboard navigation",
+        "Inclusive design"
       ]
     },
     "row": {
@@ -482,6 +431,116 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "company": "NVIDIA"
     },
-    "at": "2026-12-14T04:16:37.638Z"
+    "at": "2026-12-14T04:52:10.343Z"
+  },
+  "w-dbegwi56": {
+    "e": {
+      "term": "Accessibility tree",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पहुँच योग्यता का पेड़",
+        "en": "tree of accessibility"
+      },
+      "field_meaning_en": "A form of the DOM that helps screen readers.",
+      "effect": {
+        "hi": "स्क्रीन रीडर UI तत्वों को सही ढंग से पढ़ सकते हैं।",
+        "en": "Screen readers can announce UI elements accurately."
+      },
+      "effect_flow": [
+        {
+          "hi": "ब्राउज़र DOM से एक्सेसिबिलिटी ट्री बनाता है।",
+          "en": "The browser builds the accessibility tree from the DOM."
+        },
+        {
+          "hi": "सहायक तकनीक ट्री को पढ़ती है।",
+          "en": "Assistive technology reads the tree."
+        },
+        {
+          "hi": "उपयोगकर्ता को सार्थक विवरण सुनाई देता है।",
+          "en": "The user hears a meaningful description."
+        }
+      ],
+      "usage": {
+        "hi": "ब्राउज़र और सहायक तकनीक रनटाइम पर इसका उपयोग करते हैं।",
+        "en": "Browsers and assistive technologies use it at runtime."
+      },
+      "example": {
+        "hi": "स्क्रीन रीडर ने एक्सेसिबिलिटी ट्री से बटन का लेबल पढ़ा।",
+        "en": "The screen reader read the button label from the accessibility tree."
+      },
+      "caution": {
+        "hi": "DOM को बिना एक्सेसिबिलिटी ट्री अपडेट किए बदलने से घोषणाएँ मेल नहीं खातीं।",
+        "en": "Changing the DOM without updating the accessibility tree causes mismatched announcements."
+      },
+      "related": [
+        "ARIA",
+        "DOM",
+        "Screen reader",
+        "Assistive technology",
+        "Semantic HTML"
+      ]
+    },
+    "row": {
+      "service": "openrouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T04:52:10.343Z"
+  },
+  "w-b6zt8knx": {
+    "e": {
+      "term": "Accordion (GUI)",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एकॉर्डियन = एक वाद्य यंत्र जो खुलता और बंद होता है; GUI = ग्राफिकल यूजर इंटरफेस",
+        "en": "Accordion = a musical instrument that expands and contracts; GUI = Graphical User Interface"
+      },
+      "field_meaning_en": "UI pattern of a list that can be opened and closed.",
+      "effect": {
+        "hi": "यह सामग्री को तब तक संकुचित करके ऊर्ध्वाधर स्थान बचाता है जब तक उपयोगकर्ता इसे विस्तारित नहीं करता।",
+        "en": "It saves vertical space by collapsing content until the user expands it."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता शीर्षक पर क्लिक करता है।",
+          "en": "User clicks the header."
+        },
+        {
+          "hi": "सामग्री पैनल दिखाई या छिप जाता है।",
+          "en": "Content panel toggles visibility."
+        },
+        {
+          "hi": "पृष्ठ लेआउट नई ऊंचाई के अनुसार समायोजित होता है।",
+          "en": "Page layout adjusts to the new height."
+        }
+      ],
+      "usage": {
+        "hi": "FAQ अनुभागों, सेटिंग पैनलों और मोबाइल नेविगेशन मेनू में उपयोग किया जाता है।",
+        "en": "Used in FAQ sections, settings panels, and mobile navigation menus."
+      },
+      "example": {
+        "hi": "सहायता पृष्ठ प्रत्येक उत्तर को तब तक छिपाने के लिए एकॉर्डियन का उपयोग करता है जब तक उपयोगकर्ता प्रश्न पर क्लिक नहीं करता।",
+        "en": "The help page uses an accordion to hide each answer until the user clicks the question."
+      },
+      "caution": {
+        "hi": "अत्यधिक एकॉर्डियन का उपयोग महत्वपूर्ण जानकारी छिपा सकता है और उपयोगकर्ताओं को निराश कर सकता है।",
+        "en": "Overusing accordions can hide important information and frustrate users."
+      },
+      "related": [
+        "Dropdown",
+        "Tabbed interface",
+        "Modal dialog",
+        "Collapsible panel",
+        "Side navigation"
+      ]
+    },
+    "row": {
+      "service": "nvidia-nim",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "company": "NVIDIA"
+    },
+    "at": "2026-12-14T04:52:10.343Z"
   }
 }
