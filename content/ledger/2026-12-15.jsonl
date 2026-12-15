@@ -1518,3 +1518,32 @@
 {"t":"2026-12-15T12:06:57.064Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Persuasive technology"}
 {"t":"2026-12-15T12:06:57.064Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pointer (user interface)"}
 {"t":"2026-12-15T12:49:49.611Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-15T12:49:58.324Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T12:52:30.534Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T12:52:34.091Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-15T12:52:34.271Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-15T12:52:34.271Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-15T12:53:00.062Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-15T12:53:40.401Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-15T12:53:40.401Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-15T12:53:40.401Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.5-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-15T12:53:40.401Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Clarity","reason":"Term 'Clarity' is a color grading/adjustment function (mid-tone contrast), not a cutting/editing technique"}
+{"t":"2026-12-15T12:53:40.401Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Close-up","reason":"Term 'Close-up' is a shot size/framing term (cinematography), not a cutting technique"}
+{"t":"2026-12-15T12:53:41.240Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Continuity editing"}
+{"t":"2026-12-15T12:53:41.240Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Crane shot","reason":"Term 'Crane shot' is a camera movement/shot type (cinematography), not a cutting technique"}
+{"t":"2026-12-15T12:53:42.059Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Cross-cutting"}
+{"t":"2026-12-15T12:53:43.315Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T12:56:26.331Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T12:56:30.803Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-15T12:56:56.865Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-15T12:57:52.358Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":3,"refused":2}
+{"t":"2026-12-15T12:57:52.358Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":0}
+{"t":"2026-12-15T12:57:52.358Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.5-flash","step":"back","passed":3,"refused":0}
+{"t":"2026-12-15T12:57:53.178Z","kind":"expand","domain":"video-editing","subtopic":"motion-graphics","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adobe Animate"}
+{"t":"2026-12-15T12:57:53.178Z","kind":"expand","domain":"video-editing","subtopic":"motion-graphics","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe Bridge","reason":"Term does not belong to Motion Graphics subtopic; it is a file management/asset organization tool"}
+{"t":"2026-12-15T12:57:53.927Z","kind":"expand","domain":"video-editing","subtopic":"motion-graphics","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adobe Character Animator"}
+{"t":"2026-12-15T12:57:54.657Z","kind":"expand","domain":"video-editing","subtopic":"motion-graphics","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adobe Flash"}
+{"t":"2026-12-15T12:57:54.657Z","kind":"expand","domain":"video-editing","subtopic":"motion-graphics","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe Media Encoder","reason":"Term does not belong to Motion Graphics subtopic; it is a video encoding/transcoding tool"}
+{"t":"2026-12-15T12:57:55.922Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T13:01:55.923Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-15T13:01:55.923Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
