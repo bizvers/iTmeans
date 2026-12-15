@@ -1064,3 +1064,59 @@
 {"t":"2026-12-15T09:05:57.726Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
 {"t":"2026-12-15T09:07:57.808Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
 {"t":"2026-12-15T09:19:51.148Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-15T09:20:01.943Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T09:22:27.882Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T09:22:35.882Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T09:22:43.883Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T09:22:44.575Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T09:22:44.575Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":2}
+{"t":"2026-12-15T09:22:44.575Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":0}
+{"t":"2026-12-15T09:22:44.575Z","kind":"expand","domain":"law","subtopic":"treaties","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Aide-mémoire","reason":"openai/gpt-oss-120b: failed a question or score 100 < 85"}
+{"t":"2026-12-15T09:22:45.544Z","kind":"expand","domain":"law","subtopic":"treaties","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Armistice"}
+{"t":"2026-12-15T09:22:45.544Z","kind":"expand","domain":"law","subtopic":"treaties","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Capitulation (treaty)","reason":"Literal meaning does not accurately explain the word \"Capitulation\"; it should reflect surrender rather than \"agreement under specific articles or headings\"."}
+{"t":"2026-12-15T09:22:46.413Z","kind":"expand","domain":"law","subtopic":"treaties","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Cession"}
+{"t":"2026-12-15T09:22:46.413Z","kind":"expand","domain":"law","subtopic":"treaties","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Chapeau (law)","reason":"field_meaning incorrectly equates chapeau with treaty preamble; chapeau is the introductory paragraph of a treaty article, not the treaty's preamble."}
+{"t":"2026-12-15T09:22:47.666Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T09:25:17.262Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T09:25:24.373Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:25:40.193Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T09:26:00.357Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T09:26:00.357Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:26:19.724Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:26:25.800Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T09:26:25.800Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":4,"refused":0}
+{"t":"2026-12-15T09:26:25.800Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":4,"refused":0}
+{"t":"2026-12-15T09:26:26.742Z","kind":"expand","domain":"law","subtopic":"water-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Best Available Techniques"}
+{"t":"2026-12-15T09:26:27.594Z","kind":"expand","domain":"law","subtopic":"water-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Bioaccumulation"}
+{"t":"2026-12-15T09:26:28.429Z","kind":"expand","domain":"law","subtopic":"water-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biochemical oxygen demand"}
+{"t":"2026-12-15T09:26:28.429Z","kind":"expand","domain":"law","subtopic":"water-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Biomagnification","reason":"field_meaning Hindi inaccurate per NVIDIA review: 'जैविक पदार्थों का स्तर बढ़ना' is a general increase, not specific to food chain contaminant concentration; biomagnification refers to increasing contaminant concentration up the food chain."}
+{"t":"2026-12-15T09:26:29.279Z","kind":"expand","domain":"law","subtopic":"water-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biosolids"}
+{"t":"2026-12-15T09:26:30.541Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T09:28:10.198Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T09:28:30.826Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T09:28:30.826Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:29:01.212Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:29:23.256Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:29:43.000Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T09:29:43.000Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":4,"refused":0}
+{"t":"2026-12-15T09:29:43.000Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":3,"refused":1}
+{"t":"2026-12-15T09:29:43.000Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alien species","reason":"back-translation mismatch (score 10)"}
+{"t":"2026-12-15T09:29:43.000Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Animal Welfare Board of India","reason":"Term established under Prevention of Cruelty to Animals Act, 1960, not Wild Life (Protection) Act, 1972"}
+{"t":"2026-12-15T09:29:43.945Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biodiversity hotspot"}
+{"t":"2026-12-15T09:29:44.801Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biosphere Reserve"}
+{"t":"2026-12-15T09:29:45.642Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Botanical Survey of India"}
+{"t":"2026-12-15T09:29:46.909Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T09:31:07.987Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T09:31:28.283Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T09:31:28.283Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:32:01.259Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:32:10.524Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T09:32:18.371Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":3,"refused":2}
+{"t":"2026-12-15T09:32:18.371Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":3,"refused":0}
+{"t":"2026-12-15T09:32:18.371Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":3,"refused":0}
+{"t":"2026-12-15T09:32:19.311Z","kind":"expand","domain":"photo-editing","subtopic":"color","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Academy Color Encoding System"}
+{"t":"2026-12-15T09:32:20.167Z","kind":"expand","domain":"photo-editing","subtopic":"color","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Additive color"}
+{"t":"2026-12-15T09:32:20.167Z","kind":"expand","domain":"photo-editing","subtopic":"color","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe After Effects","reason":"Term does not belong to the Color subtopic; it is a general video/VFX software."}
+{"t":"2026-12-15T09:32:21.026Z","kind":"expand","domain":"photo-editing","subtopic":"color","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adobe Camera Raw"}
+{"t":"2026-12-15T09:32:21.026Z","kind":"expand","domain":"photo-editing","subtopic":"color","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe Illustrator","reason":"Term does not belong to the Color subtopic; it is vector graphics software."}
+{"t":"2026-12-15T09:32:22.288Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
