@@ -99,3 +99,81 @@
 {"t":"2026-12-15T01:18:27.402Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pareto principle"}
 {"t":"2026-12-15T01:18:27.402Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Persuasive technology"}
 {"t":"2026-12-15T01:18:27.402Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pointer (user interface)"}
+{"t":"2026-12-15T01:49:16.374Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-15T01:49:18.086Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T01:50:34.504Z","kind":"article","outcome":"held","domain":"science","subtopic":"maths","reason":"NVIDIA: Dot product example is misleading: meteorologists do not typically use dot product to determine cloud movement direction; it is used for vector angles/projections, not directly for tracking cloud direction."}
+{"t":"2026-12-15T01:50:36.183Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-15T01:56:33.341Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T01:58:16.812Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T01:58:24.813Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T01:58:32.815Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T01:58:33.653Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T01:58:33.653Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":1}
+{"t":"2026-12-15T01:58:33.653Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":3,"refused":0}
+{"t":"2026-12-15T01:58:34.322Z","kind":"expand","domain":"ai","subtopic":"ai-agents","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Action selection"}
+{"t":"2026-12-15T01:58:34.893Z","kind":"expand","domain":"ai","subtopic":"ai-agents","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Agent architecture"}
+{"t":"2026-12-15T01:58:34.893Z","kind":"expand","domain":"ai","subtopic":"ai-agents","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ambient intelligence","reason":"term does not belong to AI Agents subtopic"}
+{"t":"2026-12-15T01:58:34.893Z","kind":"expand","domain":"ai","subtopic":"ai-agents","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anytime algorithm","reason":"Term is not directly part of the AI Agents subtopic."}
+{"t":"2026-12-15T01:58:35.442Z","kind":"expand","domain":"ai","subtopic":"ai-agents","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Apprenticeship learning"}
+{"t":"2026-12-15T01:58:36.707Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T02:01:08.686Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:01:16.687Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:01:24.686Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:01:25.570Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T02:01:25.570Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":4,"refused":0}
+{"t":"2026-12-15T02:01:25.570Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":4,"refused":0}
+{"t":"2026-12-15T02:01:26.214Z","kind":"expand","domain":"ai","subtopic":"reinforcement-learning","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"A3C"}
+{"t":"2026-12-15T02:01:26.797Z","kind":"expand","domain":"ai","subtopic":"reinforcement-learning","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Absorbing Markov chain"}
+{"t":"2026-12-15T02:01:27.350Z","kind":"expand","domain":"ai","subtopic":"reinforcement-learning","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Advantage actor-critic"}
+{"t":"2026-12-15T02:01:27.918Z","kind":"expand","domain":"ai","subtopic":"reinforcement-learning","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Agent"}
+{"t":"2026-12-15T02:01:27.918Z","kind":"expand","domain":"ai","subtopic":"reinforcement-learning","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"AIXI","reason":"literal_meaning does not explain words of the term (AIXI is a proper name, not an acronym); given description is conceptual rather than literal"}
+{"t":"2026-12-15T02:01:29.186Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T02:05:19.255Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:05:24.508Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T02:05:24.508Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":0,"refused":4}
+{"t":"2026-12-15T02:05:24.508Z","kind":"expand","domain":"law","subtopic":"bharatiya-nyaya-sanhita","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Abduction","reason":"example Hindi uses 'अपहरण' (kidnapping) while English uses 'abduction', causing a lexical/legal mismatch in the example field"}
+{"t":"2026-12-15T02:05:24.508Z","kind":"expand","domain":"law","subtopic":"bharatiya-nyaya-sanhita","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Actus reus","reason":"term_hi is null, so Hindi and English versions are not parallel for the term field"}
+{"t":"2026-12-15T02:05:24.508Z","kind":"expand","domain":"law","subtopic":"bharatiya-nyaya-sanhita","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anticipatory bail","reason":"term_hi is null, so Hindi and English versions are not parallel for the term field"}
+{"t":"2026-12-15T02:05:24.508Z","kind":"expand","domain":"law","subtopic":"bharatiya-nyaya-sanhita","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arrest","reason":"term_hi is null, so Hindi and English versions are not parallel for the term field"}
+{"t":"2026-12-15T02:05:24.509Z","kind":"expand","domain":"law","subtopic":"bharatiya-nyaya-sanhita","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arrest warrant","reason":"term_hi is null, so Hindi and English versions are not parallel for the term field"}
+{"t":"2026-12-15T02:05:25.771Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T02:07:43.490Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:07:51.493Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:07:59.494Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:07:59.963Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":1,"refused":4}
+{"t":"2026-12-15T02:07:59.963Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":0}
+{"t":"2026-12-15T02:07:59.963Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":1,"refused":0}
+{"t":"2026-12-15T02:07:59.963Z","kind":"expand","domain":"law","subtopic":"industrial-relations-code","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Agency shop","reason":"Term not defined or used in the Industrial Relations Code, 2020"}
+{"t":"2026-12-15T02:07:59.963Z","kind":"expand","domain":"law","subtopic":"industrial-relations-code","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bargaining unit","reason":"Term not used in the Industrial Relations Code, 2020; the Code refers to 'negotiating union' and 'sole negotiating agent'"}
+{"t":"2026-12-15T02:07:59.963Z","kind":"expand","domain":"law","subtopic":"industrial-relations-code","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Closed shop","reason":"Term not defined in the Industrial Relations Code, 2020"}
+{"t":"2026-12-15T02:08:00.607Z","kind":"expand","domain":"law","subtopic":"industrial-relations-code","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Collective agreement"}
+{"t":"2026-12-15T02:08:00.607Z","kind":"expand","domain":"law","subtopic":"industrial-relations-code","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Constructive dismissal","reason":"Term not part of the Industrial Relations Code, 2020; it is a common law concept"}
+{"t":"2026-12-15T02:08:01.919Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T02:10:00.313Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:10:08.315Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:10:16.317Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:10:16.943Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-15T02:10:16.943Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":1}
+{"t":"2026-12-15T02:10:16.943Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":1,"refused":0}
+{"t":"2026-12-15T02:10:16.943Z","kind":"expand","domain":"law","subtopic":"legal-services-authorities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Equality before the law","reason":"term does not belong to Legal Services Authorities Act, 1987 subtopic"}
+{"t":"2026-12-15T02:10:17.598Z","kind":"expand","domain":"law","subtopic":"legal-services-authorities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"High Court Legal Services Committee"}
+{"t":"2026-12-15T02:10:17.598Z","kind":"expand","domain":"law","subtopic":"legal-services-authorities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Legal Aid Officer","reason":"literal meaning merely repeats the term rather than explaining it"}
+{"t":"2026-12-15T02:10:17.598Z","kind":"expand","domain":"law","subtopic":"legal-services-authorities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Legal awareness","reason":"literal meaning merely repeats the term rather than explaining it"}
+{"t":"2026-12-15T02:10:17.598Z","kind":"expand","domain":"law","subtopic":"legal-services-authorities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Legal clinic","reason":"Literal meaning is a direct translation, not an explanatory phrase."}
+{"t":"2026-12-15T02:10:19.451Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-15T02:11:37.191Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T02:11:41.107Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T02:12:01.500Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T02:12:01.500Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-15T02:12:21.760Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T02:12:21.760Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-15T02:12:42.085Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T02:13:01.505Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T02:13:21.775Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T02:13:21.776Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-15T02:13:41.969Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T02:13:41.970Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Mood board"}
+{"t":"2026-12-15T02:13:41.970Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"On-screen keyboard"}
+{"t":"2026-12-15T02:13:41.970Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pareto principle"}
+{"t":"2026-12-15T02:13:41.970Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Persuasive technology"}
+{"t":"2026-12-15T02:13:41.970Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pointer (user interface)"}

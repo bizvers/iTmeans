@@ -1,19 +1,13 @@
 {
  "writers": {
-  "at": "2026-12-15T01:01:13.933Z",
+  "at": "2026-12-15T01:56:31.323Z",
   "keys_saved": 3,
   "keys_used": 3,
   "skipped": 0,
-  "topics_open": 133,
-  "sent": 45,
-  "today": 45,
+  "topics_open": 132,
+  "sent": 50,
+  "today": 95,
   "report": [
-   {
-    "hash": "5f2666d38a20",
-    "status": "ok",
-    "sent": 20,
-    "written": 20
-   },
    {
     "hash": "6bed1ed0f893",
     "status": "ok",
@@ -22,18 +16,25 @@
    },
    {
     "hash": "f4919c24ee9b",
+    "status": "limit",
+    "sent": 10,
+    "written": 10,
+    "error": "limit: 429"
+   },
+   {
+    "hash": "5f2666d38a20",
     "status": "ok",
-    "sent": 5,
-    "written": 5
+    "sent": 20,
+    "written": 20
    }
   ]
  },
  "pull": {
-  "at": "2026-12-15T01:01:15.742Z",
+  "at": "2026-12-15T01:56:31.898Z",
   "waiting_in_firestore": 0,
   "added": 0,
   "refused": 0,
   "deleted": 0,
-  "today": 45
+  "today": 95
  }
 }
