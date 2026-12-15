@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-tgfd82u7",
-   "term": "Agile software development",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "तेज़ या सुगम सॉफ़्टवेयर विकास",
-    "en": "Nimble or quick software building"
-   },
-   "field_meaning_en": "A process of making software in an iterative way.",
-   "effect": {
-    "hi": "सॉफ़्टवेयर विकास में तेज़ी आती है और बदलावों को अपनाना आसान हो जाता है।",
-    "en": "Increases speed in software development and makes adapting to changes easier."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "काम को छोटे सप्रिंट्स में बाँटा जाता है।",
-     "en": "Work is divided into small sprints."
+      "id": "w-tgfd82u7",
+      "term": "Agile software development",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "तेज़ या सुगम सॉफ़्टवेयर विकास",
+        "en": "Nimble or quick software building"
+      },
+      "field_meaning_en": "A process of making software in an iterative way.",
+      "effect": {
+        "hi": "सॉफ़्टवेयर विकास में तेज़ी आती है और बदलावों को अपनाना आसान हो जाता है।",
+        "en": "Increases speed in software development and makes adapting to changes easier."
+      },
+      "effect_flow": [
+        {
+          "hi": "काम को छोटे सप्रिंट्स में बाँटा जाता है।",
+          "en": "Work is divided into small sprints."
+        },
+        {
+          "hi": "टीम नियमित रूप से फ़ीडबैक लेती है।",
+          "en": "The team gathers feedback regularly."
+        },
+        {
+          "hi": "सॉफ़्टवेयर में लगातार सुधार किया जाता है।",
+          "en": "The software is continuously improved."
+        }
+      ],
+      "usage": {
+        "hi": "सॉफ़्टवेयर प्रोजेक्ट्स में जहाँ ज़रूरतों में बदलाव की संभावना होती है।",
+        "en": "In software projects where requirements are likely to change."
+      },
+      "example": {
+        "hi": "स्टार्टअप्स नए फ़ीचर्स को जल्दी रिलीज़ करने के लिए Agile का इस्तेमाल करते हैं।",
+        "en": "Startups use Agile to release new features quickly."
+      },
+      "caution": {
+        "hi": "बिना सही योजना के बार-बार बदलाव करने से प्रोजेक्ट का दायरा बिगड़ सकता है।",
+        "en": "Frequent changes without proper planning can lead to scope creep."
+      },
+      "related": [
+        "Scrum",
+        "DevOps",
+        "Continuous Integration",
+        "Kanban"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "टीम नियमित रूप से फ़ीडबैक लेती है।",
-     "en": "The team gathers feedback regularly."
+      "id": "w-nqt282tu",
+      "term": "Amazon Elastic Compute Cloud",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अमेज़न की लचीली गणना करने वाली क्लाउड सेवा",
+        "en": "Amazon's flexible computing cloud service"
+      },
+      "field_meaning_en": "Amazon Elastic Compute Cloud provides virtual servers.",
+      "effect": {
+        "hi": "बिना भौतिक हार्डवेयर ख़रीदे क्लाउड पर सर्वर सेट अप करने की सुविधा मिलती है।",
+        "en": "Allows setting up servers on the cloud without buying physical hardware."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता वर्चुअल सर्वर की क्षमता चुनता है।",
+          "en": "The user selects the virtual server capacity."
+        },
+        {
+          "hi": "क्लाउड पर सर्वर तुरंत चालू हो जाता है।",
+          "en": "The server is launched immediately on the cloud."
+        },
+        {
+          "hi": "आवश्यकता अनुसार सर्वर को घटाया या बढ़ाया जाता है।",
+          "en": "The server is scaled up or down according to need."
+        }
+      ],
+      "usage": {
+        "hi": "वेब ऐप्स, डेटाबेस और बैकएंड सेवाओं को होस्ट करने के लिए।",
+        "en": "For hosting web apps, databases, and backend services."
+      },
+      "example": {
+        "hi": "कंपनी अपनी ई-कॉमर्स वेबसाइट चलाने के लिए EC2 इंस्टेंस का उपयोग करती है।",
+        "en": "The company uses EC2 instances to run its e-commerce website."
+      },
+      "caution": {
+        "hi": "अनुपयोगी सर्वर चालू छोड़ने से बहुत अधिक क्लाउड बिल आ सकता है।",
+        "en": "Leaving unused servers running can lead to very high cloud bills."
+      },
+      "related": [
+        "Amazon Web Services",
+        "Virtual Machine",
+        "Docker",
+        "Kubernetes"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "सॉफ़्टवेयर में लगातार सुधार किया जाता है।",
-     "en": "The software is continuously improved."
+      "id": "w-m4svhn7t",
+      "term": "Ansible",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक कल्पित त्वरित संचार उपकरण",
+        "en": "A fictional instantaneous communication device"
+      },
+      "field_meaning_en": "IT automation Tool.",
+      "effect": {
+        "hi": "सर्वर कॉन्फ़िगरेशन और ऐप डिप्लॉयमेंट अपने आप होने से समय की बचत होती है।",
+        "en": "Saves time by automating server configuration and app deployment."
+      },
+      "effect_flow": [
+        {
+          "hi": "प्लेबुक में कॉन्फ़िगरेशन कोड लिखा जाता है।",
+          "en": "Configuration code is written in a playbook."
+        },
+        {
+          "hi": "Ansible बिना एजेंट के SSH से सर्वर से जुड़ता है।",
+          "en": "Ansible connects to the server via SSH without agents."
+        },
+        {
+          "hi": "निर्देश सर्वर पर लागू कर दिए जाते हैं।",
+          "en": "Instructions are executed on the server."
+        }
+      ],
+      "usage": {
+        "hi": "एक साथ कई सर्वरों को ऑटोमेट और मैनेज करने के लिए।",
+        "en": "To automate and manage multiple servers simultaneously."
+      },
+      "example": {
+        "hi": "सिस्टम एडमिनिस्ट्रेटर ने सैकड़ों सर्वरों पर सुरक्षा पैच लगाने के लिए Ansible का उपयोग किया।",
+        "en": "The system administrator used Ansible to apply security patches on hundreds of servers."
+      },
+      "caution": {
+        "hi": "प्लेबुक में गलत कोड लिखने से एक साथ सभी सर्वर प्रभावित हो सकते हैं।",
+        "en": "Writing incorrect code in a playbook can affect all servers at once."
+      },
+      "related": [
+        "Terraform",
+        "Puppet",
+        "Chef",
+        "Docker"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-ih99nc5e",
+      "term": "Apache Airflow",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अपाचे का हवा का बहाव",
+        "en": "Apache's airflow"
+      },
+      "field_meaning_en": "Data pipeline automation tool.",
+      "effect": {
+        "hi": "जटिल डेटा वर्क्स और पाइपलाइन्स को व्यवस्थित और शेड्यूल करना आसान हो जाता है।",
+        "en": "Makes organizing and scheduling complex data workflows and pipelines easy."
+      },
+      "effect_flow": [
+        {
+          "hi": "पायथन कोड में डेटा पाइपलाइन परिभाषित की जाती है।",
+          "en": "The data pipeline is defined in Python code."
+        },
+        {
+          "hi": "शेड्यूलर तय समय पर टास्क चलाता है।",
+          "en": "The scheduler runs tasks at the specified time."
+        },
+        {
+          "hi": "वेब इंटरफ़ेस के माध्यम से प्रगति की निगरानी की जाती है।",
+          "en": "Progress is monitored through the web interface."
+        }
+      ],
+      "usage": {
+        "hi": "ETL प्रक्रियाओं और डेटा प्रोसेसिंग कार्यों को स्वचालित करने के लिए।",
+        "en": "For automating ETL processes and data processing tasks."
+      },
+      "example": {
+        "hi": "डेटा इंजीनियर हर रात बिक्री डेटा प्रोसेस करने के लिए Airflow का उपयोग करते हैं।",
+        "en": "Data engineers use Airflow to process sales data every night."
+      },
+      "caution": {
+        "hi": "जटिल पाइपलाइन्स में निर्भरताओं का सही प्रबंधन न करने से डेटा त्रुटियाँ हो सकती हैं।",
+        "en": "Failing to properly manage dependencies in complex pipelines can lead to data errors."
+      },
+      "related": [
+        "ETL",
+        "Python",
+        "Cron",
+        "Apache Spark"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-8eiw3ffy",
+      "term": "Apache Ant",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अपाचे की चींटी",
+        "en": "Apache's ant"
+      },
+      "field_meaning_en": "Apache Ant is a Java build automation tool.",
+      "effect": {
+        "hi": "जावा प्रोजेक्ट्स को संकलित और पैकेज करने की प्रक्रिया स्वचालित हो जाती है।",
+        "en": "Automates the process of compiling and packaging Java projects."
+      },
+      "effect_flow": [
+        {
+          "hi": "XML फ़ाइल में बिल्ड स्टेप्स लिखे जाते हैं।",
+          "en": "Build steps are written in an XML file."
+        },
+        {
+          "hi": "Ant जावा सोर्स कोड को कंपाइल करता है।",
+          "en": "Ant compiles the Java source code."
+        },
+        {
+          "hi": "आउटपुट के रूप में JAR या WAR फ़ाइल बनती है।",
+          "en": "A JAR or WAR file is created as output."
+        }
+      ],
+      "usage": {
+        "hi": "जावा एप्लीकेशनों के निर्माण को स्वचालित करने के लिए।",
+        "en": "To automate the building of Java applications."
+      },
+      "example": {
+        "hi": "डेवलपर ने अपने जावा प्रोजेक्ट को पैकेज करने के लिए Ant का उपयोग किया।",
+        "en": "The developer used Ant to package their Java project."
+      },
+      "caution": {
+        "hi": "बड़े प्रोजेक्ट्स में XML कॉन्फ़िगरेशन बहुत जटिल और सँभालने में कठिन हो सकती है।",
+        "en": "XML configurations can become very complex and hard to maintain in large projects."
+      },
+      "related": [
+        "Maven",
+        "Gradle",
+        "Java",
+        "Continuous Integration"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "सॉफ़्टवेयर प्रोजेक्ट्स में जहाँ ज़रूरतों में बदलाव की संभावना होती है।",
-    "en": "In software projects where requirements are likely to change."
-   },
-   "example": {
-    "hi": "स्टार्टअप्स नए फ़ीचर्स को जल्दी रिलीज़ करने के लिए Agile का इस्तेमाल करते हैं।",
-    "en": "Startups use Agile to release new features quickly."
-   },
-   "caution": {
-    "hi": "बिना सही योजना के बार-बार बदलाव करने से प्रोजेक्ट का दायरा बिगड़ सकता है।",
-    "en": "Frequent changes without proper planning can lead to scope creep."
-   },
-   "related": [
-    "Scrum",
-    "DevOps",
-    "Continuous Integration",
-    "Kanban"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-nqt282tu",
-   "term": "Amazon Elastic Compute Cloud",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अमेज़न की लचीली गणना करने वाली क्लाउड सेवा",
-    "en": "Amazon's flexible computing cloud service"
-   },
-   "field_meaning_en": "Amazon Elastic Compute Cloud provides virtual servers.",
-   "effect": {
-    "hi": "बिना भौतिक हार्डवेयर ख़रीदे क्लाउड पर सर्वर सेट अप करने की सुविधा मिलती है।",
-    "en": "Allows setting up servers on the cloud without buying physical hardware."
-   },
-   "effect_flow": [
-    {
-     "hi": "उपयोगकर्ता वर्चुअल सर्वर की क्षमता चुनता है।",
-     "en": "The user selects the virtual server capacity."
-    },
-    {
-     "hi": "क्लाउड पर सर्वर तुरंत चालू हो जाता है।",
-     "en": "The server is launched immediately on the cloud."
-    },
-    {
-     "hi": "आवश्यकता अनुसार सर्वर को घटाया या बढ़ाया जाता है।",
-     "en": "The server is scaled up or down according to need."
-    }
-   ],
-   "usage": {
-    "hi": "वेब ऐप्स, डेटाबेस और बैकएंड सेवाओं को होस्ट करने के लिए।",
-    "en": "For hosting web apps, databases, and backend services."
-   },
-   "example": {
-    "hi": "कंपनी अपनी ई-कॉमर्स वेबसाइट चलाने के लिए EC2 इंस्टेंस का उपयोग करती है।",
-    "en": "The company uses EC2 instances to run its e-commerce website."
-   },
-   "caution": {
-    "hi": "अनुपयोगी सर्वर चालू छोड़ने से बहुत अधिक क्लाउड बिल आ सकता है।",
-    "en": "Leaving unused servers running can lead to very high cloud bills."
-   },
-   "related": [
-    "Amazon Web Services",
-    "Virtual Machine",
-    "Docker",
-    "Kubernetes"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-m4svhn7t",
-   "term": "Ansible",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एक कल्पित त्वरित संचार उपकरण",
-    "en": "A fictional instantaneous communication device"
-   },
-   "field_meaning_en": "IT automation Tool.",
-   "effect": {
-    "hi": "सर्वर कॉन्फ़िगरेशन और ऐप डिप्लॉयमेंट अपने आप होने से समय की बचत होती है।",
-    "en": "Saves time by automating server configuration and app deployment."
-   },
-   "effect_flow": [
-    {
-     "hi": "प्लेबुक में कॉन्फ़िगरेशन कोड लिखा जाता है।",
-     "en": "Configuration code is written in a playbook."
-    },
-    {
-     "hi": "Ansible बिना एजेंट के SSH से सर्वर से जुड़ता है।",
-     "en": "Ansible connects to the server via SSH without agents."
-    },
-    {
-     "hi": "निर्देश सर्वर पर लागू कर दिए जाते हैं।",
-     "en": "Instructions are executed on the server."
-    }
-   ],
-   "usage": {
-    "hi": "एक साथ कई सर्वरों को ऑटोमेट और मैनेज करने के लिए।",
-    "en": "To automate and manage multiple servers simultaneously."
-   },
-   "example": {
-    "hi": "सिस्टम एडमिनिस्ट्रेटर ने सैकड़ों सर्वरों पर सुरक्षा पैच लगाने के लिए Ansible का उपयोग किया।",
-    "en": "The system administrator used Ansible to apply security patches on hundreds of servers."
-   },
-   "caution": {
-    "hi": "प्लेबुक में गलत कोड लिखने से एक साथ सभी सर्वर प्रभावित हो सकते हैं।",
-    "en": "Writing incorrect code in a playbook can affect all servers at once."
-   },
-   "related": [
-    "Terraform",
-    "Puppet",
-    "Chef",
-    "Docker"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-ih99nc5e",
-   "term": "Apache Airflow",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अपाचे का हवा का बहाव",
-    "en": "Apache's airflow"
-   },
-   "field_meaning_en": "Data pipeline automation tool.",
-   "effect": {
-    "hi": "जटिल डेटा वर्क्स और पाइपलाइन्स को व्यवस्थित और शेड्यूल करना आसान हो जाता है।",
-    "en": "Makes organizing and scheduling complex data workflows and pipelines easy."
-   },
-   "effect_flow": [
-    {
-     "hi": "पायथन कोड में डेटा पाइपलाइन परिभाषित की जाती है।",
-     "en": "The data pipeline is defined in Python code."
-    },
-    {
-     "hi": "शेड्यूलर तय समय पर टास्क चलाता है।",
-     "en": "The scheduler runs tasks at the specified time."
-    },
-    {
-     "hi": "वेब इंटरफ़ेस के माध्यम से प्रगति की निगरानी की जाती है।",
-     "en": "Progress is monitored through the web interface."
-    }
-   ],
-   "usage": {
-    "hi": "ETL प्रक्रियाओं और डेटा प्रोसेसिंग कार्यों को स्वचालित करने के लिए।",
-    "en": "For automating ETL processes and data processing tasks."
-   },
-   "example": {
-    "hi": "डेटा इंजीनियर हर रात बिक्री डेटा प्रोसेस करने के लिए Airflow का उपयोग करते हैं।",
-    "en": "Data engineers use Airflow to process sales data every night."
-   },
-   "caution": {
-    "hi": "जटिल पाइपलाइन्स में निर्भरताओं का सही प्रबंधन न करने से डेटा त्रुटियाँ हो सकती हैं।",
-    "en": "Failing to properly manage dependencies in complex pipelines can lead to data errors."
-   },
-   "related": [
-    "ETL",
-    "Python",
-    "Cron",
-    "Apache Spark"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-8eiw3ffy",
-   "term": "Apache Ant",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अपाचे की चींटी",
-    "en": "Apache's ant"
-   },
-   "field_meaning_en": "Apache Ant is a Java build automation tool.",
-   "effect": {
-    "hi": "जावा प्रोजेक्ट्स को संकलित और पैकेज करने की प्रक्रिया स्वचालित हो जाती है।",
-    "en": "Automates the process of compiling and packaging Java projects."
-   },
-   "effect_flow": [
-    {
-     "hi": "XML फ़ाइल में बिल्ड स्टेप्स लिखे जाते हैं।",
-     "en": "Build steps are written in an XML file."
-    },
-    {
-     "hi": "Ant जावा सोर्स कोड को कंपाइल करता है।",
-     "en": "Ant compiles the Java source code."
-    },
-    {
-     "hi": "आउटपुट के रूप में JAR या WAR फ़ाइल बनती है।",
-     "en": "A JAR or WAR file is created as output."
-    }
-   ],
-   "usage": {
-    "hi": "जावा एप्लीकेशनों के निर्माण को स्वचालित करने के लिए।",
-    "en": "To automate the building of Java applications."
-   },
-   "example": {
-    "hi": "डेवलपर ने अपने जावा प्रोजेक्ट को पैकेज करने के लिए Ant का उपयोग किया।",
-    "en": "The developer used Ant to package their Java project."
-   },
-   "caution": {
-    "hi": "बड़े प्रोजेक्ट्स में XML कॉन्फ़िगरेशन बहुत जटिल और सँभालने में कठिन हो सकती है।",
-    "en": "XML configurations can become very complex and hard to maintain in large projects."
-   },
-   "related": [
-    "Maven",
-    "Gradle",
-    "Java",
-    "Continuous Integration"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
