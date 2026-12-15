@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-we3terdi",
-   "term": "Bidirectional reflectance distribution function",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "दो दिशाओं में सतह से प्रकाश के परावर्तन को दर्शाने वाला फ़ंक्शन",
-    "en": "a function that shows how light reflects off a surface in two directions"
-   },
-   "field_meaning_en": "Measuring the reflection of light on a surface.",
-   "effect": {
-    "hi": "वास्तविक प्रकाश परावर्तन को रेंडर करके सतहें यथार्थवादी दिखती हैं।",
-    "en": "Surfaces look realistic by rendering realistic light reflections."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "लाइट सोर्स से प्रकाश सतह पर गिरता है।",
-     "en": "Light from a source hits the surface."
+      "id": "w-we3terdi",
+      "term": "Bidirectional reflectance distribution function",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "दो दिशाओं में सतह से प्रकाश के परावर्तन को दर्शाने वाला फ़ंक्शन",
+        "en": "a function that shows how light reflects off a surface in two directions"
+      },
+      "field_meaning_en": "Measuring the reflection of light on a surface.",
+      "effect": {
+        "hi": "वास्तविक प्रकाश परावर्तन को रेंडर करके सतहें यथार्थवादी दिखती हैं।",
+        "en": "Surfaces look realistic by rendering realistic light reflections."
+      },
+      "effect_flow": [
+        {
+          "hi": "लाइट सोर्स से प्रकाश सतह पर गिरता है।",
+          "en": "Light from a source hits the surface."
+        },
+        {
+          "hi": "फंक्शन आने वाले और जाने वाले प्रकाश कोणों की गणना करता है।",
+          "en": "The function calculates incoming and outgoing light angles."
+        },
+        {
+          "hi": "रेंडरर अंतिम पिक्सेल की चमक और रंग निर्धारित करता है।",
+          "en": "The renderer determines final pixel brightness and color."
+        }
+      ],
+      "usage": {
+        "hi": "3D रेंडरिंग और CGI सॉफ़्टवेयर में यथार्थवादी सामग्री बनाने के लिए इसका उपयोग किया जाता है।",
+        "en": "It is used in 3D rendering and CGI software to create realistic materials."
+      },
+      "example": {
+        "hi": "3D कलाकार ने कार की सतह को चमकीला बनाने के लिए BRDF सेटिंग्स को बदला।",
+        "en": "The 3D artist adjusted the BRDF settings to make the car surface shiny."
+      },
+      "caution": {
+        "hi": "गलत BRDF मानों का उपयोग करने से 3D मॉडल अस्वाभाविक दिख सकते हैं।",
+        "en": "Using incorrect BRDF values can make 3D models look unnatural."
+      },
+      "related": [
+        "Ray tracing",
+        "Shading",
+        "Global illumination",
+        "3D Rendering"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "फंक्शन आने वाले और जाने वाले प्रकाश कोणों की गणना करता है।",
-     "en": "The function calculates incoming and outgoing light angles."
+      "id": "w-7mw27h7k",
+      "term": "Blu-ray",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "डेटा पढ़ने के लिए उपयोग की जाने वाली नीली प्रकाश किरण",
+        "en": "blue ray of light used for reading data"
+      },
+      "field_meaning_en": "High-capacity optical disc storage media.",
+      "effect": {
+        "hi": "उच्च-परिभाषा वीडियो सामग्री को बिना संपादन हानि के सहेजा और चलाया जा सकता है।",
+        "en": "High-definition video content can be stored and played locally without compression loss."
+      },
+      "effect_flow": [
+        {
+          "hi": "ब्लू लेजर डेटा पिट्स को डिस्क पर पढ़ता है।",
+          "en": "Blue laser reads data pits on the disc."
+        },
+        {
+          "hi": "प्लेयर डेटा को उच्च-परिभाषा वीडियो सिग्नल में बदलता है।",
+          "en": "The player converts data into high-definition video signals."
+        },
+        {
+          "hi": "स्क्रीन पर स्पष्ट और उच्च-गुणवत्ता वाला वीडियो प्रदर्शित होता है।",
+          "en": "Clear and high-quality video is displayed on the screen."
+        }
+      ],
+      "usage": {
+        "hi": "हाई-डेफिनिशन फिल्मों और बड़ी फ़ाइलों को डिस्क पर भौतिक रूप से संग्रहीत करने के लिए उपयोग किया जाता है।",
+        "en": "Used for physically storing high-definition movies and large files on discs."
+      },
+      "example": {
+        "hi": "संपादक ने अपनी फिल्म को मास्टर कॉपी के रूप में एक Blu-ray डिस्क पर एक्सपोर्ट किया।",
+        "en": "The editor exported their film onto a Blu-ray disc as a master copy."
+      },
+      "caution": {
+        "hi": "डिस्क पर खरोंच आने से डेटा पढ़ने में विफलता हो सकती है।",
+        "en": "Scratches on the disc can cause data reading failures."
+      },
+      "related": [
+        "H.264",
+        "Encoding",
+        "Bitrate",
+        "Exporting"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "रेंडरर अंतिम पिक्सेल की चमक और रंग निर्धारित करता है।",
-     "en": "The renderer determines final pixel brightness and color."
+      "id": "w-54ymp46u",
+      "term": "Buffer underrun",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अस्थायी भंडारण बफर में डेटा का समाप्त होना",
+        "en": "running out of data in a temporary storage buffer"
+      },
+      "field_meaning_en": "Video streaming stopping due to lack of data.",
+      "effect": {
+        "hi": "प्लेबैक फ्रीज या अटक जाता है क्योंकि सिस्टम डेटा लोड होने का इंतजार करता है।",
+        "en": "Playback freezes or stutters because the system waits for data to load."
+      },
+      "effect_flow": [
+        {
+          "hi": "बफर का डेटा प्लेयर के प्रोसेस करने की दर से अधिक तेज़ी से खाली होता है।",
+          "en": "Buffer data empties faster than the player processes it."
+        },
+        {
+          "hi": "बफर पूरी तरह से खाली हो जाता है।",
+          "en": "The buffer becomes completely empty."
+        },
+        {
+          "hi": "वीडियो प्लेबैक अस्थायी रूप से रुक जाता है।",
+          "en": "Video playback stops temporarily."
+        }
+      ],
+      "usage": {
+        "hi": "धीमी इंटरनेट या धीमी स्टोरेज से वीडियो प्लेबैक और राइटिंग के दौरान होता है।",
+        "en": "Occurs during video playback and writing over slow internet or slow storage."
+      },
+      "example": {
+        "hi": "धीमी इंटरनेट स्पीड के कारण लाइव स्ट्रीम के दौरान buffer underrun हुआ।",
+        "en": "A buffer underrun occurred during the live stream due to slow internet speed."
+      },
+      "caution": {
+        "hi": "बहुत अधिक बिटरेट पर एक्सपोर्ट करने से प्लेबैक के दौरान बफर समस्याएं हो सकती हैं।",
+        "en": "Exporting at a very high bitrate can cause buffer issues during playback."
+      },
+      "related": [
+        "Bitrate",
+        "Streaming",
+        "Rendering",
+        "Frame rate"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-teqadqzy",
+      "term": "Chroma keying",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "रंग के आधार पर किसी छवि को अलग करना",
+        "en": "isolating an image based on color"
+      },
+      "field_meaning_en": "Removing a green screen background.",
+      "effect": {
+        "hi": "विषयों को नए बैकग्राउंड पर जोड़ने के लिए बैकग्राउंड के रंग हटा दिए जाते हैं।",
+        "en": "Background colors are removed to composite subjects over new backgrounds."
+      },
+      "effect_flow": [
+        {
+          "hi": "सॉफ़्टवेयर विशिष्ट रंग सीमा की पहचान करता है।",
+          "en": "Software identifies a specific color range."
+        },
+        {
+          "hi": "पहचाने गए रंग वाले पिक्सेल पारदर्शी बन जाते हैं।",
+          "en": "Pixels with identified colors become transparent."
+        },
+        {
+          "hi": "नया बैकग्राउंड पारदर्शी हिस्से में दिखाई देने लगता है।",
+          "en": "A new background becomes visible in the transparent area."
+        }
+      ],
+      "usage": {
+        "hi": "फिल्म और समाचार निर्माण में पृष्ठभूमि बदलने के लिए उपयोग किया जाता है।",
+        "en": "Used in film and news production to change background environments."
+      },
+      "example": {
+        "hi": "मौसम समाचार वाचक को डिजिटल नक्शे के सामने रखने के लिए chroma keying का उपयोग किया गया।",
+        "en": "Chroma keying was used to place the weather presenter in front of a digital map."
+      },
+      "caution": {
+        "hi": "विषय पर असमान रोशनी होने से बैकग्राउंड ठीक से साफ नहीं होता।",
+        "en": "Uneven lighting on the subject prevents proper background removal."
+      },
+      "related": [
+        "Compositing",
+        "Matte",
+        "Color grading",
+        "Alpha channel"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-vtyzsivp",
+      "term": "Chroma subsampling",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "चमक की तुलना में कम रिज़ॉल्यूशन रंग डेटा का नमूना लेना",
+        "en": "sampling lower resolution color data relative to brightness"
+      },
+      "field_meaning_en": "Reduces color data of a video frame.",
+      "effect": {
+        "hi": "दृश्य गुणवत्ता स्वीकार्य रहते हुए फ़ाइल का आकार काफी कम हो जाता है।",
+        "en": "File size drops significantly while visual quality remains visually acceptable."
+      },
+      "effect_flow": [
+        {
+          "hi": "वीडियो डेटा को चमक और रंग घटकों में विभाजित किया जाता है।",
+          "en": "Video data is separated into brightness and color components."
+        },
+        {
+          "hi": "रंग घटक का रिज़ॉल्यूशन कम किया जाता है।",
+          "en": "Resolution of the color component is reduced."
+        },
+        {
+          "hi": "कम डेटा के साथ फ़ाइल आकार छोटा हो जाता है।",
+          "en": "File size becomes smaller with reduced data."
+        }
+      ],
+      "usage": {
+        "hi": "वीडियो कंप्रेशन और नेटवर्क बैंडविड्थ बचाने के लिए एक्सपोर्ट के समय उपयोग किया जाता है।",
+        "en": "Used during export to compress video and save network bandwidth."
+      },
+      "example": {
+        "hi": "वेबसाइट के लिए वीडियो फ़ाइल का आकार कम करने के लिए chroma subsampling लागू किया गया।",
+        "en": "Chroma subsampling was applied to reduce the video file size for the website."
+      },
+      "caution": {
+        "hi": "अत्यधिक रंग डेटा घटाने से टेक्स्ट और सूक्ष्म किनारों पर रंग संबंधी खामियां दिख सकती हैं।",
+        "en": "Excessive color reduction can cause color artifacts around text and fine edges."
+      },
+      "related": [
+        "Video Compression",
+        "Bitrate",
+        "Encoding",
+        "Color depth"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "3D रेंडरिंग और CGI सॉफ़्टवेयर में यथार्थवादी सामग्री बनाने के लिए इसका उपयोग किया जाता है।",
-    "en": "It is used in 3D rendering and CGI software to create realistic materials."
-   },
-   "example": {
-    "hi": "3D कलाकार ने कार की सतह को चमकीला बनाने के लिए BRDF सेटिंग्स को बदला।",
-    "en": "The 3D artist adjusted the BRDF settings to make the car surface shiny."
-   },
-   "caution": {
-    "hi": "गलत BRDF मानों का उपयोग करने से 3D मॉडल अस्वाभाविक दिख सकते हैं।",
-    "en": "Using incorrect BRDF values can make 3D models look unnatural."
-   },
-   "related": [
-    "Ray tracing",
-    "Shading",
-    "Global illumination",
-    "3D Rendering"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-7mw27h7k",
-   "term": "Blu-ray",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "डेटा पढ़ने के लिए उपयोग की जाने वाली नीली प्रकाश किरण",
-    "en": "blue ray of light used for reading data"
-   },
-   "field_meaning_en": "High-capacity optical disc storage media.",
-   "effect": {
-    "hi": "उच्च-परिभाषा वीडियो सामग्री को बिना संपादन हानि के सहेजा और चलाया जा सकता है।",
-    "en": "High-definition video content can be stored and played locally without compression loss."
-   },
-   "effect_flow": [
-    {
-     "hi": "ब्लू लेजर डेटा पिट्स को डिस्क पर पढ़ता है।",
-     "en": "Blue laser reads data pits on the disc."
-    },
-    {
-     "hi": "प्लेयर डेटा को उच्च-परिभाषा वीडियो सिग्नल में बदलता है।",
-     "en": "The player converts data into high-definition video signals."
-    },
-    {
-     "hi": "स्क्रीन पर स्पष्ट और उच्च-गुणवत्ता वाला वीडियो प्रदर्शित होता है।",
-     "en": "Clear and high-quality video is displayed on the screen."
-    }
-   ],
-   "usage": {
-    "hi": "हाई-डेफिनिशन फिल्मों और बड़ी फ़ाइलों को डिस्क पर भौतिक रूप से संग्रहीत करने के लिए उपयोग किया जाता है।",
-    "en": "Used for physically storing high-definition movies and large files on discs."
-   },
-   "example": {
-    "hi": "संपादक ने अपनी फिल्म को मास्टर कॉपी के रूप में एक Blu-ray डिस्क पर एक्सपोर्ट किया।",
-    "en": "The editor exported their film onto a Blu-ray disc as a master copy."
-   },
-   "caution": {
-    "hi": "डिस्क पर खरोंच आने से डेटा पढ़ने में विफलता हो सकती है।",
-    "en": "Scratches on the disc can cause data reading failures."
-   },
-   "related": [
-    "H.264",
-    "Encoding",
-    "Bitrate",
-    "Exporting"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-54ymp46u",
-   "term": "Buffer underrun",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अस्थायी भंडारण बफर में डेटा का समाप्त होना",
-    "en": "running out of data in a temporary storage buffer"
-   },
-   "field_meaning_en": "Video streaming stopping due to lack of data.",
-   "effect": {
-    "hi": "प्लेबैक फ्रीज या अटक जाता है क्योंकि सिस्टम डेटा लोड होने का इंतजार करता है।",
-    "en": "Playback freezes or stutters because the system waits for data to load."
-   },
-   "effect_flow": [
-    {
-     "hi": "बफर का डेटा प्लेयर के प्रोसेस करने की दर से अधिक तेज़ी से खाली होता है।",
-     "en": "Buffer data empties faster than the player processes it."
-    },
-    {
-     "hi": "बफर पूरी तरह से खाली हो जाता है।",
-     "en": "The buffer becomes completely empty."
-    },
-    {
-     "hi": "वीडियो प्लेबैक अस्थायी रूप से रुक जाता है।",
-     "en": "Video playback stops temporarily."
-    }
-   ],
-   "usage": {
-    "hi": "धीमी इंटरनेट या धीमी स्टोरेज से वीडियो प्लेबैक और राइटिंग के दौरान होता है।",
-    "en": "Occurs during video playback and writing over slow internet or slow storage."
-   },
-   "example": {
-    "hi": "धीमी इंटरनेट स्पीड के कारण लाइव स्ट्रीम के दौरान buffer underrun हुआ।",
-    "en": "A buffer underrun occurred during the live stream due to slow internet speed."
-   },
-   "caution": {
-    "hi": "बहुत अधिक बिटरेट पर एक्सपोर्ट करने से प्लेबैक के दौरान बफर समस्याएं हो सकती हैं।",
-    "en": "Exporting at a very high bitrate can cause buffer issues during playback."
-   },
-   "related": [
-    "Bitrate",
-    "Streaming",
-    "Rendering",
-    "Frame rate"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-teqadqzy",
-   "term": "Chroma keying",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "रंग के आधार पर किसी छवि को अलग करना",
-    "en": "isolating an image based on color"
-   },
-   "field_meaning_en": "Removing a green screen background.",
-   "effect": {
-    "hi": "विषयों को नए बैकग्राउंड पर जोड़ने के लिए बैकग्राउंड के रंग हटा दिए जाते हैं।",
-    "en": "Background colors are removed to composite subjects over new backgrounds."
-   },
-   "effect_flow": [
-    {
-     "hi": "सॉफ़्टवेयर विशिष्ट रंग सीमा की पहचान करता है।",
-     "en": "Software identifies a specific color range."
-    },
-    {
-     "hi": "पहचाने गए रंग वाले पिक्सेल पारदर्शी बन जाते हैं।",
-     "en": "Pixels with identified colors become transparent."
-    },
-    {
-     "hi": "नया बैकग्राउंड पारदर्शी हिस्से में दिखाई देने लगता है।",
-     "en": "A new background becomes visible in the transparent area."
-    }
-   ],
-   "usage": {
-    "hi": "फिल्म और समाचार निर्माण में पृष्ठभूमि बदलने के लिए उपयोग किया जाता है।",
-    "en": "Used in film and news production to change background environments."
-   },
-   "example": {
-    "hi": "मौसम समाचार वाचक को डिजिटल नक्शे के सामने रखने के लिए chroma keying का उपयोग किया गया।",
-    "en": "Chroma keying was used to place the weather presenter in front of a digital map."
-   },
-   "caution": {
-    "hi": "विषय पर असमान रोशनी होने से बैकग्राउंड ठीक से साफ नहीं होता।",
-    "en": "Uneven lighting on the subject prevents proper background removal."
-   },
-   "related": [
-    "Compositing",
-    "Matte",
-    "Color grading",
-    "Alpha channel"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-vtyzsivp",
-   "term": "Chroma subsampling",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "चमक की तुलना में कम रिज़ॉल्यूशन रंग डेटा का नमूना लेना",
-    "en": "sampling lower resolution color data relative to brightness"
-   },
-   "field_meaning_en": "Reduces color data of a video frame.",
-   "effect": {
-    "hi": "दृश्य गुणवत्ता स्वीकार्य रहते हुए फ़ाइल का आकार काफी कम हो जाता है।",
-    "en": "File size drops significantly while visual quality remains visually acceptable."
-   },
-   "effect_flow": [
-    {
-     "hi": "वीडियो डेटा को चमक और रंग घटकों में विभाजित किया जाता है।",
-     "en": "Video data is separated into brightness and color components."
-    },
-    {
-     "hi": "रंग घटक का रिज़ॉल्यूशन कम किया जाता है।",
-     "en": "Resolution of the color component is reduced."
-    },
-    {
-     "hi": "कम डेटा के साथ फ़ाइल आकार छोटा हो जाता है।",
-     "en": "File size becomes smaller with reduced data."
-    }
-   ],
-   "usage": {
-    "hi": "वीडियो कंप्रेशन और नेटवर्क बैंडविड्थ बचाने के लिए एक्सपोर्ट के समय उपयोग किया जाता है।",
-    "en": "Used during export to compress video and save network bandwidth."
-   },
-   "example": {
-    "hi": "वेबसाइट के लिए वीडियो फ़ाइल का आकार कम करने के लिए chroma subsampling लागू किया गया।",
-    "en": "Chroma subsampling was applied to reduce the video file size for the website."
-   },
-   "caution": {
-    "hi": "अत्यधिक रंग डेटा घटाने से टेक्स्ट और सूक्ष्म किनारों पर रंग संबंधी खामियां दिख सकती हैं।",
-    "en": "Excessive color reduction can cause color artifacts around text and fine edges."
-   },
-   "related": [
-    "Video Compression",
-    "Bitrate",
-    "Encoding",
-    "Color depth"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
