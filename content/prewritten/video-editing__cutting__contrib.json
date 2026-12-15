@@ -1,725 +1,770 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-w7j4nzjg",
-   "term": "Adobe RGB",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एडोब कंपनी का लाल, हरा और नीला रंग मॉडल",
-    "en": "Adobe company's Red, Green, and Blue color model"
-   },
-   "field_meaning_en": "A large color space that shows color.",
-   "effect": {
-    "hi": "यह डिजिटल इमेजिस में रंगों की व्यापक रेंज प्रदान करता है।",
-    "en": "It provides a wider range of colors in digital images."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "कैमरा एडोब आरजीबी प्रोफ़ाइल में डेटा रिकॉर्ड करता है।",
-     "en": "The camera records data in the Adobe RGB profile."
+      "id": "w-w7j4nzjg",
+      "term": "Adobe RGB",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एडोब कंपनी का लाल, हरा और नीला रंग मॉडल",
+        "en": "Adobe company's Red, Green, and Blue color model"
+      },
+      "field_meaning_en": "A large color space that shows color.",
+      "effect": {
+        "hi": "यह डिजिटल इमेजिस में रंगों की व्यापक रेंज प्रदान करता है।",
+        "en": "It provides a wider range of colors in digital images."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरा एडोब आरजीबी प्रोफ़ाइल में डेटा रिकॉर्ड करता है।",
+          "en": "The camera records data in the Adobe RGB profile."
+        },
+        {
+          "hi": "सॉफ़्टवेयर व्यापक रंग जानकारी के साथ फुटेज को प्रोसेस करता है।",
+          "en": "The software processes footage with rich color information."
+        },
+        {
+          "hi": "डिस्प्ले अधिक सटीक और जीवंत रंग दिखाता है।",
+          "en": "The display shows more accurate and vibrant colors."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग व्यावसायिक फोटोग्राफी और कलर ग्रेडिंग में होता है।",
+        "en": "It is used in professional photography and color grading."
+      },
+      "example": {
+        "hi": "एडिटर ने प्रिंट प्रोजेक्ट के लिए फाइल को एडोब आरजीबी में सेव किया।",
+        "en": "The editor saved the file in Adobe RGB for a print project."
+      },
+      "caution": {
+        "hi": "मानक वेब मॉनिटर पर इसके रंग फीके दिख सकते हैं।",
+        "en": "Colors may look dull on standard web monitors."
+      },
+      "related": [
+        "sRGB",
+        "Color profile",
+        "Color gamut",
+        "Rec. 709"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "सॉफ़्टवेयर व्यापक रंग जानकारी के साथ फुटेज को प्रोसेस करता है।",
-     "en": "The software processes footage with rich color information."
+      "id": "w-6xcdwhhy",
+      "term": "Alpha channel",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पारदर्शिता की जानकारी रखने वाला ग्रीक अक्षर अल्फा नाम का चैनल",
+        "en": "A channel named after the Greek letter alpha holding transparency information"
+      },
+      "field_meaning_en": "A channel that stores the transparency of an image.",
+      "effect": {
+        "hi": "यह बैकग्राउंड को पारदर्शी बनाकर लेयरिंग को आसान बनाता है।",
+        "en": "It makes layering easier by making the background transparent."
+      },
+      "effect_flow": [
+        {
+          "hi": "सॉफ़्टवेयर फाइल में अल्फा डेटा को पहचानता है।",
+          "en": "The software recognizes alpha data in the file."
+        },
+        {
+          "hi": "पारदर्शी हिस्से इमेज के अपारदर्शी हिस्से से अलग हो जाते हैं।",
+          "en": "Transparent areas separate from the opaque parts of the image."
+        },
+        {
+          "hi": "नीचे मौजूद वीडियो लेयर खाली हिस्सों से दिखाई देने लगती है।",
+          "en": "The video layer underneath becomes visible through the transparent areas."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग मोशन ग्राफिक्स और ओवरले टाइटल में किया जाता है।",
+        "en": "It is used in motion graphics and overlay titles."
+      },
+      "example": {
+        "hi": "एडिटर ने अल्फा चैनल वाले लोगो को वीडियो क्लिप के ऊपर रखा।",
+        "en": "The editor placed a logo with an alpha channel on top of the video clip."
+      },
+      "caution": {
+        "hi": "गलत एक्सपोर्ट फॉर्मेट चुनने पर पारदर्शिता गायब हो सकती है।",
+        "en": "Selecting the wrong export format can cause transparency to be lost."
+      },
+      "related": [
+        "Chroma key",
+        "Matte",
+        "Opacity",
+        "Blending mode"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "डिस्प्ले अधिक सटीक और जीवंत रंग दिखाता है।",
-     "en": "The display shows more accurate and vibrant colors."
+      "id": "w-gzxrfk9d",
+      "term": "Anamorphic lens",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "इमेज का रूप बदलने वाला विशेष लेंस",
+        "en": "A special lens that transforms the shape of an image"
+      },
+      "field_meaning_en": "A lens that creates a wide image.",
+      "effect": {
+        "hi": "यह वाइडस्क्रीन लुक और खास लेंस फ्लेयर प्रदान करता है।",
+        "en": "It provides a widescreen look and distinctive lens flares."
+      },
+      "effect_flow": [
+        {
+          "hi": "लेंस चौड़े दृश्य को सेंसर पर क्षैतिज रूप से दबाकर कैप्चर करता है।",
+          "en": "The lens captures a wide scene by squeezing it horizontally onto the sensor."
+        },
+        {
+          "hi": "एडिटर एडिट फ़ाइल में फुटेज को अनस्वीज़ करता है।",
+          "en": "The editor unsqueezes the footage in the project file."
+        },
+        {
+          "hi": "चौड़ा सिनेमाई फ्रेम बिना क्रॉप किए तैयार होता है।",
+          "en": "A wide cinematic frame is produced without cropping."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग सिनेमा फिल्मों और बड़े बजट के विज्ञापनों में होता है।",
+        "en": "It is used in feature films and big-budget commercials."
+      },
+      "example": {
+        "hi": "डायरेक्टर ने सिनेमाई अनुभव के लिए एनामॉर्फ़िक लेन्स का उपयोग किया।",
+        "en": "The director used an anamorphic lens for a cinematic experience."
+      },
+      "caution": {
+        "hi": "संपादन के समय फुटेज को सही तरह से अनस्वीज़ करना आवश्यक है।",
+        "en": "It is necessary to properly unsqueeze the footage during editing."
+      },
+      "related": [
+        "Aspect ratio",
+        "Focal length",
+        "Cinematography",
+        "Field of view"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-jig9j8xa",
+      "term": "Aperture",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "रोशनी के गुजरने का छेद या रास्ता",
+        "en": "An opening or hole through which light passes"
+      },
+      "field_meaning_en": "The open size of a camera lens, controlling light.",
+      "effect": {
+        "hi": "यह एक्सपोज़र और डेप्थ ऑफ़ फ़ील्ड को प्रभावित करता है।",
+        "en": "It affects exposure and depth of field."
+      },
+      "effect_flow": [
+        {
+          "hi": "लेंस के अंदर की पत्तियाँ खुलती या बंद होती हैं।",
+          "en": "The blades inside the lens open or close."
+        },
+        {
+          "hi": "सेंसर तक पहुँचने वाले प्रकाश की मात्रा बदलती है।",
+          "en": "The amount of light reaching the sensor changes."
+        },
+        {
+          "hi": "इमेज की चमक और बैकग्राउंड का धुंधलापन तय होता है।",
+          "en": "The image brightness and background blur are determined."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग प्रकाश नियंत्रण और पोर्ट्रेट शूटिंग में किया जाता है।",
+        "en": "It is used in light control and portrait shooting."
+      },
+      "example": {
+        "hi": "फोटोग्राफर ने बैकग्राउंड ब्लर करने के लिए एपर्चर बढ़ा दिया।",
+        "en": "The photographer opened the aperture wide to blur the background."
+      },
+      "caution": {
+        "hi": "बहुत अधिक एपर्चर खोलने से फोकस का दायरा बहुत संकरा हो सकता है।",
+        "en": "Opening the aperture too wide can make the focus range very narrow."
+      },
+      "related": [
+        "Shutter speed",
+        "ISO",
+        "Depth of field",
+        "Exposure"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-hpfy4hq7",
+      "term": "Autofocus",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अपने आप ध्यान केंद्रित करना",
+        "en": "Focusing automatically"
+      },
+      "field_meaning_en": "Focusing automatically by the camera.",
+      "effect": {
+        "hi": "यह गतिशील विषयों पर शार्प फोकस बनाए रखता है।",
+        "en": "It maintains sharp focus on moving subjects."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरा सेंसर विषय की दूरी का अनुमान लगाता है।",
+          "en": "The camera sensor estimates the distance to the subject."
+        },
+        {
+          "hi": "कैमरे की आंतरिक मोटर लेंस को सही स्थिति में ले जाती है।",
+          "en": "The camera's internal motor moves the lens to the correct position."
+        },
+        {
+          "hi": "विषय स्क्रीन पर स्पष्ट और शार्प दिखने लगता है।",
+          "en": "The subject appears clear and sharp on screen."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग व्लॉगिंग और लाइव इवेंट शूटिंग में होता है।",
+        "en": "It is used in vlogging and live event shooting."
+      },
+      "example": {
+        "hi": "व्लॉगर ने चलते समय चेहरा स्पष्ट रखने के लिए ऑटोफोकस इस्तेमाल किया।",
+        "en": "The vlogger used autofocus to keep the face clear while walking."
+      },
+      "caution": {
+        "hi": "कम रोशनी में यह सही विषय पर फोकस करने में संघर्ष कर सकता है।",
+        "en": "In low light, it may struggle to focus on the correct subject."
+      },
+      "related": [
+        "Manual focus",
+        "Focus pulling",
+        "Depth of field",
+        "Tracking focus"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-t32tzhfr",
+      "term": "Bird's-eye view",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पक्षी की आंख का नजारा",
+        "en": "view from a bird's eye"
+      },
+      "field_meaning_en": "A wide angle shot taken from top to bottom.",
+      "effect": {
+        "hi": "दर्शक को पूरे दृश्य और स्थान का एक बड़ा अवलोकन मिलता है।",
+        "en": "The viewer gets a large overview of the entire scene and location."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरे को विषय के ठीक ऊपर ऊंचाई पर रखा जाता है।",
+          "en": "The camera is placed high directly above the subject."
+        },
+        {
+          "hi": "शॉट नीचे की जमीन और वस्तुओं को कैप्चर करता है।",
+          "en": "The shot captures the ground and objects below."
+        },
+        {
+          "hi": "दर्शक को पूरे स्थान का विस्तृत खाका दिखाई देता है।",
+          "en": "The viewer sees a detailed layout of the entire location."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग लैंडस्केप, नक्शे की तरह लोकेशन दिखाने या एक्शन सीन का ओवरव्यू देने के लिए किया जाता है।",
+        "en": "It is used to show landscapes, map-like locations, or an overview of action scenes."
+      },
+      "example": {
+        "hi": "निर्देशक ने पूरे शहर का नजारा दिखाने के लिए बर्ड्स-आई व्यू का इस्तेमाल किया।",
+        "en": "The director used a bird's-eye view to show the view of the entire city."
+      },
+      "caution": {
+        "hi": "बिना किसी उद्देश्य के इसका अधिक उपयोग करने से दर्शक विषय से भावनात्मक रूप से कट सकते हैं।",
+        "en": "Overusing it without purpose can emotionally disconnect the viewer from the subject."
+      },
+      "related": [
+        "High angle shot",
+        "Wide shot",
+        "Drone shot"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-w587u5gk",
+      "term": "Blue screen",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नीला पर्दा या स्क्रीन",
+        "en": "a blue screen or backdrop"
+      },
+      "field_meaning_en": "A technique to remove a blue background.",
+      "effect": {
+        "hi": "विषय के पीछे का नीला रंग कट जाता है और नया बैकग्राउंड जोड़ा जा सकता है।",
+        "en": "The blue color behind the subject is cut out and a new background can be added."
+      },
+      "effect_flow": [
+        {
+          "hi": "विषय को नीले बैकग्राउंड के सामने शूट किया जाता है।",
+          "en": "The subject is shot in front of a blue background."
+        },
+        {
+          "hi": "सॉफ्टवेयर नीले रंग के पिक्सेल को पहचान कर हटाता है।",
+          "en": "Software identifies and removes blue pixels."
+        },
+        {
+          "hi": "खाली जगह पर नया बैकग्राउंड फुटेज दिखाई देता है।",
+          "en": "New background footage appears in the empty space."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग फिल्म निर्माण और वीएफएक्स में काल्पनिक बैकग्राउंड जोड़ने के लिए किया जाता है।",
+        "en": "It is used in filmmaking and VFX to add fictional backgrounds."
+      },
+      "example": {
+        "hi": "अभिनेता ने ब्लू स्क्रीन के सामने काम किया ताकि बाद में अंतरिक्ष का दृश्य जोड़ा जा सके।",
+        "en": "The actor worked in front of a blue screen so a space scene could be added later."
+      },
+      "caution": {
+        "hi": "यदि विषय ने नीले रंग के कपड़े पहने हैं तो वे भी गायब हो जाएंगे।",
+        "en": "If the subject wears blue clothes, they will also disappear."
+      },
+      "related": [
+        "Green screen",
+        "Chroma key",
+        "Compositing",
+        "Matte"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-54gz9r9e",
+      "term": "Camera angle",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "कैमरे का कोण",
+        "en": "the angle of the camera"
+      },
+      "field_meaning_en": "The scene changes based on the position of the camera.",
+      "effect": {
+        "hi": "विषय का आकार, शक्ति और दर्शक का दृष्टिकोण बदल जाता है।",
+        "en": "The subject's size, power, and the viewer's perspective change."
+      },
+      "effect_flow": [
+        {
+          "hi": "संपादक या ऑपरेटर कैमरे का कोण चुनता है।",
+          "en": "The editor or operator chooses the camera angle."
+        },
+        {
+          "hi": "विषय फ्रेम में अलग स्थिति में दिखता है।",
+          "en": "The subject appears in a different position in the frame."
+        },
+        {
+          "hi": "दर्शक के मन में दृश्य के प्रति नई भावना पैदा होती है।",
+          "en": "A new emotion towards the scene is created in the viewer's mind."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग कहानी में पात्रों के शक्ति संतुलन और मूड को दर्शाने के लिए किया जाता है।",
+        "en": "It is used to show character power dynamics and mood in storytelling."
+      },
+      "example": {
+        "hi": "विलेन को शक्तिशाली दिखाने के लिए लो कैमरा एंगल का इस्तेमाल किया गया।",
+        "en": "A low camera angle was used to make the villain look powerful."
+      },
+      "caution": {
+        "hi": "गलत एंगल चुनने से शॉट का भावनात्मक अर्थ बदल सकता है।",
+        "en": "Choosing the wrong angle can change the emotional meaning of the shot."
+      },
+      "related": [
+        "Low angle shot",
+        "High angle shot",
+        "Eye level shot",
+        "Dutch angle"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-eqjc9ucw",
+      "term": "Camera shake",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "कैमरे का हिलना",
+        "en": "shaking of the camera"
+      },
+      "field_meaning_en": "Unstable shaking in the footage.",
+      "effect": {
+        "hi": "फुटेज में हलचल दिखाई देती है जिससे घबराहट या वास्तविकता का अहसास होता है।",
+        "en": "Movement appears in the footage, creating a sense of panic or realism."
+      },
+      "effect_flow": [
+        {
+          "hi": "शूटिंग के दौरान या एडिट में कैमरा हिलता है।",
+          "en": "The camera moves during shooting or in edit."
+        },
+        {
+          "hi": "फुटेज के फ्रेम लगातार अपनी जगह से विस्थापित होते हैं।",
+          "en": "The frames of the footage constantly shift position."
+        },
+        {
+          "hi": "दर्शक को दृश्य में अस्थिरता का अहसास होता है।",
+          "en": "The viewer feels instability in the scene."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग एक्शन दृश्यों, वृत्तचित्रों या भूकंप के प्रभावों में तनाव पैदा करने के लिए होता है।",
+        "en": "It is used in action scenes, documentaries, or earthquake effects to create tension."
+      },
+      "example": {
+        "hi": "भागने वाले दृश्य में यथार्थवाद जोड़ने के लिए एडिट में कैमरा शेक प्रभाव डाला गया।",
+        "en": "A camera shake effect was added in the edit to add realism to the chase scene."
+      },
+      "caution": {
+        "hi": "बहुत अधिक कैमरा शेक से दर्शक को चक्कर या आंखों में दर्द हो सकता है।",
+        "en": "Too much camera shake can cause dizziness or eye strain for the viewer."
+      },
+      "related": [
+        "Stabilization",
+        "Handheld shot",
+        "Warp Stabilizer",
+        "Motion blur"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-cstiz6dq",
+      "term": "Chroma key",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "रंग आधारित कुंजी या तकनीक",
+        "en": "color-based keying technique"
+      },
+      "field_meaning_en": "Makes green/blue background transparent.",
+      "effect": {
+        "hi": "एक विशिष्ट रंग पारदर्शी हो जाता है जिससे नीचे की परत दिखाई देने लगती है।",
+        "en": "A specific color becomes transparent, revealing the layer underneath."
+      },
+      "effect_flow": [
+        {
+          "hi": "संपादक फुटेज में से किसी एक विशिष्ट रंग को चुनता है।",
+          "en": "The editor selects a specific color from the footage."
+        },
+        {
+          "hi": "सॉफ्टवेयर उस रंग की रेंज को हटाकर मास्क बनाता है।",
+          "en": "The software removes that color range to create a mask."
+        },
+        {
+          "hi": "पारदर्शी भाग में नीचे वाली वीडियो लेयर दिखने लगती है।",
+          "en": "The bottom video layer becomes visible in the transparent area."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग समाचार प्रसारण, मौसम रिपोर्ट और फिल्मों के स्पेशल इफेक्ट्स में होता है।",
+        "en": "It is used in news broadcasts, weather reports, and movie special effects."
+      },
+      "example": {
+        "hi": "मौसम समाचार में क्रोमा की का उपयोग करके नक्शा दिखाया गया।",
+        "en": "A map was shown using chroma key in the weather news."
+      },
+      "caution": {
+        "hi": "बैकग्राउंड में खराब लाइटिंग से क्रोमा की साफ तरीके से काम नहीं करती।",
+        "en": "Poor lighting on the background prevents chroma key from working cleanly."
+      },
+      "related": [
+        "Green screen",
+        "Blue screen",
+        "Keying",
+        "Spill suppression",
+        "Matte"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-88qm98pe",
+      "term": "Clarity",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "स्पष्टता या साफ़ होने की स्थिति",
+        "en": "the state of being clear or easy to see"
+      },
+      "field_meaning_en": "Enhancing details by increasing the mid-tone contrast of an image.",
+      "effect": {
+        "hi": "तस्वीर की बनावट अधिक साफ और तीखी दिखाई देती है।",
+        "en": "The texture of the image appears clearer and sharper."
+      },
+      "effect_flow": [
+        {
+          "hi": "मिड-टोन कंट्रास्ट को बढ़ाया जाता है।",
+          "en": "Mid-tone contrast is increased."
+        },
+        {
+          "hi": "इमेज की बारीक बनावट उभरकर आती है।",
+          "en": "Fine texture of the image emerges."
+        },
+        {
+          "hi": "विजुअल विवरण अधिक स्पष्ट हो जाता है।",
+          "en": "Visual details become clearer."
+        }
+      ],
+      "usage": {
+        "hi": "रॉ फुटेज या धुंधली क्लिप्स में बारीक विवरण सुधारने के लिए उपयोग किया जाता है।",
+        "en": "Used to improve fine details in raw footage or blurry clips."
+      },
+      "example": {
+        "hi": "संपादक ने चेहरे की बनावट को उभारने के लिए क्लैरिटी बढ़ाई।",
+        "en": "The editor increased clarity to highlight the facial texture."
+      },
+      "caution": {
+        "hi": "इसे बहुत अधिक बढ़ाने से इमेज में अनचाहा शोर और अस्वाभाविक तीखापन आ सकता है।",
+        "en": "Increasing it too much can add unwanted noise and unnatural sharpness to the image."
+      },
+      "related": [
+        "Sharpness",
+        "Contrast",
+        "Color Grading",
+        "Midtone"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-6je8ut83",
+      "term": "Close-up",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बहुत निकट से ली गई तस्वीर",
+        "en": "a photograph or shot taken from very near"
+      },
+      "field_meaning_en": "Showing a face or object from very close.",
+      "effect": {
+        "hi": "दर्शकों का ध्यान मुख्य विषय के भावों और बारीक विवरणों पर केंद्रित होता है।",
+        "en": "Audience attention focuses on the emotions and fine details of the main subject."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरा फ्रेम विषय के निकट पहुंचता है।",
+          "en": "The camera frame gets close to the subject."
+        },
+        {
+          "hi": "पृष्ठभूमि के भटकाव वाले तत्व हट जाते हैं।",
+          "en": "Distracting background elements are eliminated."
+        },
+        {
+          "hi": "मुख्य विषय के भाव स्पष्ट दिखाई देते हैं।",
+          "en": "Emotions of the main subject become clearly visible."
+        }
+      ],
+      "usage": {
+        "hi": "भावात्मक दृश्यों या महत्वपूर्ण वस्तुओं पर जोर देने के लिए उपयोग किया जाता है।",
+        "en": "Used to emphasize emotional scenes or important objects."
+      },
+      "example": {
+        "hi": "निर्देशक ने अभिनेता के चेहरे के भाव दिखाने के लिए क्लोज-अप शॉट का उपयोग किया।",
+        "en": "The director used a close-up shot to show the actor's facial expression."
+      },
+      "caution": {
+        "hi": "इसका अत्यधिक उपयोग करने से दृश्य की जगह का संदर्भ खो सकता है।",
+        "en": "Overusing it can lose the spatial context of the scene."
+      },
+      "related": [
+        "Medium Shot",
+        "Extreme Close-up",
+        "Establishing Shot",
+        "Framing"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-93hq73hm",
+      "term": "Continuity editing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "दृश्य में निरंतरता बनाए रखने वाली संपादन प्रक्रिया",
+        "en": "editing process that maintains continuity in scenes"
+      },
+      "field_meaning_en": "Editing of remaining continuous in a scene.",
+      "effect": {
+        "hi": "शॉट्स के बीच का कट दर्शकों को महसूस नहीं होता और दृश्य स्वाभाविक लगता है।",
+        "en": "The cut between shots is not felt by the audience and the scene feels natural."
+      },
+      "effect_flow": [
+        {
+          "hi": "शॉट्स में वस्तुओं और पात्रों की स्थिति मिलाई जाती है।",
+          "en": "Positions of objects and characters are matched across shots."
+        },
+        {
+          "hi": "क्रियाओं का क्रम एक शॉट से दूसरे में निर्बाध बहता है।",
+          "en": "Sequence of actions flows seamlessly from one shot to another."
+        },
+        {
+          "hi": "दृश्य का प्रवाह बिना किसी बाधा के बना रहता है।",
+          "en": "The flow of the scene remains undisturbed."
+        }
+      ],
+      "usage": {
+        "hi": "फिक्शन फिल्मों और नाटकों में स्वाभाविक समय और स्थान का अहसास देने के लिए इस्तेमाल होता है।",
+        "en": "Used in fiction films and dramas to give a natural sense of time and space."
+      },
+      "example": {
+        "hi": "संपादक ने कंटिन्यूटी एडिटिंग का ध्यान रखकर दोनों शॉट में हाथ की स्थिति समान रखी।",
+        "en": "The editor kept the hand position same in both shots by taking care of continuity editing."
+      },
+      "caution": {
+        "hi": "छोटे बेमेल विवरणों पर ध्यान न देने से दृश्य में निरंतरता टूट जाती है।",
+        "en": "Failing to notice minor mismatched details breaks the continuity of the scene."
+      },
+      "related": [
+        "Jump Cut",
+        "Match Cut",
+        "180-Degree Rule",
+        "Eyeline Match"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-5vbvspre",
+      "term": "Crane shot",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "क्रेन मशीन द्वारा लिया गया शॉट",
+        "en": "a shot taken using a mechanical crane"
+      },
+      "field_meaning_en": "A moving shot taken from above using a crane.",
+      "effect": {
+        "hi": "दृश्य में भव्यता और बड़े पैमाने का अहसास होता है।",
+        "en": "It creates a sense of grandeur and large scale in the scene."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरे को क्रेन के आर्म पर लगाया जाता है।",
+          "en": "The camera is mounted on a crane arm."
+        },
+        {
+          "hi": "क्रेन कैमरे को ऊंचाई पर ले जाकर गति देती है।",
+          "en": "The crane moves the camera dynamically to a height."
+        },
+        {
+          "hi": "ऊपर से व्यापक दृश्य रिकॉर्ड होता है।",
+          "en": "A broad view is recorded from above."
+        }
+      ],
+      "usage": {
+        "hi": "फिल्मों की शुरुआत, अंत या बड़े पैमाने वाले गानों के दृश्यों में किया जाता है।",
+        "en": "Used in opening or closing scenes of movies, or in large-scale musical sequences."
+      },
+      "example": {
+        "hi": "फिल्म के अंतिम दृश्य में क्रेन शॉट का प्रयोग करके पूरी भीड़ को ऊपर से दिखाया गया।",
+        "en": "In the final scene of the film, a crane shot was used to show the entire crowd from above."
+      },
+      "caution": {
+        "hi": "गति बहुत तेज़ या झटकेदार होने पर दर्शक सहज महसूस नहीं करते।",
+        "en": "If the movement is too fast or jerky, the audience feels uncomfortable."
+      },
+      "related": [
+        "Dolly Shot",
+        "Tracking Shot",
+        "Aerial Shot",
+        "Panning"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-a32tctcu",
+      "term": "Cross-cutting",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "दो दृश्यों के बीच आर-पार कटिंग करना",
+        "en": "cutting back and forth across two scenes"
+      },
+      "field_meaning_en": "Showing different scenes alternately.",
+      "effect": {
+        "hi": "दो अलग-अलग स्थानों पर हो रही घटनाओं में संबंध और तनाव बनता है।",
+        "en": "A connection and tension is built between events happening at two different places."
+      },
+      "effect_flow": [
+        {
+          "hi": "पहला दृश्य दिखाया जाता है।",
+          "en": "The first scene is shown."
+        },
+        {
+          "hi": "तुरंत दूसरे स्थान के दृश्य पर कट किया जाता है।",
+          "en": "It immediately cuts to the scene at the second location."
+        },
+        {
+          "hi": "दोनों दृश्यों के बीच बार-बार स्विच किया जाता है।",
+          "en": "It repeatedly switches back and forth between both scenes."
+        }
+      ],
+      "usage": {
+        "hi": "सस्पेंस, पीछा करने वाले दृश्यों या एक ही समय पर होने वाली घटनाओं को दिखाने में किया जाता है।",
+        "en": "Used in suspense, chase scenes, or to depict events happening simultaneously."
+      },
+      "example": {
+        "hi": "संपादक ने क्रॉस-कटिंग के ज़रिए पुलिस की गाड़ी और चोर के भागने को एक साथ दिखाया।",
+        "en": "The editor showed the police car and the thief fleeing simultaneously using cross-cutting."
+      },
+      "caution": {
+        "hi": "बहुत जल्दी-जल्दी दृश्य बदलने से दर्शक भ्रमित हो सकते हैं।",
+        "en": "Switching scenes too rapidly can confuse the audience."
+      },
+      "related": [
+        "Parallel Editing",
+        "Cutaway",
+        "Intercut",
+        "Montage"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग व्यावसायिक फोटोग्राफी और कलर ग्रेडिंग में होता है।",
-    "en": "It is used in professional photography and color grading."
-   },
-   "example": {
-    "hi": "एडिटर ने प्रिंट प्रोजेक्ट के लिए फाइल को एडोब आरजीबी में सेव किया।",
-    "en": "The editor saved the file in Adobe RGB for a print project."
-   },
-   "caution": {
-    "hi": "मानक वेब मॉनिटर पर इसके रंग फीके दिख सकते हैं।",
-    "en": "Colors may look dull on standard web monitors."
-   },
-   "related": [
-    "sRGB",
-    "Color profile",
-    "Color gamut",
-    "Rec. 709"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-6xcdwhhy",
-   "term": "Alpha channel",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "पारदर्शिता की जानकारी रखने वाला ग्रीक अक्षर अल्फा नाम का चैनल",
-    "en": "A channel named after the Greek letter alpha holding transparency information"
-   },
-   "field_meaning_en": "A channel that stores the transparency of an image.",
-   "effect": {
-    "hi": "यह बैकग्राउंड को पारदर्शी बनाकर लेयरिंग को आसान बनाता है।",
-    "en": "It makes layering easier by making the background transparent."
-   },
-   "effect_flow": [
-    {
-     "hi": "सॉफ़्टवेयर फाइल में अल्फा डेटा को पहचानता है।",
-     "en": "The software recognizes alpha data in the file."
-    },
-    {
-     "hi": "पारदर्शी हिस्से इमेज के अपारदर्शी हिस्से से अलग हो जाते हैं।",
-     "en": "Transparent areas separate from the opaque parts of the image."
-    },
-    {
-     "hi": "नीचे मौजूद वीडियो लेयर खाली हिस्सों से दिखाई देने लगती है।",
-     "en": "The video layer underneath becomes visible through the transparent areas."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग मोशन ग्राफिक्स और ओवरले टाइटल में किया जाता है।",
-    "en": "It is used in motion graphics and overlay titles."
-   },
-   "example": {
-    "hi": "एडिटर ने अल्फा चैनल वाले लोगो को वीडियो क्लिप के ऊपर रखा।",
-    "en": "The editor placed a logo with an alpha channel on top of the video clip."
-   },
-   "caution": {
-    "hi": "गलत एक्सपोर्ट फॉर्मेट चुनने पर पारदर्शिता गायब हो सकती है।",
-    "en": "Selecting the wrong export format can cause transparency to be lost."
-   },
-   "related": [
-    "Chroma key",
-    "Matte",
-    "Opacity",
-    "Blending mode"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-gzxrfk9d",
-   "term": "Anamorphic lens",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "इमेज का रूप बदलने वाला विशेष लेंस",
-    "en": "A special lens that transforms the shape of an image"
-   },
-   "field_meaning_en": "A lens that creates a wide image.",
-   "effect": {
-    "hi": "यह वाइडस्क्रीन लुक और खास लेंस फ्लेयर प्रदान करता है।",
-    "en": "It provides a widescreen look and distinctive lens flares."
-   },
-   "effect_flow": [
-    {
-     "hi": "लेंस चौड़े दृश्य को सेंसर पर क्षैतिज रूप से दबाकर कैप्चर करता है।",
-     "en": "The lens captures a wide scene by squeezing it horizontally onto the sensor."
-    },
-    {
-     "hi": "एडिटर एडिट फ़ाइल में फुटेज को अनस्वीज़ करता है।",
-     "en": "The editor unsqueezes the footage in the project file."
-    },
-    {
-     "hi": "चौड़ा सिनेमाई फ्रेम बिना क्रॉप किए तैयार होता है।",
-     "en": "A wide cinematic frame is produced without cropping."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग सिनेमा फिल्मों और बड़े बजट के विज्ञापनों में होता है।",
-    "en": "It is used in feature films and big-budget commercials."
-   },
-   "example": {
-    "hi": "डायरेक्टर ने सिनेमाई अनुभव के लिए एनामॉर्फ़िक लेन्स का उपयोग किया।",
-    "en": "The director used an anamorphic lens for a cinematic experience."
-   },
-   "caution": {
-    "hi": "संपादन के समय फुटेज को सही तरह से अनस्वीज़ करना आवश्यक है।",
-    "en": "It is necessary to properly unsqueeze the footage during editing."
-   },
-   "related": [
-    "Aspect ratio",
-    "Focal length",
-    "Cinematography",
-    "Field of view"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-jig9j8xa",
-   "term": "Aperture",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "रोशनी के गुजरने का छेद या रास्ता",
-    "en": "An opening or hole through which light passes"
-   },
-   "field_meaning_en": "The open size of a camera lens, controlling light.",
-   "effect": {
-    "hi": "यह एक्सपोज़र और डेप्थ ऑफ़ फ़ील्ड को प्रभावित करता है।",
-    "en": "It affects exposure and depth of field."
-   },
-   "effect_flow": [
-    {
-     "hi": "लेंस के अंदर की पत्तियाँ खुलती या बंद होती हैं।",
-     "en": "The blades inside the lens open or close."
-    },
-    {
-     "hi": "सेंसर तक पहुँचने वाले प्रकाश की मात्रा बदलती है।",
-     "en": "The amount of light reaching the sensor changes."
-    },
-    {
-     "hi": "इमेज की चमक और बैकग्राउंड का धुंधलापन तय होता है।",
-     "en": "The image brightness and background blur are determined."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग प्रकाश नियंत्रण और पोर्ट्रेट शूटिंग में किया जाता है।",
-    "en": "It is used in light control and portrait shooting."
-   },
-   "example": {
-    "hi": "फोटोग्राफर ने बैकग्राउंड ब्लर करने के लिए एपर्चर बढ़ा दिया।",
-    "en": "The photographer opened the aperture wide to blur the background."
-   },
-   "caution": {
-    "hi": "बहुत अधिक एपर्चर खोलने से फोकस का दायरा बहुत संकरा हो सकता है।",
-    "en": "Opening the aperture too wide can make the focus range very narrow."
-   },
-   "related": [
-    "Shutter speed",
-    "ISO",
-    "Depth of field",
-    "Exposure"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-hpfy4hq7",
-   "term": "Autofocus",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अपने आप ध्यान केंद्रित करना",
-    "en": "Focusing automatically"
-   },
-   "field_meaning_en": "Focusing automatically by the camera.",
-   "effect": {
-    "hi": "यह गतिशील विषयों पर शार्प फोकस बनाए रखता है।",
-    "en": "It maintains sharp focus on moving subjects."
-   },
-   "effect_flow": [
-    {
-     "hi": "कैमरा सेंसर विषय की दूरी का अनुमान लगाता है।",
-     "en": "The camera sensor estimates the distance to the subject."
-    },
-    {
-     "hi": "कैमरे की आंतरिक मोटर लेंस को सही स्थिति में ले जाती है।",
-     "en": "The camera's internal motor moves the lens to the correct position."
-    },
-    {
-     "hi": "विषय स्क्रीन पर स्पष्ट और शार्प दिखने लगता है।",
-     "en": "The subject appears clear and sharp on screen."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग व्लॉगिंग और लाइव इवेंट शूटिंग में होता है।",
-    "en": "It is used in vlogging and live event shooting."
-   },
-   "example": {
-    "hi": "व्लॉगर ने चलते समय चेहरा स्पष्ट रखने के लिए ऑटोफोकस इस्तेमाल किया।",
-    "en": "The vlogger used autofocus to keep the face clear while walking."
-   },
-   "caution": {
-    "hi": "कम रोशनी में यह सही विषय पर फोकस करने में संघर्ष कर सकता है।",
-    "en": "In low light, it may struggle to focus on the correct subject."
-   },
-   "related": [
-    "Manual focus",
-    "Focus pulling",
-    "Depth of field",
-    "Tracking focus"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-t32tzhfr",
-   "term": "Bird's-eye view",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "पक्षी की आंख का नजारा",
-    "en": "view from a bird's eye"
-   },
-   "field_meaning_en": "A wide angle shot taken from top to bottom.",
-   "effect": {
-    "hi": "दर्शक को पूरे दृश्य और स्थान का एक बड़ा अवलोकन मिलता है।",
-    "en": "The viewer gets a large overview of the entire scene and location."
-   },
-   "effect_flow": [
-    {
-     "hi": "कैमरे को विषय के ठीक ऊपर ऊंचाई पर रखा जाता है।",
-     "en": "The camera is placed high directly above the subject."
-    },
-    {
-     "hi": "शॉट नीचे की जमीन और वस्तुओं को कैप्चर करता है।",
-     "en": "The shot captures the ground and objects below."
-    },
-    {
-     "hi": "दर्शक को पूरे स्थान का विस्तृत खाका दिखाई देता है।",
-     "en": "The viewer sees a detailed layout of the entire location."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग लैंडस्केप, नक्शे की तरह लोकेशन दिखाने या एक्शन सीन का ओवरव्यू देने के लिए किया जाता है।",
-    "en": "It is used to show landscapes, map-like locations, or an overview of action scenes."
-   },
-   "example": {
-    "hi": "निर्देशक ने पूरे शहर का नजारा दिखाने के लिए बर्ड्स-आई व्यू का इस्तेमाल किया।",
-    "en": "The director used a bird's-eye view to show the view of the entire city."
-   },
-   "caution": {
-    "hi": "बिना किसी उद्देश्य के इसका अधिक उपयोग करने से दर्शक विषय से भावनात्मक रूप से कट सकते हैं।",
-    "en": "Overusing it without purpose can emotionally disconnect the viewer from the subject."
-   },
-   "related": [
-    "High angle shot",
-    "Wide shot",
-    "Drone shot"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-w587u5gk",
-   "term": "Blue screen",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "नीला पर्दा या स्क्रीन",
-    "en": "a blue screen or backdrop"
-   },
-   "field_meaning_en": "A technique to remove a blue background.",
-   "effect": {
-    "hi": "विषय के पीछे का नीला रंग कट जाता है और नया बैकग्राउंड जोड़ा जा सकता है।",
-    "en": "The blue color behind the subject is cut out and a new background can be added."
-   },
-   "effect_flow": [
-    {
-     "hi": "विषय को नीले बैकग्राउंड के सामने शूट किया जाता है।",
-     "en": "The subject is shot in front of a blue background."
-    },
-    {
-     "hi": "सॉफ्टवेयर नीले रंग के पिक्सेल को पहचान कर हटाता है।",
-     "en": "Software identifies and removes blue pixels."
-    },
-    {
-     "hi": "खाली जगह पर नया बैकग्राउंड फुटेज दिखाई देता है।",
-     "en": "New background footage appears in the empty space."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग फिल्म निर्माण और वीएफएक्स में काल्पनिक बैकग्राउंड जोड़ने के लिए किया जाता है।",
-    "en": "It is used in filmmaking and VFX to add fictional backgrounds."
-   },
-   "example": {
-    "hi": "अभिनेता ने ब्लू स्क्रीन के सामने काम किया ताकि बाद में अंतरिक्ष का दृश्य जोड़ा जा सके।",
-    "en": "The actor worked in front of a blue screen so a space scene could be added later."
-   },
-   "caution": {
-    "hi": "यदि विषय ने नीले रंग के कपड़े पहने हैं तो वे भी गायब हो जाएंगे।",
-    "en": "If the subject wears blue clothes, they will also disappear."
-   },
-   "related": [
-    "Green screen",
-    "Chroma key",
-    "Compositing",
-    "Matte"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-54gz9r9e",
-   "term": "Camera angle",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "कैमरे का कोण",
-    "en": "the angle of the camera"
-   },
-   "field_meaning_en": "The scene changes based on the position of the camera.",
-   "effect": {
-    "hi": "विषय का आकार, शक्ति और दर्शक का दृष्टिकोण बदल जाता है।",
-    "en": "The subject's size, power, and the viewer's perspective change."
-   },
-   "effect_flow": [
-    {
-     "hi": "संपादक या ऑपरेटर कैमरे का कोण चुनता है।",
-     "en": "The editor or operator chooses the camera angle."
-    },
-    {
-     "hi": "विषय फ्रेम में अलग स्थिति में दिखता है।",
-     "en": "The subject appears in a different position in the frame."
-    },
-    {
-     "hi": "दर्शक के मन में दृश्य के प्रति नई भावना पैदा होती है।",
-     "en": "A new emotion towards the scene is created in the viewer's mind."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग कहानी में पात्रों के शक्ति संतुलन और मूड को दर्शाने के लिए किया जाता है।",
-    "en": "It is used to show character power dynamics and mood in storytelling."
-   },
-   "example": {
-    "hi": "विलेन को शक्तिशाली दिखाने के लिए लो कैमरा एंगल का इस्तेमाल किया गया।",
-    "en": "A low camera angle was used to make the villain look powerful."
-   },
-   "caution": {
-    "hi": "गलत एंगल चुनने से शॉट का भावनात्मक अर्थ बदल सकता है।",
-    "en": "Choosing the wrong angle can change the emotional meaning of the shot."
-   },
-   "related": [
-    "Low angle shot",
-    "High angle shot",
-    "Eye level shot",
-    "Dutch angle"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-eqjc9ucw",
-   "term": "Camera shake",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "कैमरे का हिलना",
-    "en": "shaking of the camera"
-   },
-   "field_meaning_en": "Unstable shaking in the footage.",
-   "effect": {
-    "hi": "फुटेज में हलचल दिखाई देती है जिससे घबराहट या वास्तविकता का अहसास होता है।",
-    "en": "Movement appears in the footage, creating a sense of panic or realism."
-   },
-   "effect_flow": [
-    {
-     "hi": "शूटिंग के दौरान या एडिट में कैमरा हिलता है।",
-     "en": "The camera moves during shooting or in edit."
-    },
-    {
-     "hi": "फुटेज के फ्रेम लगातार अपनी जगह से विस्थापित होते हैं।",
-     "en": "The frames of the footage constantly shift position."
-    },
-    {
-     "hi": "दर्शक को दृश्य में अस्थिरता का अहसास होता है।",
-     "en": "The viewer feels instability in the scene."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग एक्शन दृश्यों, वृत्तचित्रों या भूकंप के प्रभावों में तनाव पैदा करने के लिए होता है।",
-    "en": "It is used in action scenes, documentaries, or earthquake effects to create tension."
-   },
-   "example": {
-    "hi": "भागने वाले दृश्य में यथार्थवाद जोड़ने के लिए एडिट में कैमरा शेक प्रभाव डाला गया।",
-    "en": "A camera shake effect was added in the edit to add realism to the chase scene."
-   },
-   "caution": {
-    "hi": "बहुत अधिक कैमरा शेक से दर्शक को चक्कर या आंखों में दर्द हो सकता है।",
-    "en": "Too much camera shake can cause dizziness or eye strain for the viewer."
-   },
-   "related": [
-    "Stabilization",
-    "Handheld shot",
-    "Warp Stabilizer",
-    "Motion blur"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-cstiz6dq",
-   "term": "Chroma key",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "रंग आधारित कुंजी या तकनीक",
-    "en": "color-based keying technique"
-   },
-   "field_meaning_en": "Makes green/blue background transparent.",
-   "effect": {
-    "hi": "एक विशिष्ट रंग पारदर्शी हो जाता है जिससे नीचे की परत दिखाई देने लगती है।",
-    "en": "A specific color becomes transparent, revealing the layer underneath."
-   },
-   "effect_flow": [
-    {
-     "hi": "संपादक फुटेज में से किसी एक विशिष्ट रंग को चुनता है।",
-     "en": "The editor selects a specific color from the footage."
-    },
-    {
-     "hi": "सॉफ्टवेयर उस रंग की रेंज को हटाकर मास्क बनाता है।",
-     "en": "The software removes that color range to create a mask."
-    },
-    {
-     "hi": "पारदर्शी भाग में नीचे वाली वीडियो लेयर दिखने लगती है।",
-     "en": "The bottom video layer becomes visible in the transparent area."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग समाचार प्रसारण, मौसम रिपोर्ट और फिल्मों के स्पेशल इफेक्ट्स में होता है।",
-    "en": "It is used in news broadcasts, weather reports, and movie special effects."
-   },
-   "example": {
-    "hi": "मौसम समाचार में क्रोमा की का उपयोग करके नक्शा दिखाया गया।",
-    "en": "A map was shown using chroma key in the weather news."
-   },
-   "caution": {
-    "hi": "बैकग्राउंड में खराब लाइटिंग से क्रोमा की साफ तरीके से काम नहीं करती।",
-    "en": "Poor lighting on the background prevents chroma key from working cleanly."
-   },
-   "related": [
-    "Green screen",
-    "Blue screen",
-    "Keying",
-    "Spill suppression",
-    "Matte"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-88qm98pe",
-   "term": "Clarity",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "स्पष्टता या साफ़ होने की स्थिति",
-    "en": "the state of being clear or easy to see"
-   },
-   "field_meaning_en": "Enhancing details by increasing the mid-tone contrast of an image.",
-   "effect": {
-    "hi": "तस्वीर की बनावट अधिक साफ और तीखी दिखाई देती है।",
-    "en": "The texture of the image appears clearer and sharper."
-   },
-   "effect_flow": [
-    {
-     "hi": "मिड-टोन कंट्रास्ट को बढ़ाया जाता है।",
-     "en": "Mid-tone contrast is increased."
-    },
-    {
-     "hi": "इमेज की बारीक बनावट उभरकर आती है।",
-     "en": "Fine texture of the image emerges."
-    },
-    {
-     "hi": "विजुअल विवरण अधिक स्पष्ट हो जाता है।",
-     "en": "Visual details become clearer."
-    }
-   ],
-   "usage": {
-    "hi": "रॉ फुटेज या धुंधली क्लिप्स में बारीक विवरण सुधारने के लिए उपयोग किया जाता है।",
-    "en": "Used to improve fine details in raw footage or blurry clips."
-   },
-   "example": {
-    "hi": "संपादक ने चेहरे की बनावट को उभारने के लिए क्लैरिटी बढ़ाई।",
-    "en": "The editor increased clarity to highlight the facial texture."
-   },
-   "caution": {
-    "hi": "इसे बहुत अधिक बढ़ाने से इमेज में अनचाहा शोर और अस्वाभाविक तीखापन आ सकता है।",
-    "en": "Increasing it too much can add unwanted noise and unnatural sharpness to the image."
-   },
-   "related": [
-    "Sharpness",
-    "Contrast",
-    "Color Grading",
-    "Midtone"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-6je8ut83",
-   "term": "Close-up",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "बहुत निकट से ली गई तस्वीर",
-    "en": "a photograph or shot taken from very near"
-   },
-   "field_meaning_en": "Showing a face or object from very close.",
-   "effect": {
-    "hi": "दर्शकों का ध्यान मुख्य विषय के भावों और बारीक विवरणों पर केंद्रित होता है।",
-    "en": "Audience attention focuses on the emotions and fine details of the main subject."
-   },
-   "effect_flow": [
-    {
-     "hi": "कैमरा फ्रेम विषय के निकट पहुंचता है।",
-     "en": "The camera frame gets close to the subject."
-    },
-    {
-     "hi": "पृष्ठभूमि के भटकाव वाले तत्व हट जाते हैं।",
-     "en": "Distracting background elements are eliminated."
-    },
-    {
-     "hi": "मुख्य विषय के भाव स्पष्ट दिखाई देते हैं।",
-     "en": "Emotions of the main subject become clearly visible."
-    }
-   ],
-   "usage": {
-    "hi": "भावात्मक दृश्यों या महत्वपूर्ण वस्तुओं पर जोर देने के लिए उपयोग किया जाता है।",
-    "en": "Used to emphasize emotional scenes or important objects."
-   },
-   "example": {
-    "hi": "निर्देशक ने अभिनेता के चेहरे के भाव दिखाने के लिए क्लोज-अप शॉट का उपयोग किया।",
-    "en": "The director used a close-up shot to show the actor's facial expression."
-   },
-   "caution": {
-    "hi": "इसका अत्यधिक उपयोग करने से दृश्य की जगह का संदर्भ खो सकता है।",
-    "en": "Overusing it can lose the spatial context of the scene."
-   },
-   "related": [
-    "Medium Shot",
-    "Extreme Close-up",
-    "Establishing Shot",
-    "Framing"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-93hq73hm",
-   "term": "Continuity editing",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "दृश्य में निरंतरता बनाए रखने वाली संपादन प्रक्रिया",
-    "en": "editing process that maintains continuity in scenes"
-   },
-   "field_meaning_en": "Editing of remaining continuous in a scene.",
-   "effect": {
-    "hi": "शॉट्स के बीच का कट दर्शकों को महसूस नहीं होता और दृश्य स्वाभाविक लगता है।",
-    "en": "The cut between shots is not felt by the audience and the scene feels natural."
-   },
-   "effect_flow": [
-    {
-     "hi": "शॉट्स में वस्तुओं और पात्रों की स्थिति मिलाई जाती है।",
-     "en": "Positions of objects and characters are matched across shots."
-    },
-    {
-     "hi": "क्रियाओं का क्रम एक शॉट से दूसरे में निर्बाध बहता है।",
-     "en": "Sequence of actions flows seamlessly from one shot to another."
-    },
-    {
-     "hi": "दृश्य का प्रवाह बिना किसी बाधा के बना रहता है।",
-     "en": "The flow of the scene remains undisturbed."
-    }
-   ],
-   "usage": {
-    "hi": "फिक्शन फिल्मों और नाटकों में स्वाभाविक समय और स्थान का अहसास देने के लिए इस्तेमाल होता है।",
-    "en": "Used in fiction films and dramas to give a natural sense of time and space."
-   },
-   "example": {
-    "hi": "संपादक ने कंटिन्यूटी एडिटिंग का ध्यान रखकर दोनों शॉट में हाथ की स्थिति समान रखी।",
-    "en": "The editor kept the hand position same in both shots by taking care of continuity editing."
-   },
-   "caution": {
-    "hi": "छोटे बेमेल विवरणों पर ध्यान न देने से दृश्य में निरंतरता टूट जाती है।",
-    "en": "Failing to notice minor mismatched details breaks the continuity of the scene."
-   },
-   "related": [
-    "Jump Cut",
-    "Match Cut",
-    "180-Degree Rule",
-    "Eyeline Match"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-5vbvspre",
-   "term": "Crane shot",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "क्रेन मशीन द्वारा लिया गया शॉट",
-    "en": "a shot taken using a mechanical crane"
-   },
-   "field_meaning_en": "A moving shot taken from above using a crane.",
-   "effect": {
-    "hi": "दृश्य में भव्यता और बड़े पैमाने का अहसास होता है।",
-    "en": "It creates a sense of grandeur and large scale in the scene."
-   },
-   "effect_flow": [
-    {
-     "hi": "कैमरे को क्रेन के आर्म पर लगाया जाता है।",
-     "en": "The camera is mounted on a crane arm."
-    },
-    {
-     "hi": "क्रेन कैमरे को ऊंचाई पर ले जाकर गति देती है।",
-     "en": "The crane moves the camera dynamically to a height."
-    },
-    {
-     "hi": "ऊपर से व्यापक दृश्य रिकॉर्ड होता है।",
-     "en": "A broad view is recorded from above."
-    }
-   ],
-   "usage": {
-    "hi": "फिल्मों की शुरुआत, अंत या बड़े पैमाने वाले गानों के दृश्यों में किया जाता है।",
-    "en": "Used in opening or closing scenes of movies, or in large-scale musical sequences."
-   },
-   "example": {
-    "hi": "फिल्म के अंतिम दृश्य में क्रेन शॉट का प्रयोग करके पूरी भीड़ को ऊपर से दिखाया गया।",
-    "en": "In the final scene of the film, a crane shot was used to show the entire crowd from above."
-   },
-   "caution": {
-    "hi": "गति बहुत तेज़ या झटकेदार होने पर दर्शक सहज महसूस नहीं करते।",
-    "en": "If the movement is too fast or jerky, the audience feels uncomfortable."
-   },
-   "related": [
-    "Dolly Shot",
-    "Tracking Shot",
-    "Aerial Shot",
-    "Panning"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-a32tctcu",
-   "term": "Cross-cutting",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "दो दृश्यों के बीच आर-पार कटिंग करना",
-    "en": "cutting back and forth across two scenes"
-   },
-   "field_meaning_en": "Showing different scenes alternately.",
-   "effect": {
-    "hi": "दो अलग-अलग स्थानों पर हो रही घटनाओं में संबंध और तनाव बनता है।",
-    "en": "A connection and tension is built between events happening at two different places."
-   },
-   "effect_flow": [
-    {
-     "hi": "पहला दृश्य दिखाया जाता है।",
-     "en": "The first scene is shown."
-    },
-    {
-     "hi": "तुरंत दूसरे स्थान के दृश्य पर कट किया जाता है।",
-     "en": "It immediately cuts to the scene at the second location."
-    },
-    {
-     "hi": "दोनों दृश्यों के बीच बार-बार स्विच किया जाता है।",
-     "en": "It repeatedly switches back and forth between both scenes."
-    }
-   ],
-   "usage": {
-    "hi": "सस्पेंस, पीछा करने वाले दृश्यों या एक ही समय पर होने वाली घटनाओं को दिखाने में किया जाता है।",
-    "en": "Used in suspense, chase scenes, or to depict events happening simultaneously."
-   },
-   "example": {
-    "hi": "संपादक ने क्रॉस-कटिंग के ज़रिए पुलिस की गाड़ी और चोर के भागने को एक साथ दिखाया।",
-    "en": "The editor showed the police car and the thief fleeing simultaneously using cross-cutting."
-   },
-   "caution": {
-    "hi": "बहुत जल्दी-जल्दी दृश्य बदलने से दर्शक भ्रमित हो सकते हैं।",
-    "en": "Switching scenes too rapidly can confuse the audience."
-   },
-   "related": [
-    "Parallel Editing",
-    "Cutaway",
-    "Intercut",
-    "Montage"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
