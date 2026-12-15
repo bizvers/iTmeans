@@ -1,0 +1,245 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-jp8fxnjp",
+   "term": "Data engineering",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "जानकारी की इंजीनियरिंग",
+    "en": "engineering of information"
+   },
+   "field_meaning_en": "This is the field of preparing data pipelines and storage.",
+   "effect": {
+    "hi": "सिस्टम्स को प्रोसेसिंग और एनालिसिस के लिए साफ और स्ट्रक्चर्ड डेटा मिलता है।",
+    "en": "Systems receive clean and structured data for processing and analysis."
+   },
+   "effect_flow": [
+    {
+     "hi": "रॉ डेटा को विभिन्न स्रोतों से कलेक्ट किया जाता है।",
+     "en": "Raw data is collected from various sources."
+    },
+    {
+     "hi": "डेटा को ट्रांसफॉर्म और फिल्टर किया जाता है।",
+     "en": "Data is transformed and filtered."
+    },
+    {
+     "hi": "क्लीन डेटा को डेटाबेस में लोड किया जाता है।",
+     "en": "Clean data is loaded into the database."
+    }
+   ],
+   "usage": {
+    "hi": "बड़े ऐप्स में डेटा पाइपलाइन और एनालिटिक्स सिस्टम बनाने के लिए उपयोग होता है।",
+    "en": "Used to build data pipelines and analytics systems in large applications."
+   },
+   "example": {
+    "hi": "इंजीनियर्स ने यूजर एक्टिविटी ट्रैक करने के लिए एक डेटा पाइपलाइन बनाई।",
+    "en": "Engineers built a data pipeline to track user activity."
+   },
+   "caution": {
+    "hi": "डेटा वैलिडेशन सही से न करने पर गलत रिपोर्ट बन सकती है।",
+    "en": "Failing to validate data properly can lead to incorrect reports."
+   },
+   "related": [
+    "ETL",
+    "Data pipeline",
+    "Data warehouse",
+    "Database indexing"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-fk7tjif3",
+   "term": "Data format",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "जानकारी का प्रारूप",
+    "en": "format of information"
+   },
+   "field_meaning_en": "This specifies the structure and encoding rules of data.",
+   "effect": {
+    "hi": "विभिन्न सिस्टम्स एक-दूसरे के डेटा को आसानी से समझ और प्रोसेस कर पाते हैं।",
+    "en": "Different systems can easily understand and process each other's data."
+   },
+   "effect_flow": [
+    {
+     "hi": "सोर्स सिस्टम डेटा को एक तय फॉर्मेट में बदलता है।",
+     "en": "Source system converts data into a defined format."
+    },
+    {
+     "hi": "फॉर्मेटेड डेटा नेटवर्क के जरिए ट्रांसफर होता है।",
+     "en": "Formatted data travels across the network."
+    },
+    {
+     "hi": "रिसीविंग सिस्टम डेटा को रीडेबल ऑब्जेक्ट में पार्स करता है।",
+     "en": "Receiving system parses data into a readable object."
+    }
+   ],
+   "usage": {
+    "hi": "API रिस्पॉन्स और कॉन्फ़िगरेशन फाइलों में डेटा स्ट्रक्चर करने के लिए इस्तेमाल होता है।",
+    "en": "Used for structuring data in API responses and configuration files."
+   },
+   "example": {
+    "hi": "API ने यूजर डेटा भेजने के लिए JSON डेटा फॉर्मेट का उपयोग किया।",
+    "en": "The API used the JSON data format to send user data."
+   },
+   "caution": {
+    "hi": "गलत डेटा फॉर्मेट का इस्तेमाल करने से पार्सिंग एरर आ सकती है।",
+    "en": "Using an incorrect data format can result in parsing errors."
+   },
+   "related": [
+    "JSON",
+    "XML",
+    "MIME type",
+    "Serialization"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-mdw2h4sj",
+   "term": "Data interchange",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "जानकारी का आपस में बदलाव",
+    "en": "mutual exchange of information"
+   },
+   "field_meaning_en": "Exchange of data between systems.",
+   "effect": {
+    "hi": "विभिन्न सॉफ्टवेयर प्लेटफॉर्म बिना सीधे जुड़े एक-दूसरे से कम्युनिकेट कर पाते हैं।",
+    "en": "Different software platforms communicate with each other without direct coupling."
+   },
+   "effect_flow": [
+    {
+     "hi": "सेंडर डेटा को स्टैण्डर्ड फॉर्मेट में एनकोड करता है।",
+     "en": "Sender encodes data into a standard format."
+    },
+    {
+     "hi": "डेटा को नेटवर्क प्रोटोकॉल के जरिए भेजा जाता है।",
+     "en": "Data is sent via a network protocol."
+    },
+    {
+     "hi": "रिसीवर डेटा को डीकोड करके उपयोग करता है।",
+     "en": "Receiver decodes and uses the data."
+    }
+   ],
+   "usage": {
+    "hi": "क्लाइंट और सर्वर के बीच API संचार में उपयोग किया जाता है।",
+    "en": "Used in API communication between client and server."
+   },
+   "example": {
+    "hi": "पेमेंट गेटवे और शॉपिंग वेबसाइट के बीच डेटा इंटरचेंज हुआ।",
+    "en": "Data interchange occurred between the payment gateway and the shopping website."
+   },
+   "caution": {
+    "hi": "अनसिक्योर चैनल पर डेटा इंटरचेंज करने से डेटा लीक हो सकता है।",
+    "en": "Exchanging data over an insecure channel can cause data leaks."
+   },
+   "related": [
+    "JSON",
+    "REST API",
+    "Payload",
+    "HTTP request"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-hj6yywdy",
+   "term": "Data transfer object",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "जानकारी ट्रांसफर करने वाली वस्तु",
+    "en": "object for transferring information"
+   },
+   "field_meaning_en": "Packet for sending data between APIs.",
+   "effect": {
+    "hi": "नेटवर्क कॉल की संख्या कम होती है और जरूरी डेटा ही ट्रांसफर होता है।",
+    "en": "Reduces the number of network calls and transfers only necessary data."
+   },
+   "effect_flow": [
+    {
+     "hi": "क्लाइंट आवश्यक फ़ील्ड्स चुनकर DTO बनाता है।",
+     "en": "Client builds DTO by selecting necessary fields."
+    },
+    {
+     "hi": "DTO को नेटवर्क के माध्यम से API सर्वर पर भेजा जाता है।",
+     "en": "DTO is sent to the API server over the network."
+    },
+    {
+     "hi": "सर्वर DTO से डेटा निकालकर बिज़नेस लॉजिक में इस्तेमाल करता है।",
+     "en": "Server extracts data from DTO and uses it in business logic."
+    }
+   ],
+   "usage": {
+    "hi": "क्लाइंट और सर्वर के बीच डेटा आसानी से ट्रांसफर करने के लिए उपयोग किया जाता है।",
+    "en": "Used for transferring data efficiently between client and server."
+   },
+   "example": {
+    "hi": "डेवलपर ने यूजर रजिस्ट्रेशन फॉर्म के लिए एक DTO बनाया।",
+    "en": "The developer created a DTO for the user registration form."
+   },
+   "caution": {
+    "hi": "DTO में सेंसिटिव डेटा शामिल करने से सिक्योरिटी रिस्क बढ़ सकता है।",
+    "en": "Including sensitive data in a DTO can increase security risks."
+   },
+   "related": [
+    "Payload",
+    "Serialization",
+    "REST API",
+    "API endpoint"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-zxcdtp2s",
+   "term": "Database indexing",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "डेटाबेस की सूची तैयार करना",
+    "en": "creating an index for a database"
+   },
+   "field_meaning_en": "A technique to increase database query speed.",
+   "effect": {
+    "hi": "डेटाबेस टेबल में सर्च ऑपरेशन बहुत तेज़ हो जाते हैं।",
+    "en": "Search operations in database tables become much faster."
+   },
+   "effect_flow": [
+    {
+     "hi": "कॉलम पर इंडेक्स तैयार किया जाता है।",
+     "en": "An index is created on a column."
+    },
+    {
+     "hi": "डेटाबेस पूरी टेबल स्कैन करने के बजाय इंडेक्स चेक करता है।",
+     "en": "Database checks the index instead of scanning the full table."
+    },
+    {
+     "hi": "मांगा गया डेटा तुरंत खोजकर रिट्रीव किया जाता है।",
+     "en": "Requested data is instantly found and retrieved."
+    }
+   ],
+   "usage": {
+    "hi": "बड़े डेटाबेस में फ्रीक्वेंटली सर्च किए जाने वाले कॉलम पर इस्तेमाल होता है।",
+    "en": "Used on frequently searched columns in large databases."
+   },
+   "example": {
+    "hi": "यूजर सर्च स्पीड बढ़ाने के लिए ईमेल फ़ील्ड पर इंडेक्सिंग की गई।",
+    "en": "Indexing was added to the email field to speed up user searches."
+   },
+   "caution": {
+    "hi": "बहुत ज्यादा इंडेक्स बनाने से राइट ऑपरेशन्स धीमे हो सकते हैं।",
+    "en": "Creating too many indexes can slow down write operations."
+   },
+   "related": [
+    "Query optimization",
+    "Primary key",
+    "SQL",
+    "Database schema"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
