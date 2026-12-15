@@ -2,56 +2,6 @@
   "keepFailed": false,
   "entries": [
     {
-      "id": "w-rw4y8sqv",
-      "term": "A* search algorithm",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "ए स्टार खोज विधि",
-        "en": "A star search procedure"
-      },
-      "field_meaning_en": "A search technique to find the shortest path.",
-      "effect": {
-        "hi": "यह नेविगेशन प्रणालियों में सबसे छोटा और कुशल रास्ता खोजता है।",
-        "en": "It finds the shortest and most efficient path in navigation systems."
-      },
-      "effect_flow": [
-        {
-          "hi": "शुरुआती बिंदु से नोड्स की दूरी और अनुमानित लागत की गणना की जाती है।",
-          "en": "Distance and estimated cost from the start node are calculated."
-        },
-        {
-          "hi": "सबसे कम कुल लागत वाले रास्ते का चयन किया जाता है।",
-          "en": "The path with the lowest total cost is selected."
-        },
-        {
-          "hi": "लक्ष्य नोड तक पहुंचने वाला सबसे छोटा मार्ग मिल जाता है।",
-          "en": "The shortest route reaching the target node is found."
-        }
-      ],
-      "usage": {
-        "hi": "यह वीडियो गेम में कैरेक्टर की मूवमेंट और जीपीएस मैप्स में इस्तेमाल होता है।",
-        "en": "It is used in video game character movement and GPS maps."
-      },
-      "example": {
-        "hi": "गूगल मैप्स दो शहरों के बीच सबसे छोटा रास्ता दिखाने के लिए A* search algorithm का उपयोग करता है।",
-        "en": "Google Maps uses the A* search algorithm to show the shortest route between two cities."
-      },
-      "caution": {
-        "hi": "यदि ह्यूरिस्टिक फ़ंक्शन सही नहीं है, तो यह एल्गोरिदम धीमा हो सकता है।",
-        "en": "If the heuristic function is not accurate, the algorithm can become slow."
-      },
-      "related": [
-        "Dijkstra's algorithm",
-        "Heuristic search",
-        "Breadth-first search"
-      ],
-      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "a checker gave no verdict; waits for a later run"
-      ]
-    },
-    {
       "id": "w-rczjgfim",
       "term": "AdaGrad",
       "level": "advanced",
@@ -98,57 +48,7 @@
       ],
       "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
       "_objections": [
-        "a checker gave no verdict; waits for a later run"
-      ]
-    },
-    {
-      "id": "w-api38ena",
-      "term": "Approximate Bayesian computation",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "अनुमानित बेजियन गणना",
-        "en": "approximate Bayesian calculation"
-      },
-      "field_meaning_en": "This is a likelihood-free inference method.",
-      "effect": {
-        "hi": "यह जटिल मॉडल में बिना सटीक संभावना गणना के पैरामीटर का अनुमान लगाने में मदद करता है।",
-        "en": "It helps estimate parameters in complex models without exact likelihood calculations."
-      },
-      "effect_flow": [
-        {
-          "hi": "मॉडल से सिम्युलेटेड डेटा तैयार किया जाता है।",
-          "en": "Simulated data is generated from the model."
-        },
-        {
-          "hi": "सच्चे डेटा और सिम्युलेटेड डेटा की तुलना की जाती है।",
-          "en": "True data and simulated data are compared."
-        },
-        {
-          "hi": "निकटतम मानों को स्वीकार करके अनुमान प्राप्त किया जाता है।",
-          "en": "An estimate is obtained by accepting the closest values."
-        }
-      ],
-      "usage": {
-        "hi": "यह जेनेटिक्स और इकोलॉजी में जटिल मॉडल का विश्लेषण करने के लिए इस्तेमाल होता है।",
-        "en": "It is used in genetics and ecology to analyze complex models."
-      },
-      "example": {
-        "hi": "शोधकर्ता आबादी के इतिहास का विश्लेषण करने के लिए Approximate Bayesian computation का उपयोग करते हैं।",
-        "en": "Researchers use Approximate Bayesian computation to analyze population history."
-      },
-      "caution": {
-        "hi": "गलत समरी स्टेटिस्टिक्स चुनने से खराब अनुमान मिल सकते हैं।",
-        "en": "Choosing incorrect summary statistics can lead to poor estimates."
-      },
-      "related": [
-        "Bayesian inference",
-        "Markov chain Monte Carlo",
-        "Likelihood function"
-      ],
-      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "a checker gave no verdict; waits for a later run"
+        "no checker available now"
       ]
     },
     {
@@ -198,7 +98,7 @@
       ],
       "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
       "_objections": [
-        "a checker gave no verdict; waits for a later run"
+        "no checker available now"
       ]
     }
   ]
