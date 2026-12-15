@@ -1,0 +1,149 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-gihkxv33",
+   "term": "Acceptance criteria",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्वीकृति के मापदंड",
+    "en": "criteria for acceptance"
+   },
+   "field_meaning_en": "Acceptance criteria is a standard for software.",
+   "effect": {
+    "hi": "इससे developer और client के बीच अपेक्षाएं स्पष्ट होती हैं।",
+    "en": "This clarifies expectations between the developer and the client."
+   },
+   "effect_flow": [
+    {
+     "hi": "टीम आवश्यकताएं तय करती है।",
+     "en": "The team defines requirements."
+    },
+    {
+     "hi": "मापदंड लिखे जाते हैं।",
+     "en": "Criteria are written down."
+    },
+    {
+     "hi": "विकास सही दिशा में होता है।",
+     "en": "Development moves in the right direction."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग User Stories को परिभाषित करते समय किया जाता है।",
+    "en": "It is used while defining User Stories."
+   },
+   "example": {
+    "hi": "लॉगिन फ़ॉर्म के लिए एक शर्त है कि पासवर्ड आठ अक्षरों का होना चाहिए।",
+    "en": "For a login form, a condition is that the password must be eight characters long."
+   },
+   "caution": {
+    "hi": "अस्पष्ट या अधूरे मापदंड लिखने से गलत फीचर बन सकता है।",
+    "en": "Writing vague or incomplete criteria can lead to building the wrong feature."
+   },
+   "related": [
+    "Acceptance testing",
+    "User story",
+    "Unit testing",
+    "Integration testing"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-6caxgxpz",
+   "term": "Acceptance testing",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्वीकृति की जांच",
+    "en": "testing for acceptance"
+   },
+   "field_meaning_en": "It checks whether software requirements are fulfilled or not.",
+   "effect": {
+    "hi": "यह सुनिश्चित करता है कि उत्पाद अंतिम उपयोगकर्ता के लिए तैयार है।",
+    "en": "It ensures that the product is ready for the end user."
+   },
+   "effect_flow": [
+    {
+     "hi": "परीक्षण के मामले तैयार किए जाते हैं।",
+     "en": "Test cases are prepared."
+    },
+    {
+     "hi": "सिस्टम को आवश्यकताओं के खिलाफ जांचा जाता है।",
+     "en": "The system is tested against requirements."
+    },
+    {
+     "hi": "उत्पाद को मंज़ूरी मिलती है।",
+     "en": "The product gets approval."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग सॉफ्टवेयर डिलीवरी से ठीक पहले किया जाता है।",
+    "en": "It is used just before software delivery."
+   },
+   "example": {
+    "hi": "ग्राहक ने नए ई-कॉमर्स पोर्टल को लाइव करने से पहले उसकी जांच की।",
+    "en": "The client tested the new e-commerce portal before making it live."
+   },
+   "caution": {
+    "hi": "वास्तविक उपयोगकर्ता परिदृश्यों को अनदेखा करने से गलत परिणाम मिल सकते हैं।",
+    "en": "Ignoring real user scenarios can lead to incorrect results."
+   },
+   "related": [
+    "Acceptance criteria",
+    "Regression testing",
+    "System testing",
+    "User acceptance testing"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-kk57qr3i",
+   "term": "Agile testing",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "फूर्तीली या लचीली जांच",
+    "en": "nimble or flexible testing"
+   },
+   "field_meaning_en": "Software testing in an Agile process.",
+   "effect": {
+    "hi": "इससे बग्स की पहचान शुरुआत में ही हो जाती है।",
+    "en": "This leads to early identification of bugs."
+   },
+   "effect_flow": [
+    {
+     "hi": "प्रत्येक स्प्रिंट में कोड लिखा जाता है।",
+     "en": "Code is written in every sprint."
+    },
+    {
+     "hi": "परीक्षण साथ-साथ चलता है।",
+     "en": "Testing happens continuously alongside."
+    },
+    {
+     "hi": "फीडबैक तुरंत मिलता है।",
+     "en": "Feedback is received immediately."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग continuous integration और iterative development वातावरण में किया जाता है।",
+    "en": "It is used in continuous integration and iterative development environments."
+   },
+   "example": {
+    "hi": "टीम ने हर दो सप्ताह के चक्र में नए कोड की तुरंत जांच की।",
+    "en": "The team tested new code immediately in every two-week cycle."
+   },
+   "caution": {
+    "hi": "परीक्षण दस्तावेज़ीकरण को पूरी तरह छोड़ देने से बाद में समस्या आ सकती है।",
+    "en": "Skipping test documentation completely can cause problems later."
+   },
+   "related": [
+    "Continuous integration",
+    "Scrum",
+    "Unit testing",
+    "Test-driven development"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
