@@ -1313,3 +1313,64 @@
 {"t":"2026-12-15T10:22:38.520Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Persuasive technology"}
 {"t":"2026-12-15T10:22:38.520Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"ui-ux","term":"Pointer (user interface)"}
 {"t":"2026-12-15T10:49:52.017Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-15T10:50:00.969Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T10:54:00.971Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-15T10:54:00.971Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T10:54:37.535Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-15T10:54:57.751Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T10:54:57.751Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-15T10:55:17.890Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T10:55:17.890Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T10:55:25.892Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T10:55:33.892Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T10:55:34.480Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":3,"refused":0}
+{"t":"2026-12-15T10:55:34.480Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":0}
+{"t":"2026-12-15T10:55:34.480Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":3,"refused":0}
+{"t":"2026-12-15T10:55:35.469Z","kind":"expand","domain":"photo-editing","subtopic":"retouching","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adjustment layer"}
+{"t":"2026-12-15T10:55:36.372Z","kind":"expand","domain":"photo-editing","subtopic":"retouching","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Airbrush"}
+{"t":"2026-12-15T10:55:37.243Z","kind":"expand","domain":"photo-editing","subtopic":"retouching","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Airbrushing"}
+{"t":"2026-12-15T10:55:37.577Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T10:56:46.504Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T10:56:50.411Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-15T10:56:50.411Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":0,"refused":2}
+{"t":"2026-12-15T10:56:50.411Z","kind":"expand","domain":"photo-editing","subtopic":"sharpening","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adaptive filter","reason":"Term is not a sharpening tool; it belongs to noise‑reduction rather than the Sharpening subtopic."}
+{"t":"2026-12-15T10:56:50.411Z","kind":"expand","domain":"photo-editing","subtopic":"sharpening","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Canny edge detector","reason":"Term is an edge‑detection algorithm, not a sharpening technique; it does not belong to the Sharpening subtopic."}
+{"t":"2026-12-15T10:56:51.678Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-15T10:57:06.413Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T10:57:26.533Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T10:57:26.533Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-15T10:57:46.774Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T10:57:46.774Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-15T10:58:06.924Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T10:58:26.537Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T10:58:46.654Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T10:58:46.774Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-15T10:59:06.949Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T10:59:06.949Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Adobe RGB","reason":"no checker available now"}
+{"t":"2026-12-15T10:59:06.949Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Alpha channel","reason":"no checker available now"}
+{"t":"2026-12-15T10:59:06.949Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Anamorphic lens","reason":"no checker available now"}
+{"t":"2026-12-15T10:59:06.949Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Aperture","reason":"no checker available now"}
+{"t":"2026-12-15T10:59:06.949Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Autofocus","reason":"no checker available now"}
+{"t":"2026-12-15T10:59:08.210Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T11:00:24.053Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T11:00:44.182Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T11:00:44.182Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-15T11:01:04.344Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T11:01:04.344Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-15T11:01:24.611Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T11:01:44.194Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T11:02:04.321Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T11:02:04.345Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-15T11:02:24.476Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-15T11:02:24.476Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Bird's-eye view","reason":"no checker available now"}
+{"t":"2026-12-15T11:02:24.476Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Blue screen","reason":"no checker available now"}
+{"t":"2026-12-15T11:02:24.476Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Camera angle","reason":"no checker available now"}
+{"t":"2026-12-15T11:02:24.476Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Camera shake","reason":"no checker available now"}
+{"t":"2026-12-15T11:02:24.476Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Chroma key","reason":"no checker available now"}
+{"t":"2026-12-15T11:02:25.721Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T11:03:59.202Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Clarity","reason":"no checker available now"}
+{"t":"2026-12-15T11:03:59.203Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Close-up","reason":"no checker available now"}
+{"t":"2026-12-15T11:03:59.203Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Continuity editing","reason":"no checker available now"}
+{"t":"2026-12-15T11:03:59.203Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Crane shot","reason":"no checker available now"}
+{"t":"2026-12-15T11:03:59.203Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Cross-cutting","reason":"no checker available now"}
+{"t":"2026-12-15T11:04:00.466Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
