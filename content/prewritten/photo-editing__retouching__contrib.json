@@ -1,245 +1,158 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-3qfxg3es",
-   "term": "Acutance",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "धारदार या स्पष्ट होने की स्थिति",
-    "en": "the quality of being sharp or clear"
-   },
-   "field_meaning_en": "Clarity of contrast at the edges of an image.",
-   "effect": {
-    "hi": "इमेज के किनारे अधिक स्पष्ट और तीखे दिखाई देते हैं।",
-    "en": "The edges of the image appear clearer and sharper."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "इमेज के किनारों पर पिक्सल की पहचान की जाती है।",
-     "en": "Pixels at the edges of the image are identified."
+      "id": "w-4tadt8zw",
+      "term": "Adjustment layer",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बदलाव या समायोजन करने वाली परत",
+        "en": "a layer that makes adjustments"
+      },
+      "field_meaning_en": "A layer to make changes without altering the original image.",
+      "effect": {
+        "hi": "मूल इमेज के पिक्सल सुरक्षित रहते हैं और बदलाव अलग से लागू होते हैं।",
+        "en": "Original image pixels remain safe and changes are applied separately."
+      },
+      "effect_flow": [
+        {
+          "hi": "इमेज के ऊपर एक नई एडजस्टमेंट लेयर जोड़ी जाती है।",
+          "en": "A new adjustment layer is added above the image."
+        },
+        {
+          "hi": "कलर या ब्राइटनेस के बदलाव उस लेयर पर सेट किए जाते हैं।",
+          "en": "Color or brightness changes are set on that layer."
+        },
+        {
+          "hi": "नीचे मौजूद मूल फोटो पर नॉन-डिस्ट्रक्टिव इफेक्ट दिखाई देता है।",
+          "en": "A non-destructive effect appears on the underlying original photo."
+        }
+      ],
+      "usage": {
+        "hi": "कलर करेक्शन और टोनल एडजस्टमेंट के समय इसका उपयोग होता है।",
+        "en": "It is used during color correction and tonal adjustments."
+      },
+      "example": {
+        "hi": "एडिटर ने फोटो की ब्राइटनेस बदलने के लिए Adjustment layer का इस्तेमाल किया।",
+        "en": "The editor used an adjustment layer to change the brightness of the photo."
+      },
+      "caution": {
+        "hi": "बहुत सारी लेयर्स बनाने से फाइल का साइज काफी बड़ा हो सकता है।",
+        "en": "Creating too many layers can make the file size very large."
+      },
+      "related": [
+        "Layer Mask",
+        "Non-destructive Editing",
+        "Blending Mode",
+        "Curves"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
     },
     {
-     "hi": "किनारों के दोनों तरफ कंट्रास्ट बढ़ाया जाता है।",
-     "en": "Contrast is increased on both sides of the edges."
+      "id": "w-k32ra2fs",
+      "term": "Airbrush",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "हवा से रंग छिड़कने वाला ब्रश",
+        "en": "a brush that sprays color using air"
+      },
+      "field_meaning_en": "A digital tool that gives a soft and smooth effect.",
+      "effect": {
+        "hi": "हार्ड किनारों के बिना रंग और शेडिंग का हल्का फैलाव बनता है।",
+        "en": "A soft spread of color and shading is created without hard edges."
+      },
+      "effect_flow": [
+        {
+          "hi": "एयरब्रश टूल चुनकर उसकी फ्लो और सॉफ्टनेस सेट की जाती है।",
+          "en": "The airbrush tool is selected and its flow and softness are set."
+        },
+        {
+          "hi": "कैनवास पर क्लिक करके ब्रश को धीरे-धीरे घुमाया जाता है।",
+          "en": "The brush is moved slowly across the canvas by clicking."
+        },
+        {
+          "hi": "इमेज पर स्मूथ और धुंधला रंग धीरे-धीरे जमने लगता है।",
+          "en": "Smooth and soft color gradually builds up on the image."
+        }
+      ],
+      "usage": {
+        "hi": "पोर्ट्रेट रिटचिंग में स्किन को सॉफ्ट बनाने के लिए इस्तेमाल होता है।",
+        "en": "It is used in portrait retouching to soften the skin."
+      },
+      "example": {
+        "hi": "चित्रकार ने डिजिटल पेंटिंग में शैडो को स्मूथ करने के लिए Airbrush का उपयोग किया।",
+        "en": "The artist used an airbrush to smooth out shadows in the digital painting."
+      },
+      "caution": {
+        "hi": "अत्यधिक उपयोग से इमेज की प्राकृतिक डिटेल और टेक्सचर गायब हो सकती है।",
+        "en": "Overuse can erase the natural detail and texture of the image."
+      },
+      "related": [
+        "Airbrushing",
+        "Brush Tool",
+        "Feathering",
+        "Opacity"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
     },
     {
-     "hi": "सब्जेक्ट का शेप अधिक शार्प दिखने लगता है।",
-     "en": "The shape of the subject looks sharper."
+      "id": "w-pbhr2xvw",
+      "term": "Airbrushing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एयरब्रश से स्मूथ करने की प्रक्रिया",
+        "en": "the process of smoothing with an airbrush"
+      },
+      "field_meaning_en": "A digital retouching technique to make skin smooth.",
+      "effect": {
+        "hi": "त्वचा के दाग-धब्बे छिप जाते हैं और स्किन बेदाग दिखती है।",
+        "en": "Skin blemishes are hidden and the skin looks flawless."
+      },
+      "effect_flow": [
+        {
+          "hi": "चेहरे के दाग-धब्बे और असमान टोन वाले हिस्से चुने जाते हैं।",
+          "en": "Skin blemishes and uneven tone areas are selected."
+        },
+        {
+          "hi": "डिजिटल ब्रश से स्किन टोन का हल्का रंग मिलाया जाता है।",
+          "en": "Soft color of skin tone is blended using a digital brush."
+        },
+        {
+          "hi": "त्वचा की सतह एकसमान और स्मूथ बन जाती है।",
+          "en": "The skin surface becomes uniform and smooth."
+        }
+      ],
+      "usage": {
+        "hi": "फैशन और ब्यूटी मैगजीन की तस्वीरों को रिटच करने में इसका उपयोग होता है।",
+        "en": "It is used in retouching photos for fashion and beauty magazines."
+      },
+      "example": {
+        "hi": "मॉडल के चेहरे की झुर्रियां मिटाने के लिए Airbrushing की गई।",
+        "en": "Airbrushing was done to remove wrinkles from the model's face."
+      },
+      "caution": {
+        "hi": "ज्यादा Airbrushing करने से चेहरा अवास्तविक और प्लास्टिक जैसा दिखने लगता है।",
+        "en": "Too much airbrushing makes the face look unrealistically fake like plastic."
+      },
+      "related": [
+        "Airbrush",
+        "Skin Retouching",
+        "Frequency Separation",
+        "Smoothing"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "फोटो को शार्प और साफ दिखाने के लिए इसका इस्तेमाल किया जाता है।",
-    "en": "It is used to make a photo appear sharp and clean."
-   },
-   "example": {
-    "hi": "फोटोग्राफर ने पोर्ट्रेट में चेहरे की रेखाओं की Acutance बढ़ा दी।",
-    "en": "The photographer increased the acutance of facial lines in the portrait."
-   },
-   "caution": {
-    "hi": "इसे बहुत ज्यादा बढ़ाने से इमेज में नॉइज़ और अवांछित फ्रिंजिंग दिख सकती है।",
-    "en": "Increasing it too much can cause noise and unwanted fringing in the image."
-   },
-   "related": [
-    "Sharpening",
-    "Unsharp Mask",
-    "Microcontrast",
-    "Clarity"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-4tadt8zw",
-   "term": "Adjustment layer",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "बदलाव या समायोजन करने वाली परत",
-    "en": "a layer that makes adjustments"
-   },
-   "field_meaning_en": "A layer to make changes without altering the original image.",
-   "effect": {
-    "hi": "मूल इमेज के पिक्सल सुरक्षित रहते हैं और बदलाव अलग से लागू होते हैं।",
-    "en": "Original image pixels remain safe and changes are applied separately."
-   },
-   "effect_flow": [
-    {
-     "hi": "इमेज के ऊपर एक नई एडजस्टमेंट लेयर जोड़ी जाती है।",
-     "en": "A new adjustment layer is added above the image."
-    },
-    {
-     "hi": "कलर या ब्राइटनेस के बदलाव उस लेयर पर सेट किए जाते हैं।",
-     "en": "Color or brightness changes are set on that layer."
-    },
-    {
-     "hi": "नीचे मौजूद मूल फोटो पर नॉन-डिस्ट्रक्टिव इफेक्ट दिखाई देता है।",
-     "en": "A non-destructive effect appears on the underlying original photo."
-    }
-   ],
-   "usage": {
-    "hi": "कलर करेक्शन और टोनल एडजस्टमेंट के समय इसका उपयोग होता है।",
-    "en": "It is used during color correction and tonal adjustments."
-   },
-   "example": {
-    "hi": "एडिटर ने फोटो की ब्राइटनेस बदलने के लिए Adjustment layer का इस्तेमाल किया।",
-    "en": "The editor used an adjustment layer to change the brightness of the photo."
-   },
-   "caution": {
-    "hi": "बहुत सारी लेयर्स बनाने से फाइल का साइज काफी बड़ा हो सकता है।",
-    "en": "Creating too many layers can make the file size very large."
-   },
-   "related": [
-    "Layer Mask",
-    "Non-destructive Editing",
-    "Blending Mode",
-    "Curves"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-zp7w4w7a",
-   "term": "Adobe Photoshop",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एडोब कंपनी की फोटो की दुकान या कार्यशाला",
-    "en": "Adobe company's photo shop or workshop"
-   },
-   "field_meaning_en": "Famous software for photo editing.",
-   "effect": {
-    "hi": "डिजिटल इमेज को मनचाहे तरीके से बदला और सुधारा जा सकता है।",
-    "en": "Digital images can be altered and enhanced as desired."
-   },
-   "effect_flow": [
-    {
-     "hi": "इमेज फाइल को सॉफ्टवेयर में ओपन किया जाता है।",
-     "en": "The image file is opened in the software."
-    },
-    {
-     "hi": "अलग-अलग टूल और लेयर्स की मदद से एडिटिंग की जाती है।",
-     "en": "Editing is performed using various tools and layers."
-    },
-    {
-     "hi": "फाइनल इमेज को नए फॉर्मेट में सेव या एक्सपोर्ट किया जाता है।",
-     "en": "The final image is saved or exported in a new format."
-    }
-   ],
-   "usage": {
-    "hi": "व्यावसायिक फोटो एडिटिंग, डिजाइनिंग और डिजिटल आर्ट में इसका उपयोग होता है।",
-    "en": "It is used in professional photo editing, designing, and digital art."
-   },
-   "example": {
-    "hi": "उसने मॉडल के फोटो को एडिट करने के लिए Adobe Photoshop खोला।",
-    "en": "He opened Adobe Photoshop to edit the model's photo."
-   },
-   "caution": {
-    "hi": "बिना ट्रेनिंग के इसके जटिल टूल का गलत उपयोग फोटो को खराब कर सकता है।",
-    "en": "Misusing its complex tools without training can ruin the photo."
-   },
-   "related": [
-    "Lightroom",
-    "Layer Mask",
-    "Raster Graphics",
-    "Healing Brush"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-k32ra2fs",
-   "term": "Airbrush",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "हवा से रंग छिड़कने वाला ब्रश",
-    "en": "a brush that sprays color using air"
-   },
-   "field_meaning_en": "A digital tool that gives a soft and smooth effect.",
-   "effect": {
-    "hi": "हार्ड किनारों के बिना रंग और शेडिंग का हल्का फैलाव बनता है।",
-    "en": "A soft spread of color and shading is created without hard edges."
-   },
-   "effect_flow": [
-    {
-     "hi": "एयरब्रश टूल चुनकर उसकी फ्लो और सॉफ्टनेस सेट की जाती है।",
-     "en": "The airbrush tool is selected and its flow and softness are set."
-    },
-    {
-     "hi": "कैनवास पर क्लिक करके ब्रश को धीरे-धीरे घुमाया जाता है।",
-     "en": "The brush is moved slowly across the canvas by clicking."
-    },
-    {
-     "hi": "इमेज पर स्मूथ और धुंधला रंग धीरे-धीरे जमने लगता है।",
-     "en": "Smooth and soft color gradually builds up on the image."
-    }
-   ],
-   "usage": {
-    "hi": "पोर्ट्रेट रिटचिंग में स्किन को सॉफ्ट बनाने के लिए इस्तेमाल होता है।",
-    "en": "It is used in portrait retouching to soften the skin."
-   },
-   "example": {
-    "hi": "चित्रकार ने डिजिटल पेंटिंग में शैडो को स्मूथ करने के लिए Airbrush का उपयोग किया।",
-    "en": "The artist used an airbrush to smooth out shadows in the digital painting."
-   },
-   "caution": {
-    "hi": "अत्यधिक उपयोग से इमेज की प्राकृतिक डिटेल और टेक्सचर गायब हो सकती है।",
-    "en": "Overuse can erase the natural detail and texture of the image."
-   },
-   "related": [
-    "Airbrushing",
-    "Brush Tool",
-    "Feathering",
-    "Opacity"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-pbhr2xvw",
-   "term": "Airbrushing",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एयरब्रश से स्मूथ करने की प्रक्रिया",
-    "en": "the process of smoothing with an airbrush"
-   },
-   "field_meaning_en": "A digital retouching technique to make skin smooth.",
-   "effect": {
-    "hi": "त्वचा के दाग-धब्बे छिप जाते हैं और स्किन बेदाग दिखती है।",
-    "en": "Skin blemishes are hidden and the skin looks flawless."
-   },
-   "effect_flow": [
-    {
-     "hi": "चेहरे के दाग-धब्बे और असमान टोन वाले हिस्से चुने जाते हैं।",
-     "en": "Skin blemishes and uneven tone areas are selected."
-    },
-    {
-     "hi": "डिजिटल ब्रश से स्किन टोन का हल्का रंग मिलाया जाता है।",
-     "en": "Soft color of skin tone is blended using a digital brush."
-    },
-    {
-     "hi": "त्वचा की सतह एकसमान और स्मूथ बन जाती है।",
-     "en": "The skin surface becomes uniform and smooth."
-    }
-   ],
-   "usage": {
-    "hi": "फैशन और ब्यूटी मैगजीन की तस्वीरों को रिटच करने में इसका उपयोग होता है।",
-    "en": "It is used in retouching photos for fashion and beauty magazines."
-   },
-   "example": {
-    "hi": "मॉडल के चेहरे की झुर्रियां मिटाने के लिए Airbrushing की गई।",
-    "en": "Airbrushing was done to remove wrinkles from the model's face."
-   },
-   "caution": {
-    "hi": "ज्यादा Airbrushing करने से चेहरा अवास्तविक और प्लास्टिक जैसा दिखने लगता है।",
-    "en": "Too much airbrushing makes the face look unrealistically fake like plastic."
-   },
-   "related": [
-    "Airbrush",
-    "Skin Retouching",
-    "Frequency Separation",
-    "Smoothing"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
