@@ -877,3 +877,47 @@
 {"t":"2026-12-15T07:28:58.592Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
 {"t":"2026-12-15T07:29:18.804Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
 {"t":"2026-12-15T08:19:21.876Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-15T08:19:29.750Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T08:21:45.230Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:21:53.230Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:22:01.233Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:22:02.002Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T08:22:02.002Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":1}
+{"t":"2026-12-15T08:22:02.002Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":3,"refused":0}
+{"t":"2026-12-15T08:22:02.639Z","kind":"expand","domain":"law","subtopic":"sc-st-atrocities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Acid attack"}
+{"t":"2026-12-15T08:22:03.233Z","kind":"expand","domain":"law","subtopic":"sc-st-atrocities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Atrocity"}
+{"t":"2026-12-15T08:22:03.806Z","kind":"expand","domain":"law","subtopic":"sc-st-atrocities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Caste-based atrocities"}
+{"t":"2026-12-15T08:22:03.806Z","kind":"expand","domain":"law","subtopic":"sc-st-atrocities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Caste-based discrimination","reason":"The term is a broader constitutional concept and not a specific provision of the SC/ST (Prevention of Atrocities) Act, so belongs_to_subtopic should be false."}
+{"t":"2026-12-15T08:22:03.806Z","kind":"expand","domain":"law","subtopic":"sc-st-atrocities-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Casteism","reason":"term is general sociological concept, not specific to SC/ST (Prevention of Atrocities) Act, 1989 subtopic"}
+{"t":"2026-12-15T08:22:05.065Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T08:23:35.518Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:23:43.520Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:24:03.629Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T08:24:03.629Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-15T08:25:11.362Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:25:12.101Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T08:25:12.101Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":4,"refused":0}
+{"t":"2026-12-15T08:25:12.101Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":4,"refused":0}
+{"t":"2026-12-15T08:25:12.749Z","kind":"expand","domain":"law","subtopic":"sebi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Algorithmic trading"}
+{"t":"2026-12-15T08:25:13.349Z","kind":"expand","domain":"law","subtopic":"sebi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Arbitrage"}
+{"t":"2026-12-15T08:25:13.930Z","kind":"expand","domain":"law","subtopic":"sebi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"ASBA"}
+{"t":"2026-12-15T08:25:14.560Z","kind":"expand","domain":"law","subtopic":"sebi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Ask price"}
+{"t":"2026-12-15T08:25:14.560Z","kind":"expand","domain":"law","subtopic":"sebi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bid price","reason":"field_meaning limited to tender context, not securities exchange bid price"}
+{"t":"2026-12-15T08:25:16.055Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-15T08:29:16.059Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-15T08:29:16.059Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-15T08:31:18.737Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:31:38.909Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-15T08:31:38.909Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-15T08:32:40.035Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:32:48.037Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-15T08:32:48.944Z","kind":"verdict","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","step":"check","passed":4,"refused":1}
+{"t":"2026-12-15T08:32:48.944Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":4,"refused":0}
+{"t":"2026-12-15T08:32:48.944Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":4,"refused":0}
+{"t":"2026-12-15T08:32:49.631Z","kind":"expand","domain":"law","subtopic":"social-security-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Aadhaar Virtual ID"}
+{"t":"2026-12-15T08:32:50.221Z","kind":"expand","domain":"law","subtopic":"social-security-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Atal Beemit Vyakti Kalyan Yojana"}
+{"t":"2026-12-15T08:32:50.221Z","kind":"expand","domain":"law","subtopic":"social-security-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Construction worker","reason":"field_meaning states an entitlement ('gets social security coverage') rather than defining the term"}
+{"t":"2026-12-15T08:32:50.814Z","kind":"expand","domain":"law","subtopic":"social-security-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Death benefit"}
+{"t":"2026-12-15T08:32:51.411Z","kind":"expand","domain":"law","subtopic":"social-security-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Dependent"}
+{"t":"2026-12-15T08:32:52.674Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-15T08:34:26.353Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
