@@ -2688,3 +2688,12 @@
 {"t":"2026-12-16T23:31:48.471Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Firewall"}
 {"t":"2026-12-16T23:31:48.471Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Form-based authentication"}
 {"t":"2026-12-16T23:31:48.471Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Forward secrecy"}
+{"t":"2026-12-16T23:35:29.228Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T23:35:30.549Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T23:35:57.273Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T23:37:27.274Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-16T23:37:27.274Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T23:38:29.467Z","kind":"article","outcome":"held","domain":"ai","subtopic":"reinforcement-learning","reason":"Google: The word 'सकाळ' used in the first sentence is Marathi; standard Hindi uses 'सुबह' or 'सवेरा'."}
+{"t":"2026-12-16T23:38:29.468Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T23:38:50.453Z","kind":"article","outcome":"held","domain":"ai","subtopic":"generative-ai","reason":"word Mode collapse: जनरेटर केवल कुछ मोड बनाता है is not a published word of ai/generative-ai"}
+{"t":"2026-12-16T23:38:51.949Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
