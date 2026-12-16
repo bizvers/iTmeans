@@ -2563,3 +2563,10 @@
 {"t":"2026-12-16T22:07:26.033Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Firewall"}
 {"t":"2026-12-16T22:07:26.033Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Form-based authentication"}
 {"t":"2026-12-16T22:07:26.033Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Forward secrecy"}
+{"t":"2026-12-16T22:50:14.251Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T22:50:15.441Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T22:50:56.717Z","kind":"article","outcome":"held","domain":"ai","subtopic":"reinforcement-learning","reason":"NVIDIA: Hindi title has gender agreement error: 'की विज्ञान' should be 'का विज्ञान' because विज्ञान is masculine."}
+{"t":"2026-12-16T22:50:56.717Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T22:51:00.902Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T22:51:48.514Z","kind":"article","outcome":"limits","domain":"ai","subtopic":"generative-ai","reason":"no model available for checker (excluded: Google,NVIDIA) "}
+{"t":"2026-12-16T22:51:50.018Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
