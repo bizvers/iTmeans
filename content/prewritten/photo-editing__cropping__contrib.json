@@ -240,6 +240,246 @@
     "ISO sensitivity"
    ],
    "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-cczdr539",
+   "term": "Digital zoom",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "डिजिटल तरीके से पास देखना",
+    "en": "zooming in digitally"
+   },
+   "field_meaning_en": "Enlarging an image using software.",
+   "effect": {
+    "hi": "इमेज का केंद्रीय भाग क्रॉप हो जाता है और पिक्सल खींचने के कारण गुणवत्ता कम हो जाती है।",
+    "en": "The central part of the image gets cropped and quality decreases due to stretched pixels."
+   },
+   "effect_flow": [
+    {
+     "hi": "सॉफ्टवेयर इमेज के किनारों को काटता है।",
+     "en": "Software crops the edges of the image."
+    },
+    {
+     "hi": "बचे हुए हिस्से को पूरी स्क्रीन पर फैलाया जाता है।",
+     "en": "The remaining area is stretched across the full screen."
+    },
+    {
+     "hi": "इमेज के पिक्सल स्पष्ट दिखाई देने लगते हैं।",
+     "en": "The image pixels become clearly visible."
+    }
+   ],
+   "usage": {
+    "hi": "कैमरा ऐप्स में दूर की वस्तुओं की फोटो लेते समय उन्हें बड़ा करने के लिए उपयोग किया जाता है।",
+    "en": "Used in camera apps to enlarge distant objects while taking photos."
+   },
+   "example": {
+    "hi": "राहुल ने दूर के पक्षी की फोटो लेने के लिए डिजिटल ज़ूम का उपयोग किया।",
+    "en": "Rahul used digital zoom to take a photo of a distant bird."
+   },
+   "caution": {
+    "hi": "अधिक डिजिटल ज़ूम का उपयोग करने से फोटो धुंधली और पिक्सेलेटेड हो सकती है।",
+    "en": "Using too much digital zoom can make the photo blurry and pixelated."
+   },
+   "related": [
+    "Optical Zoom",
+    "Cropping",
+    "Pixelation",
+    "Resampling"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-pgmm7xyh",
+   "term": "Discrete cosine transform",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "अलग-अलग कोसाइन गणितीय मानों का बदलाव",
+    "en": "transformation using distinct cosine values"
+   },
+   "field_meaning_en": "A compression technique for images.",
+   "effect": {
+    "hi": "फाइल का आकार छोटा हो जाता है और अनावश्यक इमेज डाटा हट जाता है।",
+    "en": "The file size reduces and unnecessary image data is removed."
+   },
+   "effect_flow": [
+    {
+     "hi": "इमेज पिक्सल को गणितीय आवृत्तियों में बदला जाता है।",
+     "en": "Image pixels are converted into mathematical frequencies."
+    },
+    {
+     "hi": "कम महत्वपूर्ण जानकारी को हटा दिया जाता है।",
+     "en": "Less important information is discarded."
+    },
+    {
+     "hi": "छोटा JPEG इमेज फाइल तैयार होता है।",
+     "en": "A smaller JPEG image file is created."
+    }
+   ],
+   "usage": {
+    "hi": "JPEG इमेज फाइल को कंप्रेस करने और स्टोर करने में उपयोग किया जाता है।",
+    "en": "Used in compressing and storing JPEG image files."
+   },
+   "example": {
+    "hi": "वेबसाइट के लिए फोटो सेव करते समय सॉफ्टवेयर डिस्क्रीट कोसाइन ट्रांसफॉर्म लागू करता है।",
+    "en": "The software applies discrete cosine transform when saving photos for a website."
+   },
+   "caution": {
+    "hi": "अधिक कंप्रेसन करने से इमेज में आर्टिफैक्ट्स और धुंधलापन आ सकता है।",
+    "en": "Excessive compression can cause artifacts and blurriness in the image."
+   },
+   "related": [
+    "Lossy Compression",
+    "JPEG",
+    "Image Compression",
+    "Spatial Frequency"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-d9qayp99",
+   "term": "Display aspect ratio",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्क्रीन पर दिखने वाले आकार का अनुपात",
+    "en": "ratio of the display dimensions"
+   },
+   "field_meaning_en": "The ratio of width and height for display.",
+   "effect": {
+    "hi": "स्क्रीन पर इमेज बिना खिंची या कटी सही ढंग से दिखाई देती है।",
+    "en": "The image displays correctly on screen without being stretched or cropped."
+   },
+   "effect_flow": [
+    {
+     "hi": "स्क्रीन के अनुपात की पहचान की जाती है।",
+     "en": "The ratio of the screen is identified."
+    },
+    {
+     "hi": "इमेज के आकार को उसी अनुपात में सेट किया जाता है।",
+     "en": "The image size is set to matching proportions."
+    },
+    {
+     "hi": "इमेज सही आकार में प्रदर्शित होती है।",
+     "en": "The image is displayed in proper shape."
+    }
+   ],
+   "usage": {
+    "hi": "विभिन्न डिवाइस जैसे टीवी, मॉनिटर और मोबाइल स्क्रीन के लिए फोटो सेट करने में उपयोग होता है।",
+    "en": "Used for setting photos for various devices like TVs, monitors, and mobile screens."
+   },
+   "example": {
+    "hi": "अमित ने टीवी पर देखने के लिए फोटो का डिस्प्ले एस्पेक्ट रेश्यो बदला।",
+    "en": "Amit changed the display aspect ratio of the photo to watch it on TV."
+   },
+   "caution": {
+    "hi": "गलत रेश्यो चुनने से फोटो के किनारों पर काली पट्टियां आ सकती हैं।",
+    "en": "Choosing the wrong ratio can cause black bars on the edges of the photo."
+   },
+   "related": [
+    "Aspect Ratio",
+    "Crop Factor",
+    "Resolution",
+    "Canvas Size"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-rpdfhh8e",
+   "term": "Display resolution",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्क्रीन पर दिखाई देने वाली स्पष्टता",
+    "en": "clarity shown on screen"
+   },
+   "field_meaning_en": "The total number of pixels on a screen.",
+   "effect": {
+    "hi": "स्क्रीन पर दिखने वाले कंटेंट की स्पष्टता और विवरण बदल जाता है।",
+    "en": "The sharpness and detail of content shown on screen changes."
+   },
+   "effect_flow": [
+    {
+     "hi": "स्क्रीन ग्रिड में पिक्सल की संख्या निर्धारित होती है।",
+     "en": "The number of pixels in the screen grid is determined."
+    },
+    {
+     "hi": "प्रति पिक्सल रंग और ब्राइटनेस मान प्रदर्शित होता है।",
+     "en": "Color and brightness values are displayed per pixel."
+    },
+    {
+     "hi": "उपयोगकर्ता को स्पष्ट या धुंधली इमेज दिखाई देती है।",
+     "en": "The user sees a sharp or blurry image."
+    }
+   ],
+   "usage": {
+    "hi": "मॉनिटर, स्मार्टफोन स्क्रीन और डिजिटल डिस्प्ले की गुणवत्ता मापने के लिए उपयोग किया जाता है।",
+    "en": "Used to measure the quality of monitors, smartphone screens, and digital displays."
+   },
+   "example": {
+    "hi": "नया लैपटॉप खरीदते समय स्नेहा ने उसका डिस्प्ले रेजोल्यूशन चेक किया।",
+    "en": "Sneha checked the display resolution of the new laptop while buying it."
+   },
+   "caution": {
+    "hi": "कम रेजोल्यूशन वाली स्क्रीन पर उच्च गुणवत्ता की फोटो भी स्पष्ट नहीं दिखती।",
+    "en": "Even high-quality photos do not look sharp on a low-resolution screen."
+   },
+   "related": [
+    "Pixel Density",
+    "Image Resolution",
+    "Screen Aspect Ratio",
+    "DPI"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-zucsztfu",
+   "term": "Distortion",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "आकृति का बिगड़ना",
+    "en": "deforming or twisting of shape"
+   },
+   "field_meaning_en": "An unnatural change in the shape of an image.",
+   "effect": {
+    "hi": "फोटो में सीधी रेखाएं मुड़ी हुई या असमान दिखाई देने लगती हैं।",
+    "en": "Straight lines appear bent or uneven in the photo."
+   },
+   "effect_flow": [
+    {
+     "hi": "कैमरा लेंस या सॉफ्टवेयर इमेज को मोड़ता है।",
+     "en": "Camera lens or software bends the image."
+    },
+    {
+     "hi": "इमेज के किनारों का अनुपात बदल जाता है।",
+     "en": "The proportions of the image edges change."
+    },
+    {
+     "hi": "सब्जेक्ट का प्राकृतिक आकार विकृत हो जाता है।",
+     "en": "The natural shape of the subject gets distorted."
+    }
+   ],
+   "usage": {
+    "hi": "लेंस सुधार और आर्किटेक्चरल फोटो एडिटिंग में गलतियों को ठीक करने के लिए उपयोग किया जाता है।",
+    "en": "Used in lens correction and architectural photo editing to fix errors."
+   },
+   "example": {
+    "hi": "संपादक ने इमारत की फोटो से डिस्टॉर्शन को ठीक किया।",
+    "en": "The editor corrected the distortion from the photo of the building."
+   },
+   "caution": {
+    "hi": "अत्यधिक डिस्टॉर्शन सुधार से इमेज के महत्वपूर्ण किनारे क्रॉप हो सकते हैं।",
+    "en": "Excessive distortion correction can crop important edges of the image."
+   },
+   "related": [
+    "Lens Distortion",
+    "Barrel Distortion",
+    "Pincushion Distortion",
+    "Perspective Correction"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
   }
  ]
 }
