@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-3qfxg3es",
-   "term": "Acutance",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "तीखापन या तीक्ष्णता",
-    "en": "keenness or sharpness"
-   },
-   "field_meaning_en": "Clarity of contrast at the edges of an image.",
-   "effect": {
-    "hi": "तस्वीर की बारीकियाँ और किनारे अधिक तीखे और स्पष्ट महसूस होते हैं।",
-    "en": "Image details and edges appear sharper and more defined."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "किनारों की सीमा पर पिक्सल कंट्रास्ट बढ़ता है।",
-     "en": "Pixel contrast increases along edge boundaries."
+      "id": "w-3qfxg3es",
+      "term": "Acutance",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "तीखापन या तीक्ष्णता",
+        "en": "keenness or sharpness"
+      },
+      "field_meaning_en": "Clarity of contrast at the edges of an image.",
+      "effect": {
+        "hi": "तस्वीर की बारीकियाँ और किनारे अधिक तीखे और स्पष्ट महसूस होते हैं।",
+        "en": "Image details and edges appear sharper and more defined."
+      },
+      "effect_flow": [
+        {
+          "hi": "किनारों की सीमा पर पिक्सल कंट्रास्ट बढ़ता है।",
+          "en": "Pixel contrast increases along edge boundaries."
+        },
+        {
+          "hi": "समीपवर्ती पिक्सल के बीच का अंतर तीखा होता है।",
+          "en": "The difference between adjacent pixels sharpens."
+        },
+        {
+          "hi": "इमेज विजुअली अधिक शार्प दिखाई देती है।",
+          "en": "The image visually appears much sharper."
+        }
+      ],
+      "usage": {
+        "hi": "डिजिटल शार्पनिंग और प्रिंट क्वालिटी बेहतर करने में इसका उपयोग होता है।",
+        "en": "It is used in digital sharpening and improving print quality."
+      },
+      "example": {
+        "hi": "फोटोग्राफर ने लैंडस्केप फोटो में Acutance बढ़ाकर पत्थरों की बनावट को स्पष्ट किया।",
+        "en": "The photographer enhanced the texture of rocks by increasing Acutance in the landscape photo."
+      },
+      "caution": {
+        "hi": "बहुत अधिक Acutance बढ़ाने से किनारों पर अवांछित हलके घेरे (halos) बन सकते हैं।",
+        "en": "Increasing Acutance too much can create unwanted halos around edges."
+      },
+      "related": [
+        "Sharpening",
+        "Edge Contrast",
+        "Unsharp Mask",
+        "Microcontrast"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "समीपवर्ती पिक्सल के बीच का अंतर तीखा होता है।",
-     "en": "The difference between adjacent pixels sharpens."
+      "id": "w-zp7w4w7a",
+      "term": "Adobe Photoshop",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एडोब संस्था की फोटो की दुकान",
+        "en": "Adobe company's photo workshop"
+      },
+      "field_meaning_en": "Famous software for photo editing.",
+      "effect": {
+        "hi": "तस्वीरों को अपनी इच्छानुसार संपादित, सुधारा और नया रूप दिया जा सकता है।",
+        "en": "Images can be edited, retouched, and transformed as desired."
+      },
+      "effect_flow": [
+        {
+          "hi": "यूजर सॉफ्टवेयर में डिजिटल इमेज खोलता है।",
+          "en": "The user opens a digital image in the software."
+        },
+        {
+          "hi": "विभिन्न टूल्स और लेयर्स का उपयोग करके संपादन किया जाता है।",
+          "en": "Editing is performed using various tools and layers."
+        },
+        {
+          "hi": "अंतिम संशोधित फोटो को इच्छित फॉर्मेट में सेव किया जाता है।",
+          "en": "The final retouched photo is saved in the desired format."
+        }
+      ],
+      "usage": {
+        "hi": "व्यावसायिक फोटो रिटचिंग, पोस्टर डिजाइनिंग और डिजिटल आर्ट में उपयोग किया जाता है।",
+        "en": "It is used in professional photo retouching, poster designing, and digital art."
+      },
+      "example": {
+        "hi": "रीटा ने Adobe Photoshop का उपयोग करके पोर्ट्रेट फोटो से दाग-धब्बे हटाए।",
+        "en": "Rita removed blemishes from the portrait photo using Adobe Photoshop."
+      },
+      "caution": {
+        "hi": "बिना नॉन-डिस्ट्रक्टिव टूल्स के मूल इमेज फाइल पर सीधे बदलाव करने से ओरिजिनल डेटा नष्ट हो सकता है।",
+        "en": "Modifying the original image file directly without non-destructive tools can destroy original data."
+      },
+      "related": [
+        "Layer Mask",
+        "Clone Stamp",
+        "Healing Brush",
+        "Adjustment Layer"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "इमेज विजुअली अधिक शार्प दिखाई देती है।",
-     "en": "The image visually appears much sharper."
+      "id": "w-tx4fxmrt",
+      "term": "Aliasing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "गलत रूप या उपनाम धारण करना",
+        "en": "assuming a false appearance or identity"
+      },
+      "field_meaning_en": "The jagged appearance of edges in a digital image.",
+      "effect": {
+        "hi": "इमेज की घुमावदार लाइनें और किनारे सीढ़ीदार या खुरदरे दिखाई देते हैं।",
+        "en": "Curved lines and edges in the image appear staircase-like or rough."
+      },
+      "effect_flow": [
+        {
+          "hi": "कम रेजोल्यूशन के कारण पिक्सल ग्रिड स्पष्ट दिखाई देता है।",
+          "en": "The pixel grid becomes visible due to low resolution."
+        },
+        {
+          "hi": "तिरछी रेखाओं में वर्ग पिक्सल की सीमाएँ उभरती हैं।",
+          "en": "Square pixel boundaries show up along diagonal lines."
+        },
+        {
+          "hi": "इमेज के किनारों पर सीढ़ीदार पैटर्न दिखाई देने लगता है।",
+          "en": "A staircase pattern becomes visible on the edges of the image."
+        }
+      ],
+      "usage": {
+        "hi": "लो-रेजोल्यूशन ग्राफिक्स और डिजिटल डिस्प्ले में यह समस्या देखी जाती है।",
+        "en": "This issue is observed in low-resolution graphics and digital displays."
+      },
+      "example": {
+        "hi": "जूम करने पर लोगो के गोल किनारों पर Aliasing दिखाई देने लगी।",
+        "en": "Aliasing became visible on the round edges of the logo upon zooming in."
+      },
+      "caution": {
+        "hi": "छवियों को बिना स्मूथिंग या एंटी-एलियासिंग के स्केल करने पर यह प्रभाव बढ़ जाता है।",
+        "en": "Scaling images without smoothing or anti-aliasing worsens this effect."
+      },
+      "related": [
+        "Anti-aliasing",
+        "Rasterization",
+        "Resolution",
+        "Pixelation"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-qwd5ugxn",
+      "term": "Alpha channel",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पारदर्शिता का मुख्य चैनल",
+        "en": "primary channel of transparency"
+      },
+      "field_meaning_en": "A channel that stores the transparency of an image.",
+      "effect": {
+        "hi": "इमेज के किस हिस्से को पारदर्शी या अपारदर्शी रखना है, यह नियंत्रित होता है।",
+        "en": "It controls which parts of the image remain transparent or opaque."
+      },
+      "effect_flow": [
+        {
+          "hi": "इमेज में पिक्सल के हिसाब से पारदर्शिता डेटा सहेजा जाता है।",
+          "en": "Transparency data is saved per pixel in the image."
+        },
+        {
+          "hi": "सॉफ्टवेयर ग्रेस्केल मान के आधार पर पारदर्शिता तय करता है।",
+          "en": "Software determines transparency based on grayscale values."
+        },
+        {
+          "hi": "बैकग्राउंड को हटाया या पारदर्शी बनाया जा सकता है।",
+          "en": "Background can be removed or made transparent."
+        }
+      ],
+      "usage": {
+        "hi": "जटिल सिलेक्शन सहेजने, कंपोजिटिंग और पीएनजी फाइलों में इसका इस्तेमाल होता है।",
+        "en": "It is used in saving complex selections, compositing, and PNG files."
+      },
+      "example": {
+        "hi": "डिजाइनर ने मॉडल के बालों का कटआउट सहेजने के लिए Alpha channel का इस्तेमाल किया।",
+        "en": "The designer used an Alpha channel to save the cutout of the model's hair."
+      },
+      "caution": {
+        "hi": "Alpha channel सपोर्ट न करने वाले फॉर्मेट में सेव करने से पारदर्शिता नष्ट हो जाती है।",
+        "en": "Saving in formats that do not support Alpha channel destroys transparency."
+      },
+      "related": [
+        "Masking",
+        "PNG",
+        "Layer Mask",
+        "Opacity"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-9bihanv6",
+      "term": "Alpha compositing",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अल्फा (पारदर्शिता) के साथ संयोजन करना",
+        "en": "combining with alpha (transparency)"
+      },
+      "field_meaning_en": "A method of layering images with transparency.",
+      "effect": {
+        "hi": "विभिन्न इमेज लेयर्स आपस में प्राकृतिक रूप से मिश्रित होकर एक नया दृश्य बनाती हैं।",
+        "en": "Multiple image layers naturally blend together to create a new scene."
+      },
+      "effect_flow": [
+        {
+          "hi": "ऊपरी लेयर के Alpha channel का मान पढ़ा जाता है।",
+          "en": "The Alpha channel value of the top layer is read."
+        },
+        {
+          "hi": "निचली लेयर और ऊपरी लेयर के पिक्सल का मिश्रण तय होता है।",
+          "en": "The pixel blending between top and bottom layers is calculated."
+        },
+        {
+          "hi": "दोनों लेयर्स मिलकर एक नया मिश्रित दृश्य बनाती हैं।",
+          "en": "Both layers combine to form a new composite scene."
+        }
+      ],
+      "usage": {
+        "hi": "फोटो मैनिपुलेशन, वीएफएक्स और डिजिटल कोलाज बनाने में इसका उपयोग होता है।",
+        "en": "It is used in photo manipulation, VFX, and creating digital collages."
+      },
+      "example": {
+        "hi": "आर्टिस्ट ने Alpha compositing का उपयोग करके बैकग्राउंड और मॉडल की फोटो का सुगम मिश्रण किया।",
+        "en": "The artist used Alpha compositing to seamlessly blend the background and the model's photo."
+      },
+      "caution": {
+        "hi": "अशुद्ध अल्फा मान का उपयोग करने से कटआउट के चारों ओर अवांछित किनारे दिखाई दे सकते हैं।",
+        "en": "Using incorrect alpha values can cause unwanted fringing around cutouts."
+      },
+      "related": [
+        "Blending Modes",
+        "Alpha channel",
+        "Compositing",
+        "Layer Mask"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "डिजिटल शार्पनिंग और प्रिंट क्वालिटी बेहतर करने में इसका उपयोग होता है।",
-    "en": "It is used in digital sharpening and improving print quality."
-   },
-   "example": {
-    "hi": "फोटोग्राफर ने लैंडस्केप फोटो में Acutance बढ़ाकर पत्थरों की बनावट को स्पष्ट किया।",
-    "en": "The photographer enhanced the texture of rocks by increasing Acutance in the landscape photo."
-   },
-   "caution": {
-    "hi": "बहुत अधिक Acutance बढ़ाने से किनारों पर अवांछित हलके घेरे (halos) बन सकते हैं।",
-    "en": "Increasing Acutance too much can create unwanted halos around edges."
-   },
-   "related": [
-    "Sharpening",
-    "Edge Contrast",
-    "Unsharp Mask",
-    "Microcontrast"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-zp7w4w7a",
-   "term": "Adobe Photoshop",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एडोब संस्था की फोटो की दुकान",
-    "en": "Adobe company's photo workshop"
-   },
-   "field_meaning_en": "Famous software for photo editing.",
-   "effect": {
-    "hi": "तस्वीरों को अपनी इच्छानुसार संपादित, सुधारा और नया रूप दिया जा सकता है।",
-    "en": "Images can be edited, retouched, and transformed as desired."
-   },
-   "effect_flow": [
-    {
-     "hi": "यूजर सॉफ्टवेयर में डिजिटल इमेज खोलता है।",
-     "en": "The user opens a digital image in the software."
-    },
-    {
-     "hi": "विभिन्न टूल्स और लेयर्स का उपयोग करके संपादन किया जाता है।",
-     "en": "Editing is performed using various tools and layers."
-    },
-    {
-     "hi": "अंतिम संशोधित फोटो को इच्छित फॉर्मेट में सेव किया जाता है।",
-     "en": "The final retouched photo is saved in the desired format."
-    }
-   ],
-   "usage": {
-    "hi": "व्यावसायिक फोटो रिटचिंग, पोस्टर डिजाइनिंग और डिजिटल आर्ट में उपयोग किया जाता है।",
-    "en": "It is used in professional photo retouching, poster designing, and digital art."
-   },
-   "example": {
-    "hi": "रीटा ने Adobe Photoshop का उपयोग करके पोर्ट्रेट फोटो से दाग-धब्बे हटाए।",
-    "en": "Rita removed blemishes from the portrait photo using Adobe Photoshop."
-   },
-   "caution": {
-    "hi": "बिना नॉन-डिस्ट्रक्टिव टूल्स के मूल इमेज फाइल पर सीधे बदलाव करने से ओरिजिनल डेटा नष्ट हो सकता है।",
-    "en": "Modifying the original image file directly without non-destructive tools can destroy original data."
-   },
-   "related": [
-    "Layer Mask",
-    "Clone Stamp",
-    "Healing Brush",
-    "Adjustment Layer"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-tx4fxmrt",
-   "term": "Aliasing",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "गलत रूप या उपनाम धारण करना",
-    "en": "assuming a false appearance or identity"
-   },
-   "field_meaning_en": "The jagged appearance of edges in a digital image.",
-   "effect": {
-    "hi": "इमेज की घुमावदार लाइनें और किनारे सीढ़ीदार या खुरदरे दिखाई देते हैं।",
-    "en": "Curved lines and edges in the image appear staircase-like or rough."
-   },
-   "effect_flow": [
-    {
-     "hi": "कम रेजोल्यूशन के कारण पिक्सल ग्रिड स्पष्ट दिखाई देता है।",
-     "en": "The pixel grid becomes visible due to low resolution."
-    },
-    {
-     "hi": "तिरछी रेखाओं में वर्ग पिक्सल की सीमाएँ उभरती हैं।",
-     "en": "Square pixel boundaries show up along diagonal lines."
-    },
-    {
-     "hi": "इमेज के किनारों पर सीढ़ीदार पैटर्न दिखाई देने लगता है।",
-     "en": "A staircase pattern becomes visible on the edges of the image."
-    }
-   ],
-   "usage": {
-    "hi": "लो-रेजोल्यूशन ग्राफिक्स और डिजिटल डिस्प्ले में यह समस्या देखी जाती है।",
-    "en": "This issue is observed in low-resolution graphics and digital displays."
-   },
-   "example": {
-    "hi": "जूम करने पर लोगो के गोल किनारों पर Aliasing दिखाई देने लगी।",
-    "en": "Aliasing became visible on the round edges of the logo upon zooming in."
-   },
-   "caution": {
-    "hi": "छवियों को बिना स्मूथिंग या एंटी-एलियासिंग के स्केल करने पर यह प्रभाव बढ़ जाता है।",
-    "en": "Scaling images without smoothing or anti-aliasing worsens this effect."
-   },
-   "related": [
-    "Anti-aliasing",
-    "Rasterization",
-    "Resolution",
-    "Pixelation"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-qwd5ugxn",
-   "term": "Alpha channel",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "पारदर्शिता का मुख्य चैनल",
-    "en": "primary channel of transparency"
-   },
-   "field_meaning_en": "A channel that stores the transparency of an image.",
-   "effect": {
-    "hi": "इमेज के किस हिस्से को पारदर्शी या अपारदर्शी रखना है, यह नियंत्रित होता है।",
-    "en": "It controls which parts of the image remain transparent or opaque."
-   },
-   "effect_flow": [
-    {
-     "hi": "इमेज में पिक्सल के हिसाब से पारदर्शिता डेटा सहेजा जाता है।",
-     "en": "Transparency data is saved per pixel in the image."
-    },
-    {
-     "hi": "सॉफ्टवेयर ग्रेस्केल मान के आधार पर पारदर्शिता तय करता है।",
-     "en": "Software determines transparency based on grayscale values."
-    },
-    {
-     "hi": "बैकग्राउंड को हटाया या पारदर्शी बनाया जा सकता है।",
-     "en": "Background can be removed or made transparent."
-    }
-   ],
-   "usage": {
-    "hi": "जटिल सिलेक्शन सहेजने, कंपोजिटिंग और पीएनजी फाइलों में इसका इस्तेमाल होता है।",
-    "en": "It is used in saving complex selections, compositing, and PNG files."
-   },
-   "example": {
-    "hi": "डिजाइनर ने मॉडल के बालों का कटआउट सहेजने के लिए Alpha channel का इस्तेमाल किया।",
-    "en": "The designer used an Alpha channel to save the cutout of the model's hair."
-   },
-   "caution": {
-    "hi": "Alpha channel सपोर्ट न करने वाले फॉर्मेट में सेव करने से पारदर्शिता नष्ट हो जाती है।",
-    "en": "Saving in formats that do not support Alpha channel destroys transparency."
-   },
-   "related": [
-    "Masking",
-    "PNG",
-    "Layer Mask",
-    "Opacity"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-9bihanv6",
-   "term": "Alpha compositing",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अल्फा (पारदर्शिता) के साथ संयोजन करना",
-    "en": "combining with alpha (transparency)"
-   },
-   "field_meaning_en": "A method of layering images with transparency.",
-   "effect": {
-    "hi": "विभिन्न इमेज लेयर्स आपस में प्राकृतिक रूप से मिश्रित होकर एक नया दृश्य बनाती हैं।",
-    "en": "Multiple image layers naturally blend together to create a new scene."
-   },
-   "effect_flow": [
-    {
-     "hi": "ऊपरी लेयर के Alpha channel का मान पढ़ा जाता है।",
-     "en": "The Alpha channel value of the top layer is read."
-    },
-    {
-     "hi": "निचली लेयर और ऊपरी लेयर के पिक्सल का मिश्रण तय होता है।",
-     "en": "The pixel blending between top and bottom layers is calculated."
-    },
-    {
-     "hi": "दोनों लेयर्स मिलकर एक नया मिश्रित दृश्य बनाती हैं।",
-     "en": "Both layers combine to form a new composite scene."
-    }
-   ],
-   "usage": {
-    "hi": "फोटो मैनिपुलेशन, वीएफएक्स और डिजिटल कोलाज बनाने में इसका उपयोग होता है।",
-    "en": "It is used in photo manipulation, VFX, and creating digital collages."
-   },
-   "example": {
-    "hi": "आर्टिस्ट ने Alpha compositing का उपयोग करके बैकग्राउंड और मॉडल की फोटो का सुगम मिश्रण किया।",
-    "en": "The artist used Alpha compositing to seamlessly blend the background and the model's photo."
-   },
-   "caution": {
-    "hi": "अशुद्ध अल्फा मान का उपयोग करने से कटआउट के चारों ओर अवांछित किनारे दिखाई दे सकते हैं।",
-    "en": "Using incorrect alpha values can cause unwanted fringing around cutouts."
-   },
-   "related": [
-    "Blending Modes",
-    "Alpha channel",
-    "Compositing",
-    "Layer Mask"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
