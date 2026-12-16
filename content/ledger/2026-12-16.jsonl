@@ -5,3 +5,58 @@
 {"t":"2026-12-16T00:52:23.929Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
 {"t":"2026-12-16T00:52:54.157Z","kind":"article","outcome":"published","domain":"video-editing","subtopic":"keyframing","id":"a-80e9187c"}
 {"t":"2026-12-16T00:52:56.187Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-16T00:58:21.987Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T00:58:25.109Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T00:59:54.174Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:00:02.336Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T01:00:11.106Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-16T01:00:11.106Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":3,"refused":1}
+{"t":"2026-12-16T01:00:11.106Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":3,"refused":0}
+{"t":"2026-12-16T01:00:11.107Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"APY","reason":"APY is a financial term, not part of Cybercrime and Digital Forensics Law."}
+{"t":"2026-12-16T01:00:11.862Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Bitcoin"}
+{"t":"2026-12-16T01:00:12.579Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Botnet"}
+{"t":"2026-12-16T01:00:13.250Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Buffer overflow"}
+{"t":"2026-12-16T01:00:13.250Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"California Consumer Privacy Act","reason":"term belongs to data privacy law, not cybercrime/digital forensics law"}
+{"t":"2026-12-16T01:00:14.536Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T01:00:52.943Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T01:00:58.531Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:02:13.983Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T01:02:17.331Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:02:38.457Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:02:56.478Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-16T01:02:56.478Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T01:02:56.478Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.6-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T01:02:56.478Z","kind":"expand","domain":"law","subtopic":"rera","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anti-Profiteering","reason":"Term belongs to GST law (Section 171 CGST Act) / Competition Law, not RERA 2016."}
+{"t":"2026-12-16T01:02:56.478Z","kind":"expand","domain":"law","subtopic":"rera","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Built-up area","reason":"Effect field restates the definition ('total constructed size... determined') rather than stating a legal or functional consequence/result under RERA."}
+{"t":"2026-12-16T01:02:57.231Z","kind":"expand","domain":"law","subtopic":"rera","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Car parking space"}
+{"t":"2026-12-16T01:02:57.231Z","kind":"expand","domain":"law","subtopic":"rera","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Coastal Regulation Zone","reason":"Term belongs to Environmental Law (CRZ Notification under Environment Protection Act), not RERA."}
+{"t":"2026-12-16T01:02:57.914Z","kind":"expand","domain":"law","subtopic":"rera","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Common area"}
+{"t":"2026-12-16T01:02:58.302Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:04:47.183Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T01:07:47.184Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-16T01:07:47.184Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T01:07:53.652Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":0,"refused":2}
+{"t":"2026-12-16T01:07:53.652Z","kind":"expand","domain":"programming-languages","subtopic":"php","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alternative PHP Cache","reason":"field_meaning incorrectly describes APC as 'second opcode cache system'; Hindi 'दूसरा' mistranslates 'Alternative'."}
+{"t":"2026-12-16T01:07:53.652Z","kind":"expand","domain":"programming-languages","subtopic":"php","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Amp (PHP)","reason":"literal_meaning provides a generic dictionary definition 'amplifier or a tool that increases power' instead of explaining the term's programming context."}
+{"t":"2026-12-16T01:07:54.043Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:08:24.275Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T01:08:27.339Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:09:47.260Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:10:26.954Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T01:10:26.954Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T01:10:26.954Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.6-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T01:10:27.713Z","kind":"expand","domain":"programming-languages","subtopic":"python","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Abstract base class"}
+{"t":"2026-12-16T01:10:28.388Z","kind":"expand","domain":"programming-languages","subtopic":"python","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Abstract syntax tree"}
+{"t":"2026-12-16T01:10:29.688Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:11:56.194Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T01:12:02.930Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T01:12:12.230Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T01:12:16.864Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-16T01:12:16.864Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Bidirectional reflectance distribution function","reason":"a checker gave no verdict; waits for a later run"}
+{"t":"2026-12-16T01:12:16.864Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Blu-ray","reason":"term does not belong to Rendering subtopic"}
+{"t":"2026-12-16T01:12:16.864Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Buffer underrun","reason":"a checker gave no verdict; waits for a later run"}
+{"t":"2026-12-16T01:12:16.864Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Chroma keying","reason":"a checker gave no verdict; waits for a later run"}
+{"t":"2026-12-16T01:12:16.864Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Chroma subsampling","reason":"a checker gave no verdict; waits for a later run"}
+{"t":"2026-12-16T01:12:18.156Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:13:00.532Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T01:13:04.398Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
