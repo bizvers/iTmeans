@@ -60,3 +60,121 @@
 {"t":"2026-12-16T01:12:18.156Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
 {"t":"2026-12-16T01:13:00.532Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
 {"t":"2026-12-16T01:13:04.398Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:13:26.092Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T01:14:19.525Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T01:14:24.061Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:14:55.089Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:15:08.434Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":5,"refused":0}
+{"t":"2026-12-16T01:15:08.434Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":4}
+{"t":"2026-12-16T01:15:08.434Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"back","passed":0,"refused":1}
+{"t":"2026-12-16T01:15:08.437Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:15:16.439Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:15:38.545Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:15:58.676Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-16T01:16:58.679Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:17:06.680Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:17:28.124Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:17:49.393Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:18:18.235Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:19:21.729Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:19:34.817Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-16T01:19:42.385Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.5-flash","step":"check","passed":4,"refused":1}
+{"t":"2026-12-16T01:19:42.385Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":0}
+{"t":"2026-12-16T01:19:42.385Z","kind":"verdict","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","step":"back","passed":4,"refused":0}
+{"t":"2026-12-16T01:19:42.385Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"Mood board","reason":"field_meaning is overly vague; a mood board is a visual collection or collage of design elements (images, fonts, colors) representing a design concept, not just 'Visual mood'.","writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T01:19:43.159Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"On-screen keyboard","revised":true,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T01:19:43.849Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Pareto principle","revised":true,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T01:19:44.504Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Persuasive technology","revised":true,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T01:19:45.182Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Pointer (user interface)","revised":true,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T01:19:46.628Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:19:49.004Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:19:54.920Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:19:57.285Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:21:45.473Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T01:22:30.002Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":0,"refused":3}
+{"t":"2026-12-16T01:22:30.004Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T01:22:38.007Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T01:22:46.007Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T01:22:54.007Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T01:23:02.008Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T01:23:03.518Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:23:59.416Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:25:55.322Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:26:07.480Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:26:21.092Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.6-flash","step":"check","passed":3,"refused":1}
+{"t":"2026-12-16T01:26:21.092Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":1}
+{"t":"2026-12-16T01:26:21.092Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T01:26:21.847Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Variable font","revised":true,"writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T01:26:22.531Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"View model","revised":true,"writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T01:26:22.531Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"ViewBox","reason":"level advanced is inappropriate for ViewBox; it is a basic SVG attribute","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T01:26:22.531Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"Vignette","reason":"The difficulty level is set to 'basic', but 'Vignette' as a visual UI design concept should be classified as 'advanced'.","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T01:26:22.531Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"Virtual keyboard","reason":"literal meaning only repeats the term","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T01:26:23.968Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:26:26.509Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:26:29.528Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:26:35.438Z","kind":"expand","outcome":"bad-reply","reason":"Expected double-quoted property name in JSON at position 1320 (line 1 column 1321)"}
+{"t":"2026-12-16T01:26:35.438Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T01:26:36.693Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T01:26:40.466Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:27:51.589Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:29:24.391Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:30:12.207Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":0}
+{"t":"2026-12-16T01:30:12.207Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":1}
+{"t":"2026-12-16T01:30:12.207Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.6-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T01:30:12.962Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Visual design","revised":false,"writer":"google-ai-studio/gemini-3.5-flash-lite"}
+{"t":"2026-12-16T01:30:13.641Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Visual hierarchy","revised":false,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T01:30:13.643Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:30:14.577Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:30:17.644Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:30:19.102Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:31:01.558Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T01:31:21.808Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 500"}
+{"t":"2026-12-16T01:31:21.808Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T01:31:24.752Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:31:45.085Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T01:31:45.085Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:32:01.097Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:32:21.423Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T01:32:21.423Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T01:32:22.248Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T01:32:22.248Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T01:32:22.248Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T01:32:22.248Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"Virtual reality","reason":"effect has a number or percentage","writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T01:32:23.008Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Visual language","revised":true,"writer":"google-ai-studio/gemini-3.5-flash-lite"}
+{"t":"2026-12-16T01:32:23.695Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Visual perception","revised":true,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T01:32:25.071Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:32:33.072Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:32:53.201Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-16T01:33:53.201Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:34:01.201Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:34:21.360Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-16T01:35:21.414Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T01:35:41.572Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-16T01:35:41.573Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T01:35:42.865Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:36:01.780Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:36:17.182Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T01:36:20.157Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T01:36:42.907Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.5-flash","step":"check","passed":1,"refused":0}
+{"t":"2026-12-16T01:36:42.908Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":1,"refused":0}
+{"t":"2026-12-16T01:36:42.908Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":1,"refused":0}
+{"t":"2026-12-16T01:36:43.672Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Wayfinding","revised":false,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T01:36:43.679Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:36:45.288Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:36:49.648Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:36:51.132Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T01:36:55.663Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T01:38:29.624Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T01:38:34.299Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:38:37.386Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T01:38:57.564Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T01:38:57.564Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T01:39:17.772Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T01:39:17.772Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T01:39:23.033Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":1}
+{"t":"2026-12-16T01:39:23.033Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T01:39:23.033Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T01:39:23.775Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Visual weight","revised":true,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T01:39:24.457Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"ui-ux","term":"Voice user interface","revised":true,"writer":"google-ai-studio/gemini-3.5-flash-lite"}
+{"t":"2026-12-16T01:39:24.457Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"W3C","reason":"effect has a number or percentage","writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T01:39:24.457Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"ui-ux","term":"Web cookie","reason":"Term does not belong to UI/UX subtopic","writer":"google-ai-studio/gemini-3.5-flash-lite"}
