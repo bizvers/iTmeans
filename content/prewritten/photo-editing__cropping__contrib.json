@@ -1,485 +1,515 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-ka88hq2k",
-   "term": "Computer vision",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "कंप्यूटर की देखने की क्षमता",
-    "en": "computer's ability to see"
-   },
-   "field_meaning_en": "Auto-cropping by recognizing objects in an image.",
-   "effect": {
-    "hi": "फोटो ऑटोमेटिक रूप से मुख्य विषय पर केंद्रित होकर क्रॉप हो जाती है।",
-    "en": "The photo is automatically cropped focusing on the main subject."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "एल्गोरिदम इमेज में चेहरों और ऑब्जेक्ट्स का पता लगाता है।",
-     "en": "The algorithm detects faces and objects in the image."
+      "id": "w-ka88hq2k",
+      "term": "Computer vision",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "कंप्यूटर की देखने की क्षमता",
+        "en": "computer's ability to see"
+      },
+      "field_meaning_en": "Auto-cropping by recognizing objects in an image.",
+      "effect": {
+        "hi": "फोटो ऑटोमेटिक रूप से मुख्य विषय पर केंद्रित होकर क्रॉप हो जाती है।",
+        "en": "The photo is automatically cropped focusing on the main subject."
+      },
+      "effect_flow": [
+        {
+          "hi": "एल्गोरिदम इमेज में चेहरों और ऑब्जेक्ट्स का पता लगाता है।",
+          "en": "The algorithm detects faces and objects in the image."
+        },
+        {
+          "hi": "यह फोटो के सबसे महत्वपूर्ण हिस्से की पहचान करता है।",
+          "en": "It identifies the most important area of the photo."
+        },
+        {
+          "hi": "सॉफ्टवेयर फोटो को सही सीमाओं के अनुसार क्रॉप करता है।",
+          "en": "The software crops the photo according to the optimal boundaries."
+        }
+      ],
+      "usage": {
+        "hi": "स्मार्टफोन ऐप्स और इमेज एडिटिंग टूल में ऑटो-क्रॉपिंग के लिए उपयोग किया जाता है।",
+        "en": "Used in smartphone apps and image editing tools for auto-cropping."
+      },
+      "example": {
+        "hi": "एक ऐप ने व्यक्ति के चेहरे को पहचानकर प्रोफ़ाइल फ़ोटो को ऑटो-क्रॉप कर दिया।",
+        "en": "An app auto-cropped the profile photo by recognizing the person's face."
+      },
+      "caution": {
+        "hi": "कभी-कभी यह महत्वपूर्ण पृष्ठभूमि या रचनात्मक विवरणों को गलती से क्रॉप कर सकता है।",
+        "en": "Sometimes it may accidentally crop out important background or creative details."
+      },
+      "related": [
+        "Auto-crop",
+        "Subject detection",
+        "Face recognition",
+        "Image processing"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "यह फोटो के सबसे महत्वपूर्ण हिस्से की पहचान करता है।",
-     "en": "It identifies the most important area of the photo."
+      "id": "w-u5bszm3x",
+      "term": "Contact sheet",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "संपर्क में रखी गई शीट",
+        "en": "sheet kept in contact"
+      },
+      "field_meaning_en": "A sheet of small versions of photos.",
+      "effect": {
+        "hi": "एक ही पन्ने पर कई फोटो का तुरंत पूर्वावलोकन संभव हो जाता है।",
+        "en": "A quick preview of multiple photos on a single page becomes possible."
+      },
+      "effect_flow": [
+        {
+          "hi": "फोटोग्राफर एक प्रोजेक्ट से कई फोटो चुनता है।",
+          "en": "The photographer selects multiple photos from a project."
+        },
+        {
+          "hi": "सॉफ्टवेयर थंबनेल का एक ग्रिड लेआउट तैयार करता है।",
+          "en": "The software creates a grid layout of thumbnails."
+        },
+        {
+          "hi": "पूरी शीट एक सिंगल व्यू या प्रिंट के रूप में प्रदर्शित होती है।",
+          "en": "The entire sheet displays as a single view or print."
+        }
+      ],
+      "usage": {
+        "hi": "क्लाइंट को चयन के लिए फोटो का संग्रह दिखाने हेतु उपयोग किया जाता है।",
+        "en": "Used to present a collection of photos to clients for selection."
+      },
+      "example": {
+        "hi": "फोटोग्राफर ने क्लाइंट को बेहतरीन फोटो चुनने के लिए एक Contact sheet भेजी।",
+        "en": "The photographer sent a contact sheet to the client to choose the best photos."
+      },
+      "caution": {
+        "hi": "बहुत छोटे थंबनेल के कारण फोटो की बारीक डिटेल्स का मूल्यांकन करना मुश्किल हो सकता है।",
+        "en": "Very small thumbnails can make it difficult to evaluate fine details of a photo."
+      },
+      "related": [
+        "Thumbnail",
+        "Batch processing",
+        "Proof sheet",
+        "Photo grid"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "सॉफ्टवेयर फोटो को सही सीमाओं के अनुसार क्रॉप करता है।",
-     "en": "The software crops the photo according to the optimal boundaries."
+      "id": "w-ef8ixmi3",
+      "term": "Crop factor",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "क्रॉप करने का कारक",
+        "en": "cropping factor"
+      },
+      "field_meaning_en": "A ratio comparing sensor size to full-frame.",
+      "effect": {
+        "hi": "लेंस का प्रभावी फोकल लेंथ बदल जाता है जिससे दृश्य क्षेत्र छोटा दिखता है।",
+        "en": "The effective focal length of the lens changes, making the field of view appear narrower."
+      },
+      "effect_flow": [
+        {
+          "hi": "छोटा सेंसर फुल-फ्रेम इमेज सर्कल का केवल केंद्रीय हिस्सा कैप्चर करता है।",
+          "en": "The smaller sensor captures only the central portion of the full-frame image circle."
+        },
+        {
+          "hi": "कैप्चर की गई इमेज किनारे के हिस्सों को काट देती है।",
+          "en": "The captured image trims out the outer edges."
+        },
+        {
+          "hi": "फोटो ऐसा लगता है जैसे किसी जूम लेंस से ली गई हो।",
+          "en": "The photo appears as if taken with a zoom lens."
+        }
+      ],
+      "usage": {
+        "hi": "विभिन्न कैमरा सेंसर पर लेंस के फ़ील्ड ऑफ़ व्यू की तुलना करते समय उपयोग किया जाता है।",
+        "en": "Used when comparing the field of view of lenses across different camera sensors."
+      },
+      "example": {
+        "hi": "छोटे सेंसर वाले कैमरे पर लेंस का उपयोग करने पर Crop factor के कारण दृश्य संकीर्ण हो गया।",
+        "en": "Using the lens on a small-sensor camera narrowed the view due to the crop factor."
+      },
+      "caution": {
+        "hi": "यह फोकल लेंथ को भौतिक रूप से नहीं बदलता, केवल दृश्य के कोण को छोटा करता है।",
+        "en": "It does not physically change the focal length, only narrows the angle of view."
+      },
+      "related": [
+        "Full frame",
+        "Sensor size",
+        "Focal length",
+        "Field of view"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-nr8eqk8k",
+      "term": "Digital image processing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "डिजिटल फोटो का प्रसंस्करण",
+        "en": "processing of digital images"
+      },
+      "field_meaning_en": "Editing digital photos using software.",
+      "effect": {
+        "hi": "इमेज की गुणवत्ता, रंग और संरचना में सुधार होता है।",
+        "en": "The quality, color, and composition of the image improve."
+      },
+      "effect_flow": [
+        {
+          "hi": "फोटो डेटा को कंप्यूटर या मोबाइल में लोड किया जाता है।",
+          "en": "Photo data is loaded into a computer or mobile device."
+        },
+        {
+          "hi": "सॉफ्टवेयर विभिन्न एल्गोरिदम लागू करके पिक्सल को बदलता है।",
+          "en": "Software applies various algorithms to alter pixels."
+        },
+        {
+          "hi": "एक नया और बेहतर डिजिटल फोटो आउटपुट तैयार होता है।",
+          "en": "A new and improved digital photo output is produced."
+        }
+      ],
+      "usage": {
+        "hi": "फोटो एडिटिंग, रंग सुधार और डिजिटल आर्ट बनाने में उपयोग किया जाता है।",
+        "en": "Used in photo editing, color correction, and digital art creation."
+      },
+      "example": {
+        "hi": "संपादक ने धुंधली तस्वीर को साफ करने के लिए Digital image processing का उपयोग किया।",
+        "en": "The editor used digital image processing to clear up the blurry photo."
+      },
+      "caution": {
+        "hi": "अत्यधिक प्रोसेसिंग करने से फोटो में शोर बढ़ सकता है और गुणवत्ता खराब हो सकती है।",
+        "en": "Excessive processing can increase noise in the photo and degrade quality."
+      },
+      "related": [
+        "Color correction",
+        "Noise reduction",
+        "Image enhancement",
+        "Pixel editing"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-nud44ciw",
+      "term": "Digital sensor",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अंकों या डेटा के आधार पर काम करने वाला संवेदी उपकरण",
+        "en": "a sensing device that works based on digits or data"
+      },
+      "field_meaning_en": "That which converts light into digital signals.",
+      "effect": {
+        "hi": "कैमरे के अंदर आने वाली रोशनी एक सहेजने योग्य डिजिटल फोटो फ़ाइल में बदल जाती है।",
+        "en": "The light entering the camera changes into a saveable digital photo file."
+      },
+      "effect_flow": [
+        {
+          "hi": "लेंस से आने वाला प्रकाश सेंसर की सतह पर पड़ता है।",
+          "en": "Light coming through the lens falls on the sensor surface."
+        },
+        {
+          "hi": "सेंसर के पिक्सल इस प्रकाश को विद्युत संकेतों में बदलते हैं।",
+          "en": "Pixels on the sensor convert this light into electrical signals."
+        },
+        {
+          "hi": "प्रोसेसर इन संकेतों को डिजिटल डेटा में बदलकर इमेज फ़ाइल बनाता है।",
+          "en": "The processor converts these signals into digital data to create an image file."
+        }
+      ],
+      "usage": {
+        "hi": "डिजिटल कैमरा और स्मार्टफोन में डिजिटल फोटो कैप्चर करने के लिए उपयोग किया जाता है।",
+        "en": "Used in digital cameras and smartphones to capture digital photos."
+      },
+      "example": {
+        "hi": "कैमरे के Digital sensor ने कम रोशनी में भी बहुत स्पष्ट तस्वीर खींची।",
+        "en": "The camera's Digital sensor captured a very clear image even in low light."
+      },
+      "caution": {
+        "hi": "सेंसर पर धूल जमने से हर फोटो में धब्बे आ सकते हैं।",
+        "en": "Dust accumulating on the sensor can cause spots in every photo."
+      },
+      "related": [
+        "Crop factor",
+        "Full frame",
+        "Pixel density",
+        "ISO sensitivity"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-cczdr539",
+      "term": "Digital zoom",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "डिजिटल तरीके से पास देखना",
+        "en": "zooming in digitally"
+      },
+      "field_meaning_en": "Enlarging an image using software.",
+      "effect": {
+        "hi": "इमेज का केंद्रीय भाग क्रॉप हो जाता है और पिक्सल खींचने के कारण गुणवत्ता कम हो जाती है।",
+        "en": "The central part of the image gets cropped and quality decreases due to stretched pixels."
+      },
+      "effect_flow": [
+        {
+          "hi": "सॉफ्टवेयर इमेज के किनारों को काटता है।",
+          "en": "Software crops the edges of the image."
+        },
+        {
+          "hi": "बचे हुए हिस्से को पूरी स्क्रीन पर फैलाया जाता है।",
+          "en": "The remaining area is stretched across the full screen."
+        },
+        {
+          "hi": "इमेज के पिक्सल स्पष्ट दिखाई देने लगते हैं।",
+          "en": "The image pixels become clearly visible."
+        }
+      ],
+      "usage": {
+        "hi": "कैमरा ऐप्स में दूर की वस्तुओं की फोटो लेते समय उन्हें बड़ा करने के लिए उपयोग किया जाता है।",
+        "en": "Used in camera apps to enlarge distant objects while taking photos."
+      },
+      "example": {
+        "hi": "राहुल ने दूर के पक्षी की फोटो लेने के लिए डिजिटल ज़ूम का उपयोग किया।",
+        "en": "Rahul used digital zoom to take a photo of a distant bird."
+      },
+      "caution": {
+        "hi": "अधिक डिजिटल ज़ूम का उपयोग करने से फोटो धुंधली और पिक्सेलेटेड हो सकती है।",
+        "en": "Using too much digital zoom can make the photo blurry and pixelated."
+      },
+      "related": [
+        "Optical Zoom",
+        "Cropping",
+        "Pixelation",
+        "Resampling"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-pgmm7xyh",
+      "term": "Discrete cosine transform",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अलग-अलग कोसाइन गणितीय मानों का बदलाव",
+        "en": "transformation using distinct cosine values"
+      },
+      "field_meaning_en": "A compression technique for images.",
+      "effect": {
+        "hi": "फाइल का आकार छोटा हो जाता है और अनावश्यक इमेज डाटा हट जाता है।",
+        "en": "The file size reduces and unnecessary image data is removed."
+      },
+      "effect_flow": [
+        {
+          "hi": "इमेज पिक्सल को गणितीय आवृत्तियों में बदला जाता है।",
+          "en": "Image pixels are converted into mathematical frequencies."
+        },
+        {
+          "hi": "कम महत्वपूर्ण जानकारी को हटा दिया जाता है।",
+          "en": "Less important information is discarded."
+        },
+        {
+          "hi": "छोटा JPEG इमेज फाइल तैयार होता है।",
+          "en": "A smaller JPEG image file is created."
+        }
+      ],
+      "usage": {
+        "hi": "JPEG इमेज फाइल को कंप्रेस करने और स्टोर करने में उपयोग किया जाता है।",
+        "en": "Used in compressing and storing JPEG image files."
+      },
+      "example": {
+        "hi": "वेबसाइट के लिए फोटो सेव करते समय सॉफ्टवेयर डिस्क्रीट कोसाइन ट्रांसफॉर्म लागू करता है।",
+        "en": "The software applies discrete cosine transform when saving photos for a website."
+      },
+      "caution": {
+        "hi": "अधिक कंप्रेसन करने से इमेज में आर्टिफैक्ट्स और धुंधलापन आ सकता है।",
+        "en": "Excessive compression can cause artifacts and blurriness in the image."
+      },
+      "related": [
+        "Lossy Compression",
+        "JPEG",
+        "Image Compression",
+        "Spatial Frequency"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-d9qayp99",
+      "term": "Display aspect ratio",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "स्क्रीन पर दिखने वाले आकार का अनुपात",
+        "en": "ratio of the display dimensions"
+      },
+      "field_meaning_en": "The ratio of width and height for display.",
+      "effect": {
+        "hi": "स्क्रीन पर इमेज बिना खिंची या कटी सही ढंग से दिखाई देती है।",
+        "en": "The image displays correctly on screen without being stretched or cropped."
+      },
+      "effect_flow": [
+        {
+          "hi": "स्क्रीन के अनुपात की पहचान की जाती है।",
+          "en": "The ratio of the screen is identified."
+        },
+        {
+          "hi": "इमेज के आकार को उसी अनुपात में सेट किया जाता है।",
+          "en": "The image size is set to matching proportions."
+        },
+        {
+          "hi": "इमेज सही आकार में प्रदर्शित होती है।",
+          "en": "The image is displayed in proper shape."
+        }
+      ],
+      "usage": {
+        "hi": "विभिन्न डिवाइस जैसे टीवी, मॉनिटर और मोबाइल स्क्रीन के लिए फोटो सेट करने में उपयोग होता है।",
+        "en": "Used for setting photos for various devices like TVs, monitors, and mobile screens."
+      },
+      "example": {
+        "hi": "अमित ने टीवी पर देखने के लिए फोटो का डिस्प्ले एस्पेक्ट रेश्यो बदला।",
+        "en": "Amit changed the display aspect ratio of the photo to watch it on TV."
+      },
+      "caution": {
+        "hi": "गलत रेश्यो चुनने से फोटो के किनारों पर काली पट्टियां आ सकती हैं।",
+        "en": "Choosing the wrong ratio can cause black bars on the edges of the photo."
+      },
+      "related": [
+        "Aspect Ratio",
+        "Crop Factor",
+        "Resolution",
+        "Canvas Size"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-rpdfhh8e",
+      "term": "Display resolution",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "स्क्रीन पर दिखाई देने वाली स्पष्टता",
+        "en": "clarity shown on screen"
+      },
+      "field_meaning_en": "The total number of pixels on a screen.",
+      "effect": {
+        "hi": "स्क्रीन पर दिखने वाले कंटेंट की स्पष्टता और विवरण बदल जाता है।",
+        "en": "The sharpness and detail of content shown on screen changes."
+      },
+      "effect_flow": [
+        {
+          "hi": "स्क्रीन ग्रिड में पिक्सल की संख्या निर्धारित होती है।",
+          "en": "The number of pixels in the screen grid is determined."
+        },
+        {
+          "hi": "प्रति पिक्सल रंग और ब्राइटनेस मान प्रदर्शित होता है।",
+          "en": "Color and brightness values are displayed per pixel."
+        },
+        {
+          "hi": "उपयोगकर्ता को स्पष्ट या धुंधली इमेज दिखाई देती है।",
+          "en": "The user sees a sharp or blurry image."
+        }
+      ],
+      "usage": {
+        "hi": "मॉनिटर, स्मार्टफोन स्क्रीन और डिजिटल डिस्प्ले की गुणवत्ता मापने के लिए उपयोग किया जाता है।",
+        "en": "Used to measure the quality of monitors, smartphone screens, and digital displays."
+      },
+      "example": {
+        "hi": "नया लैपटॉप खरीदते समय स्नेहा ने उसका डिस्प्ले रेजोल्यूशन चेक किया।",
+        "en": "Sneha checked the display resolution of the new laptop while buying it."
+      },
+      "caution": {
+        "hi": "कम रेजोल्यूशन वाली स्क्रीन पर उच्च गुणवत्ता की फोटो भी स्पष्ट नहीं दिखती।",
+        "en": "Even high-quality photos do not look sharp on a low-resolution screen."
+      },
+      "related": [
+        "Pixel Density",
+        "Image Resolution",
+        "Screen Aspect Ratio",
+        "DPI"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-zucsztfu",
+      "term": "Distortion",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "आकृति का बिगड़ना",
+        "en": "deforming or twisting of shape"
+      },
+      "field_meaning_en": "An unnatural change in the shape of an image.",
+      "effect": {
+        "hi": "फोटो में सीधी रेखाएं मुड़ी हुई या असमान दिखाई देने लगती हैं।",
+        "en": "Straight lines appear bent or uneven in the photo."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरा लेंस या सॉफ्टवेयर इमेज को मोड़ता है।",
+          "en": "Camera lens or software bends the image."
+        },
+        {
+          "hi": "इमेज के किनारों का अनुपात बदल जाता है।",
+          "en": "The proportions of the image edges change."
+        },
+        {
+          "hi": "सब्जेक्ट का प्राकृतिक आकार विकृत हो जाता है।",
+          "en": "The natural shape of the subject gets distorted."
+        }
+      ],
+      "usage": {
+        "hi": "लेंस सुधार और आर्किटेक्चरल फोटो एडिटिंग में गलतियों को ठीक करने के लिए उपयोग किया जाता है।",
+        "en": "Used in lens correction and architectural photo editing to fix errors."
+      },
+      "example": {
+        "hi": "संपादक ने इमारत की फोटो से डिस्टॉर्शन को ठीक किया।",
+        "en": "The editor corrected the distortion from the photo of the building."
+      },
+      "caution": {
+        "hi": "अत्यधिक डिस्टॉर्शन सुधार से इमेज के महत्वपूर्ण किनारे क्रॉप हो सकते हैं।",
+        "en": "Excessive distortion correction can crop important edges of the image."
+      },
+      "related": [
+        "Lens Distortion",
+        "Barrel Distortion",
+        "Pincushion Distortion",
+        "Perspective Correction"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "स्मार्टफोन ऐप्स और इमेज एडिटिंग टूल में ऑटो-क्रॉपिंग के लिए उपयोग किया जाता है।",
-    "en": "Used in smartphone apps and image editing tools for auto-cropping."
-   },
-   "example": {
-    "hi": "एक ऐप ने व्यक्ति के चेहरे को पहचानकर प्रोफ़ाइल फ़ोटो को ऑटो-क्रॉप कर दिया।",
-    "en": "An app auto-cropped the profile photo by recognizing the person's face."
-   },
-   "caution": {
-    "hi": "कभी-कभी यह महत्वपूर्ण पृष्ठभूमि या रचनात्मक विवरणों को गलती से क्रॉप कर सकता है।",
-    "en": "Sometimes it may accidentally crop out important background or creative details."
-   },
-   "related": [
-    "Auto-crop",
-    "Subject detection",
-    "Face recognition",
-    "Image processing"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-u5bszm3x",
-   "term": "Contact sheet",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "संपर्क में रखी गई शीट",
-    "en": "sheet kept in contact"
-   },
-   "field_meaning_en": "A sheet of small versions of photos.",
-   "effect": {
-    "hi": "एक ही पन्ने पर कई फोटो का तुरंत पूर्वावलोकन संभव हो जाता है।",
-    "en": "A quick preview of multiple photos on a single page becomes possible."
-   },
-   "effect_flow": [
-    {
-     "hi": "फोटोग्राफर एक प्रोजेक्ट से कई फोटो चुनता है।",
-     "en": "The photographer selects multiple photos from a project."
-    },
-    {
-     "hi": "सॉफ्टवेयर थंबनेल का एक ग्रिड लेआउट तैयार करता है।",
-     "en": "The software creates a grid layout of thumbnails."
-    },
-    {
-     "hi": "पूरी शीट एक सिंगल व्यू या प्रिंट के रूप में प्रदर्शित होती है।",
-     "en": "The entire sheet displays as a single view or print."
-    }
-   ],
-   "usage": {
-    "hi": "क्लाइंट को चयन के लिए फोटो का संग्रह दिखाने हेतु उपयोग किया जाता है।",
-    "en": "Used to present a collection of photos to clients for selection."
-   },
-   "example": {
-    "hi": "फोटोग्राफर ने क्लाइंट को बेहतरीन फोटो चुनने के लिए एक Contact sheet भेजी।",
-    "en": "The photographer sent a contact sheet to the client to choose the best photos."
-   },
-   "caution": {
-    "hi": "बहुत छोटे थंबनेल के कारण फोटो की बारीक डिटेल्स का मूल्यांकन करना मुश्किल हो सकता है।",
-    "en": "Very small thumbnails can make it difficult to evaluate fine details of a photo."
-   },
-   "related": [
-    "Thumbnail",
-    "Batch processing",
-    "Proof sheet",
-    "Photo grid"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-ef8ixmi3",
-   "term": "Crop factor",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "क्रॉप करने का कारक",
-    "en": "cropping factor"
-   },
-   "field_meaning_en": "A ratio comparing sensor size to full-frame.",
-   "effect": {
-    "hi": "लेंस का प्रभावी फोकल लेंथ बदल जाता है जिससे दृश्य क्षेत्र छोटा दिखता है।",
-    "en": "The effective focal length of the lens changes, making the field of view appear narrower."
-   },
-   "effect_flow": [
-    {
-     "hi": "छोटा सेंसर फुल-फ्रेम इमेज सर्कल का केवल केंद्रीय हिस्सा कैप्चर करता है।",
-     "en": "The smaller sensor captures only the central portion of the full-frame image circle."
-    },
-    {
-     "hi": "कैप्चर की गई इमेज किनारे के हिस्सों को काट देती है।",
-     "en": "The captured image trims out the outer edges."
-    },
-    {
-     "hi": "फोटो ऐसा लगता है जैसे किसी जूम लेंस से ली गई हो।",
-     "en": "The photo appears as if taken with a zoom lens."
-    }
-   ],
-   "usage": {
-    "hi": "विभिन्न कैमरा सेंसर पर लेंस के फ़ील्ड ऑफ़ व्यू की तुलना करते समय उपयोग किया जाता है।",
-    "en": "Used when comparing the field of view of lenses across different camera sensors."
-   },
-   "example": {
-    "hi": "छोटे सेंसर वाले कैमरे पर लेंस का उपयोग करने पर Crop factor के कारण दृश्य संकीर्ण हो गया।",
-    "en": "Using the lens on a small-sensor camera narrowed the view due to the crop factor."
-   },
-   "caution": {
-    "hi": "यह फोकल लेंथ को भौतिक रूप से नहीं बदलता, केवल दृश्य के कोण को छोटा करता है।",
-    "en": "It does not physically change the focal length, only narrows the angle of view."
-   },
-   "related": [
-    "Full frame",
-    "Sensor size",
-    "Focal length",
-    "Field of view"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-nr8eqk8k",
-   "term": "Digital image processing",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "डिजिटल फोटो का प्रसंस्करण",
-    "en": "processing of digital images"
-   },
-   "field_meaning_en": "Editing digital photos using software.",
-   "effect": {
-    "hi": "इमेज की गुणवत्ता, रंग और संरचना में सुधार होता है।",
-    "en": "The quality, color, and composition of the image improve."
-   },
-   "effect_flow": [
-    {
-     "hi": "फोटो डेटा को कंप्यूटर या मोबाइल में लोड किया जाता है।",
-     "en": "Photo data is loaded into a computer or mobile device."
-    },
-    {
-     "hi": "सॉफ्टवेयर विभिन्न एल्गोरिदम लागू करके पिक्सल को बदलता है।",
-     "en": "Software applies various algorithms to alter pixels."
-    },
-    {
-     "hi": "एक नया और बेहतर डिजिटल फोटो आउटपुट तैयार होता है।",
-     "en": "A new and improved digital photo output is produced."
-    }
-   ],
-   "usage": {
-    "hi": "फोटो एडिटिंग, रंग सुधार और डिजिटल आर्ट बनाने में उपयोग किया जाता है।",
-    "en": "Used in photo editing, color correction, and digital art creation."
-   },
-   "example": {
-    "hi": "संपादक ने धुंधली तस्वीर को साफ करने के लिए Digital image processing का उपयोग किया।",
-    "en": "The editor used digital image processing to clear up the blurry photo."
-   },
-   "caution": {
-    "hi": "अत्यधिक प्रोसेसिंग करने से फोटो में शोर बढ़ सकता है और गुणवत्ता खराब हो सकती है।",
-    "en": "Excessive processing can increase noise in the photo and degrade quality."
-   },
-   "related": [
-    "Color correction",
-    "Noise reduction",
-    "Image enhancement",
-    "Pixel editing"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-nud44ciw",
-   "term": "Digital sensor",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अंकों या डेटा के आधार पर काम करने वाला संवेदी उपकरण",
-    "en": "a sensing device that works based on digits or data"
-   },
-   "field_meaning_en": "That which converts light into digital signals.",
-   "effect": {
-    "hi": "कैमरे के अंदर आने वाली रोशनी एक सहेजने योग्य डिजिटल फोटो फ़ाइल में बदल जाती है।",
-    "en": "The light entering the camera changes into a saveable digital photo file."
-   },
-   "effect_flow": [
-    {
-     "hi": "लेंस से आने वाला प्रकाश सेंसर की सतह पर पड़ता है।",
-     "en": "Light coming through the lens falls on the sensor surface."
-    },
-    {
-     "hi": "सेंसर के पिक्सल इस प्रकाश को विद्युत संकेतों में बदलते हैं।",
-     "en": "Pixels on the sensor convert this light into electrical signals."
-    },
-    {
-     "hi": "प्रोसेसर इन संकेतों को डिजिटल डेटा में बदलकर इमेज फ़ाइल बनाता है।",
-     "en": "The processor converts these signals into digital data to create an image file."
-    }
-   ],
-   "usage": {
-    "hi": "डिजिटल कैमरा और स्मार्टफोन में डिजिटल फोटो कैप्चर करने के लिए उपयोग किया जाता है।",
-    "en": "Used in digital cameras and smartphones to capture digital photos."
-   },
-   "example": {
-    "hi": "कैमरे के Digital sensor ने कम रोशनी में भी बहुत स्पष्ट तस्वीर खींची।",
-    "en": "The camera's Digital sensor captured a very clear image even in low light."
-   },
-   "caution": {
-    "hi": "सेंसर पर धूल जमने से हर फोटो में धब्बे आ सकते हैं।",
-    "en": "Dust accumulating on the sensor can cause spots in every photo."
-   },
-   "related": [
-    "Crop factor",
-    "Full frame",
-    "Pixel density",
-    "ISO sensitivity"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-cczdr539",
-   "term": "Digital zoom",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "डिजिटल तरीके से पास देखना",
-    "en": "zooming in digitally"
-   },
-   "field_meaning_en": "Enlarging an image using software.",
-   "effect": {
-    "hi": "इमेज का केंद्रीय भाग क्रॉप हो जाता है और पिक्सल खींचने के कारण गुणवत्ता कम हो जाती है।",
-    "en": "The central part of the image gets cropped and quality decreases due to stretched pixels."
-   },
-   "effect_flow": [
-    {
-     "hi": "सॉफ्टवेयर इमेज के किनारों को काटता है।",
-     "en": "Software crops the edges of the image."
-    },
-    {
-     "hi": "बचे हुए हिस्से को पूरी स्क्रीन पर फैलाया जाता है।",
-     "en": "The remaining area is stretched across the full screen."
-    },
-    {
-     "hi": "इमेज के पिक्सल स्पष्ट दिखाई देने लगते हैं।",
-     "en": "The image pixels become clearly visible."
-    }
-   ],
-   "usage": {
-    "hi": "कैमरा ऐप्स में दूर की वस्तुओं की फोटो लेते समय उन्हें बड़ा करने के लिए उपयोग किया जाता है।",
-    "en": "Used in camera apps to enlarge distant objects while taking photos."
-   },
-   "example": {
-    "hi": "राहुल ने दूर के पक्षी की फोटो लेने के लिए डिजिटल ज़ूम का उपयोग किया।",
-    "en": "Rahul used digital zoom to take a photo of a distant bird."
-   },
-   "caution": {
-    "hi": "अधिक डिजिटल ज़ूम का उपयोग करने से फोटो धुंधली और पिक्सेलेटेड हो सकती है।",
-    "en": "Using too much digital zoom can make the photo blurry and pixelated."
-   },
-   "related": [
-    "Optical Zoom",
-    "Cropping",
-    "Pixelation",
-    "Resampling"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-pgmm7xyh",
-   "term": "Discrete cosine transform",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अलग-अलग कोसाइन गणितीय मानों का बदलाव",
-    "en": "transformation using distinct cosine values"
-   },
-   "field_meaning_en": "A compression technique for images.",
-   "effect": {
-    "hi": "फाइल का आकार छोटा हो जाता है और अनावश्यक इमेज डाटा हट जाता है।",
-    "en": "The file size reduces and unnecessary image data is removed."
-   },
-   "effect_flow": [
-    {
-     "hi": "इमेज पिक्सल को गणितीय आवृत्तियों में बदला जाता है।",
-     "en": "Image pixels are converted into mathematical frequencies."
-    },
-    {
-     "hi": "कम महत्वपूर्ण जानकारी को हटा दिया जाता है।",
-     "en": "Less important information is discarded."
-    },
-    {
-     "hi": "छोटा JPEG इमेज फाइल तैयार होता है।",
-     "en": "A smaller JPEG image file is created."
-    }
-   ],
-   "usage": {
-    "hi": "JPEG इमेज फाइल को कंप्रेस करने और स्टोर करने में उपयोग किया जाता है।",
-    "en": "Used in compressing and storing JPEG image files."
-   },
-   "example": {
-    "hi": "वेबसाइट के लिए फोटो सेव करते समय सॉफ्टवेयर डिस्क्रीट कोसाइन ट्रांसफॉर्म लागू करता है।",
-    "en": "The software applies discrete cosine transform when saving photos for a website."
-   },
-   "caution": {
-    "hi": "अधिक कंप्रेसन करने से इमेज में आर्टिफैक्ट्स और धुंधलापन आ सकता है।",
-    "en": "Excessive compression can cause artifacts and blurriness in the image."
-   },
-   "related": [
-    "Lossy Compression",
-    "JPEG",
-    "Image Compression",
-    "Spatial Frequency"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-d9qayp99",
-   "term": "Display aspect ratio",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "स्क्रीन पर दिखने वाले आकार का अनुपात",
-    "en": "ratio of the display dimensions"
-   },
-   "field_meaning_en": "The ratio of width and height for display.",
-   "effect": {
-    "hi": "स्क्रीन पर इमेज बिना खिंची या कटी सही ढंग से दिखाई देती है।",
-    "en": "The image displays correctly on screen without being stretched or cropped."
-   },
-   "effect_flow": [
-    {
-     "hi": "स्क्रीन के अनुपात की पहचान की जाती है।",
-     "en": "The ratio of the screen is identified."
-    },
-    {
-     "hi": "इमेज के आकार को उसी अनुपात में सेट किया जाता है।",
-     "en": "The image size is set to matching proportions."
-    },
-    {
-     "hi": "इमेज सही आकार में प्रदर्शित होती है।",
-     "en": "The image is displayed in proper shape."
-    }
-   ],
-   "usage": {
-    "hi": "विभिन्न डिवाइस जैसे टीवी, मॉनिटर और मोबाइल स्क्रीन के लिए फोटो सेट करने में उपयोग होता है।",
-    "en": "Used for setting photos for various devices like TVs, monitors, and mobile screens."
-   },
-   "example": {
-    "hi": "अमित ने टीवी पर देखने के लिए फोटो का डिस्प्ले एस्पेक्ट रेश्यो बदला।",
-    "en": "Amit changed the display aspect ratio of the photo to watch it on TV."
-   },
-   "caution": {
-    "hi": "गलत रेश्यो चुनने से फोटो के किनारों पर काली पट्टियां आ सकती हैं।",
-    "en": "Choosing the wrong ratio can cause black bars on the edges of the photo."
-   },
-   "related": [
-    "Aspect Ratio",
-    "Crop Factor",
-    "Resolution",
-    "Canvas Size"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-rpdfhh8e",
-   "term": "Display resolution",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "स्क्रीन पर दिखाई देने वाली स्पष्टता",
-    "en": "clarity shown on screen"
-   },
-   "field_meaning_en": "The total number of pixels on a screen.",
-   "effect": {
-    "hi": "स्क्रीन पर दिखने वाले कंटेंट की स्पष्टता और विवरण बदल जाता है।",
-    "en": "The sharpness and detail of content shown on screen changes."
-   },
-   "effect_flow": [
-    {
-     "hi": "स्क्रीन ग्रिड में पिक्सल की संख्या निर्धारित होती है।",
-     "en": "The number of pixels in the screen grid is determined."
-    },
-    {
-     "hi": "प्रति पिक्सल रंग और ब्राइटनेस मान प्रदर्शित होता है।",
-     "en": "Color and brightness values are displayed per pixel."
-    },
-    {
-     "hi": "उपयोगकर्ता को स्पष्ट या धुंधली इमेज दिखाई देती है।",
-     "en": "The user sees a sharp or blurry image."
-    }
-   ],
-   "usage": {
-    "hi": "मॉनिटर, स्मार्टफोन स्क्रीन और डिजिटल डिस्प्ले की गुणवत्ता मापने के लिए उपयोग किया जाता है।",
-    "en": "Used to measure the quality of monitors, smartphone screens, and digital displays."
-   },
-   "example": {
-    "hi": "नया लैपटॉप खरीदते समय स्नेहा ने उसका डिस्प्ले रेजोल्यूशन चेक किया।",
-    "en": "Sneha checked the display resolution of the new laptop while buying it."
-   },
-   "caution": {
-    "hi": "कम रेजोल्यूशन वाली स्क्रीन पर उच्च गुणवत्ता की फोटो भी स्पष्ट नहीं दिखती।",
-    "en": "Even high-quality photos do not look sharp on a low-resolution screen."
-   },
-   "related": [
-    "Pixel Density",
-    "Image Resolution",
-    "Screen Aspect Ratio",
-    "DPI"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-zucsztfu",
-   "term": "Distortion",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "आकृति का बिगड़ना",
-    "en": "deforming or twisting of shape"
-   },
-   "field_meaning_en": "An unnatural change in the shape of an image.",
-   "effect": {
-    "hi": "फोटो में सीधी रेखाएं मुड़ी हुई या असमान दिखाई देने लगती हैं।",
-    "en": "Straight lines appear bent or uneven in the photo."
-   },
-   "effect_flow": [
-    {
-     "hi": "कैमरा लेंस या सॉफ्टवेयर इमेज को मोड़ता है।",
-     "en": "Camera lens or software bends the image."
-    },
-    {
-     "hi": "इमेज के किनारों का अनुपात बदल जाता है।",
-     "en": "The proportions of the image edges change."
-    },
-    {
-     "hi": "सब्जेक्ट का प्राकृतिक आकार विकृत हो जाता है।",
-     "en": "The natural shape of the subject gets distorted."
-    }
-   ],
-   "usage": {
-    "hi": "लेंस सुधार और आर्किटेक्चरल फोटो एडिटिंग में गलतियों को ठीक करने के लिए उपयोग किया जाता है।",
-    "en": "Used in lens correction and architectural photo editing to fix errors."
-   },
-   "example": {
-    "hi": "संपादक ने इमारत की फोटो से डिस्टॉर्शन को ठीक किया।",
-    "en": "The editor corrected the distortion from the photo of the building."
-   },
-   "caution": {
-    "hi": "अत्यधिक डिस्टॉर्शन सुधार से इमेज के महत्वपूर्ण किनारे क्रॉप हो सकते हैं।",
-    "en": "Excessive distortion correction can crop important edges of the image."
-   },
-   "related": [
-    "Lens Distortion",
-    "Barrel Distortion",
-    "Pincushion Distortion",
-    "Perspective Correction"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
