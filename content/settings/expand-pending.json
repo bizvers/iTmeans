@@ -756,5 +756,167 @@
       "company": "Google"
     },
     "at": "2026-12-16T03:14:16.819Z"
+  },
+  "w-g46kddqq": {
+    "e": {
+      "term": "Algorithm",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अल्गो (सूत्र) और रिदम (क्रम) का संयोजन, जो क्रमबद्ध तरीके से काम करने का संकेत देता है।",
+        "en": "A combination of 'algo' (formula) and 'rhythm' (order), indicating a method of working in a sequential manner."
+      },
+      "field_meaning_en": "A step-by-step mathematical process to solve a problem.",
+      "effect": {
+        "hi": "समस्या को हल करने के लिए एक स्पष्ट और पुनरावर्ती रास्ता तय करता है।",
+        "en": "Establishes a clear and repeatable path to solve a problem."
+      },
+      "effect_flow": [
+        {
+          "hi": "इनपुट डेटा को प्रोसेस किया जाता है।",
+          "en": "Input data is processed."
+        },
+        {
+          "hi": "प्री-डिफाइंड नियमों के अनुसार गणनाएँ की जाती हैं।",
+          "en": "Calculations are performed according to predefined rules."
+        },
+        {
+          "hi": "अंतिम आउटपुट या समाधान उत्पन्न होता है।",
+          "en": "The final output or solution is generated."
+        }
+      ],
+      "usage": {
+        "hi": "सॉफ्टवेयर डेवलपमेंट में डेटा प्रोसेसिंग, सर्चिंग और सॉर्टिंग के लिए उपयोग किया जाता है।",
+        "en": "Used in software development for data processing, searching, and sorting."
+      },
+      "example": {
+        "hi": "सर्च इंजन एक एल्गोरिदम का उपयोग करके सबसे प्रासंगिक परिणाम सबसे ऊपर दिखाता है।",
+        "en": "A search engine uses an algorithm to display the most relevant results at the top."
+      },
+      "caution": {
+        "hi": "गलत एल्गोरिदम का उपयोग करने से प्रोग्राम धीमा हो सकता है या गलत परिणाम दे सकता है।",
+        "en": "Using the wrong algorithm can make the program slow or give incorrect results."
+      },
+      "related": [
+        "Data structure",
+        "Complexity",
+        "Sorting",
+        "Hashing"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-16T03:40:37.524Z"
+  },
+  "w-yq498g7r": {
+    "e": {
+      "term": "API key",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एपीआई (प्रोग्रामों के बीच बातचीत का माध्यम) और की (खुलने वाला उपकरण) का संयोजन, जो पहुँच प्रदान करता है।",
+        "en": "A combination of API (medium of interaction between programs) and key (tool that opens), which provides access."
+      },
+      "field_meaning_en": "A secret code that gives the client access to the API.",
+      "effect": {
+        "hi": "क्लाइंट को सर्वर के संसाधनों तक सुरक्षित पहुँच प्रदान करता है और अनधिकृत उपयोग को रोकता है।",
+        "en": "Provides the client with secure access to server resources and prevents unauthorized use."
+      },
+      "effect_flow": [
+        {
+          "hi": "क्लाइंट अनुरोध में API key शामिल करता है।",
+          "en": "The client includes the API key in the request."
+        },
+        {
+          "hi": "सर्वर की की की वैधता और अधिकारों की जाँच करता है।",
+          "en": "The server verifies the validity and permissions of the key."
+        },
+        {
+          "hi": "सफल होने पर डेटा या सेवा प्रदान की जाती है।",
+          "en": "If successful, data or service is provided."
+        }
+      ],
+      "usage": {
+        "hi": "थर्ड-पार्टी सर्विस (जैसे वेदर अपडेट या पेमेंट गेटवे) से डेटा प्राप्त करने के लिए उपयोग किया जाता है।",
+        "en": "Used to retrieve data from third-party services (like weather updates or payment gateways)."
+      },
+      "example": {
+        "hi": "एक वेबसाइट अपनी API key का उपयोग करके उपयोगकर्ता को मौसम की जानकारी दिखाती है।",
+        "en": "A website uses its API key to show users weather information."
+      },
+      "caution": {
+        "hi": "API key को कभी भी पब्लिक फ्रंट-एंड कोड या गिट रिपॉजिटरी में शेयर न करें।",
+        "en": "Never share the API key in public front-end code or a git repository."
+      },
+      "related": [
+        "Authentication",
+        "Token",
+        "Rate limiting",
+        "OAuth"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-16T03:40:37.524Z"
+  },
+  "w-pvw6fyen": {
+    "e": {
+      "term": "Asset",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एसेट शब्द का अर्थ है 'संपत्ति' या 'मूल्यवान चीज़'।",
+        "en": "The word Asset means 'property' or 'valuable thing'."
+      },
+      "field_meaning_en": "Any valuable digital resource.",
+      "effect": {
+        "hi": "वेबसाइट के लोड होने की गति और सुरक्षा प्रबंधन प्रभावित होता है।",
+        "en": "The loading speed and security management of the website are affected."
+      },
+      "effect_flow": [
+        {
+          "hi": "ब्राउज़र पेज के लिए आवश्यक फाइलें अनुरोध करता है।",
+          "en": "The browser requests necessary files for the page."
+        },
+        {
+          "hi": "सर्वर वेब एसेट्स को प्रोसेस और भेजता है।",
+          "en": "The server processes and sends the web assets."
+        },
+        {
+          "hi": "पेज रेंडर होता है और उपयोगकर्ता को दिखाया जाता है।",
+          "en": "The page renders and is displayed to the user."
+        }
+      ],
+      "usage": {
+        "hi": "वेब डेवलपमेंट में CSS, JavaScript, इमेज और फॉन्ट्स को संदर्भित करने के लिए।",
+        "en": "In web development, to refer to CSS, JavaScript, images, and fonts."
+      },
+      "example": {
+        "hi": "डेवलपर ने होमपेज के लिए एक नया लोगो इमेज एसेट अपलोड किया।",
+        "en": "The developer uploaded a new logo image asset for the homepage."
+      },
+      "caution": {
+        "hi": "बड़े एसेट्स को कॉम्प्रेस न करना पेज स्पीड को धीमा कर सकता है।",
+        "en": "Not compressing large assets can slow down page speed."
+      },
+      "related": [
+        "Static file",
+        "CDN",
+        "Cache",
+        "Minification"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-16T03:40:37.524Z"
   }
 }
