@@ -433,159 +433,51 @@
     },
     "at": "2026-12-14T11:22:36.190Z"
   },
-  "w-u5vqggd4": {
+  "w-cwcczyz2": {
     "e": {
-      "term": "Digital signature",
+      "term": "Executable space protection",
       "level": "advanced",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "डिजिटल या इलेक्ट्रॉनिक माध्यम से किया जाने वाला हस्ताक्षर",
-        "en": "a signature made through digital or electronic means"
+        "hi": "निष्पादन योग्य स्थान की सुरक्षा",
+        "en": "protection of the space where execution happens"
       },
-      "field_meaning_en": "A cryptographic method to prove the authenticity of data.",
+      "field_meaning_en": "This is a memory protection technique.",
       "effect": {
-        "hi": "इससे डेटा की अखंडता और भेजने वाले की पहचान सुरक्षित रहती है।",
-        "en": "This keeps data integrity and the sender's identity secure."
+        "hi": "यह मेमोरी में दुर्भावनापूर्ण कोड को चलने से रोकता है।",
+        "en": "It prevents malicious code from running in memory."
       },
       "effect_flow": [
         {
-          "hi": "प्रेषक अपनी प्राइवेट कुंजी से डेटा को एनक्रिप्ट करता है।",
-          "en": "The sender encrypts the data using their private key."
+          "hi": "सिस्टम मेमोरी के कुछ हिस्सों को नॉन-एक्जीक्यूटेबल के रूप में चिह्नित करता है।",
+          "en": "The system marks certain parts of memory as non-executable."
         },
         {
-          "hi": "यह हस्ताक्षर डेटा के साथ जुड़कर आगे भेजा जाता है।",
-          "en": "This signature is attached with the data and sent forward."
+          "hi": "यदि कोई प्रोग्राम वहां से कोड चलाने का प्रयास करता है तो सुरक्षा सक्रिय हो जाती है।",
+          "en": "Security activates if a program tries to run code from there."
         },
         {
-          "hi": "प्राप्तकर्ता पब्लिक कुंजी से हस्ताक्षर की जाँच करता है।",
-          "en": "The recipient verifies the signature using the public key."
+          "hi": "सिस्टम उस प्रक्रिया को तुरंत रोक देता है।",
+          "en": "The system immediately stops that process."
         }
       ],
       "usage": {
-        "hi": "सुरक्षित संदेश भेजने और सॉफ्टवेयर पैकेट की प्रामाणिकता जाँचने के लिए इसका उपयोग होता है।",
-        "en": "It is used for sending secure messages and checking software packet authenticity."
+        "hi": "ऑपरेटिंग सिस्टम और सर्वर सुरक्षा में उपयोग किया जाता है।",
+        "en": "Used in operating systems and server security."
       },
       "example": {
-        "hi": "डेवलपर ने सॉफ़्टवेयर अपडेट पर डिजिटल सिग्नेचर जोड़ा ताकि उपयोगकर्ता उसकी प्रामाणिकता की पुष्टि कर सकें।",
-        "en": "The developer added a digital signature to the software update so users could verify its authenticity."
+        "hi": "यह तकनीक बफर ओवरफ्लो हमलों को रोकने में मदद करती है।",
+        "en": "This technique helps in preventing buffer overflow attacks."
       },
       "caution": {
-        "hi": "प्राइवेट कुंजी के सुरक्षित न रहने पर सुरक्षा समाप्त हो जाती है।",
-        "en": "Security is lost if the private key is not kept secure."
+        "hi": "कुछ वैध प्रोग्राम जो गतिशील कोड का उपयोग करते हैं, वे इससे बाधित हो सकते हैं।",
+        "en": "Some legitimate programs that use dynamic code may be interrupted by this."
       },
       "related": [
-        "Public key",
-        "Private key",
-        "Encryption",
-        "SSL certificate"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.5-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-16T08:40:01.136Z"
-  },
-  "w-64g2axq2": {
-    "e": {
-      "term": "Directory traversal",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "डिफ़ॉल्ट फोल्डर से बाहर निकलकर अन्य फोल्डर और फ़ाइलों तक पहुँचना",
-        "en": "moving out of the default folder to access other folders and files"
-      },
-      "field_meaning_en": "An attack to access files outside the web root.",
-      "effect": {
-        "hi": "इससे सर्वर की गोपनीय फ़ाइलें unauthorized उपयोगकर्ताओं के सामने आ जाती हैं।",
-        "en": "This exposes confidential server files to unauthorized users."
-      },
-      "effect_flow": [
-        {
-          "hi": "हमलावर यूआरएल में डॉट डॉट स्लैश जैसे विशेष वर्ण दर्ज करता है।",
-          "en": "The attacker enters special characters like dot dot slash in the URL."
-        },
-        {
-          "hi": "वेब सर्वर अपर्याप्त इनपुट जाँच के कारण पीछे के फोल्डर में चला जाता है।",
-          "en": "The web server navigates to the parent folder due to insufficient input validation."
-        },
-        {
-          "hi": "हमलावर सिस्टम की संवेदनशील फ़ाइलें पढ़ लेता है।",
-          "en": "The attacker reads sensitive files of the system."
-        }
-      ],
-      "usage": {
-        "hi": "फाइल पाथ को ठीक से वैलिडेट न करने वाले कमजोर वेब एप्लीकेशन में इसका परीक्षण किया जाता है।",
-        "en": "It is tested in vulnerable web applications that do not properly validate file paths."
-      },
-      "example": {
-        "hi": "हैकर्स ने कमजोर इनपुट हैंडलing का फायदा उठाकर डायरेक्टरी ट्रैवर्सल के जरिए सर्वर की पासवर्ड फ़ाइल पढ़ ली।",
-        "en": "Hackers exploited weak input handling to read the server password file through directory traversal."
-      },
-      "caution": {
-        "hi": "यूज़र इनपुट को सीधे फाइल पाथ में उपयोग करने से यह जोखिम पैदा होता है।",
-        "en": "Using user input directly in file paths creates this risk."
-      },
-      "related": [
-        "SQL injection",
-        "Cross-site scripting",
-        "Input validation",
-        "Remote code execution"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.5-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-16T08:40:01.136Z"
-  },
-  "w-vfvreaky": {
-    "e": {
-      "term": "Drive-by download",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "गाड़ी चलाते समय डाउनलोड",
-        "en": "download while driving by"
-      },
-      "field_meaning_en": "It downloads malware without clicking.",
-      "effect": {
-        "hi": "उपयोगकर्ता के डिवाइस पर अनधिकृत सॉफ्टवेयर इंस्टॉल हो जाता है।",
-        "en": "Unauthorized software gets installed on the user's device."
-      },
-      "effect_flow": [
-        {
-          "hi": "उपयोगकर्ता एक संक्रमित वेबसाइट पर जाता है।",
-          "en": "The user visits an infected website."
-        },
-        {
-          "hi": "वेबसाइट बैकग्राउंड में कोड चलाती है।",
-          "en": "The website runs code in the background."
-        },
-        {
-          "hi": "मैलवेयर चुपचाप सिस्टम में डाउनलोड हो जाता है।",
-          "en": "Malware is silently downloaded into the system."
-        }
-      ],
-      "usage": {
-        "hi": "यह तब होता है जब कोई उपयोगकर्ता किसी असुरक्षित वेबसाइट को ब्राउज़ करता है।",
-        "en": "This happens when a user browses an insecure website."
-      },
-      "example": {
-        "hi": "एक असुरक्षित वेबसाइट पर जाने मात्र से आपके कंप्यूटर में वायरस आ सकता है।",
-        "en": "Just visiting an insecure website can bring a virus into your computer."
-      },
-      "caution": {
-        "hi": "पुराने ब्राउज़र और प्लगइन्स का उपयोग करना जोखिम को बढ़ाता है।",
-        "en": "Using outdated browsers and plugins increases the risk."
-      },
-      "related": [
-        "Malware",
-        "Cross-site scripting",
-        "Phishing",
-        "Zero-day exploit"
+        "Address space layout randomization",
+        "Data execution prevention",
+        "Buffer overflow",
+        "Stack smashing"
       ]
     },
     "row": {
@@ -593,52 +485,431 @@
       "model": "gemini-3.1-flash-lite",
       "company": "Google"
     },
-    "at": "2026-12-16T08:40:01.136Z"
+    "at": "2026-12-16T09:20:38.668Z"
   },
-  "w-2xnyvkwg": {
+  "w-gvxh47n5": {
     "e": {
-      "term": "Email authentication",
-      "level": "basic",
+      "term": "Fast flux",
+      "level": "advanced",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "ईमेल की प्रमाणिकता",
-        "en": "authenticity of email"
+        "hi": "तेजी से बदलता प्रवाह",
+        "en": "a rapidly changing flow"
       },
-      "field_meaning_en": "Identity of the email sender.",
+      "field_meaning_en": "Changing IP repeatedly using DNS.",
       "effect": {
-        "hi": "ईमेल स्पूफिंग और धोखाधड़ी को रोका जाता है।",
-        "en": "Email spoofing and fraud are prevented."
+        "hi": "यह हमलावर के सर्वर को ट्रैक करना कठिन बना देता है।",
+        "en": "It makes tracking the attacker's server difficult."
       },
       "effect_flow": [
         {
-          "hi": "ईमेल सर्वर भेजने वाले के रिकॉर्ड की जांच करता है।",
-          "en": "The email server checks the sender's records."
+          "hi": "हमलावर DNS रिकॉर्ड में IP पते को बार-बार बदलता है।",
+          "en": "The attacker changes the IP address in DNS records frequently."
         },
         {
-          "hi": "डिजिटल हस्ताक्षर का मिलान किया जाता है।",
-          "en": "The digital signature is verified."
+          "hi": "ट्रैफिक अलग-अलग संक्रमित मशीनों के माध्यम से रूट होता है।",
+          "en": "Traffic is routed through different infected machines."
         },
         {
-          "hi": "ईमेल को सुरक्षित रूप से इनबॉक्स में भेजा जाता है।",
-          "en": "The email is delivered safely to the inbox."
+          "hi": "असली सर्वर का पता छिपा रहता है।",
+          "en": "The real server address remains hidden."
         }
       ],
       "usage": {
-        "hi": "यह ईमेल सर्वर कॉन्फ़िगरेशन के दौरान उपयोग किया जाता है।",
-        "en": "It is used during email server configuration."
+        "hi": "इसका उपयोग अक्सर फिशिंग और मैलवेयर वितरण के लिए किया जाता है।",
+        "en": "It is often used for phishing and malware distribution."
       },
       "example": {
-        "hi": "बैंक यह सुनिश्चित करने के लिए इसका उपयोग करते हैं कि ईमेल वास्तव में उन्हीं की ओर से आया है।",
-        "en": "Banks use this to ensure that the email actually came from them."
+        "hi": "एक फिशिंग साइट हर कुछ मिनटों में अपना IP पता बदल लेती है।",
+        "en": "A phishing site changes its IP address every few minutes."
       },
       "caution": {
-        "hi": "गलत DNS रिकॉर्ड सेट करने से वैध ईमेल ब्लॉक हो सकते हैं।",
-        "en": "Setting incorrect DNS records can block legitimate emails."
+        "hi": "नेटवर्क सुरक्षा उपकरणों के लिए इस प्रकार के ट्रैफ़िक को पहचानना बहुत चुनौतीपूर्ण है।",
+        "en": "It is very challenging for network security tools to identify this type of traffic."
       },
       "related": [
-        "SPF",
-        "DKIM",
-        "DMARC",
+        "DNS spoofing",
+        "Botnet",
+        "Phishing",
+        "Command and control server"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-16T09:20:38.668Z"
+  },
+  "w-qrzwjqiy": {
+    "e": {
+      "term": "File inclusion",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फ़ाइल को शामिल करना",
+        "en": "including a file"
+      },
+      "field_meaning_en": "Vulnerability of including external files in code on the server.",
+      "effect": {
+        "hi": "यह अनपेक्षित फ़ाइलों को लोड करने की अनुमति देता है, जिससे कोड निष्पादन या डेटा खुलासा हो सकता है।",
+        "en": "It allows loading unintended files, which can lead to code execution or data exposure."
+      },
+      "effect_flow": [
+        {
+          "hi": "आक्रमणकारी फ़ाइल पथ भेजता है।",
+          "en": "Attacker supplies a file path."
+        },
+        {
+          "hi": "सर्वर उस पथ से फ़ाइल शामिल करता है।",
+          "en": "Server includes the file from that path."
+        },
+        {
+          "hi": "मैलिशियस कोड चलता है या डेटा लीक होता है।",
+          "en": "Malicious code executes or data leaks."
+        }
+      ],
+      "usage": {
+        "hi": "उपयोगकर्ता इनपुट पर आधारित फ़ाइलों को शामिल करने वाले सर्वर-साइड स्क्रिप्ट में इस्तेमाल होता है।",
+        "en": "Used in server-side scripts that include files based on user input."
+      },
+      "example": {
+        "hi": "एक वेबसाइट पर, उपयोगकर्ता द्वारा दिया गया फ़ाइल नाम सर्वर पर लोड हो जाता है।",
+        "en": "A website loads the file name supplied by the user on the server."
+      },
+      "caution": {
+        "hi": "अमान्य फ़ाइल पथ को फ़िल्टर न करना।",
+        "en": "Not filtering invalid file paths."
+      },
+      "related": [
+        "Remote file inclusion",
+        "Local file inclusion",
+        "Path traversal",
+        "Code injection",
+        "Server-side request forgery"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-16T09:20:38.668Z"
+  },
+  "w-sdc2xi6r": {
+    "e": {
+      "term": "File inclusion vulnerability",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फ़ाइल समावेशन की भेद्यता",
+        "en": "vulnerability of file inclusion"
+      },
+      "field_meaning_en": "Vulnerability that allows loading incorrect files on the server.",
+      "effect": {
+        "hi": "यह हमलावरों को मनमाने कोड चलाने या संवेदनशील फ़ाइलें पढ़ने की अनुमति देता है।",
+        "en": "It permits attackers to execute arbitrary code or read sensitive files."
+      },
+      "effect_flow": [
+        {
+          "hi": "आक्रमणकारी गलत फ़ाइल पथ के साथ अनुरोध भेजता है।",
+          "en": "Attacker sends a request with a wrong file path."
+        },
+        {
+          "hi": "सर्वर उस पथ से फ़ाइल शामिल करता है।",
+          "en": "Server includes the file from that path."
+        },
+        {
+          "hi": "आक्रमणकारी कोड चलाता है या डेटा पढ़ता है।",
+          "en": "Attacker executes code or reads data."
+        }
+      ],
+      "usage": {
+        "hi": "जब फ़ाइल समावेशन को सही ढंग से सत्यापित नहीं किया जाता, तब यह होता है।",
+        "en": "Occurs when file inclusion is not properly validated."
+      },
+      "example": {
+        "hi": "एक वेबसाइट पर, गलत फ़ाइल पथ के कारण संवेदनशील डेटा लीक हो गया।",
+        "en": "A website leaked sensitive data due to an incorrect file path."
+      },
+      "caution": {
+        "hi": "फ़ाइल पथ को श्वेतसूची में न रखना।",
+        "en": "Not whitelisting file paths."
+      },
+      "related": [
+        "Remote file inclusion",
+        "Local file inclusion",
+        "Path traversal",
+        "Code injection",
+        "Server-side request forgery"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-16T09:20:38.668Z"
+  },
+  "w-ak89a4hn": {
+    "e": {
+      "term": "Fileless trojan",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फाइल के बिना चलने वाला ट्रोजन",
+        "en": "a trojan that does not use files"
+      },
+      "field_meaning_en": "Malware that runs only in memory without creating a file on disk.",
+      "effect": {
+        "hi": "यह पारंपरिक फाइल-आधारित डिटेक्शन तरीकों से बच सकता है।",
+        "en": "It can evade traditional file-based detection methods."
+      },
+      "effect_flow": [
+        {
+          "hi": "मैलवेयर मेमोरी में लोड होता है।",
+          "en": "Malware loads into memory."
+        },
+        {
+          "hi": "कोई फाइल डिस्क पर नहीं लिखी जाती।",
+          "en": "No file is written to disk."
+        },
+        {
+          "hi": "फाइल-आधारित स्कैनर इसे नहीं पकड़ पाते।",
+          "en": "File-based scanners miss it."
+        }
+      ],
+      "usage": {
+        "hi": "आक्रमणकारियों द्वारा सुरक्षा प्रणालियों को बायपास करने के लिए उपयोग किया जाता है जो डिस्क पर मैलवेयर स्कैन करते हैं।",
+        "en": "Used by attackers to bypass security systems that scan for malware on disk."
+      },
+      "example": {
+        "hi": "एक फ़ाइललेस ट्रोजन ने एक कंपनी के सर्वर को मेमोरी में ही संक्रमित कर लिया, बिना किसी फाइल को डिस्क पर लिखे।",
+        "en": "A fileless trojan infected a company's server in memory without writing any file to disk."
+      },
+      "caution": {
+        "hi": "सुरक्षा टीम अक्सर केवल फाइल स्कैन पर निर्भर रहती हैं, जिससे फ़ाइललेस ट्रोजन छूट सकता है।",
+        "en": "Security teams often rely only on file scanning, which can miss fileless trojans."
+      },
+      "related": [
+        "Memory resident malware",
+        "Living off the land",
+        "PowerShell Empire",
+        "Cobalt Strike",
+        "Advanced persistent threat"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-16T09:20:38.668Z"
+  },
+  "w-7fxaag92": {
+    "e": {
+      "term": "Fingerprinting",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "उंगली का निशान",
+        "en": "The mark of a finger"
+      },
+      "field_meaning_en": "The process of identifying a device.",
+      "effect": {
+        "hi": "यूज़र की पहचान बिना कुकी के भी हो जाती है।",
+        "en": "User identity is recognized even without cookies."
+      },
+      "effect_flow": [
+        {
+          "hi": "वेबसाइट ब्राउज़र की विशेषताओं को पढ़ती है।",
+          "en": "The website reads browser characteristics."
+        },
+        {
+          "hi": "इन विशेषताओं का एक यूनिक कोड बनाया जाता है।",
+          "en": "A unique code is created from these characteristics."
+        },
+        {
+          "hi": "यह कोड यूज़र को पहचानने के लिए उपयोग होता है।",
+          "en": "This code is used to identify the user."
+        }
+      ],
+      "usage": {
+        "hi": "विज्ञापन और सुरक्षा के लिए डिवाइस ट्रैकिंग में।",
+        "en": "In device tracking for advertising and security."
+      },
+      "example": {
+        "hi": "साइट ने आपकी स्क्रीन रिज़ॉल्यूशन और फॉन्ट्स का उपयोग करके आपकी पहचान की।",
+        "en": "The site identified you by using your screen resolution and fonts."
+      },
+      "caution": {
+        "hi": "यह प्राइवेसी का उल्लंघन कर सकता है।",
+        "en": "It can violate privacy."
+      },
+      "related": [
+        "Cookie",
+        "Session",
+        "Tracking",
+        "Browser"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-16T09:22:46.151Z"
+  },
+  "w-vtarmafs": {
+    "e": {
+      "term": "Firewall",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "आग की दीवार",
+        "en": "A wall of fire"
+      },
+      "field_meaning_en": "Filtering traffic coming and going in a network.",
+      "effect": {
+        "hi": "अनुमत ट्रैफिक ही नेटवर्क में प्रवेश करती है।",
+        "en": "Only allowed traffic enters the network."
+      },
+      "effect_flow": [
+        {
+          "hi": "नेटवर्क की सीमा पर ट्रैफिक रुकती है।",
+          "en": "Traffic stops at the network boundary."
+        },
+        {
+          "hi": "फायरवॉल प्रीसेट नियमों के आधार पर जाँच करता है।",
+          "en": "The firewall checks based on preset rules."
+        },
+        {
+          "hi": "सुरक्षित ट्रैफिक को आगे भेजा जाता है।",
+          "en": "Safe traffic is forwarded."
+        }
+      ],
+      "usage": {
+        "hi": "सर्वर और नेटवर्क सुरक्षा में।",
+        "en": "In server and network security."
+      },
+      "example": {
+        "hi": "फायरवॉल ने एक अज्ञात IP से आने वाले अनुरोध को ब्लॉक कर दिया।",
+        "en": "The firewall blocked a request coming from an unknown IP."
+      },
+      "caution": {
+        "hi": "गलत कॉन्फ़िगरेशन से वैध ट्रैफिक भी ब्लॉक हो सकती है।",
+        "en": "Misconfiguration can block valid traffic."
+      },
+      "related": [
+        "IP Address",
+        "Port",
+        "Proxy",
+        "Packet"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-16T09:22:46.151Z"
+  },
+  "w-e6hj77e2": {
+    "e": {
+      "term": "Form-based authentication",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फॉर्म पर आधारित पहचान की पुष्टि",
+        "en": "authentication based on a form"
+      },
+      "field_meaning_en": "Verifying the user's identity by filling out a form.",
+      "effect": {
+        "hi": "उपयोगकर्ता को सुरक्षित रूप से लॉग इन करने की अनुमति मिलती है।",
+        "en": "The user is allowed to log in securely."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता फॉर्म में क्रेडेंशियल दर्ज करता है।",
+          "en": "User enters credentials into the form."
+        },
+        {
+          "hi": "सर्वर डेटा की जांच करता है।",
+          "en": "Server checks the data."
+        },
+        {
+          "hi": "सत्यापन सफल होने पर सत्र शुरू होता है।",
+          "en": "Session starts upon successful verification."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग वेबसाइटों पर लॉग इन करने के लिए किया जाता है।",
+        "en": "It is used for logging into websites."
+      },
+      "example": {
+        "hi": "एक उपयोगकर्ता अपना ईमेल और पासवर्ड दर्ज करके अपने बैंक खाते में प्रवेश करता है।",
+        "en": "A user enters their email and password to access their bank account."
+      },
+      "caution": {
+        "hi": "हमेशा HTTPS का उपयोग करें अन्यथा पासवर्ड चोरी हो सकते हैं।",
+        "en": "Always use HTTPS otherwise passwords can be stolen."
+      },
+      "related": [
+        "Session management",
+        "Password hashing",
+        "Multi-factor authentication"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-16T09:22:46.151Z"
+  },
+  "w-aawxr67e": {
+    "e": {
+      "term": "Forward secrecy",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "भविष्य के लिए गोपनीयता",
+        "en": "privacy for the future"
+      },
+      "field_meaning_en": "Past sessions remain secure due to session key agreement.",
+      "effect": {
+        "hi": "दीर्घकालिक कुंजी चोरी होने पर भी पुराने डेटा सुरक्षित रहते हैं।",
+        "en": "Old data remains secure even if the long-term key is stolen."
+      },
+      "effect_flow": [
+        {
+          "hi": "हर सत्र के लिए एक नई कुंजी बनती है।",
+          "en": "A new key is created for every session."
+        },
+        {
+          "hi": "सत्र समाप्त होने पर कुंजी हटा दी जाती है।",
+          "en": "The key is deleted when the session ends."
+        },
+        {
+          "hi": "पुराने डेटा को डिक्रिप्ट करना असंभव हो जाता है।",
+          "en": "Decrypting old data becomes impossible."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग TLS प्रोटोकॉल में डेटा एन्क्रिप्शन के लिए किया जाता है।",
+        "en": "It is used in TLS protocols for data encryption."
+      },
+      "example": {
+        "hi": "यदि सर्वर की मुख्य कुंजी लीक हो जाती है, तो भी पिछले संदेश सुरक्षित रहते हैं।",
+        "en": "If the server's main key is leaked, past messages remain secure."
+      },
+      "caution": {
+        "hi": "इसे ठीक से लागू न करने पर डेटा सुरक्षा कमजोर हो सकती है।",
+        "en": "Failing to implement it correctly can weaken data security."
+      },
+      "related": [
+        "Transport Layer Security",
+        "Public key infrastructure",
         "Encryption"
       ]
     },
@@ -647,60 +918,61 @@
       "model": "gemini-3.1-flash-lite",
       "company": "Google"
     },
-    "at": "2026-12-16T08:40:01.136Z"
+    "at": "2026-12-16T09:22:46.151Z"
   },
-  "w-25jfkf42": {
+  "w-kxh8mmsx": {
     "e": {
-      "term": "Email spoofing",
+      "term": "Framekiller",
       "level": "basic",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "ईमेल को धोखा देना",
-        "en": "to deceive an email"
+        "hi": "फ़्रेम को मारने वाला",
+        "en": "a thing that kills frames"
       },
-      "field_meaning_en": "Sending an email from a fake sender address.",
+      "field_meaning_en": "Prevent a website from loading in an iframe.",
       "effect": {
-        "hi": "प्राप्तकर्ता को लगता है कि ईमेल किसी विश्वसनीय स्रोत से आया है।",
-        "en": "The recipient believes the email came from a trusted source."
+        "hi": "वेबसाइट को अन्य साइटों में एम्बेड होने से रोकता है।",
+        "en": "It prevents the website from being embedded in other sites."
       },
       "effect_flow": [
         {
-          "hi": "हमलावर ईमेल हेडर में बदलाव करता है।",
-          "en": "The attacker modifies the email header."
+          "hi": "ब्राउज़र पेज लोड करता है।",
+          "en": "The browser loads the page."
         },
         {
-          "hi": "ईमेल एक फर्जी पते के साथ भेजा जाता है।",
-          "en": "The email is sent with a fake address."
+          "hi": "स्क्रिप्ट जाँचता है कि पेरेंट फ्रेम समान मूल का है या नहीं।",
+          "en": "The script checks if the parent frame is the same origin."
         },
         {
-          "hi": "उपयोगकर्ता गलत पहचान पर भरोसा कर लेता है।",
-          "en": "The user trusts the false identity."
+          "hi": "यदि नहीं, तो यह पेज को बाहर निकाल देता है या रीडायरेक्ट करता है।",
+          "en": "If not, it breaks out of the frame or redirects."
         }
       ],
       "usage": {
-        "hi": "इसका उपयोग अक्सर फिशिंग हमलों और स्पैम फैलाने के लिए किया जाता है।",
-        "en": "It is often used for phishing attacks and spreading spam."
+        "hi": "क्लिकजैकिंग से बचाने के लिए वेब एप्लिकेशन में उपयोग किया जाता है।",
+        "en": "Used in web applications to protect against clickjacking."
       },
       "example": {
-        "hi": "एक हमलावर बैंक के नाम से फर्जी ईमेल भेजता है।",
-        "en": "An attacker sends a fake email in the name of a bank."
+        "hi": "एक बैंकिंग साइट फ्रेमकिलर स्क्रिप्ट का उपयोग करती है ताकि उसे दुर्भावनापूर्ण पेज में एम्बेड न किया जा सके।",
+        "en": "A banking site uses a framekiller script to prevent it from being embedded in a malicious page."
       },
       "caution": {
-        "hi": "ईमेल के प्रेषक के पते पर आँख बंद करके भरोसा न करें।",
-        "en": "Do not blindly trust the sender address of an email."
+        "hi": "यदि सही ढंग से लागू नहीं किया गया तो यह वैध एम्बेडिंग या नेविगेशन समस्याएँ पैदा कर सकता है।",
+        "en": "If not implemented correctly, it can break legitimate embedding or cause navigation issues."
       },
       "related": [
-        "Phishing",
-        "Cross-site scripting",
-        "SQL injection",
-        "Man-in-the-middle attack"
+        "Clickjacking",
+        "X-Frame-Options",
+        "Content Security Policy",
+        "Same-Origin Policy",
+        "Sandbox attribute"
       ]
     },
     "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
     },
-    "at": "2026-12-16T08:40:01.136Z"
+    "at": "2026-12-16T09:22:46.151Z"
   }
 }
