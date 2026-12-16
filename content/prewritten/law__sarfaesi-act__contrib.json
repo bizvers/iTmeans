@@ -1,240 +1,205 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-5thakdim",
-   "term": "Acceleration clause",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "तेजी लाने वाला नियम या खंड।",
-    "en": "A clause that speeds up an obligation."
-   },
-   "field_meaning_en": "Recovering the entire outstanding amount under the Acceleration clause upon default.",
-   "effect": {
-    "hi": "उधारकर्ता को निर्धारित किस्तों के बजाय पूरा बकाया तुरंत चुकाना पड़ता है।",
-    "en": "The borrower must repay the entire outstanding balance immediately instead of scheduled installments."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "उधारकर्ता ऋण का भुगतान करने में डिफ़ॉल्ट करता है।",
-     "en": "The borrower defaults on the loan repayment."
+      "id": "w-5thakdim",
+      "term": "Acceleration clause",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "तेजी लाने वाला नियम या खंड।",
+        "en": "A clause that speeds up an obligation."
+      },
+      "field_meaning_en": "Recovering the entire outstanding amount under the Acceleration clause upon default.",
+      "effect": {
+        "hi": "उधारकर्ता को निर्धारित किस्तों के बजाय पूरा बकाया तुरंत चुकाना पड़ता है।",
+        "en": "The borrower must repay the entire outstanding balance immediately instead of scheduled installments."
+      },
+      "effect_flow": [
+        {
+          "hi": "उधारकर्ता ऋण का भुगतान करने में डिफ़ॉल्ट करता है।",
+          "en": "The borrower defaults on the loan repayment."
+        },
+        {
+          "hi": "ऋणदाता Acceleration clause को लागू करता है।",
+          "en": "The lender invokes the Acceleration clause."
+        },
+        {
+          "hi": "पूरा बकाया ऋण तुरंत देय हो जाता है।",
+          "en": "The entire outstanding loan becomes due immediately."
+        }
+      ],
+      "usage": {
+        "hi": "यह ऋण समझौतों में उपयोग किया जाता है जब उधारकर्ता शर्तें तोड़ता है।",
+        "en": "It is used in loan agreements when the borrower breaches terms."
+      },
+      "example": {
+        "hi": "बैंक ने दो महीने तक किस्त न देने पर Acceleration clause लागू कर दिया।",
+        "en": "The bank invoked the Acceleration clause after non-payment of installments for two months."
+      },
+      "caution": {
+        "hi": "यह समझना कि Acceleration clause केवल छोटी शास्ति लगाता है, एक भूल है।",
+        "en": "It is a mistake to assume that an Acceleration clause only imposes a small penalty."
+      },
+      "related": [
+        "Non-Performing Asset",
+        "Default",
+        "Securitisation"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "ऋणदाता Acceleration clause को लागू करता है।",
-     "en": "The lender invokes the Acceleration clause."
+      "id": "w-az8ugzyp",
+      "term": "Asset-backed security",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "संपत्ति द्वारा समर्थित प्रतिभूति।",
+        "en": "A security backed by an asset."
+      },
+      "field_meaning_en": "A financial product based on loans.",
+      "effect": {
+        "hi": "ऋणदाता अपनी परिसंपत्तियों को भुनाकर बाज़ार से धन जुटा सकते हैं।",
+        "en": "Lenders can raise funds from the market by liquidating their assets."
+      },
+      "effect_flow": [
+        {
+          "hi": "बैंक कई प्राथमिक ऋणों को एक साथ समूहित करता है।",
+          "en": "The bank pools multiple primary loans together."
+        },
+        {
+          "hi": "इन ऋणों के आधार पर वित्तीय प्रतिभूतियां जारी की जाती हैं।",
+          "en": "Financial securities are issued based on these loans."
+        },
+        {
+          "hi": "निवेशक प्रतिभूतियां खरीदकर बैंक को तरलता प्रदान करते हैं।",
+          "en": "Investors purchase securities, providing liquidity to the bank."
+        }
+      ],
+      "usage": {
+        "hi": "यह वित्तीय बाजारों में जोखिम बांटने और तरलता बढ़ाने के लिए उपयोग होता है।",
+        "en": "It is used in financial markets to spread risk and enhance liquidity."
+      },
+      "example": {
+        "hi": "वित्तीय संस्था ने कार ऋणों के समूह को Asset-backed security में बदल दिया।",
+        "en": "The financial institution converted a pool of car loans into an Asset-backed security."
+      },
+      "caution": {
+        "hi": "इसे बिना किसी जोखिम वाला निवेश समझना गलत है।",
+        "en": "It is wrong to consider this a risk-free investment."
+      },
+      "related": [
+        "Securitisation",
+        "Asset Reconstruction Company",
+        "Security Interest"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "पूरा बकाया ऋण तुरंत देय हो जाता है।",
-     "en": "The entire outstanding loan becomes due immediately."
+      "id": "w-4hz8jc8b",
+      "term": "Attornment",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नए स्वामी या ऋणदाता के अधिकार को स्वीकार करना।",
+        "en": "Acknowledging the authority of a new owner or lender."
+      },
+      "field_meaning_en": "Acceptance by the borrower to hand over the property to the lender.",
+      "effect": {
+        "hi": "ऋणदाता को संपत्ति का प्रत्यक्ष या अप्रत्यक्ष नियंत्रण प्राप्त होता है।",
+        "en": "The lender obtains direct or indirect control of the property."
+      },
+      "effect_flow": [
+        {
+          "hi": "उधारकर्ता अपने ऋण भुगतान में डिफ़ॉल्ट करता है।",
+          "en": "The borrower defaults on loan repayment."
+        },
+        {
+          "hi": "ऋणदाता कानून के तहत Attornment का नोटिस जारी करता है।",
+          "en": "The lender issues an Attornment notice under the law."
+        },
+        {
+          "hi": "उधारकर्ता अधिकार हस्तांतरण को औपचारिक रूप से स्वीकार करता है।",
+          "en": "The borrower formally accepts the transfer of rights."
+        }
+      ],
+      "usage": {
+        "hi": "यह बैंक और संपत्ति के हस्तांतरण की कानूनी प्रक्रियाओं में उपयोग होता है।",
+        "en": "It is used in legal procedures involving banks and property transfers."
+      },
+      "example": {
+        "hi": "किरायेदार ने नया Attornment समझौता करके बैंक को किराया देना स्वीकार किया।",
+        "en": "The tenant agreed to pay rent to the bank by signing a new Attornment agreement."
+      },
+      "caution": {
+        "hi": "Attornment को स्वामित्व का पूर्ण हस्तांतरण समझना एक भूल है।",
+        "en": "It is a mistake to confuse Attornment with a full transfer of ownership."
+      },
+      "related": [
+        "Security Interest",
+        "Asset Reconstruction Company",
+        "Default"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-s7f6iccs",
+      "term": "Bad bank",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "खराब या समस्याग्रस्त बैंक।",
+        "en": "A bad or problematic bank."
+      },
+      "field_meaning_en": "An entity that handles bad loans of financial institutions.",
+      "effect": {
+        "hi": "मुख्य बैंकों का बही-खाता साफ होता है और वे नए ऋण देने में सक्षम होते हैं।",
+        "en": "Main banks clean their balance sheets and become capable of granting new loans."
+      },
+      "effect_flow": [
+        {
+          "hi": "वाणिज्यिक बैंक अपने खराब ऋण पहचानते हैं।",
+          "en": "Commercial banks identify their non-performing loans."
+        },
+        {
+          "hi": "इन ऋणों को Bad bank को हस्तांतरित कर दिया जाता है।",
+          "en": "These loans are transferred to the Bad bank."
+        },
+        {
+          "hi": "Bad bank इन ऋणों की वसूली की प्रक्रिया शुरू करता है।",
+          "en": "The Bad bank initiates the recovery process for these loans."
+        }
+      ],
+      "usage": {
+        "hi": "यह बैंकिंग क्षेत्र में फंसे हुए ऋणों की समस्या सुलझाने के लिए उपयोग होता है।",
+        "en": "It is used in the banking sector to resolve the problem of non-performing assets."
+      },
+      "example": {
+        "hi": "सरकार ने बैंकिंग प्रणाली के पुनरुद्धार के लिए एक राष्ट्रीय Bad bank की स्थापना की।",
+        "en": "The government established a national Bad bank to revive the banking system."
+      },
+      "caution": {
+        "hi": "यह मानना गलत है कि Bad bank स्थापित करने से डिफ़ॉल्ट का जोखिम हमेशा के लिए समाप्त हो जाता है।",
+        "en": "It is wrong to believe that establishing a Bad bank permanently eliminates default risk."
+      },
+      "related": [
+        "Asset Reconstruction Company",
+        "Non-Performing Asset",
+        "Securitisation"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "यह ऋण समझौतों में उपयोग किया जाता है जब उधारकर्ता शर्तें तोड़ता है।",
-    "en": "It is used in loan agreements when the borrower breaches terms."
-   },
-   "example": {
-    "hi": "बैंक ने दो महीने तक किस्त न देने पर Acceleration clause लागू कर दिया।",
-    "en": "The bank invoked the Acceleration clause after non-payment of installments for two months."
-   },
-   "caution": {
-    "hi": "यह समझना कि Acceleration clause केवल छोटी शास्ति लगाता है, एक भूल है।",
-    "en": "It is a mistake to assume that an Acceleration clause only imposes a small penalty."
-   },
-   "related": [
-    "Non-Performing Asset",
-    "Default",
-    "Securitisation"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-az8ugzyp",
-   "term": "Asset-backed security",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "संपत्ति द्वारा समर्थित प्रतिभूति।",
-    "en": "A security backed by an asset."
-   },
-   "field_meaning_en": "A financial product based on loans.",
-   "effect": {
-    "hi": "ऋणदाता अपनी परिसंपत्तियों को भुनाकर बाज़ार से धन जुटा सकते हैं।",
-    "en": "Lenders can raise funds from the market by liquidating their assets."
-   },
-   "effect_flow": [
-    {
-     "hi": "बैंक कई प्राथमिक ऋणों को एक साथ समूहित करता है।",
-     "en": "The bank pools multiple primary loans together."
-    },
-    {
-     "hi": "इन ऋणों के आधार पर वित्तीय प्रतिभूतियां जारी की जाती हैं।",
-     "en": "Financial securities are issued based on these loans."
-    },
-    {
-     "hi": "निवेशक प्रतिभूतियां खरीदकर बैंक को तरलता प्रदान करते हैं।",
-     "en": "Investors purchase securities, providing liquidity to the bank."
-    }
-   ],
-   "usage": {
-    "hi": "यह वित्तीय बाजारों में जोखिम बांटने और तरलता बढ़ाने के लिए उपयोग होता है।",
-    "en": "It is used in financial markets to spread risk and enhance liquidity."
-   },
-   "example": {
-    "hi": "वित्तीय संस्था ने कार ऋणों के समूह को Asset-backed security में बदल दिया।",
-    "en": "The financial institution converted a pool of car loans into an Asset-backed security."
-   },
-   "caution": {
-    "hi": "इसे बिना किसी जोखिम वाला निवेश समझना गलत है।",
-    "en": "It is wrong to consider this a risk-free investment."
-   },
-   "related": [
-    "Securitisation",
-    "Asset Reconstruction Company",
-    "Security Interest"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-4hz8jc8b",
-   "term": "Attornment",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "नए स्वामी या ऋणदाता के अधिकार को स्वीकार करना।",
-    "en": "Acknowledging the authority of a new owner or lender."
-   },
-   "field_meaning_en": "Acceptance by the borrower to hand over the property to the lender.",
-   "effect": {
-    "hi": "ऋणदाता को संपत्ति का प्रत्यक्ष या अप्रत्यक्ष नियंत्रण प्राप्त होता है।",
-    "en": "The lender obtains direct or indirect control of the property."
-   },
-   "effect_flow": [
-    {
-     "hi": "उधारकर्ता अपने ऋण भुगतान में डिफ़ॉल्ट करता है।",
-     "en": "The borrower defaults on loan repayment."
-    },
-    {
-     "hi": "ऋणदाता कानून के तहत Attornment का नोटिस जारी करता है।",
-     "en": "The lender issues an Attornment notice under the law."
-    },
-    {
-     "hi": "उधारकर्ता अधिकार हस्तांतरण को औपचारिक रूप से स्वीकार करता है।",
-     "en": "The borrower formally accepts the transfer of rights."
-    }
-   ],
-   "usage": {
-    "hi": "यह बैंक और संपत्ति के हस्तांतरण की कानूनी प्रक्रियाओं में उपयोग होता है।",
-    "en": "It is used in legal procedures involving banks and property transfers."
-   },
-   "example": {
-    "hi": "किरायेदार ने नया Attornment समझौता करके बैंक को किराया देना स्वीकार किया।",
-    "en": "The tenant agreed to pay rent to the bank by signing a new Attornment agreement."
-   },
-   "caution": {
-    "hi": "Attornment को स्वामित्व का पूर्ण हस्तांतरण समझना एक भूल है।",
-    "en": "It is a mistake to confuse Attornment with a full transfer of ownership."
-   },
-   "related": [
-    "Security Interest",
-    "Asset Reconstruction Company",
-    "Default"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-s7f6iccs",
-   "term": "Bad bank",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "खराब या समस्याग्रस्त बैंक।",
-    "en": "A bad or problematic bank."
-   },
-   "field_meaning_en": "An entity that handles bad loans of financial institutions.",
-   "effect": {
-    "hi": "मुख्य बैंकों का बही-खाता साफ होता है और वे नए ऋण देने में सक्षम होते हैं।",
-    "en": "Main banks clean their balance sheets and become capable of granting new loans."
-   },
-   "effect_flow": [
-    {
-     "hi": "वाणिज्यिक बैंक अपने खराब ऋण पहचानते हैं।",
-     "en": "Commercial banks identify their non-performing loans."
-    },
-    {
-     "hi": "इन ऋणों को Bad bank को हस्तांतरित कर दिया जाता है।",
-     "en": "These loans are transferred to the Bad bank."
-    },
-    {
-     "hi": "Bad bank इन ऋणों की वसूली की प्रक्रिया शुरू करता है।",
-     "en": "The Bad bank initiates the recovery process for these loans."
-    }
-   ],
-   "usage": {
-    "hi": "यह बैंकिंग क्षेत्र में फंसे हुए ऋणों की समस्या सुलझाने के लिए उपयोग होता है।",
-    "en": "It is used in the banking sector to resolve the problem of non-performing assets."
-   },
-   "example": {
-    "hi": "सरकार ने बैंकिंग प्रणाली के पुनरुद्धार के लिए एक राष्ट्रीय Bad bank की स्थापना की।",
-    "en": "The government established a national Bad bank to revive the banking system."
-   },
-   "caution": {
-    "hi": "यह मानना गलत है कि Bad bank स्थापित करने से डिफ़ॉल्ट का जोखिम हमेशा के लिए समाप्त हो जाता है।",
-    "en": "It is wrong to believe that establishing a Bad bank permanently eliminates default risk."
-   },
-   "related": [
-    "Asset Reconstruction Company",
-    "Non-Performing Asset",
-    "Securitisation"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-uazg3hnz",
-   "term": "Central Registry of Securitisation Asset Reconstruction and Security Interest",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "प्रतिभूतिकरण परिसंपत्ति पुनर्निर्माण और सुरक्षा हित की केंद्रीय रजिस्ट्री।",
-    "en": "A central registration body for securitisation, asset reconstruction, and security interest."
-   },
-   "field_meaning_en": "An entity that maintains online records of property under SARFAESI.",
-   "effect": {
-    "hi": "संपत्ति पर धोखाधड़ी और एक ही संपत्ति पर बार-बार ऋण लेने से बचा जा सकता है।",
-    "en": "Property fraud and multiple loans on the same property can be prevented."
-   },
-   "effect_flow": [
-    {
-     "hi": "ऋणदाता संपत्ति के बदले ऋण स्वीकृत करता है।",
-     "en": "The lender approves a loan against property."
-    },
-    {
-     "hi": "ऋणदाता उस सुरक्षा हित को केंद्रीय डेटाबेस में पंजीकृत करता है।",
-     "en": "The lender registers the security interest in the central database."
-    },
-    {
-     "hi": "कोई भी पक्ष संपत्ति के मौजूदा भार की स्थिति ऑनलाइन जांच सकता है।",
-     "en": "Any party can check the existing encumbrance status of the property online."
-    }
-   ],
-   "usage": {
-    "hi": "यह भारत में गिरवी रखी गई संपत्तियों के रिकॉर्ड को सत्यापित करने के लिए उपयोग होता है।",
-    "en": "It is used in India to verify records of mortgaged properties."
-   },
-   "example": {
-    "hi": "ऋण स्वीकृत करने से पहले बैंक ने Central Registry of Securitisation Asset Reconstruction and Security Interest पर संपत्ति का रिकॉर्ड जांचा।",
-    "en": "Before approving the loan, the bank checked the property record on the Central Registry of Securitisation Asset Reconstruction and Security Interest."
-   },
-   "caution": {
-    "hi": "यह समझना गलत है कि इस पोर्टल पर पंजीकरण के बिना ऋण की कानूनी वैधता समाप्त हो जाती है।",
-    "en": "It is wrong to assume that lack of registration on this portal invalidates the loan legally."
-   },
-   "related": [
-    "Security Interest",
-    "Securitisation",
-    "Asset Reconstruction Company"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
