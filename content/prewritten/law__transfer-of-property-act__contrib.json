@@ -1,480 +1,255 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-a2qgnxm5",
-   "term": "Apportionment (law)",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "भागों या हिस्सों में विभाजन",
-    "en": "division into portions or shares"
-   },
-   "field_meaning_en": "This is the division of rights or obligations.",
-   "effect": {
-    "hi": "इसके कारण संपत्ति से मिलने वाला किराया या देनदारियाँ अलग-अलग पक्षों के बीच विभाजित हो जाती हैं।",
-    "en": "Because of it, rent or liabilities arising from property get divided among different parties."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "संपत्ति का स्वामित्व बदलता या विभाजित होता है।",
-     "en": "Property ownership changes or gets divided."
+      "id": "w-2mx9jsj2",
+      "term": "Condition precedent",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पहले से तय की गई स्थिति या शर्त",
+        "en": "a condition or state set beforehand"
+      },
+      "field_meaning_en": "A prerequisite condition for a contract.",
+      "effect": {
+        "hi": "जब तक पूर्व शर्त पूरी नहीं होती, तब तक संपत्ति का हस्तांतरण लागू नहीं होता।",
+        "en": "The transfer of property does not take effect until the prior condition is fulfilled."
+      },
+      "effect_flow": [
+        {
+          "hi": "शर्त लागू की जाती है।",
+          "en": "A condition is imposed."
+        },
+        {
+          "hi": "व्यक्ति शर्त पूरी करता है।",
+          "en": "The person fulfills the condition."
+        },
+        {
+          "hi": "संपत्ति का हस्तांतरण प्रभावी हो जाता है।",
+          "en": "The transfer of property becomes effective."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग संपत्ति की बिक्री या उपहार से जुड़े करारों में होता है।",
+        "en": "It is used in agreements related to the sale or gift of property."
+      },
+      "example": {
+        "hi": "राम ने श्याम को शर्त रखी कि शादी करने पर ही उसे ज़मीन मिलेगी।",
+        "en": "Ram set a condition for Shyam that he would get the land only upon getting married."
+      },
+      "caution": {
+        "hi": "यदि शर्त गैर-कानूनी है, तो हस्तांतरण विफल हो जाता है।",
+        "en": "If the condition is illegal, the transfer fails."
+      },
+      "related": [
+        "Condition subsequent",
+        "Conditional transfer",
+        "Vested interest"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
     },
     {
-     "hi": "आय या दायित्वों की गणना की जाती है।",
-     "en": "Income or liabilities are calculated."
+      "id": "w-m2wxybm8",
+      "term": "Condition subsequent",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बाद में लागू होने वाली स्थिति या शर्त",
+        "en": "a condition that comes afterwards"
+      },
+      "field_meaning_en": "This is a condition that applies later.",
+      "effect": {
+        "hi": "यह शर्त टूटने पर पहले से हस्तांतरित संपत्ति का अधिकार समाप्त हो सकता है।",
+        "en": "Breaking this condition can terminate an already transferred property right."
+      },
+      "effect_flow": [
+        {
+          "hi": "संपत्ति का हस्तांतरण तुरंत होता है।",
+          "en": "The property transfer happens immediately."
+        },
+        {
+          "hi": "भविष्य की शर्त का उल्लंघन होता है।",
+          "en": "The future condition is breached."
+        },
+        {
+          "hi": "हस्तांतरित अधिकार वापस समाप्त हो जाता है।",
+          "en": "The transferred right is terminated."
+        }
+      ],
+      "usage": {
+        "hi": "यह वसीयत या संपत्ति हस्तांतरण विलेख में उपयोग किया जाता है।",
+        "en": "It is used in wills or property transfer deeds."
+      },
+      "example": {
+        "hi": "पिता ने बेटे को मकान दिया, लेकिन शर्त रखी कि शराब पीने पर मकान वापस ले लिया जाएगा।",
+        "en": "The father gave the house to the son, but set a condition that the house would be taken back if he drank alcohol."
+      },
+      "caution": {
+        "hi": "असंभव शर्त लगाने पर शर्त रद्द मानी जा सकती है।",
+        "en": "Imposing an impossible condition may render the condition void."
+      },
+      "related": [
+        "Condition precedent",
+        "Conditional transfer",
+        "Defeasible estate"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
     },
     {
-     "hi": "प्रत्येक पक्ष को उनका आनुपातिक हिस्सा मिलता है।",
-     "en": "Each party receives their proportionate share."
+      "id": "w-3vprjfbu",
+      "term": "Conditional transfer",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "शर्त के साथ किया गया हस्तांतरण",
+        "en": "a transfer made with conditions"
+      },
+      "field_meaning_en": "Transfer of property based on conditions.",
+      "effect": {
+        "hi": "संपत्ति के अधिकार का मिलना या बना रहना किसी निर्दिष्ट घटना या शर्त पर निर्भर करता है।",
+        "en": "The acquiring or retaining of property rights depends on a specified event or condition."
+      },
+      "effect_flow": [
+        {
+          "hi": "हस्तांतरणकर्ता शर्त जोड़ता है।",
+          "en": "The transferor attaches a condition."
+        },
+        {
+          "hi": "शर्त के पालन की स्थिति देखी जाती है।",
+          "en": "The fulfillment of the condition is checked."
+        },
+        {
+          "hi": "अधिकार हस्तांतरित या समाप्त होता है।",
+          "en": "The right is transferred or terminated."
+        }
+      ],
+      "usage": {
+        "hi": "संपत्ति अंतरण अधिनियम के तहत करारों और हस्तांतरण विलेखों में इसका उपयोग होता है।",
+        "en": "It is used in contracts and transfer deeds under the Transfer of Property Act."
+      },
+      "example": {
+        "hi": "अमित ने अपनी कार इस शर्त पर बेची कि खरीदार उसका रखरखाव ठीक से करेगा।",
+        "en": "Amit sold his car on the condition that the buyer would maintain it properly."
+      },
+      "caution": {
+        "hi": "शर्तों का स्पष्ट न होना कानूनी विवाद का कारण बन सकता है।",
+        "en": "Lack of clarity in conditions can cause legal disputes."
+      },
+      "related": [
+        "Condition precedent",
+        "Condition subsequent",
+        "Contingent interest"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
+    },
+    {
+      "id": "w-4c7yxbqq",
+      "term": "Contingent remainder",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अनिश्चित घटना पर निर्भर बचा हुआ अधिकार",
+        "en": "a remaining right depending on an uncertain event"
+      },
+      "field_meaning_en": "A right to property based on a future uncertain event.",
+      "effect": {
+        "hi": "जब तक निर्धारित अनिश्चित घटना घटित नहीं होती, तब तक संपत्ति पर अधिकार प्राप्त नहीं होता।",
+        "en": "Ownership or right to the property is not acquired until the specified uncertain event occurs."
+      },
+      "effect_flow": [
+        {
+          "hi": "वर्तमान हित किसी अन्य व्यक्ति को दिया जाता है।",
+          "en": "A present interest is given to another person."
+        },
+        {
+          "hi": "भविष्य की अनिश्चित घटना का इंतजार किया जाता है।",
+          "en": "A future uncertain event is awaited."
+        },
+        {
+          "hi": "घटना घटने पर बचा हुआ अधिकार प्राप्त होता है।",
+          "en": "Upon occurrence of the event, the remainder right is acquired."
+        }
+      ],
+      "usage": {
+        "hi": "यह ट्रस्ट और उत्तराधिकार संबंधी विलेखों में उपयोग किया जाता है।",
+        "en": "It is used in trust and succession deeds."
+      },
+      "example": {
+        "hi": "रोहन को ज़मीन तब मिलेगी जब वह 25 वर्ष की उम्र प्राप्त कर लेगा।",
+        "en": "Rohan will receive the land when he attains the age of 25."
+      },
+      "caution": {
+        "hi": "यदि अनिश्चित घटना कभी नहीं होती, तो अधिकार कभी प्राप्त नहीं होगा।",
+        "en": "If the uncertain event never happens, the right will never vest."
+      },
+      "related": [
+        "Vested remainder",
+        "Contingent interest",
+        "Executory interest"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
+    },
+    {
+      "id": "w-srguxima",
+      "term": "Conveyancing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक स्थान से दूसरे स्थान ले जाने या हस्तांतरण की प्रक्रिया",
+        "en": "the process of conveying or transferring"
+      },
+      "field_meaning_en": "Preparing documents for property transfer.",
+      "effect": {
+        "hi": "कानूनी रूप से वैध दस्तावेज़ बनकर संपत्ति का हस्तांतरण सुरक्षित होता है।",
+        "en": "Property transfer is secured through legally valid documentation."
+      },
+      "effect_flow": [
+        {
+          "hi": "संपत्ति के शीर्षक की जांच की जाती है।",
+          "en": "The property title is investigated."
+        },
+        {
+          "hi": "हस्तांतरण का विलेख तैयार किया जाता है।",
+          "en": "The deed of transfer is drafted."
+        },
+        {
+          "hi": "दस्तावेज़ का पंजीकरण कराया जाता है।",
+          "en": "The document is registered."
+        }
+      ],
+      "usage": {
+        "hi": "यह रियल एस्टेट सौदों और कानूनी वकीलों द्वारा उपयोग किया जाता है।",
+        "en": "It is used in real estate deals and by legal practitioners."
+      },
+      "example": {
+        "hi": "वकील ने मकान की बिक्री के लिए कन्वीयंसिंग का काम पूरा किया।",
+        "en": "The lawyer completed the conveyancing work for the sale of the house."
+      },
+      "caution": {
+        "hi": "दस्तावेज़ में गलती होने पर संपत्ति का हस्तांतरण अमान्य हो सकता है।",
+        "en": "Errors in drafting can invalidate the transfer of property."
+      },
+      "related": [
+        "Deed",
+        "Title deed",
+        "Registration Act"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग संपत्ति के हस्तांतरण के समय किराए या लागत को विभाजित करने के लिए किया जाता है।",
-    "en": "It is used to divide rent or costs at the time of property transfer."
-   },
-   "example": {
-    "hi": "मकान बिकने के बाद मकान मालिक और नए खरीदार के बीच उस महीने का किराया Apportionment नियमों के अनुसार बाँटा गया।",
-    "en": "After the house was sold, that month's rent was divided between the landlord and the new buyer according to Apportionment rules."
-   },
-   "caution": {
-    "hi": "हस्तांतरण की सटीक तारीख तय न करने से भुगतान का गलत विभाजन हो सकता है।",
-    "en": "Failing to fix the exact transfer date can lead to incorrect division of payments."
-   },
-   "related": [
-    "Bona fide purchaser",
-    "Lease",
-    "Mortgage",
-    "Easement"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-j7z73wfi",
-   "term": "Appurtenance",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "मुख्य वस्तु से जुड़ी या संबंधित वस्तु",
-    "en": "a thing belonging or attached to a principal object"
-   },
-   "field_meaning_en": "An item attached to the main property.",
-   "effect": {
-    "hi": "मुख्य संपत्ति की बिक्री के साथ उससे जुड़ी वस्तुएं भी स्वचालित रूप से नए मालिक को मिल जाती हैं।",
-    "en": "Along with the sale of the main property, attached items automatically pass to the new owner."
-   },
-   "effect_flow": [
-    {
-     "hi": "मुख्य संपत्ति का हस्तांतरण होता है।",
-     "en": "The main property is transferred."
-    },
-    {
-     "hi": "जुड़ी हुई वस्तु को पहचाना जाता है।",
-     "en": "The attached item is identified."
-    },
-    {
-     "hi": "जुड़ी वस्तु का अधिकार नए मालिक को मिल जाता है।",
-     "en": "Rights to the attached item pass to the new owner."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग संपत्ति की बिक्री में रास्ते या आउटहाउस के अधिकार शामिल करने के लिए किया जाता है।",
-    "en": "It is used to include rights to a pathway or outhouse in property sales."
-   },
-   "example": {
-    "hi": "जमीन बिकने के साथ ही उससे जुड़ा कुआँ भी Appurtenance के रूप में नए खरीदार का हो गया।",
-    "en": "Along with the sale of the land, the well attached to it also became the new buyer's property as an Appurtenance."
-   },
-   "caution": {
-    "hi": "अनुबंध में यह स्पष्ट न करना कि क्या Appurtenance है, विवाद का कारण बन सकता है।",
-    "en": "Failing to clarify what counts as an Appurtenance in the contract can cause disputes."
-   },
-   "related": [
-    "Easement",
-    "Sale deed",
-    "Property right",
-    "Covenant"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-sqsqzse9",
-   "term": "Auction",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "बोली लगाकर उच्चतम दाम पर बेचने की प्रक्रिया",
-    "en": "process of selling to the highest bidder"
-   },
-   "field_meaning_en": "Public auction of property.",
-   "effect": {
-    "hi": "संपत्ति सबसे अधिक बोली लगाने वाले व्यक्ति को बेच दी जाती है और अधिकार हस्तांतरित हो जाते हैं।",
-    "en": "The property is sold to the highest bidder and rights are transferred."
-   },
-   "effect_flow": [
-    {
-     "hi": "संपत्ति नीलामी के लिए प्रस्तुत की जाती है।",
-     "en": "Property is put up for auction."
-    },
-    {
-     "hi": "खरीदार प्रतिस्पर्धी बोलियाँ लगाते हैं।",
-     "en": "Buyers place competitive bids."
-    },
-    {
-     "hi": "उच्चतम बोली लगाने वाले को संपत्ति मिल जाती है।",
-     "en": "Highest bidder acquires the property."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग बैंक द्वारा जब्त संपत्तियों या अदालती आदेश से संपत्तियों को बेचने में किया जाता है।",
-    "en": "It is used in selling bank-foreclosed properties or properties ordered by court."
-   },
-   "example": {
-    "hi": "बैंक ने बकाया ऋण की वसूली के लिए घर की Auction आयोजित की।",
-    "en": "The bank organized an Auction of the house to recover the outstanding loan."
-   },
-   "caution": {
-    "hi": "बिना कागजात की जांच किए Auction में भाग लेना जोखिम भरा हो सकता है।",
-    "en": "Participating in an Auction without checking legal documents can be risky."
-   },
-   "related": [
-    "Sale deed",
-    "Mortgage",
-    "Bona fide purchaser",
-    "Foreclosure"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-cat3k77t",
-   "term": "Bona fide purchaser",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "नेक नीयत या ईमानदारी से खरीदने वाला",
-    "en": "a buyer acting in good faith"
-   },
-   "field_meaning_en": "A person who buys property without fraud.",
-   "effect": {
-    "hi": "इस खरीदार को पूर्व दावों या अदृश्य विवादों से कानूनी सुरक्षा मिलती है।",
-    "en": "This buyer gets legal protection against prior claims or unseen disputes."
-   },
-   "effect_flow": [
-    {
-     "hi": "खरीदार संपत्ति के लिए उचित मूल्य चुकाता है।",
-     "en": "Buyer pays fair value for property."
-    },
-    {
-     "hi": "खरीदार बिना किसी पूर्व विवाद की जानकारी के काम करता है।",
-     "en": "Buyer acts without knowledge of prior disputes."
-    },
-    {
-     "hi": "कानून खरीदार के मालिकाना हक की रक्षा करता है।",
-     "en": "Law protects the buyer's ownership rights."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग संपत्ति विवादों में निर्दोष खरीदार के अधिकारों की रक्षा के लिए किया जाता है।",
-    "en": "It is used to defend the rights of an innocent buyer in property disputes."
-   },
-   "example": {
-    "hi": "अमित एक Bona fide purchaser था, इसलिए अदालत ने उसकी खरीदी हुई जमीन पर पुराने विवाद को खारिज कर दिया।",
-    "en": "Amit was a Bona fide purchaser, so the court dismissed the old dispute on his purchased land."
-   },
-   "caution": {
-    "hi": "यदि संपत्ति पर पहले से चल रहे विवाद की जानकारी थी, तो व्यक्ति Bona fide purchaser नहीं माना जाएगा।",
-    "en": "If there was prior knowledge of a dispute on the property, the person will not be considered a Bona fide purchaser."
-   },
-   "related": [
-    "Chain of title",
-    "Title deed",
-    "Notice (law)",
-    "Sale deed"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-8kyei4xr",
-   "term": "Chain of title",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "मालिकाना हक के दस्तावेजों की श्रृंखला",
-    "en": "chain of ownership title documents"
-   },
-   "field_meaning_en": "Chain of title is a chain of documents.",
-   "effect": {
-    "hi": "यह संपत्ति के पुराने स्वामियों का पूरा इतिहास और कानूनी वैधता साबित करता है।",
-    "en": "It proves the full history and legal validity of the property's past owners."
-   },
-   "effect_flow": [
-    {
-     "hi": "पिछले सभी रजिस्ट्री दस्तावेजों को एकत्रित किया जाता है।",
-     "en": "All past registration documents are collected."
-    },
-    {
-     "hi": "मालिकाना हक के क्रम की जांच की जाती है।",
-     "en": "Sequence of ownership rights is checked."
-    },
-    {
-     "hi": "वर्तमान मालिक का कानूनी हक स्पष्ट हो जाता है।",
-     "en": "Legal title of current owner gets established."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग संपत्ति खरीदने या बैंक लोन लेते समय टाइटल सर्च के दौरान किया जाता है।",
-    "en": "It is used during title search while buying property or taking a bank loan."
-   },
-   "example": {
-    "hi": "वकील ने Chain of title की जांच करके पुष्टि की कि जमीन पर कोई कानूनी विवाद नहीं है।",
-    "en": "The lawyer checked the Chain of title to confirm there was no legal dispute on the land."
-   },
-   "caution": {
-    "hi": "Chain of title में एक भी फर्जी दस्तावेज मिलने पर पूरा मालिकाना हक रद्द हो सकता है।",
-    "en": "A single fraudulent document in the Chain of title can cancel the entire ownership right."
-   },
-   "related": [
-    "Title deed",
-    "Bona fide purchaser",
-    "Encumbrance",
-    "Sale deed"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-2mx9jsj2",
-   "term": "Condition precedent",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "पहले से तय की गई स्थिति या शर्त",
-    "en": "a condition or state set beforehand"
-   },
-   "field_meaning_en": "A prerequisite condition for a contract.",
-   "effect": {
-    "hi": "जब तक पूर्व शर्त पूरी नहीं होती, तब तक संपत्ति का हस्तांतरण लागू नहीं होता।",
-    "en": "The transfer of property does not take effect until the prior condition is fulfilled."
-   },
-   "effect_flow": [
-    {
-     "hi": "शर्त लागू की जाती है।",
-     "en": "A condition is imposed."
-    },
-    {
-     "hi": "व्यक्ति शर्त पूरी करता है।",
-     "en": "The person fulfills the condition."
-    },
-    {
-     "hi": "संपत्ति का हस्तांतरण प्रभावी हो जाता है।",
-     "en": "The transfer of property becomes effective."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग संपत्ति की बिक्री या उपहार से जुड़े करारों में होता है।",
-    "en": "It is used in agreements related to the sale or gift of property."
-   },
-   "example": {
-    "hi": "राम ने श्याम को शर्त रखी कि शादी करने पर ही उसे ज़मीन मिलेगी।",
-    "en": "Ram set a condition for Shyam that he would get the land only upon getting married."
-   },
-   "caution": {
-    "hi": "यदि शर्त गैर-कानूनी है, तो हस्तांतरण विफल हो जाता है।",
-    "en": "If the condition is illegal, the transfer fails."
-   },
-   "related": [
-    "Condition subsequent",
-    "Conditional transfer",
-    "Vested interest"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-m2wxybm8",
-   "term": "Condition subsequent",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "बाद में लागू होने वाली स्थिति या शर्त",
-    "en": "a condition that comes afterwards"
-   },
-   "field_meaning_en": "This is a condition that applies later.",
-   "effect": {
-    "hi": "यह शर्त टूटने पर पहले से हस्तांतरित संपत्ति का अधिकार समाप्त हो सकता है।",
-    "en": "Breaking this condition can terminate an already transferred property right."
-   },
-   "effect_flow": [
-    {
-     "hi": "संपत्ति का हस्तांतरण तुरंत होता है।",
-     "en": "The property transfer happens immediately."
-    },
-    {
-     "hi": "भविष्य की शर्त का उल्लंघन होता है।",
-     "en": "The future condition is breached."
-    },
-    {
-     "hi": "हस्तांतरित अधिकार वापस समाप्त हो जाता है।",
-     "en": "The transferred right is terminated."
-    }
-   ],
-   "usage": {
-    "hi": "यह वसीयत या संपत्ति हस्तांतरण विलेख में उपयोग किया जाता है।",
-    "en": "It is used in wills or property transfer deeds."
-   },
-   "example": {
-    "hi": "पिता ने बेटे को मकान दिया, लेकिन शर्त रखी कि शराब पीने पर मकान वापस ले लिया जाएगा।",
-    "en": "The father gave the house to the son, but set a condition that the house would be taken back if he drank alcohol."
-   },
-   "caution": {
-    "hi": "असंभव शर्त लगाने पर शर्त रद्द मानी जा सकती है।",
-    "en": "Imposing an impossible condition may render the condition void."
-   },
-   "related": [
-    "Condition precedent",
-    "Conditional transfer",
-    "Defeasible estate"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-3vprjfbu",
-   "term": "Conditional transfer",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "शर्त के साथ किया गया हस्तांतरण",
-    "en": "a transfer made with conditions"
-   },
-   "field_meaning_en": "Transfer of property based on conditions.",
-   "effect": {
-    "hi": "संपत्ति के अधिकार का मिलना या बना रहना किसी निर्दिष्ट घटना या शर्त पर निर्भर करता है।",
-    "en": "The acquiring or retaining of property rights depends on a specified event or condition."
-   },
-   "effect_flow": [
-    {
-     "hi": "हस्तांतरणकर्ता शर्त जोड़ता है।",
-     "en": "The transferor attaches a condition."
-    },
-    {
-     "hi": "शर्त के पालन की स्थिति देखी जाती है।",
-     "en": "The fulfillment of the condition is checked."
-    },
-    {
-     "hi": "अधिकार हस्तांतरित या समाप्त होता है।",
-     "en": "The right is transferred or terminated."
-    }
-   ],
-   "usage": {
-    "hi": "संपत्ति अंतरण अधिनियम के तहत करारों और हस्तांतरण विलेखों में इसका उपयोग होता है।",
-    "en": "It is used in contracts and transfer deeds under the Transfer of Property Act."
-   },
-   "example": {
-    "hi": "अमित ने अपनी कार इस शर्त पर बेची कि खरीदार उसका रखरखाव ठीक से करेगा।",
-    "en": "Amit sold his car on the condition that the buyer would maintain it properly."
-   },
-   "caution": {
-    "hi": "शर्तों का स्पष्ट न होना कानूनी विवाद का कारण बन सकता है।",
-    "en": "Lack of clarity in conditions can cause legal disputes."
-   },
-   "related": [
-    "Condition precedent",
-    "Condition subsequent",
-    "Contingent interest"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-4c7yxbqq",
-   "term": "Contingent remainder",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अनिश्चित घटना पर निर्भर बचा हुआ अधिकार",
-    "en": "a remaining right depending on an uncertain event"
-   },
-   "field_meaning_en": "A right to property based on a future uncertain event.",
-   "effect": {
-    "hi": "जब तक निर्धारित अनिश्चित घटना घटित नहीं होती, तब तक संपत्ति पर अधिकार प्राप्त नहीं होता।",
-    "en": "Ownership or right to the property is not acquired until the specified uncertain event occurs."
-   },
-   "effect_flow": [
-    {
-     "hi": "वर्तमान हित किसी अन्य व्यक्ति को दिया जाता है।",
-     "en": "A present interest is given to another person."
-    },
-    {
-     "hi": "भविष्य की अनिश्चित घटना का इंतजार किया जाता है।",
-     "en": "A future uncertain event is awaited."
-    },
-    {
-     "hi": "घटना घटने पर बचा हुआ अधिकार प्राप्त होता है।",
-     "en": "Upon occurrence of the event, the remainder right is acquired."
-    }
-   ],
-   "usage": {
-    "hi": "यह ट्रस्ट और उत्तराधिकार संबंधी विलेखों में उपयोग किया जाता है।",
-    "en": "It is used in trust and succession deeds."
-   },
-   "example": {
-    "hi": "रोहन को ज़मीन तब मिलेगी जब वह 25 वर्ष की उम्र प्राप्त कर लेगा।",
-    "en": "Rohan will receive the land when he attains the age of 25."
-   },
-   "caution": {
-    "hi": "यदि अनिश्चित घटना कभी नहीं होती, तो अधिकार कभी प्राप्त नहीं होगा।",
-    "en": "If the uncertain event never happens, the right will never vest."
-   },
-   "related": [
-    "Vested remainder",
-    "Contingent interest",
-    "Executory interest"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-srguxima",
-   "term": "Conveyancing",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एक स्थान से दूसरे स्थान ले जाने या हस्तांतरण की प्रक्रिया",
-    "en": "the process of conveying or transferring"
-   },
-   "field_meaning_en": "Preparing documents for property transfer.",
-   "effect": {
-    "hi": "कानूनी रूप से वैध दस्तावेज़ बनकर संपत्ति का हस्तांतरण सुरक्षित होता है।",
-    "en": "Property transfer is secured through legally valid documentation."
-   },
-   "effect_flow": [
-    {
-     "hi": "संपत्ति के शीर्षक की जांच की जाती है।",
-     "en": "The property title is investigated."
-    },
-    {
-     "hi": "हस्तांतरण का विलेख तैयार किया जाता है।",
-     "en": "The deed of transfer is drafted."
-    },
-    {
-     "hi": "दस्तावेज़ का पंजीकरण कराया जाता है।",
-     "en": "The document is registered."
-    }
-   ],
-   "usage": {
-    "hi": "यह रियल एस्टेट सौदों और कानूनी वकीलों द्वारा उपयोग किया जाता है।",
-    "en": "It is used in real estate deals and by legal practitioners."
-   },
-   "example": {
-    "hi": "वकील ने मकान की बिक्री के लिए कन्वीयंसिंग का काम पूरा किया।",
-    "en": "The lawyer completed the conveyancing work for the sale of the house."
-   },
-   "caution": {
-    "hi": "दस्तावेज़ में गलती होने पर संपत्ति का हस्तांतरण अमान्य हो सकता है।",
-    "en": "Errors in drafting can invalidate the transfer of property."
-   },
-   "related": [
-    "Deed",
-    "Title deed",
-    "Registration Act"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
