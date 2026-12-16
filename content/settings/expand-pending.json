@@ -432,5 +432,329 @@
       "company": "Alibaba"
     },
     "at": "2026-12-14T11:22:36.190Z"
+  },
+  "w-yut36k9v": {
+    "e": {
+      "term": "Application firewall",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एप्लिकेशन के लिए फ़ायरवॉल",
+        "en": "a firewall for applications"
+      },
+      "field_meaning_en": "It is a tool that filters web traffic.",
+      "effect": {
+        "hi": "वेब ट्रैफ़िक को फ़िल्टर करके सुरक्षा बढ़ाता है।",
+        "en": "It improves security by filtering web traffic."
+      },
+      "effect_flow": [
+        {
+          "hi": "ट्रैफ़िक फ़ायरवॉल में प्रवेश करता है।",
+          "en": "Traffic enters the firewall."
+        },
+        {
+          "hi": "फ़ायरवॉल पैकेट्स की जाँच करता है।",
+          "en": "The firewall inspects the packets."
+        },
+        {
+          "hi": "अनुमति या अवरोध के आधार पर निर्णय लेता है।",
+          "en": "It decides to allow or block based on inspection."
+        }
+      ],
+      "usage": {
+        "hi": "वेब एप्लिकेशन की सुरक्षा के लिए उपयोग किया जाता है।",
+        "en": "It is used to secure web applications."
+      },
+      "example": {
+        "hi": "एक कंपनी अपने वेबसाइट पर एप्लिकेशन फ़ायरवॉल लगाती है।",
+        "en": "A company installs an application firewall on its website."
+      },
+      "caution": {
+        "hi": "गलत कॉन्फ़िगरेशन से वैध ट्रैफ़िक ब्लॉक हो सकता है।",
+        "en": "Misconfiguration can block legitimate traffic."
+      },
+      "related": [
+        "Network firewall",
+        "Proxy server",
+        "Intrusion detection system",
+        "Security policy"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-16T03:10:00.471Z"
+  },
+  "w-p9awhkp4": {
+    "e": {
+      "term": "Application layer",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एप्लिकेशन की परत",
+        "en": "the layer of applications"
+      },
+      "field_meaning_en": "It is the layer of the OSI model for applications.",
+      "effect": {
+        "hi": "यह एप्लिकेशन के बीच संचार को परिभाषित करता है।",
+        "en": "It defines communication between applications."
+      },
+      "effect_flow": [
+        {
+          "hi": "एप्लिकेशन डेटा भेजता है।",
+          "en": "The application sends data."
+        },
+        {
+          "hi": "डेटा एप्लिकेशन लेयर से गुजरता है।",
+          "en": "The data passes through the application layer."
+        },
+        {
+          "hi": "डेटा ट्रांसपोर्ट लेयर को सौंपा जाता है।",
+          "en": "The data is handed to the transport layer."
+        }
+      ],
+      "usage": {
+        "hi": "OSI मॉडल में एप्लिकेशन लेयर पर प्रोटोकॉल परिभाषित होते हैं।",
+        "en": "It is where application protocols are defined in the OSI model."
+      },
+      "example": {
+        "hi": "ईमेल क्लाइंट SMTP प्रोटोकॉल का उपयोग एप्लिकेशन लेयर पर करता है।",
+        "en": "An email client uses the SMTP protocol at the application layer."
+      },
+      "caution": {
+        "hi": "गलत कॉन्फ़िगरेशन से एप्लिकेशन लेयर प्रोटोकॉल में त्रुटि हो सकती है।",
+        "en": "Misconfiguration can cause errors in application layer protocols."
+      },
+      "related": [
+        "Transport layer",
+        "Session layer",
+        "Presentation layer",
+        "Network layer"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-16T03:10:00.472Z"
+  },
+  "w-j8dis3r5": {
+    "e": {
+      "term": "Attack surface",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "हमले के लिए उपलब्ध सतह या क्षेत्र",
+        "en": "the surface or area available for an attack"
+      },
+      "field_meaning_en": "All the points available in a system for attacks.",
+      "effect": {
+        "hi": "सिस्टम पर अनधिकृत पहुंच का जोखिम बढ़ जाता है।",
+        "en": "The risk of unauthorized access to the system increases."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर सिस्टम में नए फीचर्स जोड़ता है।",
+          "en": "The developer adds new features to the system."
+        },
+        {
+          "hi": "अतिरिक्त एंट्री पॉइंट्स और कोड बढ़ जाते हैं।",
+          "en": "Additional entry points and code increase."
+        },
+        {
+          "hi": "हैकर नए बिंदुओं से सिस्टम को निशाना बनाता है।",
+          "en": "The hacker targets the system from the new points."
+        }
+      ],
+      "usage": {
+        "hi": "सुरक्षा ऑडिट और वल्नरेबिलिटी असेसमेंट करते समय इसका उपयोग किया जाता है।",
+        "en": "It is used when conducting security audits and vulnerability assessments."
+      },
+      "example": {
+        "hi": "अनावश्यक पोर्ट बंद करने से वेबसाइट का अटैक सरफेस कम हो जाता है।",
+        "en": "Closing unnecessary ports reduces the website's attack surface."
+      },
+      "caution": {
+        "hi": "सिस्टम में अनचाहे फीचर्स या ओपन पोर्ट्स छोड़ने से अटैक सरफेस बढ़ जाता है।",
+        "en": "Leaving unwanted features or open ports in the system increases the attack surface."
+      },
+      "related": [
+        "Vulnerability",
+        "Penetration testing",
+        "Firewall",
+        "Access control"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-16T03:14:16.819Z"
+  },
+  "w-36bz5zdd": {
+    "e": {
+      "term": "Banner grabbing",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बैनर पकड़ना या सूचना चुराना",
+        "en": "catching a banner or stealing information"
+      },
+      "field_meaning_en": "Extracting software version information from the server.",
+      "effect": {
+        "hi": "हमलावर को लक्षित सॉफ्टवेयर की कमजोरियों की जानकारी मिल जाती है।",
+        "en": "The attacker gets information about the vulnerabilities of the targeted software."
+      },
+      "effect_flow": [
+        {
+          "hi": "हमलावर सर्वर पर एक कनेक्शन अनुरोध भेजता है।",
+          "en": "The attacker sends a connection request to the server."
+        },
+        {
+          "hi": "सर्वर प्रतिक्रिया में सॉफ्टवेयर का संस्करण भेजता है।",
+          "en": "The server sends the software version in response."
+        },
+        {
+          "hi": "हमलावर संस्करण के आधार पर ज्ञात कमजोरियों का उपयोग करता है।",
+          "en": "The attacker uses known vulnerabilities based on the version."
+        }
+      ],
+      "usage": {
+        "hi": "सुरक्षा विश्लेषक और पेनेट्रेशन टेस्टर सिस्टम की सुरक्षा जांचने के लिए इसका उपयोग करते हैं।",
+        "en": "Security analysts and penetration testers use it to check system security."
+      },
+      "example": {
+        "hi": "सर्वर रिस्पांस हेडर से अपाचे का पुराना वर्जन पता चल जाता है।",
+        "en": "The old version of Apache is revealed from the server response header."
+      },
+      "caution": {
+        "hi": "सर्वर कॉन्फ़िगरेशन में संस्करण छिपाए बिना डिफॉल्ट बैनर छोड़ना खतरनाक होता है।",
+        "en": "Leaving default banners without hiding the version in server configuration is dangerous."
+      },
+      "related": [
+        "Port scanning",
+        "Vulnerability assessment",
+        "Information disclosure",
+        "Firewall"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-16T03:14:16.819Z"
+  },
+  "w-qvyt2mxb": {
+    "e": {
+      "term": "BEAST attack",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "जानवर जैसा हमला",
+        "en": "An attack like a beast"
+      },
+      "field_meaning_en": "An attack that breaks encryption in TLS 1.0.",
+      "effect": {
+        "hi": "डेटा की गोपनीयता खत्म हो जाती है।",
+        "en": "Data confidentiality is lost."
+      },
+      "effect_flow": [
+        {
+          "hi": "हमलावर एन्क्रिप्शन ब्लॉक को पकड़ता है।",
+          "en": "Attacker captures encryption blocks."
+        },
+        {
+          "hi": "वह सीक्रेट की का अनुमान लगाता है।",
+          "en": "He guesses the secret key."
+        },
+        {
+          "hi": "सुरक्षित डेटा डिक्रिप्ट हो जाता है।",
+          "en": "Secure data gets decrypted."
+        }
+      ],
+      "usage": {
+        "hi": "पुराने वेब ब्राउज़र और सर्वर कनेक्शन में।",
+        "en": "In old web browsers and server connections."
+      },
+      "example": {
+        "hi": "पुराने TLS 1.0 प्रोटोकॉल का उपयोग करने वाली वेबसाइटें इस हमले के प्रति संवेदनशील हैं।",
+        "en": "Websites using the old TLS 1.0 protocol are vulnerable to this attack."
+      },
+      "caution": {
+        "hi": "हमेशा TLS 1.2 या उससे ऊपर के वर्जन का उपयोग करें।",
+        "en": "Always use TLS 1.2 or higher versions."
+      },
+      "related": [
+        "Man-in-the-middle attack",
+        "Cipher block chaining",
+        "Transport Layer Security",
+        "Cryptographic vulnerability"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-16T03:14:16.819Z"
+  },
+  "w-avzfxihk": {
+    "e": {
+      "term": "Behavioral analytics",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "व्यवहार संबंधी विश्लेषण",
+        "en": "Analysis related to behavior"
+      },
+      "field_meaning_en": "Analysis of user behavior.",
+      "effect": {
+        "hi": "असामान्य गतिविधियों की पहचान होती है।",
+        "en": "Abnormal activities are identified."
+      },
+      "effect_flow": [
+        {
+          "hi": "सिस्टम उपयोगकर्ता की आदतों को ट्रैक करता है।",
+          "en": "System tracks user habits."
+        },
+        {
+          "hi": "सामान्य पैटर्न का एक प्रोफाइल बनता है।",
+          "en": "A profile of normal patterns is created."
+        },
+        {
+          "hi": "विचलन होने पर अलर्ट भेजा जाता है।",
+          "en": "An alert is sent when deviations occur."
+        }
+      ],
+      "usage": {
+        "hi": "धोखाधड़ी का पता लगाने और सुरक्षा निगरानी में।",
+        "en": "In fraud detection and security monitoring."
+      },
+      "example": {
+        "hi": "बैंक का सिस्टम असामान्य लॉगिन स्थान को देखकर अलर्ट भेजता है।",
+        "en": "The bank system sends an alert after seeing an unusual login location."
+      },
+      "caution": {
+        "hi": "उपयोगकर्ता की गोपनीयता का ध्यान रखना जरूरी है।",
+        "en": "It is important to respect user privacy."
+      },
+      "related": [
+        "Intrusion detection system",
+        "User entity behavior analytics",
+        "Access control",
+        "Security information and event management"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-16T03:14:16.819Z"
   }
 }
