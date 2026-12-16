@@ -735,3 +735,80 @@
 {"t":"2026-12-16T03:40:37.524Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"API key"}
 {"t":"2026-12-16T03:40:37.524Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Asset"}
 {"t":"2026-12-16T04:19:53.329Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-16T04:30:45.189Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T04:32:03.649Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T04:32:10.181Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":5,"refused":0}
+{"t":"2026-12-16T04:32:10.181Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-16T04:32:10.181Z","kind":"expand","domain":"ai","subtopic":"ai-security","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"AI ethics","reason":"The term belongs to AI governance rather than the specific subtopic of AI security."}
+{"t":"2026-12-16T04:32:10.181Z","kind":"expand","domain":"ai","subtopic":"ai-security","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Application security","reason":"The 'related' field lacks Hindi translations, causing hi_en_same to be false."}
+{"t":"2026-12-16T04:32:10.181Z","kind":"expand","domain":"ai","subtopic":"ai-security","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Attack surface","reason":"The 'related' field is provided only in English, so hi_en_same is false."}
+{"t":"2026-12-16T04:32:10.181Z","kind":"expand","domain":"ai","subtopic":"ai-security","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Attribute-based access control","reason":"The 'related' field is missing Hindi equivalents, making hi_en_same false."}
+{"t":"2026-12-16T04:32:10.181Z","kind":"expand","domain":"ai","subtopic":"ai-security","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Audit trail","reason":"The 'related' field contains only English terms; the Hindi side is absent, so hi_en_same is false."}
+{"t":"2026-12-16T04:32:12.178Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T04:33:19.022Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T04:33:27.023Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T04:33:47.105Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T04:33:47.105Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T04:34:07.394Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T04:34:07.394Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T04:34:27.685Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T04:34:27.685Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T04:34:47.932Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:34:47.932Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T04:35:08.072Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:35:08.072Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T04:35:28.391Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:35:28.393Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T04:35:48.497Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T04:35:48.498Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T04:36:08.745Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T04:36:08.745Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T04:36:28.942Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T04:36:28.943Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T04:36:49.135Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:36:49.135Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T04:37:09.366Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:37:09.366Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T04:37:29.557Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:37:29.557Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":1,"refused":4}
+{"t":"2026-12-16T04:37:29.557Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":0}
+{"t":"2026-12-16T04:37:29.557Z","kind":"expand","domain":"law","subtopic":"code-of-civil-procedure","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Alternative","reason":"no checker available now"}
+{"t":"2026-12-16T04:37:29.557Z","kind":"expand","domain":"law","subtopic":"code-of-civil-procedure","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Assignor","reason":"Term 'Assignor' is not a specific term under Code of Civil Procedure, 1908; it belongs to substantive law (Transfer of Property Act/Contract Act)."}
+{"t":"2026-12-16T04:37:29.557Z","kind":"expand","domain":"law","subtopic":"code-of-civil-procedure","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Attorney's fees","reason":"Term 'Attorney's fees' is not standard CPC terminology; CPC uses 'costs' and 'pleader's fees' (Order XXA, Section 35). 'Attorney' is not a defined term in CPC."}
+{"t":"2026-12-16T04:37:29.557Z","kind":"expand","domain":"law","subtopic":"code-of-civil-procedure","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Barrister","reason":"Term 'Barrister' is obsolete in Indian law post-Advocates Act, 1961; CPC refers to 'Advocate', 'Pleader', or 'Counsel'. Not a current CPC term."}
+{"t":"2026-12-16T04:37:29.557Z","kind":"expand","domain":"law","subtopic":"code-of-civil-procedure","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Best evidence rule","reason":"Best evidence rule is a principle of the Indian Evidence Act, 1872 (Sections 62, 64), not the Code of Civil Procedure, 1908."}
+{"t":"2026-12-16T04:37:30.866Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T04:39:31.456Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T04:39:51.574Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T04:39:51.574Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T04:40:11.779Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:40:11.779Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T04:40:31.990Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:40:31.990Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T04:40:52.201Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:40:52.202Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T04:41:12.323Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T04:41:12.324Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T04:41:32.522Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:41:32.522Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Automated decision-making","reason":"no checker available now"}
+{"t":"2026-12-16T04:41:32.522Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Consent Manager","reason":"no checker available now"}
+{"t":"2026-12-16T04:41:32.522Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Dark pattern","reason":"no checker available now"}
+{"t":"2026-12-16T04:41:32.522Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Data broker","reason":"no checker available now"}
+{"t":"2026-12-16T04:41:32.522Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Data Controller","reason":"no checker available now"}
+{"t":"2026-12-16T04:41:33.874Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T04:43:15.240Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T04:43:35.372Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:43:35.372Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T04:43:55.557Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-16T04:43:55.557Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Absolute right","reason":"no checker available now"}
+{"t":"2026-12-16T04:43:55.557Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Actio popularis","reason":"no checker available now"}
+{"t":"2026-12-16T04:43:55.557Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Bad tendency test","reason":"no checker available now"}
+{"t":"2026-12-16T04:43:55.558Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Bill of Rights","reason":"no checker available now"}
+{"t":"2026-12-16T04:43:55.558Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Blasphemy","reason":"no checker available now"}
+{"t":"2026-12-16T04:43:57.134Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T04:45:27.022Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Dharmasastra","reason":"no checker available now"}
+{"t":"2026-12-16T04:45:27.022Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Dharmaśāstra","reason":"no checker available now"}
+{"t":"2026-12-16T04:45:27.022Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Dharmasutra","reason":"no checker available now"}
+{"t":"2026-12-16T04:45:27.022Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Hindu Adoptions and Maintenance Act","reason":"no checker available now"}
+{"t":"2026-12-16T04:45:27.022Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Matha","reason":"no checker available now"}
+{"t":"2026-12-16T04:45:28.378Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}

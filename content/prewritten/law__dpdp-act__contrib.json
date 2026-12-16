@@ -1,0 +1,260 @@
+{
+  "keepFailed": false,
+  "entries": [
+    {
+      "id": "w-26tg9dpw",
+      "term": "Automated decision-making",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "स्वचालित रूप से निर्णय लेने की क्रिया",
+        "en": "the process of making decisions automatically"
+      },
+      "field_meaning_en": "Automated decision-making process without human intervention.",
+      "effect": {
+        "hi": "डेटा प्रोसेसिंग की गति बढ़ती है लेकिन एल्गोरिदम के पक्षपात का जोखिम बना रहता है।",
+        "en": "Data processing speed increases but the risk of algorithmic bias remains."
+      },
+      "effect_flow": [
+        {
+          "hi": "सिस्टम उपयोगकर्ता के डेटा को एकत्र और विश्लेषण करता है।",
+          "en": "The system collects and analyzes user data."
+        },
+        {
+          "hi": "एल्गोरिदम बिना किसी मानवीय इनपुट के नियम लागू करता है।",
+          "en": "Algorithms apply rules without any human input."
+        },
+        {
+          "hi": "सिस्टम तुरंत अंतिम निर्णय या परिणाम उत्पन्न करता है।",
+          "en": "The system instantly generates a final decision or result."
+        }
+      ],
+      "usage": {
+        "hi": "यह क्रेडिट स्कोरिंग, जॉब स्क्रीनिंग और ई-कॉमर्स एल्गोरिदम में उपयोग किया जाता है।",
+        "en": "It is used in credit scoring, job screening, and e-commerce algorithms."
+      },
+      "example": {
+        "hi": "बैंक ने लोन आवेदन को रिजेक्ट करने के लिए Automated decision-making का उपयोग किया।",
+        "en": "The bank used Automated decision-making to reject the loan application."
+      },
+      "caution": {
+        "hi": "मानवीय जांच के बिना इसका उपयोग करने से गलत और भेदभावपूर्ण फैसले हो सकते हैं।",
+        "en": "Using it without human oversight can lead to unfair and biased outcomes."
+      },
+      "related": [
+        "Data Fiduciary",
+        "Data Principal",
+        "Data Profiling",
+        "Algorithmic Bias"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-sxk59w2s",
+      "term": "Consent Manager",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सहमति का प्रबंधन करने वाला",
+        "en": "manager of consent"
+      },
+      "field_meaning_en": "A registered person authorized to give consent.",
+      "effect": {
+        "hi": "उपयोगकर्ताओं को विभिन्न सेवाओं में अपनी Data privacy प्रबंधित करने का एकल मंच मिलता है।",
+        "en": "Users get a single platform to manage their Data privacy across various services."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता Consent Manager के साथ पंजीकरण करता है।",
+          "en": "The user registers with a Consent Manager."
+        },
+        {
+          "hi": "मंच Data Fiduciaries से सहमति के अनुरोध प्राप्त करता है।",
+          "en": "The platform receives consent requests from Data Fiduciaries."
+        },
+        {
+          "hi": "उपयोगकर्ता एक ही स्थान से आसानी से सहमति दे सकता है या वापस ले सकता है।",
+          "en": "The user can easily grant or revoke consent from a single place."
+        }
+      ],
+      "usage": {
+        "hi": "यह DPDP Act 2023 के तहत डिजिटल सहमति प्रबंधन सेवाओं में उपयोग किया जाता है।",
+        "en": "It is used in digital consent management services under the DPDP Act 2023."
+      },
+      "example": {
+        "hi": "नागरिक ने अपने स्वास्थ्य डेटा साझा करने की अनुमति को प्रबंधित करने के लिए Consent Manager ऐप का उपयोग किया।",
+        "en": "The citizen used a Consent Manager app to manage permission for sharing their health data."
+      },
+      "caution": {
+        "hi": "केवल Data Protection Board के साथ पंजीकृत Consent Manager ही वैध माने जाते हैं।",
+        "en": "Only Consent Managers registered with the Data Protection Board are considered valid."
+      },
+      "related": [
+        "Data Fiduciary",
+        "Data Principal",
+        "Consent Artifact",
+        "Data Protection Board"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-jrak43np",
+      "term": "Dark pattern",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अंधेरा या गुमराह करने वाला डिज़ाइन ढांचा",
+        "en": "a dark or misleading design pattern"
+      },
+      "field_meaning_en": "UI design that deceives the user.",
+      "effect": {
+        "hi": "उपयोगकर्ता अनजाने में उन विकल्पों को चुन लेते हैं जो वे सामान्यतः नहीं चुनते।",
+        "en": "Users unintentionally select options they would not normally choose."
+      },
+      "effect_flow": [
+        {
+          "hi": "वेबसाइट भ्रामक UI घटकों को प्रदर्शित करती है।",
+          "en": "The website displays misleading UI components."
+        },
+        {
+          "hi": "उपयोगकर्ता भ्रम के कारण अनपेक्षित बटन पर क्लिक करता है।",
+          "en": "The user clicks an unintended button due to confusion."
+        },
+        {
+          "hi": "अवांछित सदस्यता या डेटा शेयरिंग सक्षम हो जाती है।",
+          "en": "Unwanted subscription or data sharing gets enabled."
+        }
+      ],
+      "usage": {
+        "hi": "यह ई-कॉमर्स वेबसाइटों, मोबाइल ऐप्स और ऑनलाइन सदस्यता फ़ॉर्मों में पाया जाता है।",
+        "en": "It is found in e-commerce websites, mobile apps, and online subscription forms."
+      },
+      "example": {
+        "hi": "ऐप ने एक Dark pattern का उपयोग किया जिससे उपयोगकर्ता ने गलती से सशुल्क सब्सक्रिप्शन खरीद लिया।",
+        "en": "The app used a Dark pattern which led the user to accidentally purchase a paid subscription."
+      },
+      "caution": {
+        "hi": "DPDP Act और उपभोक्ता कानूनों के तहत Dark pattern का उपयोग करना गैर-कानूनी है।",
+        "en": "Using a Dark pattern is illegal under the DPDP Act and consumer protection laws."
+      },
+      "related": [
+        "User Interface",
+        "Deceptive Design",
+        "Explicit Consent",
+        "Data Principal"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-hbiazf6n",
+      "term": "Data broker",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "डेटा का दलाल या व्यापारी",
+        "en": "a broker or trader of data"
+      },
+      "field_meaning_en": "One who collects data for commercial use.",
+      "effect": {
+        "hi": "विभिन्न स्रोतों से व्यक्तिगत जानकारी का बड़े पैमाने पर एकत्रीकरण और मुद्रीकरण होता है।",
+        "en": "Personal information from various sources is aggregated and monetized on a large scale."
+      },
+      "effect_flow": [
+        {
+          "hi": "कंपनी सार्वजनिक और निजी स्रोतों से डेटा एकत्र करती है।",
+          "en": "The company collects data from public and private sources."
+        },
+        {
+          "hi": "डेटा को व्यवस्थित और विश्लेषित करके प्रोफाइल बनाई जाती है।",
+          "en": "Data is organized and analyzed to build profiles."
+        },
+        {
+          "hi": "कंपनी इस प्रसंस्कृत डेटा को तीसरे पक्ष के विज्ञापनदाताओं को बेचती है।",
+          "en": "The company sells this processed data to third-party advertisers."
+        }
+      ],
+      "usage": {
+        "hi": "यह टारगेटेड विज्ञापन, क्रेडिट स्कोरिंग और बाजार अनुसंधान उद्योगों में उपयोग किया जाता है।",
+        "en": "It is used in targeted advertising, credit scoring, and market research industries."
+      },
+      "example": {
+        "hi": "एक Data broker ने लाखों उपयोगकर्ताओं की खरीदारी की आदतों की जानकारी विज्ञापनों के लिए बेची।",
+        "en": "A Data broker sold purchasing habit information of millions of users for advertisements."
+      },
+      "caution": {
+        "hi": "बिना उचित सहमति के व्यक्तिगत डेटा बेचने पर भारी जुर्माना लग सकता है।",
+        "en": "Selling personal data without proper consent can attract heavy penalties."
+      },
+      "related": [
+        "Data Fiduciary",
+        "Data Processor",
+        "Targeted Advertising",
+        "Data Minimisation"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-2pvw6rav",
+      "term": "Data Controller",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "डेटा को नियंत्रित करने वाली संस्था",
+        "en": "an entity that controls data"
+      },
+      "field_meaning_en": "An entity that decides data for the Data Principal.",
+      "effect": {
+        "hi": "डेटा प्रोसेसिंग के उद्देश्य और तरीकों की कानूनी जिम्मेदारी तय होती है।",
+        "en": "Legal responsibility for the purpose and means of data processing is established."
+      },
+      "effect_flow": [
+        {
+          "hi": "संस्था यह तय करती है कि कौन सा डेटा एकत्र किया जाएगा।",
+          "en": "The entity decides what data will be collected."
+        },
+        {
+          "hi": "यह डेटा प्रोसेसिंग के उद्देश्यों को निर्धारित करती है।",
+          "en": "It defines the purposes of data processing."
+        },
+        {
+          "hi": "यह अनुपालन और डेटा सुरक्षा कानूनों के पालन के लिए जिम्मेदार होती है।",
+          "en": "It remains responsible for compliance and adherence to data protection laws."
+        }
+      ],
+      "usage": {
+        "hi": "यह डेटा संरक्षण कानूनों जैसे GDPR और भारत के DPDP Act में उपयोग किया जाता है।",
+        "en": "It is used in data protection laws like GDPR and India's DPDP Act."
+      },
+      "example": {
+        "hi": "ई-कॉमर्स कंपनी एक Data Controller के रूप में तय करती है कि ग्राहकों के पते का उपयोग कैसे होगा।",
+        "en": "The e-commerce company acts as a Data Controller deciding how customer addresses will be used."
+      },
+      "caution": {
+        "hi": "Data Controller और Data Processor को एक समान नहीं समझना चाहिए क्योंकि Controller की जिम्मेदारी अधिक होती है।",
+        "en": "Do not confuse Data Controller with Data Processor as the Controller holds higher liability."
+      },
+      "related": [
+        "Data Fiduciary",
+        "Data Processor",
+        "Data Principal",
+        "Significant Data Fiduciary"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    }
+  ]
+}
