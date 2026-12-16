@@ -1143,3 +1143,70 @@
 {"t":"2026-12-16T07:09:03.826Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Broken access control","revised":true,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
 {"t":"2026-12-16T07:09:04.446Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Browser security","revised":true,"writer":"google-ai-studio/gemini-3.5-flash-lite"}
 {"t":"2026-12-16T07:10:49.504Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-16T07:11:00.576Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-16T07:12:43.103Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:13:03.223Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T07:13:03.224Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T07:13:43.213Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T07:14:03.537Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:14:03.537Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T07:14:23.805Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:14:23.805Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T07:14:35.569Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:14:36.366Z","kind":"verdict","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","step":"check","passed":4,"refused":0}
+{"t":"2026-12-16T07:14:36.366Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":3,"refused":1}
+{"t":"2026-12-16T07:14:36.366Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":1}
+{"t":"2026-12-16T07:14:37.348Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Arbitration institution"}
+{"t":"2026-12-16T07:14:37.348Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arbitration process","reason":"back-translation mismatch (score 10)"}
+{"t":"2026-12-16T07:14:38.234Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Arbitration rules"}
+{"t":"2026-12-16T07:14:38.234Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arbitrator","reason":"Literal meaning 'A person who acts as an arbitrator' is circular and essentially repeats the term's definition rather than explaining the word components."}
+{"t":"2026-12-16T07:14:39.568Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T07:16:42.808Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:17:02.928Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T07:17:02.928Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T07:17:10.845Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-16T07:17:10.845Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Automated decision-making","reason":"belongs_to_subtopic: not a defined term in DPDP Act 2023, though relevant concept"}
+{"t":"2026-12-16T07:17:10.845Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Consent Manager","reason":"field_meaning incorrectly states Consent Manager is authorized to give consent; actually facilitates consent by Data Principal"}
+{"t":"2026-12-16T07:17:10.845Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Dark pattern","reason":"belongs_to_subtopic: not explicitly defined in DPDP Act 2023"}
+{"t":"2026-12-16T07:17:10.845Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Data broker","reason":"belongs_to_subtopic: not a defined term in DPDP Act 2023"}
+{"t":"2026-12-16T07:17:10.845Z","kind":"expand","domain":"law","subtopic":"dpdp-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Data Controller","reason":"belongs_to_subtopic: 'Data Controller' not used in DPDP Act 2023 (uses 'Data Fiduciary')"}
+{"t":"2026-12-16T07:17:12.211Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T07:19:18.235Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:19:38.360Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T07:19:38.360Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T07:19:42.866Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T07:20:07.163Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T07:20:27.476Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:20:27.476Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T07:20:47.668Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:20:47.669Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T07:20:53.833Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:20:54.566Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":5,"refused":0}
+{"t":"2026-12-16T07:20:54.566Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":5,"refused":0}
+{"t":"2026-12-16T07:20:54.566Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":0,"refused":5}
+{"t":"2026-12-16T07:20:54.566Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Absolute right","reason":"back-translation mismatch (score 0)"}
+{"t":"2026-12-16T07:20:54.566Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Actio popularis","reason":"back-translation mismatch (score 0)"}
+{"t":"2026-12-16T07:20:54.566Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bad tendency test","reason":"back-translation mismatch (score 0)"}
+{"t":"2026-12-16T07:20:54.566Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bill of Rights","reason":"back-translation mismatch (score 0)"}
+{"t":"2026-12-16T07:20:54.566Z","kind":"expand","domain":"law","subtopic":"fundamental-rights","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Blasphemy","reason":"back-translation mismatch (score 0)"}
+{"t":"2026-12-16T07:20:55.931Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T07:21:39.005Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:21:59.113Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T07:21:59.113Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T07:22:04.633Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T07:22:27.427Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T07:22:47.645Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:22:47.645Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T07:23:07.939Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:23:07.939Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T07:23:08.546Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T07:23:09.333Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":1,"refused":4}
+{"t":"2026-12-16T07:23:09.333Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":1,"refused":0}
+{"t":"2026-12-16T07:23:09.333Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"back","passed":1,"refused":0}
+{"t":"2026-12-16T07:23:09.333Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Dharmasastra","reason":"Not a term in the Hindu Adoptions and Maintenance Act, 1956"}
+{"t":"2026-12-16T07:23:09.333Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Dharmaśāstra","reason":"Duplicate entry with diacritics; not a term in the Hindu Adoptions and Maintenance Act, 1956"}
+{"t":"2026-12-16T07:23:09.333Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Dharmasutra","reason":"Not a term in the Hindu Adoptions and Maintenance Act, 1956"}
+{"t":"2026-12-16T07:23:10.298Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Hindu Adoptions and Maintenance Act"}
+{"t":"2026-12-16T07:23:10.298Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Matha","reason":"Not a term in the Hindu Adoptions and Maintenance Act, 1956; topic mismatch"}
+{"t":"2026-12-16T07:23:11.612Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T07:24:48.803Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
