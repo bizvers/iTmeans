@@ -1,0 +1,240 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-g46kddqq",
+   "term": "Algorithm",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "गणना या समस्या हल करने के नियम",
+    "en": "Rules for calculation or problem solving"
+   },
+   "field_meaning_en": "A step-by-step mathematical process to solve a problem.",
+   "effect": {
+    "hi": "डेटा प्रोसेसिंग और कार्य स्वतः और सटीक रूप से पूरे होते हैं।",
+    "en": "Data processing and tasks are completed automatically and accurately."
+   },
+   "effect_flow": [
+    {
+     "hi": "इनपुट डेटा प्राप्त होता है।",
+     "en": "Input data is received."
+    },
+    {
+     "hi": "परिभाषित नियमों और चरणों का पालन किया जाता है।",
+     "en": "Defined rules and steps are followed."
+    },
+    {
+     "hi": "सटीक परिणाम या आउटपुट प्राप्त होता है।",
+     "en": "An accurate result or output is obtained."
+    }
+   ],
+   "usage": {
+    "hi": "डेटा एन्क्रिप्शन, हैशिंग और खोज एल्गोरिदम में उपयोग किया जाता है।",
+    "en": "Used in data encryption, hashing, and search algorithms."
+   },
+   "example": {
+    "hi": "AES वेब सुरक्षा के लिए व्यापक रूप से उपयोग किया जाने वाला एनक्रिप्शन एल्गोरिदम है।",
+    "en": "AES is a widely used encryption algorithm for web security."
+   },
+   "caution": {
+    "hi": "कमज़ोर एल्गोरिदम का चयन डेटा सुरक्षा को खतरे में डाल सकता है।",
+    "en": "Choosing a weak algorithm can compromise data security."
+   },
+   "related": [
+    "Cryptography",
+    "Hash function",
+    "Encryption"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-yq498g7r",
+   "term": "API key",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "एप्लिकेशन इंटरफ़ेस की गुप्त चाबी",
+    "en": "Secret key for an application interface"
+   },
+   "field_meaning_en": "A secret code that gives a client access to an API.",
+   "effect": {
+    "hi": "अनधिकृत क्लाइंट्स द्वारा सेवा का उपयोग रुक जाता है।",
+    "en": "Access to the service by unauthorized clients is prevented."
+   },
+   "effect_flow": [
+    {
+     "hi": "क्लाइंट अनुरोध के साथ की (key) भेजता है।",
+     "en": "Client sends the key along with the request."
+    },
+    {
+     "hi": "सर्वर उस की (key) की वैधता जांचता है।",
+     "en": "Server verifies the validity of that key."
+    },
+    {
+     "hi": "वैध होने पर अनुरोध को संसाधित किया जाता है।",
+     "en": "The request is processed if valid."
+    }
+   ],
+   "usage": {
+    "hi": "थर्ड-पार्टी सेवाओं और वेब APIs को सुरक्षित करने के लिए।",
+    "en": "To secure third-party services and web APIs."
+   },
+   "example": {
+    "hi": "डेवलपर ने मैप सेवा का उपयोग करने के लिए गूगल API key दर्ज की।",
+    "en": "The developer entered a Google API key to use the map service."
+   },
+   "caution": {
+    "hi": "API key को क्लाइंट-साइड कोड में उजागर करने से अनधिकृत उपयोग हो सकता है।",
+    "en": "Exposing an API key in client-side code can lead to unauthorized use."
+   },
+   "related": [
+    "Authentication",
+    "OAuth",
+    "API"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-yut36k9v",
+   "term": "Application firewall",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "एप्लिकेशन के लिए सुरक्षात्मक दीवार",
+    "en": "Protective wall for an application"
+   },
+   "field_meaning_en": "It is a tool to filter web traffic.",
+   "effect": {
+    "hi": "वेब एप्लिकेशन को दुर्भावनापूर्ण हमलों से सुरक्षा मिलती है।",
+    "en": "The web application gains protection from malicious attacks."
+   },
+   "effect_flow": [
+    {
+     "hi": "वेब ट्रैफ़िक फ़ायरवॉल से होकर गुजरता है।",
+     "en": "Web traffic passes through the firewall."
+    },
+    {
+     "hi": "द्वेषपूर्ण या संदिग्ध पैकेटों की पहचान की जाती है।",
+     "en": "Malicious or suspicious packets are identified."
+    },
+    {
+     "hi": "हानिकारक ट्रैफ़िक को ब्लॉक कर दिया जाता है।",
+     "en": "Harmful traffic is blocked."
+    }
+   ],
+   "usage": {
+    "hi": "वेब एप्लिकेशन्स को SQL इजेक्शन और XSS से बचाने में।",
+    "en": "In protecting web applications from SQL injection and XSS."
+   },
+   "example": {
+    "hi": "कंपनी ने साइबर हमलों को रोकने के लिए WAF तैनात किया।",
+    "en": "The company deployed a WAF to block cyber attacks."
+   },
+   "caution": {
+    "hi": "फ़ायरवॉल के गलत नियमों से वैध उपयोगकर्ताओं का एक्सेस भी रुक सकता है।",
+    "en": "Incorrect firewall rules can block access for legitimate users as well."
+   },
+   "related": [
+    "Firewall",
+    "Web Application Firewall",
+    "Cross-site scripting"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-p9awhkp4",
+   "term": "Application layer",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "एप्लिकेशन का स्तर या परत",
+    "en": "Level or layer of an application"
+   },
+   "field_meaning_en": "Application layer is a layer of the OSI model.",
+   "effect": {
+    "hi": "उपयोगकर्ता सॉफ़्टवेयर सीधे नेटवर्क सेवाओं से संचार कर पाते हैं।",
+    "en": "User software communicates directly with network services."
+   },
+   "effect_flow": [
+    {
+     "hi": "उपयोगकर्ता ऐप में डेटा अनुरोध शुरू करता है।",
+     "en": "User initiates a data request in the app."
+    },
+    {
+     "hi": "लेयर के प्रोटोकॉल डेटा को प्रारूपित करते हैं।",
+     "en": "Layer protocols format the data."
+    },
+    {
+     "hi": "डेटा को नेटवर्क की निचली परतों में भेजा जाता है।",
+     "en": "Data is sent to lower network layers."
+    }
+   ],
+   "usage": {
+    "hi": "HTTP, HTTPS और SMTP जैसे प्रोटोकॉल के संचालन में।",
+    "en": "In running protocols like HTTP, HTTPS, and SMTP."
+   },
+   "example": {
+    "hi": "वेब ब्राउज़र HTTPS प्रोटोकॉल का उपयोग करके एप्लिकेशन लेयर पर काम करता है।",
+    "en": "Web browsers operate at the application layer using the HTTPS protocol."
+   },
+   "caution": {
+    "hi": "इस परत पर सुरक्षा न होने से एप्लिकेशन डेटा आसानी से लीक हो सकता है।",
+    "en": "Lack of security at this layer can easily leak application data."
+   },
+   "related": [
+    "OSI model",
+    "HTTP",
+    "HTTPS"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-pvw6fyen",
+   "term": "Asset",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "मूल्यवान संपत्ति या संसाधन",
+    "en": "Valuable property or resource"
+   },
+   "field_meaning_en": "Any valuable digital resource.",
+   "effect": {
+    "hi": "संगठन के महत्वपूर्ण डेटा की पहचान और सुरक्षा आसान हो जाती है।",
+    "en": "Identification and protection of an organization's critical data becomes easier."
+   },
+   "effect_flow": [
+    {
+     "hi": "डिजिटल संसाधनों को सूचीबद्ध किया जाता है।",
+     "en": "Digital resources are cataloged."
+    },
+    {
+     "hi": "प्रत्येक संसाधन के जोखिम का मूल्यांकन होता है।",
+     "en": "The risk for each resource is evaluated."
+    },
+    {
+     "hi": "संसाधनों की सुरक्षा के लिए नीतियां लागू की जाती हैं।",
+     "en": "Policies are applied to secure the resources."
+    }
+   ],
+   "usage": {
+    "hi": "साइबर सुरक्षा योजना और जोखिम प्रबंधन में।",
+    "en": "In cybersecurity planning and risk management."
+   },
+   "example": {
+    "hi": "ग्राहक डेटाबेस कंपनी के लिए एक महत्वपूर्ण डिजिटल एसेट है।",
+    "en": "The customer database is a critical digital asset for the company."
+   },
+   "caution": {
+    "hi": "किसी एसेट को अनदेखा करने पर वह सुरक्षा उल्लंघन का कारण बन सकता है।",
+    "en": "Ignoring an asset can cause it to become the source of a security breach."
+   },
+   "related": [
+    "Risk assessment",
+    "Data protection",
+    "Access control"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
