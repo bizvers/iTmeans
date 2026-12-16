@@ -1017,3 +1017,128 @@
 {"t":"2026-12-16T06:35:19.214Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Hindu Adoptions and Maintenance Act","reason":"no checker available now"}
 {"t":"2026-12-16T06:35:19.214Z","kind":"expand","domain":"law","subtopic":"hindu-adoptions-maintenance-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Matha","reason":"no checker available now"}
 {"t":"2026-12-16T06:35:20.474Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T06:36:30.496Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T06:37:58.422Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T06:38:54.522Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:39:02.526Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:39:03.511Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-16T06:39:03.511Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.6-flash","step":"check","passed":1,"refused":1}
+{"t":"2026-12-16T06:39:03.511Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":1,"refused":0}
+{"t":"2026-12-16T06:39:04.218Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"API key","revised":false,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T06:39:04.221Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:39:12.224Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:39:33.722Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:39:41.726Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:40:01.873Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-16T06:41:01.885Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:41:03.148Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T06:43:52.387Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:44:12.659Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T06:44:12.659Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T06:44:49.341Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T06:44:52.109Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T06:45:12.299Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T06:45:12.299Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T06:45:32.550Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T06:45:32.551Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T06:45:59.119Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":1,"refused":3}
+{"t":"2026-12-16T06:45:59.119Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.6-flash","step":"check","passed":1,"refused":0}
+{"t":"2026-12-16T06:45:59.119Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":1,"refused":0}
+{"t":"2026-12-16T06:45:59.119Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Algorithm","reason":"literal_meaning provides word origin instead of explaining term components","writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T06:45:59.826Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Application firewall","revised":true,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T06:45:59.826Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Application layer","reason":"literal_meaning field restates the term rather than explaining word components","writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T06:45:59.826Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Asset","reason":"term does not belong to Web Security subtopic; is a general IT security concept","writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T06:46:01.090Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T06:46:02.678Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T06:47:27.812Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T06:49:38.878Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:49:46.881Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:49:47.564Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":3,"refused":2}
+{"t":"2026-12-16T06:49:47.565Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":3,"refused":0}
+{"t":"2026-12-16T06:49:47.565Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":3,"refused":0}
+{"t":"2026-12-16T06:49:48.263Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Attack surface","revised":false,"writer":"google-ai-studio/gemini-3.5-flash-lite"}
+{"t":"2026-12-16T06:49:48.889Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Behavioral analytics","revised":false,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T06:49:49.491Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Asymmetric cryptography","revised":false,"writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T06:49:49.492Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T06:49:50.639Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T06:49:53.832Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T06:51:34.918Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:51:42.919Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:52:03.062Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T06:52:03.062Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T06:52:23.348Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T06:52:23.348Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T06:52:43.599Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T06:52:43.599Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T06:52:53.694Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T06:53:05.483Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T06:53:05.483Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T06:53:05.483Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T06:53:06.166Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Banner grabbing","revised":true,"writer":"google-ai-studio/gemini-3.5-flash-lite"}
+{"t":"2026-12-16T06:53:06.790Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"BEAST attack","revised":true,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T06:53:08.185Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T06:53:10.519Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or ']' after array element in JSON at position 2097 (line 1 column 2098)"}
+{"t":"2026-12-16T06:53:10.520Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:53:18.521Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:53:38.713Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-16T06:54:38.713Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:54:46.714Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-16T06:55:08.218Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T06:56:46.798Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:57:06.957Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T06:57:06.958Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T06:57:27.212Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T06:57:27.212Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T06:57:47.518Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T06:57:47.518Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T06:58:44.996Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:58:52.999Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T06:58:53.332Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":3,"refused":2}
+{"t":"2026-12-16T06:58:53.332Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":2,"refused":1}
+{"t":"2026-12-16T06:58:53.332Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T06:58:54.058Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Black-box testing","revised":false,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T06:58:54.691Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Block cipher","revised":false,"writer":"groq/qwen/qwen3.8-27b"}
+{"t":"2026-12-16T06:58:54.692Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T06:59:02.694Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T06:59:10.694Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T06:59:13.234Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 1109 (line 1 column 1110)"}
+{"t":"2026-12-16T06:59:13.235Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T06:59:15.667Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T07:02:16.189Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T07:03:19.307Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":0,"refused":3}
+{"t":"2026-12-16T07:03:19.308Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Binary hardening","reason":"not specific to Web Development subtopic; OS/Systems security concept","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T07:03:19.308Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Biometric authentication","reason":"general authentication method, not specific to Web Development","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T07:03:19.308Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Birthday attack","reason":"cryptography concept, not specific to Web Development","writer":"google-ai-studio/gemini-3.5-flash-lite"}
+{"t":"2026-12-16T07:03:20.563Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T07:03:23.499Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T07:03:25.599Z","kind":"expand","outcome":"bad-reply","reason":"Expected double-quoted property name in JSON at position 2200 (line 1 column 2201)"}
+{"t":"2026-12-16T07:03:25.599Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T07:03:33.601Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-16T07:03:35.144Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-16T07:05:09.980Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T07:05:12.896Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:05:20.899Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:05:21.716Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T07:05:21.716Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T07:05:21.716Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T07:05:22.422Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Botnet","revised":false,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T07:05:23.096Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Brute-force attack","revised":false,"writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-16T07:05:23.098Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T07:05:27.098Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-16T07:05:29.821Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-16T07:05:33.012Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-16T07:06:37.089Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-16T07:06:57.261Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-16T07:06:57.261Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-16T07:08:20.960Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-16T07:08:41.235Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:08:41.235Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-16T07:09:01.507Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-16T07:09:01.508Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-16T07:09:02.069Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-16T07:09:03.147Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":1}
+{"t":"2026-12-16T07:09:03.147Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":2,"refused":0}
+{"t":"2026-12-16T07:09:03.147Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"back","passed":2,"refused":0}
+{"t":"2026-12-16T07:09:03.147Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Blue team (computer security)","reason":"Not specific to Web Security; general cybersecurity concept.","writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T07:09:03.826Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Broken access control","revised":true,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
+{"t":"2026-12-16T07:09:04.446Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Browser security","revised":true,"writer":"google-ai-studio/gemini-3.5-flash-lite"}
