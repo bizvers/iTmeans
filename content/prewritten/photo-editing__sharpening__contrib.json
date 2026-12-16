@@ -1,0 +1,101 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-4sit79e7",
+   "term": "Adaptive filter",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "परिस्थिति के अनुकूल ढलने वाला छानने का साधन",
+    "en": "a filtering tool that adapts to conditions"
+   },
+   "field_meaning_en": "A filter that changes according to the image.",
+   "effect": {
+    "hi": "नॉइज़ कम होता है और किनारे साफ़ बने रहते हैं।",
+    "en": "Noise is reduced and edges remain clear."
+   },
+   "effect_flow": [
+    {
+     "hi": "फ़िल्टर इमेज पिक्सेल का विश्लेषण करता है।",
+     "en": "The filter analyzes the image pixels."
+    },
+    {
+     "hi": "यह स्थानीय विशेषताओं के अनुसार अपना व्यवहार बदलता है।",
+     "en": "It changes its behavior according to local features."
+    },
+    {
+     "hi": "नॉइज़ कम होता है और महत्वपूर्ण किनारे सुरक्षित रहते हैं।",
+     "en": "Noise is reduced and important edges are preserved."
+    }
+   ],
+   "usage": {
+    "hi": "नॉइज़ हटाने और इमेज शार्पनिंग में इसका उपयोग होता है।",
+    "en": "It is used in noise removal and image sharpening."
+   },
+   "example": {
+    "hi": "फ़ोटो एडिटर ने चित्र की गुणवत्ता बनाए रखते हुए नॉइज़ कम करने के लिए adaptive filter का उपयोग किया।",
+    "en": "The photo editor used an adaptive filter to reduce noise while maintaining picture quality."
+   },
+   "caution": {
+    "hi": "गलत सेटिंग्स से इमेज की बारीकियाँ धुंधली हो सकती हैं।",
+    "en": "Wrong settings can blur out fine details of the image."
+   },
+   "related": [
+    "Unsharp Mask",
+    "High-pass filter",
+    "Bilateral filter",
+    "Median filter"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-nd8rvnbh",
+   "term": "Canny edge detector",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "कैनी द्वारा बनाया गया किनारा खोजने वाला यंत्र",
+    "en": "an edge-finding tool created by Canny"
+   },
+   "field_meaning_en": "An algorithm to detect sharp edges in an image.",
+   "effect": {
+    "hi": "इमेज के मुख्य बाहरी किनारों की स्पष्ट आउटलाइन मिलती है।",
+    "en": "A clear outline of the main edges of the image is obtained."
+   },
+   "effect_flow": [
+    {
+     "hi": "यह एल्गोरिद्म इमेज को स्मूथ करके नॉइज़ कम करता है।",
+     "en": "The algorithm reduces noise by smoothing the image."
+    },
+    {
+     "hi": "यह पिक्सेल ग्रैडिएंट की गणना करके किनारों को ढूँढता है।",
+     "en": "It detects edges by calculating pixel gradients."
+    },
+    {
+     "hi": "यह केवल सबसे मजबूत किनारों को आउटपुट में रखता है।",
+     "en": "It keeps only the strongest edges in the output."
+    }
+   ],
+   "usage": {
+    "hi": "इमेज सेगमेंटेशन और ऑब्जेक्ट पहचान में इसका प्रयोग होता है।",
+    "en": "It is used in image segmentation and object recognition."
+   },
+   "example": {
+    "hi": "सॉफ़्टवेयर ने वस्तु की सीमाएं अलग करने के लिए Canny edge detector का उपयोग किया।",
+    "en": "The software used a Canny edge detector to isolate object boundaries."
+   },
+   "caution": {
+    "hi": "अत्यधिक नॉइज़ वाली इमेज पर यह गलत किनारे दिखा सकता है।",
+    "en": "It can detect false edges on highly noisy images."
+   },
+   "related": [
+    "Sobel operator",
+    "Edge detection",
+    "High-pass filter",
+    "Laplacian filter"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
