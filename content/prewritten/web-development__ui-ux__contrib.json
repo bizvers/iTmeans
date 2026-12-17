@@ -1,738 +1,463 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-nz66gqdn",
-   "term": "Mood board",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "भावों और विचारों को दर्शाने वाला बोर्ड",
-    "en": "a board displaying moods and ideas"
-   },
-   "field_meaning_en": "Mood board: Visual mood.",
-   "effect": {
-    "hi": "डिजाइन की शुरुआती दिशा और थीम तय करने में आसानी होती है।",
-    "en": "It becomes easy to define the initial design direction and theme."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "डिजाइनर इमेज और रंगों को इकट्ठा करते हैं।",
-     "en": "Designers collect images and colors."
+      "id": "w-nz66gqdn",
+      "term": "Mood board",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "भावों और विचारों को दर्शाने वाला बोर्ड",
+        "en": "a board displaying moods and ideas"
+      },
+      "field_meaning_en": "Mood board: Visual mood.",
+      "effect": {
+        "hi": "डिजाइन की शुरुआती दिशा और थीम तय करने में आसानी होती है।",
+        "en": "It becomes easy to define the initial design direction and theme."
+      },
+      "effect_flow": [
+        {
+          "hi": "डिजाइनर इमेज और रंगों को इकट्ठा करते हैं।",
+          "en": "Designers collect images and colors."
+        },
+        {
+          "hi": "वे इन्हें एक बोर्ड पर व्यवस्थित करते हैं।",
+          "en": "They arrange them on a single board."
+        },
+        {
+          "hi": "टीम के लोग डिजाइन की थीम पर सहमत होते हैं।",
+          "en": "Team members agree on the design theme."
+        }
+      ],
+      "usage": {
+        "hi": "वेबसाइट डिजाइन प्रक्रिया के शुरुआती चरण में उपयोग किया जाता है।",
+        "en": "It is used in the initial phase of the website design process."
+      },
+      "example": {
+        "hi": "डिजाइनर ने नई ट्रैवल वेबसाइट के लिए एक मूड बोर्ड बनाया।",
+        "en": "The designer created a mood board for the new travel website."
+      },
+      "caution": {
+        "hi": "इसे अंतिम डिजाइन समझने की भूल नहीं करनी चाहिए।",
+        "en": "One should not mistake it for the final design."
+      },
+      "related": [
+        "Style guide",
+        "Wireframe",
+        "Color palette"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "वे इन्हें एक बोर्ड पर व्यवस्थित करते हैं।",
-     "en": "They arrange them on a single board."
+      "id": "w-jqkdnrc6",
+      "term": "Quality assurance",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "गुणवत्ता का आश्वासन",
+        "en": "assurance of quality"
+      },
+      "field_meaning_en": "Process of checking bugs in software.",
+      "effect": {
+        "hi": "सॉफ्टवेयर में गलतियाँ कम होती हैं और इसकी स्थिरता बढ़ती है।",
+        "en": "Errors in software decrease and its stability increases."
+      },
+      "effect_flow": [
+        {
+          "hi": "टेस्टर्स सॉफ्टवेयर में बग्स की पहचान करते हैं।",
+          "en": "Testers identify bugs in the software."
+        },
+        {
+          "hi": "डेवलपर्स पाई गई कमियों को ठीक करते हैं।",
+          "en": "Developers fix the identified issues."
+        },
+        {
+          "hi": "सॉफ्टवेयर रिलीज़ के लिए तैयार हो जाता है।",
+          "en": "The software becomes ready for release."
+        }
+      ],
+      "usage": {
+        "hi": "प्रोडक्ट को यूज़र्स तक पहुँचाने से पहले उसकी गुणवत्ता जांचने के लिए उपयोग किया जाता है।",
+        "en": "Used to check product quality before delivering it to users."
+      },
+      "example": {
+        "hi": "वेबसाइट लॉन्च से पहले Quality assurance टीम ने सभी फॉर्म्स का परीक्षण किया।",
+        "en": "Before website launch, the Quality assurance team tested all forms."
+      },
+      "caution": {
+        "hi": "QA को डेवलपमेंट के अंत में रखने से बग्स ठीक करने की लागत बढ़ सकती है।",
+        "en": "Keeping QA at the end of development can increase bug fix costs."
+      },
+      "related": [
+        "Usability Testing",
+        "Regression Testing",
+        "Unit Testing",
+        "Debugging"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "टीम के लोग डिजाइन की थीम पर सहमत होते हैं।",
-     "en": "Team members agree on the design theme."
+      "id": "w-5ewqbvmy",
+      "term": "ViewBox",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "देखने का बक्सा",
+        "en": "box for viewing"
+      },
+      "field_meaning_en": "Coordinate system for SVG graphics.",
+      "effect": {
+        "hi": "SVG छवियां बिना गुणवत्ता खोए किसी भी स्क्रीन आकार के अनुसार स्वचालित रूप से स्केल हो जाती हैं।",
+        "en": "SVG images scale automatically according to any screen size without losing quality."
+      },
+      "effect_flow": [
+        {
+          "hi": "ViewBox SVG कैनवास का दृश्य क्षेत्र परिभाषित करता है।",
+          "en": "ViewBox defines the visible area of the SVG canvas."
+        },
+        {
+          "hi": "ब्राउज़र स्क्रीन के आकार को मापता है।",
+          "en": "The browser measures the screen size."
+        },
+        {
+          "hi": "SVG ग्राफ़िक परिभाषित क्षेत्र में फिट होने के लिए स्केल होता है।",
+          "en": "SVG graphic scales to fit into the defined area."
+        }
+      ],
+      "usage": {
+        "hi": "उत्तरदायी SVG आइकन और इलस्ट्रेशन बनाने के लिए उपयोग किया जाता है।",
+        "en": "Used for creating responsive SVG icons and illustrations."
+      },
+      "example": {
+        "hi": "डेवलपर मोबाइल स्क्रीन पर SVG लोगो को सही आकार में दिखाने के लिए viewBox विशेषता का उपयोग करता है।",
+        "en": "The developer uses the viewBox attribute to display the SVG logo in correct proportion on mobile screens."
+      },
+      "caution": {
+        "hi": "गलत viewBox मान सेट करने से SVG छवि कट सकती है या गलत जगह दिखाई दे सकती है।",
+        "en": "Setting incorrect viewBox values can cause SVG image clipping or incorrect positioning."
+      },
+      "related": [
+        "SVG",
+        "Vector Graphic",
+        "Responsive Design",
+        "CSS Canvas"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-x4u9gdnh",
+      "term": "Vignette",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "छोटा सजावटी चित्रण या डिज़ाइन",
+        "en": "small decorative illustration or design"
+      },
+      "field_meaning_en": "Darkening or blurring the corners in UI.",
+      "effect": {
+        "hi": "उपयोगकर्ता का ध्यान स्क्रीन या छवि के केंद्र में स्थित मुख्य तत्व की ओर आकर्षित होता है।",
+        "en": "User attention is directed towards the main element positioned at the center of the screen or image."
+      },
+      "effect_flow": [
+        {
+          "hi": "डिज़ाइनर छवि के किनारों पर गहरा शैडो लागू करता है।",
+          "en": "Designer applies dark shadow on the edges of the image."
+        },
+        {
+          "hi": "किनारों की चमक कम हो जाती है।",
+          "en": "Brightness of the edges decreases."
+        },
+        {
+          "hi": "केंद्रीय सामग्री अधिक प्रमुखता से चमकती है।",
+          "en": "Central content shines more prominently."
+        }
+      ],
+      "usage": {
+        "hi": "बैकग्राउंड इमेजेस, वीडियो कार्ड और हीरो सेक्शन्स में ध्यान केंद्रित करने के लिए उपयोग किया जाता है।",
+        "en": "Used in background images, video cards, and hero sections to focus attention."
+      },
+      "example": {
+        "hi": "लैंडिंग पेज पर हीरो इमेज में केंद्र के टेक्स्ट को पढ़ने में आसान बनाने के लिए विनेट प्रभाव जोड़ा जाता है।",
+        "en": "A vignette effect is added to the hero image on a landing page to make the central text easier to read."
+      },
+      "caution": {
+        "hi": "अत्यधिक गहरा विनेट प्रभाव ओवरऑल UI डिज़ाइन को गंदा या पुराना दिखा सकता है।",
+        "en": "An overly dark vignette effect can make the overall UI design look messy or dated."
+      },
+      "related": [
+        "Hero Image",
+        "Box Shadow",
+        "UI Design",
+        "Visual Hierarchy"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-qersz7up",
+      "term": "Xerox Alto",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ज़ेरॉक्स कंपनी का अल्टो (ऊंचा) नाम वाला कंप्यूटर",
+        "en": "Xerox company's computer named Alto (high)"
+      },
+      "field_meaning_en": "Xerox Alto is a historical personal computer.",
+      "effect": {
+        "hi": "इसने माउस और ग्राफिकल यूजर इंटरफेस की नींव रखी।",
+        "en": "It laid the foundation for mouse and graphical user interfaces."
+      },
+      "effect_flow": [
+        {
+          "hi": "शोधकर्ताओं ने माउस आधारित इंटरफेस बनाया।",
+          "en": "Researchers built a mouse-based interface."
+        },
+        {
+          "hi": "स्क्रीन पर डेस्कटॉप मेटाफर लागू किया गया।",
+          "en": "The desktop metaphor was applied to the screen."
+        },
+        {
+          "hi": "आधुनिक GUI डिज़ाइनों का विकास शुरू हुआ।",
+          "en": "Development of modern GUI designs began."
+        }
+      ],
+      "usage": {
+        "hi": "शुरुआती ग्राफिकल UI अवधारणाओं का अध्ययन करने के लिए।",
+        "en": "For studying early graphical UI concepts."
+      },
+      "example": {
+        "hi": "डेवलपर्स आधुनिक ऑपरेटिंग सिस्टम के इतिहास को समझने के लिए ज़ेरॉक्स अल्टो के इंटरफ़ेस को देखते हैं।",
+        "en": "Developers look at the Xerox Alto interface to understand the history of modern operating systems."
+      },
+      "caution": {
+        "hi": "इसे एक व्यावसायिक रूप से सफल उत्पाद समझने की भूल न करें।",
+        "en": "Do not mistake it for a commercially successful product."
+      },
+      "related": [
+        "Graphical User Interface",
+        "Desktop Metaphor",
+        "WIMP",
+        "Xerox Star"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-yd7a5fjr",
+      "term": "Xerox Star",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ज़ेरॉक्स ब्रांड का तारा",
+        "en": "Xerox brand's star"
+      },
+      "field_meaning_en": "The first commercial computer system with a GUI.",
+      "effect": {
+        "hi": "इसने व्यवसायों के लिए आइकन और विंडोज वाले इंटरफेस को उपलब्ध कराया।",
+        "en": "It made interfaces with icons and windows available to businesses."
+      },
+      "effect_flow": [
+        {
+          "hi": "ऑफिस कार्यों के लिए विजुअल आइकन पेश किए गए।",
+          "en": "Visual icons were introduced for office tasks."
+        },
+        {
+          "hi": "उपयोगकर्ताओं ने क्लिक करके फाइलें खोलना सीखा।",
+          "en": "Users learned to open files by clicking."
+        },
+        {
+          "hi": "कमर्शियल GUI सॉफ्टवेयर का मानक स्थापित हुआ।",
+          "en": "Standard for commercial GUI software was established."
+        }
+      ],
+      "usage": {
+        "hi": "डिजिटल डिज़ाइन और डेस्कटॉप वर्कस्पेस सिस्टम के इतिहास में।",
+        "en": "In the history of digital design and desktop workspace system development."
+      },
+      "example": {
+        "hi": "ज़ेरॉक्स स्टार ने सबसे पहले आइकन और फोल्डर की मदद से फाइल सिस्टम को दिखाया।",
+        "en": "Xerox Star first demonstrated a file system using icons and folders."
+      },
+      "caution": {
+        "hi": "यह प्रणाली आम उपभोक्ताओं के लिए नहीं बल्कि केवल कॉर्पोरेट कार्यालयों के लिए थी।",
+        "en": "This system was intended for corporate offices, not general consumers."
+      },
+      "related": [
+        "Desktop Metaphor",
+        "Icon",
+        "Xerox Alto",
+        "WYSIWYG"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-wgxir7gk",
+      "term": "Xfce",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक्सफॉर्म्स कॉमन एनवायरनमेंट",
+        "en": "XForms Common Environment"
+      },
+      "field_meaning_en": "A lightweight desktop environment for Linux.",
+      "effect": {
+        "hi": "यह कम सिस्टम रिसोर्स का उपयोग करके तेज यूजर एक्सपीरियंस देता है।",
+        "en": "It provides a fast user experience by using fewer system resources."
+      },
+      "effect_flow": [
+        {
+          "hi": "कम मेमोरी और CPU का उपयोग होता है।",
+          "en": "Less memory and CPU are used."
+        },
+        {
+          "hi": "डेस्कटॉप घटक तुरंत लोड होते हैं।",
+          "en": "Desktop components load quickly."
+        },
+        {
+          "hi": "यूजर को हल्का और रेस्पॉन्सिव UI मिलता है।",
+          "en": "The user gets a lightweight and responsive UI."
+        }
+      ],
+      "usage": {
+        "hi": "पुराने या कम क्षमता वाले कंप्यूटरों पर Linux चलाने के लिए।",
+        "en": "For running Linux on older or low-spec computers."
+      },
+      "example": {
+        "hi": "डेवलपर ने अपने पुराने लैपटॉप पर Xfce इंस्टॉल किया ताकि UI तेजी से काम करे।",
+        "en": "The developer installed Xfce on their old laptop so the UI runs quickly."
+      },
+      "caution": {
+        "hi": "इसमें आधुनिक GNOME या KDE की तरह उन्नत एनिमेशन नहीं होते हैं।",
+        "en": "It lacks advanced animations found in modern GNOME or KDE."
+      },
+      "related": [
+        "Desktop Environment",
+        "User Interface",
+        "GNOME",
+        "KDE"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-98agpdah",
+      "term": "XULRunner",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "XUL इंटरफेस भाषा को चलाने वाला इंजन",
+        "en": "Runner of the XUL interface language"
+      },
+      "field_meaning_en": "A runtime for running XUL-based applications.",
+      "effect": {
+        "hi": "यह वेब ब्राउज़र के बिना भी XUL एप्लिकेशन को स्वतंत्र रूप से चलाता है।",
+        "en": "It enables XUL applications to run independently without a full web browser."
+      },
+      "effect_flow": [
+        {
+          "hi": "XUL फाइलें रनटाइम पैकेज द्वारा पढ़ी जाती हैं।",
+          "en": "XUL files are read by the runtime package."
+        },
+        {
+          "hi": "लेआउट इंजन UI घटकों को रेंडर करता है।",
+          "en": "The layout engine renders the UI components."
+        },
+        {
+          "hi": "स्टैंडअलोन डेस्कटॉप ऐप स्क्रीन पर प्रदर्शित होता है।",
+          "en": "A standalone desktop app displays on screen."
+        }
+      ],
+      "usage": {
+        "hi": "मोज़िला प्लेटफॉर्म पर आधारित एप्लिकेशन बनाने और चलाने के लिए।",
+        "en": "For building and running applications based on the Mozilla platform."
+      },
+      "example": {
+        "hi": "डेवलपर्स ने मोज़िला इंजन का उपयोग करके ऐप चलाने के लिए XULRunner का उपयोग किया।",
+        "en": "Developers used XULRunner to launch apps using the Mozilla engine."
+      },
+      "caution": {
+        "hi": "यह तकनीक अब मोज़िला द्वारा समर्थित नहीं है, इसलिए नए प्रोजेक्ट्स में इसका उपयोग न करें।",
+        "en": "This technology is no longer supported by Mozilla, so do not use it in new projects."
+      },
+      "related": [
+        "User Interface",
+        "XML",
+        "Gecko Engine",
+        "Application Runtime"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-puq8wr7k",
+      "term": "Zigzag",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "टेढ़ी-मेढ़ी रेखा या दांतेदार पैटर्न",
+        "en": "A pattern with alternating left and right turns"
+      },
+      "field_meaning_en": "In UI, a zigzag layout provides two-level navigation.",
+      "effect": {
+        "hi": "यह यूजर की आंखों को कंटेंट के माध्यम से स्वाभाविक रूप से मार्गदर्शन करता है।",
+        "en": "It naturally guides the user's eyes through the content."
+      },
+      "effect_flow": [
+        {
+          "hi": "इमेज और टेक्स्ट अल्टरनेट पक्षों पर रखे जाते हैं।",
+          "en": "Images and text are placed on alternating sides."
+        },
+        {
+          "hi": "यूजर की आंखें दाएं-बाएं पैटर्न में घूमती हैं।",
+          "en": "User's eyes scan in a left-to-right pattern."
+        },
+        {
+          "hi": "पेज की जानकारी आसानी से समझ में आ जाती है।",
+          "en": "Page information becomes easy to absorb."
+        }
+      ],
+      "usage": {
+        "hi": "लैंडिंग पेजों पर फीचर्स या सेवाओं को क्रमबद्ध रूप से दिखाने के लिए।",
+        "en": "For showcasing features or services sequentially on landing pages."
+      },
+      "example": {
+        "hi": "वेबसाइट डिज़ाइनर ने लैंडिंग पेज के मुख्य बिंदुओं को प्रस्तुत करने के लिए ज़िगज़ैग लेआउट चुना।",
+        "en": "The website designer chose a zigzag layout to present the main points of the landing page."
+      },
+      "caution": {
+        "hi": "बहुत अधिक ज़िगज़ैग तत्वों का उपयोग करने से यूजर के लिए पढ़ना थकाऊ हो सकता है।",
+        "en": "Using too many zigzag elements can make reading tiring for the user."
+      },
+      "related": [
+        "F-Pattern",
+        "Z-Pattern",
+        "Layout",
+        "Visual Hierarchy"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "वेबसाइट डिजाइन प्रक्रिया के शुरुआती चरण में उपयोग किया जाता है।",
-    "en": "It is used in the initial phase of the website design process."
-   },
-   "example": {
-    "hi": "डिजाइनर ने नई ट्रैवल वेबसाइट के लिए एक मूड बोर्ड बनाया।",
-    "en": "The designer created a mood board for the new travel website."
-   },
-   "caution": {
-    "hi": "इसे अंतिम डिजाइन समझने की भूल नहीं करनी चाहिए।",
-    "en": "One should not mistake it for the final design."
-   },
-   "related": [
-    "Style guide",
-    "Wireframe",
-    "Color palette"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "no checker available now"
-   ]
-  },
-  {
-   "id": "w-i4fbbeyv",
-   "term": "On-screen keyboard",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "स्क्रीन पर स्थित कीबोर्ड",
-    "en": "a keyboard located on the screen"
-   },
-   "field_meaning_en": "A virtual input tool visible on the screen.",
-   "effect": {
-    "hi": "भौतिक कीबोर्ड के बिना भी यूजर स्क्रीन पर टाइप कर पाते हैं।",
-    "en": "Users can type on the screen even without a physical keyboard."
-   },
-   "effect_flow": [
-    {
-     "hi": "इनपुट फील्ड पर क्लिक किया जाता है।",
-     "en": "An input field is clicked."
-    },
-    {
-     "hi": "स्क्रीन पर वर्चुअल कीबोर्ड दिखाई देता है।",
-     "en": "A virtual keyboard appears on the screen."
-    },
-    {
-     "hi": "यूजर की दबाकर टेक्स्ट दर्ज करते हैं।",
-     "en": "The user enters text by pressing keys."
-    }
-   ],
-   "usage": {
-    "hi": "मोबाइल डिवाइस और टचस्क्रीन डिस्प्ले पर इस्तेमाल होता है।",
-    "en": "It is used on mobile devices and touchscreen displays."
-   },
-   "example": {
-    "hi": "उसने अपने टैबलेट पर ऑन-स्क्रीन कीबोर्ड से संदेश टाइप किया।",
-    "en": "She typed a message using the on-screen keyboard on her tablet."
-   },
-   "caution": {
-    "hi": "यह स्क्रीन की जगह घेरता है और जरूरी कंटेंट को छिपा सकता है।",
-    "en": "It takes up screen space and can hide important content."
-   },
-   "related": [
-    "Touchscreen",
-    "Input field",
-    "User interface"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "no checker available now"
-   ]
-  },
-  {
-   "id": "w-avmgicnx",
-   "term": "Pareto principle",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "परेटो का सिद्धांत",
-    "en": "Pareto's principle"
-   },
-   "field_meaning_en": "80% of results come from 20% of effort.",
-   "effect": {
-    "hi": "डिजाइनर सबसे महत्वपूर्ण सुविधाओं पर ध्यान केंद्रित करके बेहतर परिणाम हासिल करते हैं।",
-    "en": "Designers achieve better results by focusing on the most important features."
-   },
-   "effect_flow": [
-    {
-     "hi": "सबसे ज्यादा इस्तेमाल होने वाले फीचर्स की पहचान की जाती है।",
-     "en": "The most frequently used features are identified."
-    },
-    {
-     "hi": "उन फीचर्स को बेहतर बनाने पर काम किया जाता है।",
-     "en": "Work is done to improve those features."
-    },
-    {
-     "hi": "यूजर्स का अनुभव बहुत तेजी से सुधरता है।",
-     "en": "User experience improves significantly."
-    }
-   ],
-   "usage": {
-    "hi": "UX रिसर्च और फीचर्स की प्राथमिकता तय करते समय उपयोग होता है।",
-    "en": "It is used during UX research and feature prioritization."
-   },
-   "example": {
-    "hi": "टीम ने परेटो सिद्धांत का पालन करके सबसे लोकप्रिय फीचर्स को पहले सुधारा।",
-    "en": "The team followed the Pareto principle and improved the most popular features first."
-   },
-   "caution": {
-    "hi": "कम इस्तेमाल होने वाले लेकिन जरूरी सुरक्षा फीचर्स की अनदेखी नहीं करनी चाहिए।",
-    "en": "One should not ignore rarely used but critical security features."
-   },
-   "related": [
-    "User research",
-    "Usability testing",
-    "Feature prioritization"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "no checker available now"
-   ]
-  },
-  {
-   "id": "w-s2ey9ehu",
-   "term": "Persuasive technology",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "मनाने या प्रेरित करने वाली तकनीक",
-    "en": "technology that persuades or convinces"
-   },
-   "field_meaning_en": "Technology for changing behavior.",
-   "effect": {
-    "hi": "यूजर्स की आदतें और व्यवहार बेहतर दिशा में बदलने लगते हैं।",
-    "en": "Users' habits and behavior start changing for the better."
-   },
-   "effect_flow": [
-    {
-     "hi": "सिस्टम यूजर को सही समय पर सुझाव या नोटिफिकेशन भेजता है।",
-     "en": "The system sends suggestions or notifications to the user at the right time."
-    },
-    {
-     "hi": "यूजर उन सुझावों के अनुसार छोटे कदम उठाता है।",
-     "en": "The user takes small steps according to those suggestions."
-    },
-    {
-     "hi": "लगातार दोहराने से यूजर का व्यवहार सकारात्मक रूप से बदल जाता है।",
-     "en": "Through continuous repetition, the user's behavior changes positively."
-    }
-   ],
-   "usage": {
-    "hi": "इसे फिटनेस ऐप्स, ई-लर्निंग वेब प्लेटफॉर्म्स और हेल्थ ट्रैकिंग प्रोडक्ट्स में इस्तेमाल किया जाता है।",
-    "en": "It is used in fitness apps, e-learning web platforms, and health tracking products."
-   },
-   "example": {
-    "hi": "एक फिटनेस ऐप यूजर को रोज टहलने के लिए रिमाइंडर्स और बैज देकर प्रेरित करता है।",
-    "en": "A fitness app motivates the user to walk daily by giving reminders and badges."
-   },
-   "caution": {
-    "hi": "इसका गलत इस्तेमाल यूजर्स को ऐप का आदी बना सकता है या हेरफेर कर सकता है।",
-    "en": "Its misuse can make users addicted to the app or manipulate them."
-   },
-   "related": [
-    "Gamification",
-    "Dark pattern",
-    "User engagement"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "no checker available now"
-   ]
-  },
-  {
-   "id": "w-fqnnynqg",
-   "term": "Pointer (user interface)",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "संकेतक या इशारा करने वाला टूल",
-    "en": "an indicator or pointing tool"
-   },
-   "field_meaning_en": "A cursor on the screen used for clicking.",
-   "effect": {
-    "hi": "यूजर्स स्क्रीन पर किसी खास जगह या एलिमेंट से सीधे इंटरैक्ट कर पाते हैं।",
-    "en": "Users can directly interact with a specific area or element on the screen."
-   },
-   "effect_flow": [
-    {
-     "hi": "यूजर माउस या ट्रैकपैड को हिलाता है।",
-     "en": "The user moves the mouse or trackpad."
-    },
-    {
-     "hi": "स्क्रीन पर पॉइंटर उसी दिशा में चलता है।",
-     "en": "The pointer moves in the same direction on the screen."
-    },
-    {
-     "hi": "यूजर चुने गए बटन पर क्लिक करता है।",
-     "en": "The user clicks on the selected button."
-    }
-   ],
-   "usage": {
-    "hi": "डेस्कटॉप ऑपरेटिंग सिस्टम और वेब ब्राउजर में इस्तेमाल होता है।",
-    "en": "It is used in desktop operating systems and web browsers."
-   },
-   "example": {
-    "hi": "उसने पॉइंटर को बटन पर ले जाकर क्लिक किया।",
-    "en": "He moved the pointer onto the button and clicked."
-   },
-   "caution": {
-    "hi": "छोटा पॉइंटर होने पर सटीक जगह क्लिक करना मुश्किल हो सकता है।",
-    "en": "If the pointer is too small, clicking accurately can be difficult."
-   },
-   "related": [
-    "Cursor",
-    "Hover state",
-    "User interface"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "no checker available now"
-   ]
-  },
-  {
-   "id": "w-jqkdnrc6",
-   "term": "Quality assurance",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "गुणवत्ता का आश्वासन",
-    "en": "assurance of quality"
-   },
-   "field_meaning_en": "Process of checking bugs in software.",
-   "effect": {
-    "hi": "सॉफ्टवेयर में गलतियाँ कम होती हैं और इसकी स्थिरता बढ़ती है।",
-    "en": "Errors in software decrease and its stability increases."
-   },
-   "effect_flow": [
-    {
-     "hi": "टेस्टर्स सॉफ्टवेयर में बग्स की पहचान करते हैं।",
-     "en": "Testers identify bugs in the software."
-    },
-    {
-     "hi": "डेवलपर्स पाई गई कमियों को ठीक करते हैं।",
-     "en": "Developers fix the identified issues."
-    },
-    {
-     "hi": "सॉफ्टवेयर रिलीज़ के लिए तैयार हो जाता है।",
-     "en": "The software becomes ready for release."
-    }
-   ],
-   "usage": {
-    "hi": "प्रोडक्ट को यूज़र्स तक पहुँचाने से पहले उसकी गुणवत्ता जांचने के लिए उपयोग किया जाता है।",
-    "en": "Used to check product quality before delivering it to users."
-   },
-   "example": {
-    "hi": "वेबसाइट लॉन्च से पहले Quality assurance टीम ने सभी फॉर्म्स का परीक्षण किया।",
-    "en": "Before website launch, the Quality assurance team tested all forms."
-   },
-   "caution": {
-    "hi": "QA को डेवलपमेंट के अंत में रखने से बग्स ठीक करने की लागत बढ़ सकती है।",
-    "en": "Keeping QA at the end of development can increase bug fix costs."
-   },
-   "related": [
-    "Usability Testing",
-    "Regression Testing",
-    "Unit Testing",
-    "Debugging"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "no checker available now"
-   ]
-  },
-  {
-   "id": "w-5iiqjjda",
-   "term": "Variable font",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "बदलने योग्य अक्षरों की शैली",
-    "en": "changeable letter style"
-   },
-   "field_meaning_en": "In UI, different weights and sizes change within a single font.",
-   "effect": {
-    "hi": "कई फ़ॉन्ट फ़ाइलों को लोड करने की आवश्यकता समाप्त हो जाती है और लोड टाइम कम होता है।",
-    "en": "The need to load multiple font files is eliminated and load time decreases."
-   },
-   "effect_flow": [
-    {
-     "hi": "एक एकल फ़ॉन्ट फ़ाइल लोड की जाती है।",
-     "en": "A single font file is loaded."
-    },
-    {
-     "hi": "CSS फ़ॉन्ट अक्षों के मानों को बदलता है।",
-     "en": "CSS changes the font axis values."
-    },
-    {
-     "hi": "विभिन्न शैली वाले टेक्स्ट स्क्रीन पर दिखते हैं।",
-     "en": "Text with different styles appears on the screen."
-    }
-   ],
-   "usage": {
-    "hi": "उत्तरदायी वेब डिज़ाइन में dynamic typography सेट करने के लिए उपयोग किया जाता है।",
-    "en": "Used in responsive web design to set dynamic typography."
-   },
-   "example": {
-    "hi": "एक वेबपेज अलग-अलग फ़ाइलें डाउनलोड किए बिना एक ही वेरिएबल फ़ॉन्ट का उपयोग करके बोल्ड और लाइट टेक्स्ट दिखाता है।",
-    "en": "A webpage displays bold and light text using a single variable font without downloading separate files."
-   },
-   "caution": {
-    "hi": "पुराने ब्राउज़र इन फ़ॉन्ट अक्षों का समर्थन नहीं कर सकते हैं, जिससे फॉलबैक फ़ॉन्ट की आवश्यकता होती है।",
-    "en": "Older browsers may not support these font axes, requiring fallback fonts."
-   },
-   "related": [
-    "Typography",
-    "CSS Font",
-    "Web Font",
-    "Responsive Design"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-f9mimgha",
-   "term": "View model",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "दृश्य का मॉडल या रूप",
-    "en": "model or form of the view"
-   },
-   "field_meaning_en": "An intermediate layer between UI and data.",
-   "effect": {
-    "hi": "UI घटक व्यावसायिक तर्क से अलग हो जाते हैं, जिससे कोड प्रबंधन आसान होता है।",
-    "en": "UI components are separated from business logic, making code management easier."
-   },
-   "effect_flow": [
-    {
-     "hi": "यूजर UI में इनपुट दर्ज करता है।",
-     "en": "The user enters input in the UI."
-    },
-    {
-     "hi": "व्यू मॉडल डेटा को संसाधित और अपडेट करता है।",
-     "en": "View model processes and updates the data."
-    },
-    {
-     "hi": "UI अपने आप नए डेटा को दर्शाने के लिए अपडेट हो जाती है।",
-     "en": "The UI automatically updates to reflect the new data."
-    }
-   ],
-   "usage": {
-    "hi": "MVVM आर्किटेक्चर आधारित वेब और मोबाइल एप्लिकेशन में डेटा बाइंडिंग के लिए उपयोग किया जाता है।",
-    "en": "Used for data binding in MVVM architecture-based web and mobile applications."
-   },
-   "example": {
-    "hi": "फॉर्म भरते समय व्यू मॉडल यूजर इनपुट को प्रोसेस करके UI बटन को सक्षम करता है।",
-    "en": "While filling out a form, the view model processes user input and enables the UI button."
-   },
-   "caution": {
-    "hi": "अत्यधिक जटिल व्यू मॉडल बनाने से कोड को समझना और परीक्षण करना कठिन हो जाता है।",
-    "en": "Creating overly complex view models makes code difficult to understand and test."
-   },
-   "related": [
-    "Model View Controller",
-    "Data Binding",
-    "State Management",
-    "UI Component"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-5ewqbvmy",
-   "term": "ViewBox",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "देखने का बक्सा",
-    "en": "box for viewing"
-   },
-   "field_meaning_en": "Coordinate system for SVG graphics.",
-   "effect": {
-    "hi": "SVG छवियां बिना गुणवत्ता खोए किसी भी स्क्रीन आकार के अनुसार स्वचालित रूप से स्केल हो जाती हैं।",
-    "en": "SVG images scale automatically according to any screen size without losing quality."
-   },
-   "effect_flow": [
-    {
-     "hi": "ViewBox SVG कैनवास का दृश्य क्षेत्र परिभाषित करता है।",
-     "en": "ViewBox defines the visible area of the SVG canvas."
-    },
-    {
-     "hi": "ब्राउज़र स्क्रीन के आकार को मापता है।",
-     "en": "The browser measures the screen size."
-    },
-    {
-     "hi": "SVG ग्राफ़िक परिभाषित क्षेत्र में फिट होने के लिए स्केल होता है।",
-     "en": "SVG graphic scales to fit into the defined area."
-    }
-   ],
-   "usage": {
-    "hi": "उत्तरदायी SVG आइकन और इलस्ट्रेशन बनाने के लिए उपयोग किया जाता है।",
-    "en": "Used for creating responsive SVG icons and illustrations."
-   },
-   "example": {
-    "hi": "डेवलपर मोबाइल स्क्रीन पर SVG लोगो को सही आकार में दिखाने के लिए viewBox विशेषता का उपयोग करता है।",
-    "en": "The developer uses the viewBox attribute to display the SVG logo in correct proportion on mobile screens."
-   },
-   "caution": {
-    "hi": "गलत viewBox मान सेट करने से SVG छवि कट सकती है या गलत जगह दिखाई दे सकती है।",
-    "en": "Setting incorrect viewBox values can cause SVG image clipping or incorrect positioning."
-   },
-   "related": [
-    "SVG",
-    "Vector Graphic",
-    "Responsive Design",
-    "CSS Canvas"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-x4u9gdnh",
-   "term": "Vignette",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "छोटा सजावटी चित्रण या डिज़ाइन",
-    "en": "small decorative illustration or design"
-   },
-   "field_meaning_en": "Darkening or blurring the corners in UI.",
-   "effect": {
-    "hi": "उपयोगकर्ता का ध्यान स्क्रीन या छवि के केंद्र में स्थित मुख्य तत्व की ओर आकर्षित होता है।",
-    "en": "User attention is directed towards the main element positioned at the center of the screen or image."
-   },
-   "effect_flow": [
-    {
-     "hi": "डिज़ाइनर छवि के किनारों पर गहरा शैडो लागू करता है।",
-     "en": "Designer applies dark shadow on the edges of the image."
-    },
-    {
-     "hi": "किनारों की चमक कम हो जाती है।",
-     "en": "Brightness of the edges decreases."
-    },
-    {
-     "hi": "केंद्रीय सामग्री अधिक प्रमुखता से चमकती है।",
-     "en": "Central content shines more prominently."
-    }
-   ],
-   "usage": {
-    "hi": "बैकग्राउंड इमेजेस, वीडियो कार्ड और हीरो सेक्शन्स में ध्यान केंद्रित करने के लिए उपयोग किया जाता है।",
-    "en": "Used in background images, video cards, and hero sections to focus attention."
-   },
-   "example": {
-    "hi": "लैंडिंग पेज पर हीरो इमेज में केंद्र के टेक्स्ट को पढ़ने में आसान बनाने के लिए विनेट प्रभाव जोड़ा जाता है।",
-    "en": "A vignette effect is added to the hero image on a landing page to make the central text easier to read."
-   },
-   "caution": {
-    "hi": "अत्यधिक गहरा विनेट प्रभाव ओवरऑल UI डिज़ाइन को गंदा या पुराना दिखा सकता है।",
-    "en": "An overly dark vignette effect can make the overall UI design look messy or dated."
-   },
-   "related": [
-    "Hero Image",
-    "Box Shadow",
-    "UI Design",
-    "Visual Hierarchy"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-qersz7up",
-   "term": "Xerox Alto",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ज़ेरॉक्स कंपनी का अल्टो (ऊंचा) नाम वाला कंप्यूटर",
-    "en": "Xerox company's computer named Alto (high)"
-   },
-   "field_meaning_en": "Xerox Alto is a historical personal computer.",
-   "effect": {
-    "hi": "इसने माउस और ग्राफिकल यूजर इंटरफेस की नींव रखी।",
-    "en": "It laid the foundation for mouse and graphical user interfaces."
-   },
-   "effect_flow": [
-    {
-     "hi": "शोधकर्ताओं ने माउस आधारित इंटरफेस बनाया।",
-     "en": "Researchers built a mouse-based interface."
-    },
-    {
-     "hi": "स्क्रीन पर डेस्कटॉप मेटाफर लागू किया गया।",
-     "en": "The desktop metaphor was applied to the screen."
-    },
-    {
-     "hi": "आधुनिक GUI डिज़ाइनों का विकास शुरू हुआ।",
-     "en": "Development of modern GUI designs began."
-    }
-   ],
-   "usage": {
-    "hi": "शुरुआती ग्राफिकल UI अवधारणाओं का अध्ययन करने के लिए।",
-    "en": "For studying early graphical UI concepts."
-   },
-   "example": {
-    "hi": "डेवलपर्स आधुनिक ऑपरेटिंग सिस्टम के इतिहास को समझने के लिए ज़ेरॉक्स अल्टो के इंटरफ़ेस को देखते हैं।",
-    "en": "Developers look at the Xerox Alto interface to understand the history of modern operating systems."
-   },
-   "caution": {
-    "hi": "इसे एक व्यावसायिक रूप से सफल उत्पाद समझने की भूल न करें।",
-    "en": "Do not mistake it for a commercially successful product."
-   },
-   "related": [
-    "Graphical User Interface",
-    "Desktop Metaphor",
-    "WIMP",
-    "Xerox Star"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-yd7a5fjr",
-   "term": "Xerox Star",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ज़ेरॉक्स ब्रांड का तारा",
-    "en": "Xerox brand's star"
-   },
-   "field_meaning_en": "The first commercial computer system with a GUI.",
-   "effect": {
-    "hi": "इसने व्यवसायों के लिए आइकन और विंडोज वाले इंटरफेस को उपलब्ध कराया।",
-    "en": "It made interfaces with icons and windows available to businesses."
-   },
-   "effect_flow": [
-    {
-     "hi": "ऑफिस कार्यों के लिए विजुअल आइकन पेश किए गए।",
-     "en": "Visual icons were introduced for office tasks."
-    },
-    {
-     "hi": "उपयोगकर्ताओं ने क्लिक करके फाइलें खोलना सीखा।",
-     "en": "Users learned to open files by clicking."
-    },
-    {
-     "hi": "कमर्शियल GUI सॉफ्टवेयर का मानक स्थापित हुआ।",
-     "en": "Standard for commercial GUI software was established."
-    }
-   ],
-   "usage": {
-    "hi": "डिजिटल डिज़ाइन और डेस्कटॉप वर्कस्पेस सिस्टम के इतिहास में।",
-    "en": "In the history of digital design and desktop workspace system development."
-   },
-   "example": {
-    "hi": "ज़ेरॉक्स स्टार ने सबसे पहले आइकन और फोल्डर की मदद से फाइल सिस्टम को दिखाया।",
-    "en": "Xerox Star first demonstrated a file system using icons and folders."
-   },
-   "caution": {
-    "hi": "यह प्रणाली आम उपभोक्ताओं के लिए नहीं बल्कि केवल कॉर्पोरेट कार्यालयों के लिए थी।",
-    "en": "This system was intended for corporate offices, not general consumers."
-   },
-   "related": [
-    "Desktop Metaphor",
-    "Icon",
-    "Xerox Alto",
-    "WYSIWYG"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-wgxir7gk",
-   "term": "Xfce",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एक्सफॉर्म्स कॉमन एनवायरनमेंट",
-    "en": "XForms Common Environment"
-   },
-   "field_meaning_en": "A lightweight desktop environment for Linux.",
-   "effect": {
-    "hi": "यह कम सिस्टम रिसोर्स का उपयोग करके तेज यूजर एक्सपीरियंस देता है।",
-    "en": "It provides a fast user experience by using fewer system resources."
-   },
-   "effect_flow": [
-    {
-     "hi": "कम मेमोरी और CPU का उपयोग होता है।",
-     "en": "Less memory and CPU are used."
-    },
-    {
-     "hi": "डेस्कटॉप घटक तुरंत लोड होते हैं।",
-     "en": "Desktop components load quickly."
-    },
-    {
-     "hi": "यूजर को हल्का और रेस्पॉन्सिव UI मिलता है।",
-     "en": "The user gets a lightweight and responsive UI."
-    }
-   ],
-   "usage": {
-    "hi": "पुराने या कम क्षमता वाले कंप्यूटरों पर Linux चलाने के लिए।",
-    "en": "For running Linux on older or low-spec computers."
-   },
-   "example": {
-    "hi": "डेवलपर ने अपने पुराने लैपटॉप पर Xfce इंस्टॉल किया ताकि UI तेजी से काम करे।",
-    "en": "The developer installed Xfce on their old laptop so the UI runs quickly."
-   },
-   "caution": {
-    "hi": "इसमें आधुनिक GNOME या KDE की तरह उन्नत एनिमेशन नहीं होते हैं।",
-    "en": "It lacks advanced animations found in modern GNOME or KDE."
-   },
-   "related": [
-    "Desktop Environment",
-    "User Interface",
-    "GNOME",
-    "KDE"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-98agpdah",
-   "term": "XULRunner",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "XUL इंटरफेस भाषा को चलाने वाला इंजन",
-    "en": "Runner of the XUL interface language"
-   },
-   "field_meaning_en": "A runtime for running XUL-based applications.",
-   "effect": {
-    "hi": "यह वेब ब्राउज़र के बिना भी XUL एप्लिकेशन को स्वतंत्र रूप से चलाता है।",
-    "en": "It enables XUL applications to run independently without a full web browser."
-   },
-   "effect_flow": [
-    {
-     "hi": "XUL फाइलें रनटाइम पैकेज द्वारा पढ़ी जाती हैं।",
-     "en": "XUL files are read by the runtime package."
-    },
-    {
-     "hi": "लेआउट इंजन UI घटकों को रेंडर करता है।",
-     "en": "The layout engine renders the UI components."
-    },
-    {
-     "hi": "स्टैंडअलोन डेस्कटॉप ऐप स्क्रीन पर प्रदर्शित होता है।",
-     "en": "A standalone desktop app displays on screen."
-    }
-   ],
-   "usage": {
-    "hi": "मोज़िला प्लेटफॉर्म पर आधारित एप्लिकेशन बनाने और चलाने के लिए।",
-    "en": "For building and running applications based on the Mozilla platform."
-   },
-   "example": {
-    "hi": "डेवलपर्स ने मोज़िला इंजन का उपयोग करके ऐप चलाने के लिए XULRunner का उपयोग किया।",
-    "en": "Developers used XULRunner to launch apps using the Mozilla engine."
-   },
-   "caution": {
-    "hi": "यह तकनीक अब मोज़िला द्वारा समर्थित नहीं है, इसलिए नए प्रोजेक्ट्स में इसका उपयोग न करें।",
-    "en": "This technology is no longer supported by Mozilla, so do not use it in new projects."
-   },
-   "related": [
-    "User Interface",
-    "XML",
-    "Gecko Engine",
-    "Application Runtime"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-puq8wr7k",
-   "term": "Zigzag",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "टेढ़ी-मेढ़ी रेखा या दांतेदार पैटर्न",
-    "en": "A pattern with alternating left and right turns"
-   },
-   "field_meaning_en": "In UI, a zigzag layout provides two-level navigation.",
-   "effect": {
-    "hi": "यह यूजर की आंखों को कंटेंट के माध्यम से स्वाभाविक रूप से मार्गदर्शन करता है।",
-    "en": "It naturally guides the user's eyes through the content."
-   },
-   "effect_flow": [
-    {
-     "hi": "इमेज और टेक्स्ट अल्टरनेट पक्षों पर रखे जाते हैं।",
-     "en": "Images and text are placed on alternating sides."
-    },
-    {
-     "hi": "यूजर की आंखें दाएं-बाएं पैटर्न में घूमती हैं।",
-     "en": "User's eyes scan in a left-to-right pattern."
-    },
-    {
-     "hi": "पेज की जानकारी आसानी से समझ में आ जाती है।",
-     "en": "Page information becomes easy to absorb."
-    }
-   ],
-   "usage": {
-    "hi": "लैंडिंग पेजों पर फीचर्स या सेवाओं को क्रमबद्ध रूप से दिखाने के लिए।",
-    "en": "For showcasing features or services sequentially on landing pages."
-   },
-   "example": {
-    "hi": "वेबसाइट डिज़ाइनर ने लैंडिंग पेज के मुख्य बिंदुओं को प्रस्तुत करने के लिए ज़िगज़ैग लेआउट चुना।",
-    "en": "The website designer chose a zigzag layout to present the main points of the landing page."
-   },
-   "caution": {
-    "hi": "बहुत अधिक ज़िगज़ैग तत्वों का उपयोग करने से यूजर के लिए पढ़ना थकाऊ हो सकता है।",
-    "en": "Using too many zigzag elements can make reading tiring for the user."
-   },
-   "related": [
-    "F-Pattern",
-    "Z-Pattern",
-    "Layout",
-    "Visual Hierarchy"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }

@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-ps42aqw8",
-   "term": "AMD",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एसिंक्रोनस मॉड्यूल परिभाषा",
-    "en": "Asynchronous Module Definition"
-   },
-   "field_meaning_en": "AMD is a standard.",
-   "effect": {
-    "hi": "ब्राउज़र में जावास्क्रिप्ट मॉड्यूल बिना पेज ब्लॉक किए लोड होते हैं।",
-    "en": "JavaScript modules load in the browser without blocking the page."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "डेवलपर मॉड्यूल और उनकी डिपेंडेंसी को परिभाषित करता है।",
-     "en": "The developer defines modules and their dependencies."
+      "id": "w-ps42aqw8",
+      "term": "AMD",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एसिंक्रोनस मॉड्यूल परिभाषा",
+        "en": "Asynchronous Module Definition"
+      },
+      "field_meaning_en": "AMD is a standard.",
+      "effect": {
+        "hi": "ब्राउज़र में जावास्क्रिप्ट मॉड्यूल बिना पेज ब्लॉक किए लोड होते हैं।",
+        "en": "JavaScript modules load in the browser without blocking the page."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर मॉड्यूल और उनकी डिपेंडेंसी को परिभाषित करता है।",
+          "en": "The developer defines modules and their dependencies."
+        },
+        {
+          "hi": "ब्राउज़र बैकग्राउंड में मॉड्यूल्स को एसिंक्रोनस रूप से लोड करता है।",
+          "en": "The browser loads modules asynchronously in the background."
+        },
+        {
+          "hi": "मॉड्यूल लोड होने के बाद कोड एक्ज़ीक्यूट होता है।",
+          "en": "The code executes after the modules are loaded."
+        }
+      ],
+      "usage": {
+        "hi": "यह क्लाइंट-साइड जावास्क्रिप्ट एप्लिकेशन में मॉड्यूलर कोड प्रबंधित करने के लिए उपयोग किया जाता है।",
+        "en": "It is used for managing modular code in client-side JavaScript applications."
+      },
+      "example": {
+        "hi": "वेबसाइट RequireJS का उपयोग करके भारी जावास्क्रिप्ट फ़ाइलों को अलग-अलग लोड करती है।",
+        "en": "The website loads heavy JavaScript files separately using RequireJS."
+      },
+      "caution": {
+        "hi": "आधुनिक ES Modules के आने के बाद नए प्रोजेक्ट्स में इसका उपयोग कम हो गया है।",
+        "en": "Its usage has declined in new projects after the arrival of modern ES Modules."
+      },
+      "related": [
+        "CommonJS",
+        "RequireJS",
+        "ES Modules",
+        "Module Pattern"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "ब्राउज़र बैकग्राउंड में मॉड्यूल्स को एसिंक्रोनस रूप से लोड करता है।",
-     "en": "The browser loads modules asynchronously in the background."
+      "id": "w-6a5sqsfa",
+      "term": "Array.prototype",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ऐरे का मूल प्रारूप",
+        "en": "original prototype of array"
+      },
+      "field_meaning_en": "A collection of base methods for Array in JavaScript.",
+      "effect": {
+        "hi": "सभी ऐरे ऑब्जेक्ट्स को समान बिल्ट-इन मेथड्स की पहुँच मिल जाती है।",
+        "en": "All array objects gain access to the same built-in methods."
+      },
+      "effect_flow": [
+        {
+          "hi": "जावास्क्रिप्ट में एक नया ऐरे बनाया जाता है।",
+          "en": "A new array is created in JavaScript."
+        },
+        {
+          "hi": "ऐरे ऑब्जेक्ट इंटरनली Array.prototype से जुड़ता है।",
+          "en": "The array object internally links to Array.prototype."
+        },
+        {
+          "hi": "ऐरे सभी प्रोटोटाइप मेथड्स का उपयोग करने में सक्षम हो जाता है।",
+          "en": "The array becomes capable of using all prototype methods."
+        }
+      ],
+      "usage": {
+        "hi": "यह ऐरे के लिए कस्टम मेथड्स जोड़ने या डिफ़ॉल्ट व्यवहार की जांच करने में इस्तेमाल होता है।",
+        "en": "It is used to add custom methods or inspect default behavior for arrays."
+      },
+      "example": {
+        "hi": "डेवलपर्स सभी ऐरे में एक नया कस्टम यूटिलिटी मेथड जोड़ने के लिए प्रोटोटाइप का उपयोग करते हैं।",
+        "en": "Developers use the prototype to add a new custom utility method to all arrays."
+      },
+      "caution": {
+        "hi": "प्रोटोटाइप में सीधे बदलाव करने से तीसरे पक्ष की लाइब्रेरी में समस्याएं हो सकती हैं।",
+        "en": "Modifying the prototype directly can cause issues in third-party libraries."
+      },
+      "related": [
+        "Prototype",
+        "Object.prototype",
+        "Array",
+        "Inheritance"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "मॉड्यूल लोड होने के बाद कोड एक्ज़ीक्यूट होता है।",
-     "en": "The code executes after the modules are loaded."
+      "id": "w-5v29zthx",
+      "term": "Array.prototype.filter",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ऐरे के मूल प्रारूप का छानने वाला उपकरण",
+        "en": "filter tool of the array prototype"
+      },
+      "field_meaning_en": "Filtering array items based on a condition.",
+      "effect": {
+        "hi": "मूल ऐरे को बदले बिना केवल शर्त पूरी करने वाले तत्वों वाला एक नया ऐरे बनता है।",
+        "en": "A new array containing only elements that satisfy the condition is created without modifying the original array."
+      },
+      "effect_flow": [
+        {
+          "hi": "फ़िल्टर फ़ंक्शन ऐरे के प्रत्येक तत्व पर शर्त लागू करता है।",
+          "en": "The filter function applies a condition to each element of the array."
+        },
+        {
+          "hi": "शर्त पास करने वाले तत्वों को चुना जाता है।",
+          "en": "Elements passing the condition are selected."
+        },
+        {
+          "hi": "उन चुने हुए तत्वों के साथ एक नया ऐरे रिटर्न होता है।",
+          "en": "A new array with those selected elements is returned."
+        }
+      ],
+      "usage": {
+        "hi": "यह डेटा सूची में से विशिष्ट मानदंडों से मेल खाने वाली वस्तुओं की सूची बनाने में उपयोग होता है।",
+        "en": "It is used to create a list of items matching specific criteria from a data list."
+      },
+      "example": {
+        "hi": "ई-कॉमर्स साइट केवल एक निश्चित कीमत से कम वाले उत्पादों को दिखाने के लिए फ़िल्टर करती है।",
+        "en": "An e-commerce site filters to display only products priced below a certain amount."
+      },
+      "caution": {
+        "hi": "यदि कोई तत्व शर्त पूरी नहीं करता तो यह खाली ऐरे लौटाता है।",
+        "en": "If no element satisfies the condition, it returns an empty array."
+      },
+      "related": [
+        "Array.prototype.map",
+        "Array.prototype.reduce",
+        "Array.prototype.find",
+        "Callback function"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-5dy845zz",
+      "term": "Array.prototype.find",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ऐरे के मूल प्रारूप की खोज विधि",
+        "en": "search method of the array prototype"
+      },
+      "field_meaning_en": "Returns the first element as soon as a condition is met in an array.",
+      "effect": {
+        "hi": "खोज रोक दी जाती है और केवल पहला मैचिंग एलिमेंट प्राप्त होता है।",
+        "en": "The search is stopped and only the first matching element is returned."
+      },
+      "effect_flow": [
+        {
+          "hi": "यह ऐरे के तत्वों को शुरुआत से एक-एक करके जांचता है।",
+          "en": "It checks array elements one by one from the beginning."
+        },
+        {
+          "hi": "जैसे ही पहला तत्व शर्त पूरी करता है, लूप रुक जाता है।",
+          "en": "As soon as the first element satisfies the condition, the loop stops."
+        },
+        {
+          "hi": "वह विशिष्ट तत्व परिणाम के रूप में वापस दिया जाता है।",
+          "en": "That specific element is returned as the result."
+        }
+      ],
+      "usage": {
+        "hi": "यह किसी सूची से यूनीक आईडी या विशिष्ट आइटम को खोजने में इस्तेमाल होता है।",
+        "en": "It is used to search for a unique ID or specific item from a list."
+      },
+      "example": {
+        "hi": "सिस्टम उपयोगकर्ता सूची में से दी गई यूज़र आईडी वाला पहला उपयोगकर्ता ढूंढता है।",
+        "en": "The system finds the first user with the given user ID from the user list."
+      },
+      "caution": {
+        "hi": "यदि कोई तत्व शर्त पूरी नहीं करता है तो यह undefined लौटाता है।",
+        "en": "It returns undefined if no element satisfies the condition."
+      },
+      "related": [
+        "Array.prototype.findIndex",
+        "Array.prototype.filter",
+        "Array.prototype.includes",
+        "Array"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-3934xa2q",
+      "term": "Array.prototype.findIndex",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ऐरे के मूल प्रारूप की सूचकांक खोजने की विधि",
+        "en": "index finding method of the array prototype"
+      },
+      "field_meaning_en": "findIndex gives the index of the first match.",
+      "effect": {
+        "hi": "तत्व के बजाय ऐरे में उसकी स्थिति का नंबर मिलता है।",
+        "en": "The position number of the element in the array is obtained instead of the element itself."
+      },
+      "effect_flow": [
+        {
+          "hi": "फ़ंक्शन ऐरे के तत्वों की क्रमिक जांच करता है।",
+          "en": "The function tests elements of the array sequentially."
+        },
+        {
+          "hi": "पहला मिलान मिलने पर उसका इंडेक्स नोट किया जाता है।",
+          "en": "Upon finding the first match, its index is noted."
+        },
+        {
+          "hi": "उस स्थान का सूचकांक नंबर वापस आता है।",
+          "en": "The index number of that position is returned."
+        }
+      ],
+      "usage": {
+        "hi": "यह ऐरे में किसी आइटम की स्थिति जानकर उसे अपडेट या हटाने में काम आता है।",
+        "en": "It is used to know the position of an item in an array to update or remove it."
+      },
+      "example": {
+        "hi": "एप्लिकेशन शॉपिंग कार्ट सूची में हटाए जाने वाले आइटम की स्थिति ढूंढती है।",
+        "en": "The application finds the position of the item to be removed in the shopping cart list."
+      },
+      "caution": {
+        "hi": "यदि कोई मिलान नहीं मिलता है तो यह माइनस एक लौटाता है, जिससे गलत ऐरे एक्सेस हो सकता है।",
+        "en": "It returns minus one if no match is found, which can lead to incorrect array access."
+      },
+      "related": [
+        "Array.prototype.find",
+        "Array.prototype.indexOf",
+        "Array.prototype.splice",
+        "Array"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "यह क्लाइंट-साइड जावास्क्रिप्ट एप्लिकेशन में मॉड्यूलर कोड प्रबंधित करने के लिए उपयोग किया जाता है।",
-    "en": "It is used for managing modular code in client-side JavaScript applications."
-   },
-   "example": {
-    "hi": "वेबसाइट RequireJS का उपयोग करके भारी जावास्क्रिप्ट फ़ाइलों को अलग-अलग लोड करती है।",
-    "en": "The website loads heavy JavaScript files separately using RequireJS."
-   },
-   "caution": {
-    "hi": "आधुनिक ES Modules के आने के बाद नए प्रोजेक्ट्स में इसका उपयोग कम हो गया है।",
-    "en": "Its usage has declined in new projects after the arrival of modern ES Modules."
-   },
-   "related": [
-    "CommonJS",
-    "RequireJS",
-    "ES Modules",
-    "Module Pattern"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-6a5sqsfa",
-   "term": "Array.prototype",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ऐरे का मूल प्रारूप",
-    "en": "original prototype of array"
-   },
-   "field_meaning_en": "A collection of base methods for Array in JavaScript.",
-   "effect": {
-    "hi": "सभी ऐरे ऑब्जेक्ट्स को समान बिल्ट-इन मेथड्स की पहुँच मिल जाती है।",
-    "en": "All array objects gain access to the same built-in methods."
-   },
-   "effect_flow": [
-    {
-     "hi": "जावास्क्रिप्ट में एक नया ऐरे बनाया जाता है।",
-     "en": "A new array is created in JavaScript."
-    },
-    {
-     "hi": "ऐरे ऑब्जेक्ट इंटरनली Array.prototype से जुड़ता है।",
-     "en": "The array object internally links to Array.prototype."
-    },
-    {
-     "hi": "ऐरे सभी प्रोटोटाइप मेथड्स का उपयोग करने में सक्षम हो जाता है।",
-     "en": "The array becomes capable of using all prototype methods."
-    }
-   ],
-   "usage": {
-    "hi": "यह ऐरे के लिए कस्टम मेथड्स जोड़ने या डिफ़ॉल्ट व्यवहार की जांच करने में इस्तेमाल होता है।",
-    "en": "It is used to add custom methods or inspect default behavior for arrays."
-   },
-   "example": {
-    "hi": "डेवलपर्स सभी ऐरे में एक नया कस्टम यूटिलिटी मेथड जोड़ने के लिए प्रोटोटाइप का उपयोग करते हैं।",
-    "en": "Developers use the prototype to add a new custom utility method to all arrays."
-   },
-   "caution": {
-    "hi": "प्रोटोटाइप में सीधे बदलाव करने से तीसरे पक्ष की लाइब्रेरी में समस्याएं हो सकती हैं।",
-    "en": "Modifying the prototype directly can cause issues in third-party libraries."
-   },
-   "related": [
-    "Prototype",
-    "Object.prototype",
-    "Array",
-    "Inheritance"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-5v29zthx",
-   "term": "Array.prototype.filter",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ऐरे के मूल प्रारूप का छानने वाला उपकरण",
-    "en": "filter tool of the array prototype"
-   },
-   "field_meaning_en": "Filtering array items based on a condition.",
-   "effect": {
-    "hi": "मूल ऐरे को बदले बिना केवल शर्त पूरी करने वाले तत्वों वाला एक नया ऐरे बनता है।",
-    "en": "A new array containing only elements that satisfy the condition is created without modifying the original array."
-   },
-   "effect_flow": [
-    {
-     "hi": "फ़िल्टर फ़ंक्शन ऐरे के प्रत्येक तत्व पर शर्त लागू करता है।",
-     "en": "The filter function applies a condition to each element of the array."
-    },
-    {
-     "hi": "शर्त पास करने वाले तत्वों को चुना जाता है।",
-     "en": "Elements passing the condition are selected."
-    },
-    {
-     "hi": "उन चुने हुए तत्वों के साथ एक नया ऐरे रिटर्न होता है।",
-     "en": "A new array with those selected elements is returned."
-    }
-   ],
-   "usage": {
-    "hi": "यह डेटा सूची में से विशिष्ट मानदंडों से मेल खाने वाली वस्तुओं की सूची बनाने में उपयोग होता है।",
-    "en": "It is used to create a list of items matching specific criteria from a data list."
-   },
-   "example": {
-    "hi": "ई-कॉमर्स साइट केवल एक निश्चित कीमत से कम वाले उत्पादों को दिखाने के लिए फ़िल्टर करती है।",
-    "en": "An e-commerce site filters to display only products priced below a certain amount."
-   },
-   "caution": {
-    "hi": "यदि कोई तत्व शर्त पूरी नहीं करता तो यह खाली ऐरे लौटाता है।",
-    "en": "If no element satisfies the condition, it returns an empty array."
-   },
-   "related": [
-    "Array.prototype.map",
-    "Array.prototype.reduce",
-    "Array.prototype.find",
-    "Callback function"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-5dy845zz",
-   "term": "Array.prototype.find",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ऐरे के मूल प्रारूप की खोज विधि",
-    "en": "search method of the array prototype"
-   },
-   "field_meaning_en": "Returns the first element as soon as a condition is met in an array.",
-   "effect": {
-    "hi": "खोज रोक दी जाती है और केवल पहला मैचिंग एलिमेंट प्राप्त होता है।",
-    "en": "The search is stopped and only the first matching element is returned."
-   },
-   "effect_flow": [
-    {
-     "hi": "यह ऐरे के तत्वों को शुरुआत से एक-एक करके जांचता है।",
-     "en": "It checks array elements one by one from the beginning."
-    },
-    {
-     "hi": "जैसे ही पहला तत्व शर्त पूरी करता है, लूप रुक जाता है।",
-     "en": "As soon as the first element satisfies the condition, the loop stops."
-    },
-    {
-     "hi": "वह विशिष्ट तत्व परिणाम के रूप में वापस दिया जाता है।",
-     "en": "That specific element is returned as the result."
-    }
-   ],
-   "usage": {
-    "hi": "यह किसी सूची से यूनीक आईडी या विशिष्ट आइटम को खोजने में इस्तेमाल होता है।",
-    "en": "It is used to search for a unique ID or specific item from a list."
-   },
-   "example": {
-    "hi": "सिस्टम उपयोगकर्ता सूची में से दी गई यूज़र आईडी वाला पहला उपयोगकर्ता ढूंढता है।",
-    "en": "The system finds the first user with the given user ID from the user list."
-   },
-   "caution": {
-    "hi": "यदि कोई तत्व शर्त पूरी नहीं करता है तो यह undefined लौटाता है।",
-    "en": "It returns undefined if no element satisfies the condition."
-   },
-   "related": [
-    "Array.prototype.findIndex",
-    "Array.prototype.filter",
-    "Array.prototype.includes",
-    "Array"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-3934xa2q",
-   "term": "Array.prototype.findIndex",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ऐरे के मूल प्रारूप की सूचकांक खोजने की विधि",
-    "en": "index finding method of the array prototype"
-   },
-   "field_meaning_en": "findIndex gives the index of the first match.",
-   "effect": {
-    "hi": "तत्व के बजाय ऐरे में उसकी स्थिति का नंबर मिलता है।",
-    "en": "The position number of the element in the array is obtained instead of the element itself."
-   },
-   "effect_flow": [
-    {
-     "hi": "फ़ंक्शन ऐरे के तत्वों की क्रमिक जांच करता है।",
-     "en": "The function tests elements of the array sequentially."
-    },
-    {
-     "hi": "पहला मिलान मिलने पर उसका इंडेक्स नोट किया जाता है।",
-     "en": "Upon finding the first match, its index is noted."
-    },
-    {
-     "hi": "उस स्थान का सूचकांक नंबर वापस आता है।",
-     "en": "The index number of that position is returned."
-    }
-   ],
-   "usage": {
-    "hi": "यह ऐरे में किसी आइटम की स्थिति जानकर उसे अपडेट या हटाने में काम आता है।",
-    "en": "It is used to know the position of an item in an array to update or remove it."
-   },
-   "example": {
-    "hi": "एप्लिकेशन शॉपिंग कार्ट सूची में हटाए जाने वाले आइटम की स्थिति ढूंढती है।",
-    "en": "The application finds the position of the item to be removed in the shopping cart list."
-   },
-   "caution": {
-    "hi": "यदि कोई मिलान नहीं मिलता है तो यह माइनस एक लौटाता है, जिससे गलत ऐरे एक्सेस हो सकता है।",
-    "en": "It returns minus one if no match is found, which can lead to incorrect array access."
-   },
-   "related": [
-    "Array.prototype.find",
-    "Array.prototype.indexOf",
-    "Array.prototype.splice",
-    "Array"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }

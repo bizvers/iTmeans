@@ -1,480 +1,105 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-g46kddqq",
-   "term": "Algorithm",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "गणना या समस्या हल करने के नियम",
-    "en": "Rules for calculation or problem solving"
-   },
-   "field_meaning_en": "A step-by-step mathematical process to solve a problem.",
-   "effect": {
-    "hi": "डेटा प्रोसेसिंग और कार्य स्वतः और सटीक रूप से पूरे होते हैं।",
-    "en": "Data processing and tasks are completed automatically and accurately."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "इनपुट डेटा प्राप्त होता है।",
-     "en": "Input data is received."
+      "id": "w-g46kddqq",
+      "term": "Algorithm",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "गणना या समस्या हल करने के नियम",
+        "en": "Rules for calculation or problem solving"
+      },
+      "field_meaning_en": "A step-by-step mathematical process to solve a problem.",
+      "effect": {
+        "hi": "डेटा प्रोसेसिंग और कार्य स्वतः और सटीक रूप से पूरे होते हैं।",
+        "en": "Data processing and tasks are completed automatically and accurately."
+      },
+      "effect_flow": [
+        {
+          "hi": "इनपुट डेटा प्राप्त होता है।",
+          "en": "Input data is received."
+        },
+        {
+          "hi": "परिभाषित नियमों और चरणों का पालन किया जाता है।",
+          "en": "Defined rules and steps are followed."
+        },
+        {
+          "hi": "सटीक परिणाम या आउटपुट प्राप्त होता है।",
+          "en": "An accurate result or output is obtained."
+        }
+      ],
+      "usage": {
+        "hi": "डेटा एन्क्रिप्शन, हैशिंग और खोज एल्गोरिदम में उपयोग किया जाता है।",
+        "en": "Used in data encryption, hashing, and search algorithms."
+      },
+      "example": {
+        "hi": "AES वेब सुरक्षा के लिए व्यापक रूप से उपयोग किया जाने वाला एनक्रिप्शन एल्गोरिदम है।",
+        "en": "AES is a widely used encryption algorithm for web security."
+      },
+      "caution": {
+        "hi": "कमज़ोर एल्गोरिदम का चयन डेटा सुरक्षा को खतरे में डाल सकता है।",
+        "en": "Choosing a weak algorithm can compromise data security."
+      },
+      "related": [
+        "Cryptography",
+        "Hash function",
+        "Encryption"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "परिभाषित नियमों और चरणों का पालन किया जाता है।",
-     "en": "Defined rules and steps are followed."
-    },
-    {
-     "hi": "सटीक परिणाम या आउटपुट प्राप्त होता है।",
-     "en": "An accurate result or output is obtained."
+      "id": "w-pvw6fyen",
+      "term": "Asset",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "मूल्यवान संपत्ति या संसाधन",
+        "en": "Valuable property or resource"
+      },
+      "field_meaning_en": "Any valuable digital resource.",
+      "effect": {
+        "hi": "संगठन के महत्वपूर्ण डेटा की पहचान और सुरक्षा आसान हो जाती है।",
+        "en": "Identification and protection of an organization's critical data becomes easier."
+      },
+      "effect_flow": [
+        {
+          "hi": "डिजिटल संसाधनों को सूचीबद्ध किया जाता है।",
+          "en": "Digital resources are cataloged."
+        },
+        {
+          "hi": "प्रत्येक संसाधन के जोखिम का मूल्यांकन होता है।",
+          "en": "The risk for each resource is evaluated."
+        },
+        {
+          "hi": "संसाधनों की सुरक्षा के लिए नीतियां लागू की जाती हैं।",
+          "en": "Policies are applied to secure the resources."
+        }
+      ],
+      "usage": {
+        "hi": "साइबर सुरक्षा योजना और जोखिम प्रबंधन में।",
+        "en": "In cybersecurity planning and risk management."
+      },
+      "example": {
+        "hi": "ग्राहक डेटाबेस कंपनी के लिए एक महत्वपूर्ण डिजिटल एसेट है।",
+        "en": "The customer database is a critical digital asset for the company."
+      },
+      "caution": {
+        "hi": "किसी एसेट को अनदेखा करने पर वह सुरक्षा उल्लंघन का कारण बन सकता है।",
+        "en": "Ignoring an asset can cause it to become the source of a security breach."
+      },
+      "related": [
+        "Risk assessment",
+        "Data protection",
+        "Access control"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "डेटा एन्क्रिप्शन, हैशिंग और खोज एल्गोरिदम में उपयोग किया जाता है।",
-    "en": "Used in data encryption, hashing, and search algorithms."
-   },
-   "example": {
-    "hi": "AES वेब सुरक्षा के लिए व्यापक रूप से उपयोग किया जाने वाला एनक्रिप्शन एल्गोरिदम है।",
-    "en": "AES is a widely used encryption algorithm for web security."
-   },
-   "caution": {
-    "hi": "कमज़ोर एल्गोरिदम का चयन डेटा सुरक्षा को खतरे में डाल सकता है।",
-    "en": "Choosing a weak algorithm can compromise data security."
-   },
-   "related": [
-    "Cryptography",
-    "Hash function",
-    "Encryption"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-yq498g7r",
-   "term": "API key",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एप्लिकेशन इंटरफ़ेस की गुप्त चाबी",
-    "en": "Secret key for an application interface"
-   },
-   "field_meaning_en": "A secret code that gives a client access to an API.",
-   "effect": {
-    "hi": "अनधिकृत क्लाइंट्स द्वारा सेवा का उपयोग रुक जाता है।",
-    "en": "Access to the service by unauthorized clients is prevented."
-   },
-   "effect_flow": [
-    {
-     "hi": "क्लाइंट अनुरोध के साथ की (key) भेजता है।",
-     "en": "Client sends the key along with the request."
-    },
-    {
-     "hi": "सर्वर उस की (key) की वैधता जांचता है।",
-     "en": "Server verifies the validity of that key."
-    },
-    {
-     "hi": "वैध होने पर अनुरोध को संसाधित किया जाता है।",
-     "en": "The request is processed if valid."
-    }
-   ],
-   "usage": {
-    "hi": "थर्ड-पार्टी सेवाओं और वेब APIs को सुरक्षित करने के लिए।",
-    "en": "To secure third-party services and web APIs."
-   },
-   "example": {
-    "hi": "डेवलपर ने मैप सेवा का उपयोग करने के लिए गूगल API key दर्ज की।",
-    "en": "The developer entered a Google API key to use the map service."
-   },
-   "caution": {
-    "hi": "API key को क्लाइंट-साइड कोड में उजागर करने से अनधिकृत उपयोग हो सकता है।",
-    "en": "Exposing an API key in client-side code can lead to unauthorized use."
-   },
-   "related": [
-    "Authentication",
-    "OAuth",
-    "API"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-yut36k9v",
-   "term": "Application firewall",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एप्लिकेशन के लिए सुरक्षात्मक दीवार",
-    "en": "Protective wall for an application"
-   },
-   "field_meaning_en": "It is a tool to filter web traffic.",
-   "effect": {
-    "hi": "वेब एप्लिकेशन को दुर्भावनापूर्ण हमलों से सुरक्षा मिलती है।",
-    "en": "The web application gains protection from malicious attacks."
-   },
-   "effect_flow": [
-    {
-     "hi": "वेब ट्रैफ़िक फ़ायरवॉल से होकर गुजरता है।",
-     "en": "Web traffic passes through the firewall."
-    },
-    {
-     "hi": "द्वेषपूर्ण या संदिग्ध पैकेटों की पहचान की जाती है।",
-     "en": "Malicious or suspicious packets are identified."
-    },
-    {
-     "hi": "हानिकारक ट्रैफ़िक को ब्लॉक कर दिया जाता है।",
-     "en": "Harmful traffic is blocked."
-    }
-   ],
-   "usage": {
-    "hi": "वेब एप्लिकेशन्स को SQL इजेक्शन और XSS से बचाने में।",
-    "en": "In protecting web applications from SQL injection and XSS."
-   },
-   "example": {
-    "hi": "कंपनी ने साइबर हमलों को रोकने के लिए WAF तैनात किया।",
-    "en": "The company deployed a WAF to block cyber attacks."
-   },
-   "caution": {
-    "hi": "फ़ायरवॉल के गलत नियमों से वैध उपयोगकर्ताओं का एक्सेस भी रुक सकता है।",
-    "en": "Incorrect firewall rules can block access for legitimate users as well."
-   },
-   "related": [
-    "Firewall",
-    "Web Application Firewall",
-    "Cross-site scripting"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-p9awhkp4",
-   "term": "Application layer",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एप्लिकेशन का स्तर या परत",
-    "en": "Level or layer of an application"
-   },
-   "field_meaning_en": "Application layer is a layer of the OSI model.",
-   "effect": {
-    "hi": "उपयोगकर्ता सॉफ़्टवेयर सीधे नेटवर्क सेवाओं से संचार कर पाते हैं।",
-    "en": "User software communicates directly with network services."
-   },
-   "effect_flow": [
-    {
-     "hi": "उपयोगकर्ता ऐप में डेटा अनुरोध शुरू करता है।",
-     "en": "User initiates a data request in the app."
-    },
-    {
-     "hi": "लेयर के प्रोटोकॉल डेटा को प्रारूपित करते हैं।",
-     "en": "Layer protocols format the data."
-    },
-    {
-     "hi": "डेटा को नेटवर्क की निचली परतों में भेजा जाता है।",
-     "en": "Data is sent to lower network layers."
-    }
-   ],
-   "usage": {
-    "hi": "HTTP, HTTPS और SMTP जैसे प्रोटोकॉल के संचालन में।",
-    "en": "In running protocols like HTTP, HTTPS, and SMTP."
-   },
-   "example": {
-    "hi": "वेब ब्राउज़र HTTPS प्रोटोकॉल का उपयोग करके एप्लिकेशन लेयर पर काम करता है।",
-    "en": "Web browsers operate at the application layer using the HTTPS protocol."
-   },
-   "caution": {
-    "hi": "इस परत पर सुरक्षा न होने से एप्लिकेशन डेटा आसानी से लीक हो सकता है।",
-    "en": "Lack of security at this layer can easily leak application data."
-   },
-   "related": [
-    "OSI model",
-    "HTTP",
-    "HTTPS"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-pvw6fyen",
-   "term": "Asset",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "मूल्यवान संपत्ति या संसाधन",
-    "en": "Valuable property or resource"
-   },
-   "field_meaning_en": "Any valuable digital resource.",
-   "effect": {
-    "hi": "संगठन के महत्वपूर्ण डेटा की पहचान और सुरक्षा आसान हो जाती है।",
-    "en": "Identification and protection of an organization's critical data becomes easier."
-   },
-   "effect_flow": [
-    {
-     "hi": "डिजिटल संसाधनों को सूचीबद्ध किया जाता है।",
-     "en": "Digital resources are cataloged."
-    },
-    {
-     "hi": "प्रत्येक संसाधन के जोखिम का मूल्यांकन होता है।",
-     "en": "The risk for each resource is evaluated."
-    },
-    {
-     "hi": "संसाधनों की सुरक्षा के लिए नीतियां लागू की जाती हैं।",
-     "en": "Policies are applied to secure the resources."
-    }
-   ],
-   "usage": {
-    "hi": "साइबर सुरक्षा योजना और जोखिम प्रबंधन में।",
-    "en": "In cybersecurity planning and risk management."
-   },
-   "example": {
-    "hi": "ग्राहक डेटाबेस कंपनी के लिए एक महत्वपूर्ण डिजिटल एसेट है।",
-    "en": "The customer database is a critical digital asset for the company."
-   },
-   "caution": {
-    "hi": "किसी एसेट को अनदेखा करने पर वह सुरक्षा उल्लंघन का कारण बन सकता है।",
-    "en": "Ignoring an asset can cause it to become the source of a security breach."
-   },
-   "related": [
-    "Risk assessment",
-    "Data protection",
-    "Access control"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-j93mm6yj",
-   "term": "Homomorphic encryption",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "समान रूप वाला एन्क्रिप्शन",
-    "en": "Same-structure encryption"
-   },
-   "field_meaning_en": "Performing calculations directly on encrypted data.",
-   "effect": {
-    "hi": "डाटा को डिक्रिप्ट किए बिना क्लाउड पर प्रोसेस किया जा सकता है।",
-    "en": "Data can be processed on the cloud without decrypting it."
-   },
-   "effect_flow": [
-    {
-     "hi": "यूजर डाटा को एन्क्रिप्ट करके सर्वर पर भेजता है।",
-     "en": "User encrypts data and sends it to the server."
-    },
-    {
-     "hi": "सर्वर एन्क्रिप्टेड डाटा पर बिना डिक्रिप्ट किए गणना करता है।",
-     "en": "Server calculates directly on encrypted data without decrypting."
-    },
-    {
-     "hi": "यूजर को सुरक्षित परिणाम मिलता है जिसे केवल वह डिक्रिप्ट कर सकता है।",
-     "en": "User receives secure result that only they can decrypt."
-    }
-   ],
-   "usage": {
-    "hi": "यह सुरक्षित क्लाउड कंप्यूटिंग और गोपनीयता-संवेदनशील डाटा एनालिसिस में इस्तेमाल होता है।",
-    "en": "It is used in secure cloud computing and privacy-sensitive data analysis."
-   },
-   "example": {
-    "hi": "एक अस्पताल मरीज का गुप्त मेडिकल डाटा डिक्रिप्ट किए बिना रिसर्च के लिए सर्वर पर भेजता है।",
-    "en": "A hospital sends secret patient medical data to a server for research without decrypting it."
-   },
-   "caution": {
-    "hi": "यह पारंपरिक एन्क्रिप्शन की तुलना में बहुत धीमा और कम्प्यूटेशनल रूप से भारी होता है।",
-    "en": "It is much slower and computationally heavier compared to traditional encryption."
-   },
-   "related": [
-    "Symmetric encryption",
-    "Asymmetric encryption",
-    "Cryptography",
-    "Data privacy"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-rb7fv8iw",
-   "term": "Host",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "मेजबान (अतिथियों का स्वागत और सेवा करने वाला व्यक्ति)",
-    "en": "A host (someone who receives and entertains guests)"
-   },
-   "field_meaning_en": "A computer or server connected to a network.",
-   "effect": {
-    "hi": "नेटवर्क के अन्य डिवाइसेस को रिसोर्स और सर्विसेज एक्सेस करने की सुविधा मिलती है।",
-    "en": "Other devices on the network get access to resources and services."
-   },
-   "effect_flow": [
-    {
-     "hi": "क्लाइंट डिवाइस होस्ट सर्वर को रिक्वेस्ट भेजता है।",
-     "en": "The client device sends a request to the host server."
-    },
-    {
-     "hi": "होस्ट रिक्वेस्ट को प्रोसेस करता है और डाटा ढूंढता है।",
-     "en": "The host processes the request and locates the data."
-    },
-    {
-     "hi": "होस्ट क्लाइंट को आवश्यक रिस्पॉन्स या फाइल वापस भेजता है।",
-     "en": "The host sends the required response or file back to the client."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग वेबसाइटों, फाइलों और एप्लीकेशनों को नेटवर्क पर उपलब्ध कराने के लिए किया जाता है।",
-    "en": "It is used to make websites, files, and applications available on a network."
-   },
-   "example": {
-    "hi": "एक वेब होस्ट सर्वर यूजर के ब्राउज़र में वेबसाइट प्रदर्शित करने के लिए फाइलें भेजता है।",
-    "en": "A web host server sends files to display a website in a user's browser."
-   },
-   "caution": {
-    "hi": "कमजोर होस्ट सिक्योरिटी के कारण अनाधिकृत एक्सेस और डाटा चोरी का खतरा रहता है।",
-    "en": "Weak host security creates a risk of unauthorized access and data theft."
-   },
-   "related": [
-    "IP Address",
-    "Server",
-    "Web Server",
-    "Domain Name System"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-8bq66rmv",
-   "term": "HTTP Public Key Pinning",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एचटीटीपी सार्वजनिक कुंजी को पिन करना",
-    "en": "Pinning of HTTP public key"
-   },
-   "field_meaning_en": "A technique to link a website to a specific public key.",
-   "effect": {
-    "hi": "यह मैन-इन-द-मिडिल हमलों और फर्जी सर्टिफिकेट्स से रक्षा करता है।",
-    "en": "It protects against Man-in-the-Middle attacks and forged certificates."
-   },
-   "effect_flow": [
-    {
-     "hi": "ब्राउज़र सर्वर से पब्लिक की पिनिंग हेडर प्राप्त करता है।",
-     "en": "Browser receives public key pinning header from server."
-    },
-    {
-     "hi": "ब्राउज़र सही पब्लिक की को अपनी मेमोरी में सेव करता है।",
-     "en": "Browser saves the correct public key in its memory."
-    },
-    {
-     "hi": "गलत सर्टिफिकेट मिलने पर ब्राउज़र कनेक्शन को ब्लॉक कर देता है।",
-     "en": "Browser blocks connection if an incorrect certificate is detected."
-    }
-   ],
-   "usage": {
-    "hi": "यह सुरक्षा बढ़ाने के लिए एचटीटीपीएस रिस्पॉन्स हेडर में इस्तेमाल होता था।",
-    "en": "It was used in HTTPS response headers to enhance security."
-   },
-   "example": {
-    "hi": "एक बैंक वेबसाइट फर्जी डिजिटल सर्टिफिकेट के उपयोग को रोकने के लिए की-पिनिंग लागू करती है।",
-    "en": "A bank website implements key pinning to prevent the use of forged digital certificates."
-   },
-   "caution": {
-    "hi": "गलत कॉन्फ़िगरेशन के कारण वैध यूज़र्स के लिए वेबसाइट पूरी तरह से ब्लॉक हो सकती है।",
-    "en": "Misconfiguration can completely lock out valid users from accessing the website."
-   },
-   "related": [
-    "HTTPS",
-    "Public Key Infrastructure",
-    "Transport Layer Security",
-    "Man-in-the-middle attack"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-ec47iukk",
-   "term": "HttpOnly",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "केवल हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल (HTTP)",
-    "en": "Hypertext Transfer Protocol only"
-   },
-   "field_meaning_en": "Prevents JavaScript from accessing cookies.",
-   "effect": {
-    "hi": "यह क्लाइंट-साइड जावास्क्रिप्ट को सेशन कुकीज़ पढ़ने से रोकता है, जिससे XSS हमलों के दौरान टोकन चोरी का खतरा कम होता है।",
-    "en": "It prevents client-side JavaScript from reading session cookies, reducing the risk of token theft during XSS attacks."
-   },
-   "effect_flow": [
-    {
-     "hi": "सर्वर सेट-कुकी रिस्पॉन्स हेडर में HttpOnly एट्रीब्यूट जोड़ता है।",
-     "en": "The server adds the HttpOnly attribute to the Set-Cookie response header."
-    },
-    {
-     "hi": "ब्राउज़र कुकी को सुरक्षित रूप से स्टोर करता है और इसे जावास्क्रिप्ट की पहुँच से दूर रखता है।",
-     "en": "The browser stores the cookie securely and keeps it out of JavaScript's reach."
-    },
-    {
-     "hi": "डॉक्यूमेंट.कुकी एपीआई के जरिए हमलावर की स्क्रिप्ट कुकी नहीं पढ़ पाती।",
-     "en": "Attacker scripts cannot read the cookie via the document.cookie API."
-    }
-   ],
-   "usage": {
-    "hi": "वेब एप्लिकेशन में संवेदनशील सेशन कुकीज़ और सेक्योरिटी टोकन्स को सुरक्षित करने के लिए इसका उपयोग किया जाता है।",
-    "en": "It is used in web applications to secure sensitive session cookies and security tokens."
-   },
-   "example": {
-    "hi": "जब कोई यूजर लॉगिन करता है, तो सर्वर सेशन कुकी में HttpOnly फ्लैग सेट करके उसे XSS चोरी से बचाता है।",
-    "en": "When a user logs in, the server sets the HttpOnly flag on the session cookie to protect it from XSS theft."
-   },
-   "caution": {
-    "hi": "यह फ्लैग केवल क्लाइंट-साइड एक्सेस रोकता है और नेटवर्क पैकेट स्निफिंग या Cross-Site Request Forgery से सुरक्षा नहीं देता।",
-    "en": "This flag only prevents client-side access and does not protect against network packet sniffing or Cross-Site Request Forgery."
-   },
-   "related": [
-    "Cookie",
-    "Cross-Site Scripting",
-    "Session hijacking",
-    "SameSite"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-eke397cw",
-   "term": "Hybrid cryptosystem",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "मिश्रित गुप्त-लेखन प्रणाली",
-    "en": "Mixed secret-writing system"
-   },
-   "field_meaning_en": "A combination of symmetric and asymmetric encryption.",
-   "effect": {
-    "hi": "यह सिमेट्रिक की गति और असिमेट्रिक की सुरक्षा दोनों एक साथ प्रदान करता है।",
-    "en": "It provides both the speed of symmetric and the security of asymmetric encryption together."
-   },
-   "effect_flow": [
-    {
-     "hi": "डाटा को एक रैंडम सिमेट्रिक की से एन्क्रिप्ट किया जाता है।",
-     "en": "Data is encrypted using a random symmetric key."
-    },
-    {
-     "hi": "उस सिमेट्रिक की को असिमेट्रिक पब्लिक की से एन्क्रिप्ट किया जाता है।",
-     "en": "That symmetric key is encrypted using an asymmetric public key."
-    },
-    {
-     "hi": "रिसीवर अपनी प्राइवेट की से सिमेट्रिक की खोलकर डाटा डिक्रिप्ट करता है।",
-     "en": "Receiver unlocks the symmetric key with private key to decrypt data."
-    }
-   ],
-   "usage": {
-    "hi": "यह TLS/SSL और PGP जैसे आधुनिक सुरक्षित संचार प्रोटोकॉल में इस्तेमाल होता है।",
-    "en": "It is used in modern secure communication protocols like TLS/SSL and PGP."
-   },
-   "example": {
-    "hi": "एक ब्राउज़र HTTPS कनेक्शन शुरू करते समय सुरक्षा और तेज़ गति के लिए हाइब्रिड एन्क्रिप्शन का उपयोग करता है।",
-    "en": "A browser uses hybrid encryption for security and fast speed when establishing an HTTPS connection."
-   },
-   "caution": {
-    "hi": "यदि असिमेट्रिक प्राइवेट की लीक हो जाती है, तो सिमेट्रिक की और डाटा दोनों खतरे में पड़ जाते हैं।",
-    "en": "If the asymmetric private key is leaked, both the symmetric key and data are compromised."
-   },
-   "related": [
-    "Symmetric encryption",
-    "Asymmetric encryption",
-    "Transport Layer Security",
-    "Public Key Infrastructure"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }

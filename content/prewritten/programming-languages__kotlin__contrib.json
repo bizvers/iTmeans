@@ -1,240 +1,255 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-wmiistr2",
-   "term": "Android Open Source Project",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एंड्रॉइड का खुला स्रोत प्रोजेक्ट",
-    "en": "Android's open source project"
-   },
-   "field_meaning_en": "This is the open source codebase of the Android OS.",
-   "effect": {
-    "hi": "डेवलपर्स और डिवाइस निर्माता Android OS को अपनी ज़रूरत के अनुसार अनुकूलित (customize) कर पाते हैं।",
-    "en": "Developers and device manufacturers are able to customize the Android OS according to their needs."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "Google द्वारा AOSP कोड बेस जारी किया जाता है।",
-     "en": "Google releases the AOSP code base."
+      "id": "w-wmiistr2",
+      "term": "Android Open Source Project",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एंड्रॉइड का खुला स्रोत प्रोजेक्ट",
+        "en": "Android's open source project"
+      },
+      "field_meaning_en": "This is the open source codebase of the Android OS.",
+      "effect": {
+        "hi": "डेवलपर्स और डिवाइस निर्माता Android OS को अपनी ज़रूरत के अनुसार अनुकूलित (customize) कर पाते हैं।",
+        "en": "Developers and device manufacturers are able to customize the Android OS according to their needs."
+      },
+      "effect_flow": [
+        {
+          "hi": "Google द्वारा AOSP कोड बेस जारी किया जाता है।",
+          "en": "Google releases the AOSP code base."
+        },
+        {
+          "hi": "निर्माता कोड डाउनलोड करके उसमें बदलाव करते हैं।",
+          "en": "Manufacturers download the code and modify it."
+        },
+        {
+          "hi": "डिवाइस के लिए कस्टम OS बिल्ड तैयार होता है।",
+          "en": "A custom OS build is created for the device."
+        }
+      ],
+      "usage": {
+        "hi": "कस्टम ROM बनाने और विभिन्न स्मार्टफोन्स के लिए OS डेवलप करने में इसका उपयोग होता है।",
+        "en": "It is used in building custom ROMs and developing OS for various smartphones."
+      },
+      "example": {
+        "hi": "एक कंपनी अपने नए टैबलेट के लिए AOSP कोड का उपयोग करके एक कस्टम ऑपरेटिंग सिस्टम बनाती है।",
+        "en": "A company creates a custom operating system for its new tablet using the AOSP code."
+      },
+      "caution": {
+        "hi": "AOSP में Google Mobile Services (GMS) ऐप्स जैसे Play Store शामिल नहीं होते हैं।",
+        "en": "AOSP does not include Google Mobile Services (GMS) apps like the Play Store."
+      },
+      "related": [
+        "Android SDK",
+        "Android Runtime",
+        "Linux Kernel"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "निर्माता कोड डाउनलोड करके उसमें बदलाव करते हैं।",
-     "en": "Manufacturers download the code and modify it."
+      "id": "w-edvygk52",
+      "term": "Android Runtime",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एंड्रॉइड का चलने वाला समय (वातावरण)",
+        "en": "Android's running time environment"
+      },
+      "field_meaning_en": "Runtime environment that runs Android apps",
+      "effect": {
+        "hi": "ऐप्स का बाइटकोड मशीन कोड में बदलता है जिससे ऐप का निष्पादन (execution) तेज़ और कुशल होता है।",
+        "en": "App bytecode is converted into machine code, making app execution fast and efficient."
+      },
+      "effect_flow": [
+        {
+          "hi": "ART ऐप के DEX बाइटकोड को लोड करता है।",
+          "en": "ART loads the app's DEX bytecode."
+        },
+        {
+          "hi": "AOT या JIT कंपाइलेशन बाइटकोड को नेटिव मशीन कोड में बदलता है।",
+          "en": "AOT or JIT compilation converts bytecode into native machine code."
+        },
+        {
+          "hi": "CPU मशीन कोड को निष्पादित करता है।",
+          "en": "CPU executes the machine code."
+        }
+      ],
+      "usage": {
+        "hi": "Android ऑपरेटिंग सिस्टम में सभी Android ऐप्स को चलाने के लिए इसका उपयोग होता है।",
+        "en": "It is used in the Android operating system to run all Android apps."
+      },
+      "example": {
+        "hi": "स्मार्टफोन पर किसी ऐप को खोलते ही Android Runtime उसे डिवाइस पर प्रोसेस करता है।",
+        "en": "As soon as an app is opened on a smartphone, Android Runtime processes it on the device."
+      },
+      "caution": {
+        "hi": "पुराने Android वर्जन्स में ART की जगह Dalvik का इस्तेमाल होता था, इसलिए संगतता का ध्यान रखना पड़ता है।",
+        "en": "Older Android versions used Dalvik instead of ART, so compatibility must be kept in mind."
+      },
+      "related": [
+        "Dalvik Executable",
+        "Java Virtual Machine",
+        "Ahead-Of-Time Compilation"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "डिवाइस के लिए कस्टम OS बिल्ड तैयार होता है।",
-     "en": "A custom OS build is created for the device."
+      "id": "w-c6w2d2x2",
+      "term": "Android SDK",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एंड्रॉइड सॉफ़्टवेयर विकास किट",
+        "en": "Android software development kit"
+      },
+      "field_meaning_en": "Developer tool for creating Android apps.",
+      "effect": {
+        "hi": "डेवलपर्स को Android ऐप्स बनाने, टेस्ट करने और डिबग करने के लिए आवश्यक लाइब्रेरीज़ और टूल मिल जाते हैं।",
+        "en": "Developers get the necessary libraries and tools to build, test, and debug Android apps."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर SDK लाइब्रेरीज़ का उपयोग करके कोड लिखता है।",
+          "en": "Developer writes code using SDK libraries."
+        },
+        {
+          "hi": "SDK कंपाइलर कोड को कॉम्पैटिबल APK/AAB फ़ाइल में बदलता है।",
+          "en": "SDK compiler turns code into a compatible APK/AAB file."
+        },
+        {
+          "hi": "टूल का उपयोग करके ऐप को टेस्ट या डिबग किया जाता है।",
+          "en": "App is tested or debugged using the tools."
+        }
+      ],
+      "usage": {
+        "hi": "Android एप्लिकेशन डेवलपमेंट प्रक्रिया के दौरान इसका निरंतर उपयोग होता है।",
+        "en": "It is used continuously during the Android application development process."
+      },
+      "example": {
+        "hi": "डेवलपर ने कैमरा फीचर का उपयोग करने के लिए Android SDK की कैमरा लाइब्रेरी को अपने प्रोजेक्ट में जोड़ा।",
+        "en": "The developer added the Android SDK's camera library to their project to use the camera feature."
+      },
+      "caution": {
+        "hi": "SDK के गलत संस्करण (targetSdkVersion) का चयन करने से नए डिवाइस पर ऐप ठीक से काम नहीं कर सकती है।",
+        "en": "Selecting the wrong version of SDK (targetSdkVersion) may cause the app to not work properly on newer devices."
+      },
+      "related": [
+        "Android Studio",
+        "Gradle",
+        "Software Development Kit"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-n5yhk4ij",
+      "term": "Android Studio",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एंड्रॉइड के लिए कार्यस्थल",
+        "en": "Workspace or studio for Android"
+      },
+      "field_meaning_en": "Android application IDE.",
+      "effect": {
+        "hi": "डेवलपर्स के लिए कोड लिखना, लेआउट डिज़ाइन करना और ऐप्स को रन करना एक ही इंटरफेस में आसान हो जाता है।",
+        "en": "Writing code, designing layouts, and running apps becomes easy for developers in a single interface."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर Android Studio का उपयोग करके प्रोजेक्ट शुरू करता है।",
+          "en": "Developer starts a project using Android Studio."
+        },
+        {
+          "hi": "संपादक (editor) और विज़ुअल टूल्स से UI तथा लॉजिक तैयार किया जाता है।",
+          "en": "UI and logic are created with the editor and visual tools."
+        },
+        {
+          "hi": "बिल्ड टूल ऐप को कंपाइल करके एमुलेटर या डिवाइस पर टेस्ट करता है।",
+          "en": "Build tool compiles the app and tests it on an emulator or device."
+        }
+      ],
+      "usage": {
+        "hi": "Android ऐप्स के लेआउट डिज़ाइनिंग, कोडिंग, और डिबगिंग के लिए इसका उपयोग किया जाता है।",
+        "en": "It is used for layout designing, coding, and debugging of Android apps."
+      },
+      "example": {
+        "hi": "नेहा ने अपना पहला Kotlin आधारित एंड्रॉइड ऐप बनाने के लिए Android Studio खोला।",
+        "en": "Neha opened Android Studio to build her first Kotlin-based Android app."
+      },
+      "caution": {
+        "hi": "Android Studio चलाने के लिए सिस्टम में पर्याप्त RAM और प्रोसेसिंग पावर की आवश्यकता होती है, वरना यह धीमा चल सकता है।",
+        "en": "Running Android Studio requires sufficient RAM and processing power in the system, otherwise it may run slowly."
+      },
+      "related": [
+        "Integrated Development Environment",
+        "Android SDK",
+        "Gradle"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-fi62pk9m",
+      "term": "Annotation processing",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एनोटेशन (टिप्पणियों) का प्रसंस्करण",
+        "en": "Processing of annotations"
+      },
+      "field_meaning_en": "The process of generating code using annotations.",
+      "effect": {
+        "hi": "कंपाइल टाइम पर स्वचालित रूप से सोर्स कोड उत्पन्न हो जाता है जिससे बॉयलरप्लेट कोड कम होता है।",
+        "en": "Source code is automatically generated at compile time, reducing boilerplate code."
+      },
+      "effect_flow": [
+        {
+          "hi": "कंपाइलर कोड में लिखे एनोटेशन्स को स्कैन करता है।",
+          "en": "Compiler scans annotations written in the code."
+        },
+        {
+          "hi": "एनोटेशन प्रोसेसर उन टैग्स के आधार पर नई सोर्स फ़ाइलें जनरेट करता है।",
+          "en": "Annotation processor generates new source files based on those tags."
+        },
+        {
+          "hi": "जनरेट की गई फ़ाइलें मुख्य कोड के साथ कंपाइल हो जाती हैं।",
+          "en": "Generated files are compiled along with the main code."
+        }
+      ],
+      "usage": {
+        "hi": "Room, Dagger, और Glide जैसी लाइब्रेरीज़ में कंपाइल टाइम कोड जनरेशन के लिए इसका उपयोग होता है।",
+        "en": "It is used for compile-time code generation in libraries like Room, Dagger, and Glide."
+      },
+      "example": {
+        "hi": "डेवलपर ने डेटाबेस कोड को स्वचालित रूप से बनाने के लिए Room एनोटेशन प्रोसेसिंग का उपयोग किया।",
+        "en": "The developer used Room annotation processing to automatically generate database code."
+      },
+      "caution": {
+        "hi": "अत्यधिक एनोटेशन प्रोसेसिंग का उपयोग करने से प्रोजेक्ट का कंपाइलेशन समय (build time) बढ़ सकता है।",
+        "en": "Using excessive annotation processing can increase the compilation time (build time) of the project."
+      },
+      "related": [
+        "Annotation",
+        "KSP",
+        "Code Generation"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "कस्टम ROM बनाने और विभिन्न स्मार्टफोन्स के लिए OS डेवलप करने में इसका उपयोग होता है।",
-    "en": "It is used in building custom ROMs and developing OS for various smartphones."
-   },
-   "example": {
-    "hi": "एक कंपनी अपने नए टैबलेट के लिए AOSP कोड का उपयोग करके एक कस्टम ऑपरेटिंग सिस्टम बनाती है।",
-    "en": "A company creates a custom operating system for its new tablet using the AOSP code."
-   },
-   "caution": {
-    "hi": "AOSP में Google Mobile Services (GMS) ऐप्स जैसे Play Store शामिल नहीं होते हैं।",
-    "en": "AOSP does not include Google Mobile Services (GMS) apps like the Play Store."
-   },
-   "related": [
-    "Android SDK",
-    "Android Runtime",
-    "Linux Kernel"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-edvygk52",
-   "term": "Android Runtime",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एंड्रॉइड का चलने वाला समय (वातावरण)",
-    "en": "Android's running time environment"
-   },
-   "field_meaning_en": "Runtime environment that runs Android apps",
-   "effect": {
-    "hi": "ऐप्स का बाइटकोड मशीन कोड में बदलता है जिससे ऐप का निष्पादन (execution) तेज़ और कुशल होता है।",
-    "en": "App bytecode is converted into machine code, making app execution fast and efficient."
-   },
-   "effect_flow": [
-    {
-     "hi": "ART ऐप के DEX बाइटकोड को लोड करता है।",
-     "en": "ART loads the app's DEX bytecode."
-    },
-    {
-     "hi": "AOT या JIT कंपाइलेशन बाइटकोड को नेटिव मशीन कोड में बदलता है।",
-     "en": "AOT or JIT compilation converts bytecode into native machine code."
-    },
-    {
-     "hi": "CPU मशीन कोड को निष्पादित करता है।",
-     "en": "CPU executes the machine code."
-    }
-   ],
-   "usage": {
-    "hi": "Android ऑपरेटिंग सिस्टम में सभी Android ऐप्स को चलाने के लिए इसका उपयोग होता है।",
-    "en": "It is used in the Android operating system to run all Android apps."
-   },
-   "example": {
-    "hi": "स्मार्टफोन पर किसी ऐप को खोलते ही Android Runtime उसे डिवाइस पर प्रोसेस करता है।",
-    "en": "As soon as an app is opened on a smartphone, Android Runtime processes it on the device."
-   },
-   "caution": {
-    "hi": "पुराने Android वर्जन्स में ART की जगह Dalvik का इस्तेमाल होता था, इसलिए संगतता का ध्यान रखना पड़ता है।",
-    "en": "Older Android versions used Dalvik instead of ART, so compatibility must be kept in mind."
-   },
-   "related": [
-    "Dalvik Executable",
-    "Java Virtual Machine",
-    "Ahead-Of-Time Compilation"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-c6w2d2x2",
-   "term": "Android SDK",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एंड्रॉइड सॉफ़्टवेयर विकास किट",
-    "en": "Android software development kit"
-   },
-   "field_meaning_en": "Developer tool for creating Android apps.",
-   "effect": {
-    "hi": "डेवलपर्स को Android ऐप्स बनाने, टेस्ट करने और डिबग करने के लिए आवश्यक लाइब्रेरीज़ और टूल मिल जाते हैं।",
-    "en": "Developers get the necessary libraries and tools to build, test, and debug Android apps."
-   },
-   "effect_flow": [
-    {
-     "hi": "डेवलपर SDK लाइब्रेरीज़ का उपयोग करके कोड लिखता है।",
-     "en": "Developer writes code using SDK libraries."
-    },
-    {
-     "hi": "SDK कंपाइलर कोड को कॉम्पैटिबल APK/AAB फ़ाइल में बदलता है।",
-     "en": "SDK compiler turns code into a compatible APK/AAB file."
-    },
-    {
-     "hi": "टूल का उपयोग करके ऐप को टेस्ट या डिबग किया जाता है।",
-     "en": "App is tested or debugged using the tools."
-    }
-   ],
-   "usage": {
-    "hi": "Android एप्लिकेशन डेवलपमेंट प्रक्रिया के दौरान इसका निरंतर उपयोग होता है।",
-    "en": "It is used continuously during the Android application development process."
-   },
-   "example": {
-    "hi": "डेवलपर ने कैमरा फीचर का उपयोग करने के लिए Android SDK की कैमरा लाइब्रेरी को अपने प्रोजेक्ट में जोड़ा।",
-    "en": "The developer added the Android SDK's camera library to their project to use the camera feature."
-   },
-   "caution": {
-    "hi": "SDK के गलत संस्करण (targetSdkVersion) का चयन करने से नए डिवाइस पर ऐप ठीक से काम नहीं कर सकती है।",
-    "en": "Selecting the wrong version of SDK (targetSdkVersion) may cause the app to not work properly on newer devices."
-   },
-   "related": [
-    "Android Studio",
-    "Gradle",
-    "Software Development Kit"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-n5yhk4ij",
-   "term": "Android Studio",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एंड्रॉइड के लिए कार्यस्थल",
-    "en": "Workspace or studio for Android"
-   },
-   "field_meaning_en": "Android application IDE.",
-   "effect": {
-    "hi": "डेवलपर्स के लिए कोड लिखना, लेआउट डिज़ाइन करना और ऐप्स को रन करना एक ही इंटरफेस में आसान हो जाता है।",
-    "en": "Writing code, designing layouts, and running apps becomes easy for developers in a single interface."
-   },
-   "effect_flow": [
-    {
-     "hi": "डेवलपर Android Studio का उपयोग करके प्रोजेक्ट शुरू करता है।",
-     "en": "Developer starts a project using Android Studio."
-    },
-    {
-     "hi": "संपादक (editor) और विज़ुअल टूल्स से UI तथा लॉजिक तैयार किया जाता है।",
-     "en": "UI and logic are created with the editor and visual tools."
-    },
-    {
-     "hi": "बिल्ड टूल ऐप को कंपाइल करके एमुलेटर या डिवाइस पर टेस्ट करता है।",
-     "en": "Build tool compiles the app and tests it on an emulator or device."
-    }
-   ],
-   "usage": {
-    "hi": "Android ऐप्स के लेआउट डिज़ाइनिंग, कोडिंग, और डिबगिंग के लिए इसका उपयोग किया जाता है।",
-    "en": "It is used for layout designing, coding, and debugging of Android apps."
-   },
-   "example": {
-    "hi": "नेहा ने अपना पहला Kotlin आधारित एंड्रॉइड ऐप बनाने के लिए Android Studio खोला।",
-    "en": "Neha opened Android Studio to build her first Kotlin-based Android app."
-   },
-   "caution": {
-    "hi": "Android Studio चलाने के लिए सिस्टम में पर्याप्त RAM और प्रोसेसिंग पावर की आवश्यकता होती है, वरना यह धीमा चल सकता है।",
-    "en": "Running Android Studio requires sufficient RAM and processing power in the system, otherwise it may run slowly."
-   },
-   "related": [
-    "Integrated Development Environment",
-    "Android SDK",
-    "Gradle"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-fi62pk9m",
-   "term": "Annotation processing",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एनोटेशन (टिप्पणियों) का प्रसंस्करण",
-    "en": "Processing of annotations"
-   },
-   "field_meaning_en": "The process of generating code using annotations.",
-   "effect": {
-    "hi": "कंपाइल टाइम पर स्वचालित रूप से सोर्स कोड उत्पन्न हो जाता है जिससे बॉयलरप्लेट कोड कम होता है।",
-    "en": "Source code is automatically generated at compile time, reducing boilerplate code."
-   },
-   "effect_flow": [
-    {
-     "hi": "कंपाइलर कोड में लिखे एनोटेशन्स को स्कैन करता है।",
-     "en": "Compiler scans annotations written in the code."
-    },
-    {
-     "hi": "एनोटेशन प्रोसेसर उन टैग्स के आधार पर नई सोर्स फ़ाइलें जनरेट करता है।",
-     "en": "Annotation processor generates new source files based on those tags."
-    },
-    {
-     "hi": "जनरेट की गई फ़ाइलें मुख्य कोड के साथ कंपाइल हो जाती हैं।",
-     "en": "Generated files are compiled along with the main code."
-    }
-   ],
-   "usage": {
-    "hi": "Room, Dagger, और Glide जैसी लाइब्रेरीज़ में कंपाइल टाइम कोड जनरेशन के लिए इसका उपयोग होता है।",
-    "en": "It is used for compile-time code generation in libraries like Room, Dagger, and Glide."
-   },
-   "example": {
-    "hi": "डेवलपर ने डेटाबेस कोड को स्वचालित रूप से बनाने के लिए Room एनोटेशन प्रोसेसिंग का उपयोग किया।",
-    "en": "The developer used Room annotation processing to automatically generate database code."
-   },
-   "caution": {
-    "hi": "अत्यधिक एनोटेशन प्रोसेसिंग का उपयोग करने से प्रोजेक्ट का कंपाइलेशन समय (build time) बढ़ सकता है।",
-    "en": "Using excessive annotation processing can increase the compilation time (build time) of the project."
-   },
-   "related": [
-    "Annotation",
-    "KSP",
-    "Code Generation"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
