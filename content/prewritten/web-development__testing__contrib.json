@@ -1,158 +1,393 @@
 {
-  "keepFailed": false,
-  "entries": [
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-gihkxv33",
+   "term": "Acceptance criteria",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्वीकृति के मापदंड",
+    "en": "criteria for acceptance"
+   },
+   "field_meaning_en": "Acceptance criteria is a standard for software.",
+   "effect": {
+    "hi": "इससे developer और client के बीच अपेक्षाएं स्पष्ट होती हैं।",
+    "en": "This clarifies expectations between the developer and the client."
+   },
+   "effect_flow": [
     {
-      "id": "w-gihkxv33",
-      "term": "Acceptance criteria",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "स्वीकृति के मापदंड",
-        "en": "criteria for acceptance"
-      },
-      "field_meaning_en": "Acceptance criteria is a standard for software.",
-      "effect": {
-        "hi": "इससे developer और client के बीच अपेक्षाएं स्पष्ट होती हैं।",
-        "en": "This clarifies expectations between the developer and the client."
-      },
-      "effect_flow": [
-        {
-          "hi": "टीम आवश्यकताएं तय करती है।",
-          "en": "The team defines requirements."
-        },
-        {
-          "hi": "मापदंड लिखे जाते हैं।",
-          "en": "Criteria are written down."
-        },
-        {
-          "hi": "विकास सही दिशा में होता है।",
-          "en": "Development moves in the right direction."
-        }
-      ],
-      "usage": {
-        "hi": "इसका उपयोग User Stories को परिभाषित करते समय किया जाता है।",
-        "en": "It is used while defining User Stories."
-      },
-      "example": {
-        "hi": "लॉगिन फ़ॉर्म के लिए एक शर्त है कि पासवर्ड आठ अक्षरों का होना चाहिए।",
-        "en": "For a login form, a condition is that the password must be eight characters long."
-      },
-      "caution": {
-        "hi": "अस्पष्ट या अधूरे मापदंड लिखने से गलत फीचर बन सकता है।",
-        "en": "Writing vague or incomplete criteria can lead to building the wrong feature."
-      },
-      "related": [
-        "Acceptance testing",
-        "User story",
-        "Unit testing",
-        "Integration testing"
-      ],
-      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "no checker available now"
-      ]
+     "hi": "टीम आवश्यकताएं तय करती है।",
+     "en": "The team defines requirements."
     },
     {
-      "id": "w-6caxgxpz",
-      "term": "Acceptance testing",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "स्वीकृति की जांच",
-        "en": "testing for acceptance"
-      },
-      "field_meaning_en": "It checks whether software requirements are fulfilled or not.",
-      "effect": {
-        "hi": "यह सुनिश्चित करता है कि उत्पाद अंतिम उपयोगकर्ता के लिए तैयार है।",
-        "en": "It ensures that the product is ready for the end user."
-      },
-      "effect_flow": [
-        {
-          "hi": "परीक्षण के मामले तैयार किए जाते हैं।",
-          "en": "Test cases are prepared."
-        },
-        {
-          "hi": "सिस्टम को आवश्यकताओं के खिलाफ जांचा जाता है।",
-          "en": "The system is tested against requirements."
-        },
-        {
-          "hi": "उत्पाद को मंज़ूरी मिलती है।",
-          "en": "The product gets approval."
-        }
-      ],
-      "usage": {
-        "hi": "इसका उपयोग सॉफ्टवेयर डिलीवरी से ठीक पहले किया जाता है।",
-        "en": "It is used just before software delivery."
-      },
-      "example": {
-        "hi": "ग्राहक ने नए ई-कॉमर्स पोर्टल को लाइव करने से पहले उसकी जांच की।",
-        "en": "The client tested the new e-commerce portal before making it live."
-      },
-      "caution": {
-        "hi": "वास्तविक उपयोगकर्ता परिदृश्यों को अनदेखा करने से गलत परिणाम मिल सकते हैं।",
-        "en": "Ignoring real user scenarios can lead to incorrect results."
-      },
-      "related": [
-        "Acceptance criteria",
-        "Regression testing",
-        "System testing",
-        "User acceptance testing"
-      ],
-      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "no checker available now"
-      ]
+     "hi": "मापदंड लिखे जाते हैं।",
+     "en": "Criteria are written down."
     },
     {
-      "id": "w-kk57qr3i",
-      "term": "Agile testing",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "फूर्तीली या लचीली जांच",
-        "en": "nimble or flexible testing"
-      },
-      "field_meaning_en": "Software testing in an Agile process.",
-      "effect": {
-        "hi": "इससे बग्स की पहचान शुरुआत में ही हो जाती है।",
-        "en": "This leads to early identification of bugs."
-      },
-      "effect_flow": [
-        {
-          "hi": "प्रत्येक स्प्रिंट में कोड लिखा जाता है।",
-          "en": "Code is written in every sprint."
-        },
-        {
-          "hi": "परीक्षण साथ-साथ चलता है।",
-          "en": "Testing happens continuously alongside."
-        },
-        {
-          "hi": "फीडबैक तुरंत मिलता है।",
-          "en": "Feedback is received immediately."
-        }
-      ],
-      "usage": {
-        "hi": "इसका उपयोग continuous integration और iterative development वातावरण में किया जाता है।",
-        "en": "It is used in continuous integration and iterative development environments."
-      },
-      "example": {
-        "hi": "टीम ने हर दो सप्ताह के चक्र में नए कोड की तुरंत जांच की।",
-        "en": "The team tested new code immediately in every two-week cycle."
-      },
-      "caution": {
-        "hi": "परीक्षण दस्तावेज़ीकरण को पूरी तरह छोड़ देने से बाद में समस्या आ सकती है।",
-        "en": "Skipping test documentation completely can cause problems later."
-      },
-      "related": [
-        "Continuous integration",
-        "Scrum",
-        "Unit testing",
-        "Test-driven development"
-      ],
-      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "no checker available now"
-      ]
+     "hi": "विकास सही दिशा में होता है।",
+     "en": "Development moves in the right direction."
     }
-  ]
+   ],
+   "usage": {
+    "hi": "इसका उपयोग User Stories को परिभाषित करते समय किया जाता है।",
+    "en": "It is used while defining User Stories."
+   },
+   "example": {
+    "hi": "लॉगिन फ़ॉर्म के लिए एक शर्त है कि पासवर्ड आठ अक्षरों का होना चाहिए।",
+    "en": "For a login form, a condition is that the password must be eight characters long."
+   },
+   "caution": {
+    "hi": "अस्पष्ट या अधूरे मापदंड लिखने से गलत फीचर बन सकता है।",
+    "en": "Writing vague or incomplete criteria can lead to building the wrong feature."
+   },
+   "related": [
+    "Acceptance testing",
+    "User story",
+    "Unit testing",
+    "Integration testing"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+   "_objections": [
+    "no checker available now"
+   ]
+  },
+  {
+   "id": "w-6caxgxpz",
+   "term": "Acceptance testing",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्वीकृति की जांच",
+    "en": "testing for acceptance"
+   },
+   "field_meaning_en": "It checks whether software requirements are fulfilled or not.",
+   "effect": {
+    "hi": "यह सुनिश्चित करता है कि उत्पाद अंतिम उपयोगकर्ता के लिए तैयार है।",
+    "en": "It ensures that the product is ready for the end user."
+   },
+   "effect_flow": [
+    {
+     "hi": "परीक्षण के मामले तैयार किए जाते हैं।",
+     "en": "Test cases are prepared."
+    },
+    {
+     "hi": "सिस्टम को आवश्यकताओं के खिलाफ जांचा जाता है।",
+     "en": "The system is tested against requirements."
+    },
+    {
+     "hi": "उत्पाद को मंज़ूरी मिलती है।",
+     "en": "The product gets approval."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग सॉफ्टवेयर डिलीवरी से ठीक पहले किया जाता है।",
+    "en": "It is used just before software delivery."
+   },
+   "example": {
+    "hi": "ग्राहक ने नए ई-कॉमर्स पोर्टल को लाइव करने से पहले उसकी जांच की।",
+    "en": "The client tested the new e-commerce portal before making it live."
+   },
+   "caution": {
+    "hi": "वास्तविक उपयोगकर्ता परिदृश्यों को अनदेखा करने से गलत परिणाम मिल सकते हैं।",
+    "en": "Ignoring real user scenarios can lead to incorrect results."
+   },
+   "related": [
+    "Acceptance criteria",
+    "Regression testing",
+    "System testing",
+    "User acceptance testing"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+   "_objections": [
+    "no checker available now"
+   ]
+  },
+  {
+   "id": "w-kk57qr3i",
+   "term": "Agile testing",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "फूर्तीली या लचीली जांच",
+    "en": "nimble or flexible testing"
+   },
+   "field_meaning_en": "Software testing in an Agile process.",
+   "effect": {
+    "hi": "इससे बग्स की पहचान शुरुआत में ही हो जाती है।",
+    "en": "This leads to early identification of bugs."
+   },
+   "effect_flow": [
+    {
+     "hi": "प्रत्येक स्प्रिंट में कोड लिखा जाता है।",
+     "en": "Code is written in every sprint."
+    },
+    {
+     "hi": "परीक्षण साथ-साथ चलता है।",
+     "en": "Testing happens continuously alongside."
+    },
+    {
+     "hi": "फीडबैक तुरंत मिलता है।",
+     "en": "Feedback is received immediately."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग continuous integration और iterative development वातावरण में किया जाता है।",
+    "en": "It is used in continuous integration and iterative development environments."
+   },
+   "example": {
+    "hi": "टीम ने हर दो सप्ताह के चक्र में नए कोड की तुरंत जांच की।",
+    "en": "The team tested new code immediately in every two-week cycle."
+   },
+   "caution": {
+    "hi": "परीक्षण दस्तावेज़ीकरण को पूरी तरह छोड़ देने से बाद में समस्या आ सकती है।",
+    "en": "Skipping test documentation completely can cause problems later."
+   },
+   "related": [
+    "Continuous integration",
+    "Scrum",
+    "Unit testing",
+    "Test-driven development"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+   "_objections": [
+    "no checker available now"
+   ]
+  },
+  {
+   "id": "w-nbhsc2z6",
+   "term": "Apache JMeter",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "अपाचे प्रोजेक्ट का जावा आधारित मापने वाला उपकरण",
+    "en": "Java-based measuring tool by the Apache project"
+   },
+   "field_meaning_en": "It is a tool used for performance testing.",
+   "effect": {
+    "hi": "वेबसाइट पर अत्यधिक लोड के तहत प्रदर्शन की कमियों का पता चलता है।",
+    "en": "Performance bottlenecks under heavy website traffic are identified."
+   },
+   "effect_flow": [
+    {
+     "hi": "वर्चुअल उपयोगकर्ता बनाकर लोड उत्पन्न किया जाता है।",
+     "en": "Load is generated by creating virtual users."
+    },
+    {
+     "hi": "सर्वर के रिस्पॉन्स टाइम को मापा जाता है।",
+     "en": "Server response time is measured."
+    },
+    {
+     "hi": "प्रदर्शन की सीमाओं की पहचान की जाती है।",
+     "en": "Performance limits are identified."
+    }
+   ],
+   "usage": {
+    "hi": "वेब एप्लिकेशन्स और सर्वर की लोड क्षमता का परीक्षण करने के लिए उपयोग किया जाता है।",
+    "en": "Used to test the load capacity of web applications and servers."
+   },
+   "example": {
+    "hi": "डेवलपर्स ने सेल्स इवेंट से पहले सर्वर का परीक्षण अपाचे जे-मीटर से किया।",
+    "en": "Developers tested the server with Apache JMeter before the sales event."
+   },
+   "caution": {
+    "hi": "टेस्ट मशीन की अपनी संसाधन सीमाओं के कारण परिणाम प्रभावित हो सकते हैं।",
+    "en": "Results can be affected by the test machine's own resource limits."
+   },
+   "related": [
+    "Performance testing",
+    "Load testing",
+    "Stress testing"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-yvi7ip28",
+   "term": "Appium",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "ऐप्लिकेशन का एक स्वचालन तत्व",
+    "en": "An automation element of an application"
+   },
+   "field_meaning_en": "It is an automation testing tool for mobile apps.",
+   "effect": {
+    "hi": "विभिन्न मोबाइल प्लेटफॉर्म्स पर बार-बार मैन्युअल टेस्ट करने की आवश्यकता समाप्त होती है।",
+    "en": "Eliminates the need for manual repeated testing across different mobile platforms."
+   },
+   "effect_flow": [
+    {
+     "hi": "एक ही टेस्ट स्क्रिप्ट लिखी जाती है।",
+     "en": "A single test script is written."
+    },
+    {
+     "hi": "टेस्ट को एंड्रॉइड और आईओएस दोनों पर चलाया जाता है।",
+     "en": "The test is executed on both Android and iOS."
+    },
+    {
+     "hi": "दोनों प्लेटफॉर्म्स के परिणाम एकत्र किए जाते हैं।",
+     "en": "Results from both platforms are collected."
+    }
+   ],
+   "usage": {
+    "hi": "क्रॉस-प्लेटफॉर्म मोबाइल ऐप ऑटोमेशन के लिए उपयोग किया जाता है।",
+    "en": "Used for cross-platform mobile app automation."
+   },
+   "example": {
+    "hi": "टीम ने ऐपियम का उपयोग करके मोबाइल शॉपिंग ऐप का ऑटोमेशन किया।",
+    "en": "The team automated the mobile shopping app using Appium."
+   },
+   "caution": {
+    "hi": "मोबाइल ड्राइवरों के अपडेट न होने पर टेस्ट फेल हो सकते हैं।",
+    "en": "Tests may fail if mobile drivers are not kept updated."
+   },
+   "related": [
+    "Selenium",
+    "Automated testing",
+    "Integration testing"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-5uppjuki",
+   "term": "Assertion",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "दृढ़ कथन या सत्य का दावा",
+    "en": "A confident statement or claim of truth"
+   },
+   "field_meaning_en": "An assertion is assumed to be true or false in a test.",
+   "effect": {
+    "hi": "कोड में अपेक्षित और वास्तविक परिणामों के बीच अंतर का तुरंत पता चलता है।",
+    "en": "Discrepancies between expected and actual results in code are instantly detected."
+   },
+   "effect_flow": [
+    {
+     "hi": "टेस्ट कोड अपेक्षित मान निर्धारित करता है।",
+     "en": "Test code sets an expected value."
+    },
+    {
+     "hi": "वास्तविक मान की तुलना अपेक्षित मान से की जाती है।",
+     "en": "Actual value is compared against the expected value."
+    },
+    {
+     "hi": "तुलना विफल होने पर एरर मैसेज आता है।",
+     "en": "An error message is raised if the comparison fails."
+    }
+   ],
+   "usage": {
+    "hi": "यूनिट टेस्टिंग और ऑटोमेशन फ्रेमवर्क में परिणामों को सत्यापित करने के लिए।",
+    "en": "Used in unit testing and automation frameworks to verify results."
+   },
+   "example": {
+    "hi": "डेवलपर ने यह जांचने के लिए असर्शन जोड़ा कि लॉगिन के बाद यूजर आईडी शून्य न हो।",
+    "en": "The developer added an assertion to verify that the user ID is not null after login."
+   },
+   "caution": {
+    "hi": "गलत अपेक्षित मान सेट करने से सही कोड भी फेल हो सकता है।",
+    "en": "Setting an incorrect expected value can make valid code fail."
+   },
+   "related": [
+    "Unit testing",
+    "Automated testing",
+    "Test case"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-8abxdx65",
+   "term": "Automated testing",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "मशीनों द्वारा स्वचालित रूप से की जाने वाली जांच",
+    "en": "Self-operating checking performed by machines"
+   },
+   "field_meaning_en": "Executing test cases automatically using software tools.",
+   "effect": {
+    "hi": "सॉफ्टवेयर रिलीज चक्र में तेजी आती है और मानवीय गलतियां कम होती हैं।",
+    "en": "Accelerates software release cycles and reduces human errors."
+   },
+   "effect_flow": [
+    {
+     "hi": "टेस्ट स्क्रिप्ट्स तैयार की जाती हैं।",
+     "en": "Test scripts are created."
+    },
+    {
+     "hi": "टूल्स बिना किसी मानवीय हस्तक्षेप के टेस्ट निष्पादित करते हैं।",
+     "en": "Tools execute tests without human intervention."
+    },
+    {
+     "hi": "परीक्षण के परिणाम तुरंत रिपोर्ट किए जाते हैं।",
+     "en": "Test results are immediately reported."
+    }
+   ],
+   "usage": {
+    "hi": "बार-बार होने वाले रिग्रेशन और परफॉर्मेंस टेस्ट में इस्तेमाल होता है।",
+    "en": "Used in repetitive regression and performance tests."
+   },
+   "example": {
+    "hi": "कंपनी ने हर नया फीचर कोड में जोड़ने पर ऑटोमेटेड टेस्टिंग चलाई।",
+    "en": "The company ran automated testing whenever a new feature was added to the code."
+   },
+   "caution": {
+    "hi": "शुरुआती सेटअप में ज्यादा समय और लागत लग सकती है।",
+    "en": "Initial setup can require significant time and cost."
+   },
+   "related": [
+    "Manual testing",
+    "Regression testing",
+    "Assertion"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-eezy7wg5",
+   "term": "Backtesting",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "अतीत के आंकड़ों पर की जाने वाली जांच",
+    "en": "Testing performed on past data"
+   },
+   "field_meaning_en": "Backtesting tests a strategy on historical data.",
+   "effect": {
+    "hi": "वास्तविक वातावरण में लागू करने से पहले रणनीति की व्यवहार्यता का आकलन होता है।",
+    "en": "Evaluates strategy viability before deployment in a live environment."
+   },
+   "effect_flow": [
+    {
+     "hi": "पुराना ऐतिहासिक डेटा एकत्र किया जाता है।",
+     "en": "Past historical data is gathered."
+    },
+    {
+     "hi": "उस डेटा पर नई रणनीति लागू की जाती है।",
+     "en": "The new strategy is applied to that data."
+    },
+    {
+     "hi": "परिणामों का विश्लेषण करके जोखिम का अनुमान लगाया जाता है।",
+     "en": "Results are analyzed to estimate risk."
+    }
+   ],
+   "usage": {
+    "hi": "ट्रेडिंग एल्गोरिदम और प्रेडिक्टिव वेब मॉडल के परीक्षण के लिए उपयोग किया जाता है।",
+    "en": "Used to test trading algorithms and predictive web models."
+   },
+   "example": {
+    "hi": "सॉफ्टवेयर टीम ने पुराने डेटा पर एल्गोरिदम की बैकटेस्टिंग की।",
+    "en": "The software team did backtesting of the algorithm on past data."
+   },
+   "caution": {
+    "hi": "अतीत के परिणाम भविष्य के प्रदर्शन की गारंटी नहीं देते।",
+    "en": "Past results do not guarantee future performance."
+   },
+   "related": [
+    "Automated testing",
+    "A/B testing",
+    "Regression testing"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
 }
