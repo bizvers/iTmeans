@@ -1,0 +1,260 @@
+{
+  "keepFailed": false,
+  "entries": [
+    {
+      "id": "w-rx27vmrf",
+      "term": "Abstract type",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अमूर्त (जो सीधा न बने) प्रकार",
+        "en": "an abstract (non-concrete) type"
+      },
+      "field_meaning_en": "This is a data type that cannot be instantiated directly.",
+      "effect": {
+        "hi": "यह derived classes के लिए एक समान interface परिभाषित करने में मदद करता है।",
+        "en": "It helps define a common interface for derived classes."
+      },
+      "effect_flow": [
+        {
+          "hi": "प्रोग्रामर एक abstract base class बनाता है।",
+          "en": "A programmer creates an abstract base class."
+        },
+        {
+          "hi": "Derived classes उसके pure virtual functions को implement करती हैं।",
+          "en": "Derived classes implement its pure virtual functions."
+        },
+        {
+          "hi": "प्रोग्राम Polymorphism का उपयोग करके विभिन्न objects को एक ही interface से संभालता है।",
+          "en": "The program handles different objects using polymorphism through a single interface."
+        }
+      ],
+      "usage": {
+        "hi": "C++ में Object-Oriented Design और Base Classes बनाने में इसका उपयोग होता है।",
+        "en": "It is used in C++ for Object-Oriented Design and creating Base Classes."
+      },
+      "example": {
+        "hi": "Shape class एक abstract type है जिसका उपयोग Circle और Rectangle classes को नियंत्रित करने के लिए किया जाता है।",
+        "en": "The Shape class is an abstract type used to control Circle and Rectangle classes."
+      },
+      "caution": {
+        "hi": "Abstract class का सीधा object बनाने की कोशिश करने पर compilation error आता है।",
+        "en": "Attempting to instantiate an abstract class directly results in a compilation error."
+      },
+      "related": [
+        "Polymorphism",
+        "Virtual function",
+        "Inheritance",
+        "Base class"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
+    },
+    {
+      "id": "w-54ft62zw",
+      "term": "Adapter pattern",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अनुकूल बनाने का ढांचा या पैटर्न",
+        "en": "a pattern for adapting things together"
+      },
+      "field_meaning_en": "This is a design pattern used to connect incompatible interfaces.",
+      "effect": {
+        "hi": "यह पुराने कोड में बिना बदलाव किए नई classes को एक साथ काम करने की अनुमति देता है।",
+        "en": "It allows new classes to work together without modifying legacy code."
+      },
+      "effect_flow": [
+        {
+          "hi": "दो incompatible classes की पहचान की जाती है।",
+          "en": "Two incompatible classes are identified."
+        },
+        {
+          "hi": "एक wrapper adapter class बनाई जाती है जो target interface लागू करती है।",
+          "en": "A wrapper adapter class is created that implements the target interface."
+        },
+        {
+          "hi": "Adapter call को adaptee class के तरीकों में रूपांतरित कर देता है।",
+          "en": "The adapter translates calls into methods of the adaptee class."
+        }
+      ],
+      "usage": {
+        "hi": "थर्ड-पार्टी libraries को मौजूदा C++ प्रोजेक्ट्स में जोड़ने के लिए इस्तेमाल होता है।",
+        "en": "It is used to integrate third-party libraries into existing C++ projects."
+      },
+      "example": {
+        "hi": "एक नया पावर प्लग पुराने सॉकेट में लगाने के लिए एडॉप्टर का उपयोग किया जाता है।",
+        "en": "An adapter is used to connect a new power plug into an old socket."
+      },
+      "caution": {
+        "hi": "बहुत सारे adapters इस्तेमाल करने से कोड की जटिलता बढ़ सकती है।",
+        "en": "Using too many adapters can increase code complexity."
+      },
+      "related": [
+        "Wrapper class",
+        "Design pattern",
+        "Interface",
+        "Facade pattern"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
+    },
+    {
+      "id": "w-b5g5xcqd",
+      "term": "Address space",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पते की जगह",
+        "en": "a space of addresses"
+      },
+      "field_meaning_en": "A set of memory addresses available for a process.",
+      "effect": {
+        "hi": "यह प्रक्रिया को सुरक्षित रूप से अपनी निर्दिष्ट मेमोरी का उपयोग करने में मदद करता है।",
+        "en": "It helps a process securely access its assigned memory."
+      },
+      "effect_flow": [
+        {
+          "hi": "ऑपरेटिंग सिस्टम प्रक्रिया को एक address space आवंटित करता है।",
+          "en": "The operating system allocates an address space to a process."
+        },
+        {
+          "hi": "प्रक्रिया उस space के अंदर कोड और डेटा स्टोर करती है।",
+          "en": "The process stores code and data within that space."
+        },
+        {
+          "hi": "हार्डवेयर गलत मेमोरी पतों तक पहुँचने से रोकता है।",
+          "en": "Hardware prevents unauthorized access to wrong memory addresses."
+        }
+      ],
+      "usage": {
+        "hi": "ऑपरेटिंग सिस्टम और मेमोरी प्रबंधन में इसका उपयोग होता है।",
+        "en": "It is used in operating systems and memory management."
+      },
+      "example": {
+        "hi": "प्रोग्राम चलते समय अपनी address space से ही चर पढ़ता है।",
+        "en": "While running, a program reads variables only from its address space."
+      },
+      "caution": {
+        "hi": "निजी address space से बाहर मेमोरी access करने पर Segmentation Fault होता है।",
+        "en": "Accessing memory outside the allocated address space causes a Segmentation Fault."
+      },
+      "related": [
+        "Virtual memory",
+        "Pointer",
+        "Memory leak",
+        "Heap memory"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
+    },
+    {
+      "id": "w-uqhzesvj",
+      "term": "Address-of operator",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पता बताने वाला ऑपरेटर",
+        "en": "an operator that retrieves an address"
+      },
+      "field_meaning_en": "Returns the memory address of a variable.",
+      "effect": {
+        "hi": "यह pointers को चर का सटीक स्थान स्टोर करने की अनुमति देता है।",
+        "en": "It allows pointers to store the exact location of a variable."
+      },
+      "effect_flow": [
+        {
+          "hi": "ऑपरेटर को किसी variable के आगे लगाया जाता है।",
+          "en": "The operator is placed before a variable."
+        },
+        {
+          "hi": "कंपाइलर variable के शुरुआती memory location को खोजता है।",
+          "en": "The compiler retrieves the starting memory location of the variable."
+        },
+        {
+          "hi": "परिणामस्वरूप मेमोरी एड्रेस एक pointer में स्टोर किया जाता है।",
+          "en": "The resulting memory address is stored in a pointer."
+        }
+      ],
+      "usage": {
+        "hi": "Pointer initialization और C++ में pass-by-reference लागू करने के लिए उपयोग होता है।",
+        "en": "It is used for pointer initialization and implementing pass-by-reference in C++."
+      },
+      "example": {
+        "hi": "प्रोग्रामर किसी int चर का पता प्राप्त करने के लिए ऑपरेटर का उपयोग करता है।",
+        "en": "A programmer uses the operator to obtain the address of an int variable."
+      },
+      "caution": {
+        "hi": "Temporary expressions पर Address-of operator लागू नहीं किया जा सकता।",
+        "en": "The Address-of operator cannot be applied to temporary expressions."
+      },
+      "related": [
+        "Pointer",
+        "Dereference operator",
+        "Reference",
+        "Lvalue"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
+    },
+    {
+      "id": "w-w6z7nhyz",
+      "term": "Aliasing",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "उपनाम या दूसरा नाम देना",
+        "en": "giving another name or an alias"
+      },
+      "field_meaning_en": "Accessing the same memory location using different names.",
+      "effect": {
+        "hi": "यह एक नाम से किए गए बदलावों को दूसरे नाम के माध्यम से तुरंत दृश्यमान बना देता है।",
+        "en": "It makes changes made through one name immediately visible through the other name."
+      },
+      "effect_flow": [
+        {
+          "hi": "दो pointers एक ही memory address को point करते हैं।",
+          "en": "Two pointers point to the same memory address."
+        },
+        {
+          "hi": "एक pointer का उपयोग करके data में संशोधन किया जाता है।",
+          "en": "Data is modified using one pointer."
+        },
+        {
+          "hi": "दूसरे pointer से डेटा पढ़ते समय वही नया बदलाव दिखाई देता है।",
+          "en": "The same new change is visible when reading data from the other pointer."
+        }
+      ],
+      "usage": {
+        "hi": "C++ में reference variables और pointers का उपयोग करते समय यह स्थिति बनती है।",
+        "en": "This condition occurs when using reference variables and pointers in C++."
+      },
+      "example": {
+        "hi": "यदि दो pointers एक ही स्थान से जुड़े हैं, तो एक के द्वारा बदला गया मान दूसरे में दिखता है।",
+        "en": "If two pointers are connected to the same location, a value changed by one is visible in the other."
+      },
+      "caution": {
+        "hi": "Strict aliasing नियमों का उल्लंघन करने से compiler optimization के दौरान अनपेक्षित परिणाम हो सकते हैं।",
+        "en": "Violating strict aliasing rules can cause unexpected results during compiler optimization."
+      },
+      "related": [
+        "Pointer",
+        "Reference variable",
+        "Undefined behavior",
+        "Const reference"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "a checker gave no verdict; waits for a later run"
+      ]
+    }
+  ]
+}
