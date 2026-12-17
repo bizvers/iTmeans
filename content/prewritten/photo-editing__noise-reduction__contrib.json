@@ -1,0 +1,245 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-iwbet946",
+   "term": "Additive white Gaussian noise",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "जुड़ने वाला, समान आवृत्ति वाला और सामान्य वितरण पर आधारित शोर।",
+    "en": "Noise that adds up, has equal frequency components, and follows a normal distribution."
+   },
+   "field_meaning_en": "Random Gaussian noise that adds to a signal.",
+   "effect": {
+    "hi": "इमेज की स्पष्टता घटती है और पिक्सल मान अनिश्चित रूप से बदल जाते हैं।",
+    "en": "Image clarity decreases and pixel values change randomly."
+   },
+   "effect_flow": [
+    {
+     "hi": "इमेज सेंसर सिग्नल कैप्चर करता है।",
+     "en": "Image sensor captures the signal."
+    },
+    {
+     "hi": "अनियमित गॉसियन नॉइज़ सिग्नल में जुड़ जाता है।",
+     "en": "Random Gaussian noise gets added to the signal."
+    },
+    {
+     "hi": "डिजिटल इमेज पर पिक्सल में ग्रेन जैसा प्रभाव दिखता है।",
+     "en": "A grain-like effect appears on pixels in the digital image."
+    }
+   ],
+   "usage": {
+    "hi": "डिजिटल सेंसर शोर का मॉडल बनाने और फ़िल्टर की प्रभावशीलता मापने के लिए उपयोग किया जाता है।",
+    "en": "Used to model digital sensor noise and evaluate filter effectiveness."
+   },
+   "example": {
+    "hi": "सेंसर के तापमान के कारण डिजिटल फोटो में एडिटिव व्हाइट गॉसियन नॉइज़ दिखाई देता है।",
+    "en": "Additive white Gaussian noise appears in digital photos due to sensor temperature."
+   },
+   "caution": {
+    "hi": "इसे बिना सही फ़िल्टर के हटाने से फोटो के विवरण धुंधले हो सकते हैं।",
+    "en": "Removing it without the right filter can blur photo details."
+   },
+   "related": [
+    "Shot noise",
+    "Gaussian filter",
+    "Poisson noise",
+    "Signal-to-noise ratio"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-ynmfcpem",
+   "term": "Anscombe transform",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "ऐन्सकॉम्ब द्वारा दिया गया गणितीय रूपांतरण।",
+    "en": "A mathematical transformation named after Anscombe."
+   },
+   "field_meaning_en": "Anscombe transform turns Poisson noise into Gaussian noise.",
+   "effect": {
+    "hi": "पॉइसन नॉइज़ का वैरिएंस स्थिर हो जाता है जिससे गॉसियन डिनाइज़िंग फ़िल्टर इस्तेमाल किए जा सकते हैं।",
+    "en": "Variance of Poisson noise becomes constant, allowing the use of Gaussian denoising filters."
+   },
+   "effect_flow": [
+    {
+     "hi": "कम रोशनी वाली फोटो में पॉइसन नॉइज़ पहचाना जाता है।",
+     "en": "Poisson noise is identified in low-light photos."
+    },
+    {
+     "hi": "डेटा पर ऐन्सकॉम्ब ट्रांसफॉर्म लागू किया जाता है।",
+     "en": "Anscombe transform is applied to the data."
+    },
+    {
+     "hi": "शोर का प्रसार स्थिर गॉसियन रूप में बदल जाता है।",
+     "en": "Noise variance changes into a constant Gaussian form."
+    }
+   ],
+   "usage": {
+    "hi": "कम रोशनी में खींची गई तस्वीरों और एक्स-रे इमेज प्रोसेसिंग में इस्तेमाल होता है।",
+    "en": "Used in low-light photography and X-ray image processing."
+   },
+   "example": {
+    "hi": "एल्गोरिदम ने रात की फोटो को साफ़ करने के लिए ऐन्सकॉम्ब ट्रांसफॉर्म लागू किया।",
+    "en": "The algorithm applied Anscombe transform to clean up the night photo."
+   },
+   "caution": {
+    "hi": "फ़िल्टरिंग के बाद इनवर्स ऐन्सकॉम्ब ट्रांसफॉर्म लगाना ज़रूरी होता है ताकि मान वापस सही हो सकें।",
+    "en": "It is necessary to apply inverse Anscombe transform after filtering so values return to normal."
+   },
+   "related": [
+    "Poisson noise",
+    "Variance stabilizing transform",
+    "Gaussian noise",
+    "Wavelet transform"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-tnxbfn72",
+   "term": "Apodization",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "पैरों या किनारों को हटाने या स्मूथ करने की प्रक्रिया।",
+    "en": "The process of removing or smoothing feet or edges."
+   },
+   "field_meaning_en": "Reducing spectral leakage by smoothing the edges of a signal.",
+   "effect": {
+    "hi": "फूरियर ट्रांसफॉर्म में रिंगिंग आर्टिफैक्ट्स और साइड लोब्स कम हो जाते हैं।",
+    "en": "Ringing artifacts and side lobes are reduced in Fourier transform."
+   },
+   "effect_flow": [
+    {
+     "hi": "इमेज सिग्नल के किनारों पर विंडो फ़ंक्शन लगाया जाता है।",
+     "en": "A window function is applied to the edges of the image signal."
+    },
+    {
+     "hi": "किनारों के तीखे बदलाव धीरे-धीरे स्मूथ हो जाते हैं।",
+     "en": "Sharp transitions at the edges gradually smooth out."
+    },
+    {
+     "hi": "फ्रीक्वेंसी डोमेन में स्पेक्ट्रल लीकेज कम होता है।",
+     "en": "Spectral leakage decreases in the frequency domain."
+    }
+   ],
+   "usage": {
+    "hi": "ऑप्टिकल इमेजिंग और फ्रीक्वेंसी-आधारित इमेज डिनाइज़िंग में उपयोग किया जाता है।",
+    "en": "Used in optical imaging and frequency-based image denoising."
+   },
+   "example": {
+    "hi": "तकनीशियन ने स्पेक्ट्रम को साफ़ रखने के लिए सिग्नल पर एपोडाइजेशन का उपयोग किया।",
+    "en": "The technician used apodization on the signal to keep the spectrum clean."
+   },
+   "caution": {
+    "hi": "अधिक एपोडाइजेशन लागू करने से इमेज के मुख्य किनारों का रिज़ॉल्यूशन कम हो सकता है।",
+    "en": "Applying excessive apodization can reduce the resolution of main edges in the image."
+   },
+   "related": [
+    "Window function",
+    "Fourier transform",
+    "Spectral leakage",
+    "Ringing artifact"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-bqcrcacp",
+   "term": "Attention mechanism",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "महत्वपूर्ण हिस्सों पर ध्यान देने वाली कार्यप्रणाली।",
+    "en": "A working method of focusing attention on important parts."
+   },
+   "field_meaning_en": "Focusing the model on important data.",
+   "effect": {
+    "hi": "न्यूरल नेटवर्क महत्वपूर्ण पिक्सल और संरचनाओं को पहचान कर बेहतर डिनाइज़िंग करता है।",
+    "en": "The neural network achieves better denoising by identifying important pixels and structures."
+   },
+   "effect_flow": [
+    {
+     "hi": "मॉडल इमेज के अलग-अलग हिस्सों के वज़न की गणना करता है।",
+     "en": "The model calculates weights for different parts of the image."
+    },
+    {
+     "hi": "महत्वपूर्ण फ़ीचर्स को अधिक वज़न दिया जाता है।",
+     "en": "Important features are assigned higher weight."
+    },
+    {
+     "hi": "नॉइज़ हटते समय महत्वपूर्ण टेक्स्टचर सुरक्षित रहते हैं।",
+     "en": "Important textures are preserved while noise is removed."
+    }
+   ],
+   "usage": {
+    "hi": "डीप लर्निंग आधारित एडवांस डिनाइज़िंग मॉडल और इमेज रेस्टोरेशन में उपयोग होता है।",
+    "en": "Used in deep learning-based advanced denoising models and image restoration."
+   },
+   "example": {
+    "hi": "इस नए ऐप का एटेंशन मैकेनिज़्म धुंधले चेहरे को साफ़ करते समय विवरण बचाए रखता है।",
+    "en": "This new app's attention mechanism preserves details while cleaning up a blurry face."
+   },
+   "caution": {
+    "hi": "यह मैकेनिज़्म कम्प्यूटेशनल प्रोसेसिंग का समय और मेमोरी का उपयोग बढ़ा देता है।",
+    "en": "This mechanism increases computational processing time and memory usage."
+   },
+   "related": [
+    "Deep learning",
+    "Convolutional neural network",
+    "Transformer model",
+    "Image restoration"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-jikv3uec",
+   "term": "Autocorrelation",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "खुद के साथ ही सह-संबंध या समानता।",
+    "en": "Self-correlation or similarity with oneself."
+   },
+   "field_meaning_en": "Measures the similarity between a signal and its delayed copy.",
+   "effect": {
+    "hi": "इमेज में दोहराए जाने वाले पैटर्न और नॉइज़ की आवधिकता की पहचान होती है।",
+    "en": "Repeated patterns and noise periodicity in the image are identified."
+   },
+   "effect_flow": [
+    {
+     "hi": "इमेज सिग्नल को अपने ही एक विस्थापित संस्करण से तुलना की जाती है।",
+     "en": "The image signal is compared with a shifted version of itself."
+    },
+    {
+     "hi": "विभिन्न विस्थापन स्तरों पर समानता का मान ज्ञात किया जाता है।",
+     "en": "Similarity values are computed at various shift levels."
+    },
+    {
+     "hi": "पैटर्न या आवधिक नॉइज़ के शिखर स्पष्ट हो जाते हैं।",
+     "en": "Peaks of patterns or periodic noise become distinct."
+    }
+   ],
+   "usage": {
+    "hi": "पीरियॉडिक नॉइज़ की पहचान करने और पैटर्न-आधारित डिनाइज़िंग में उपयोग किया जाता है।",
+    "en": "Used to detect periodic noise and in pattern-based denoising."
+   },
+   "example": {
+    "hi": "इंजीनियर ने फोटो में सेंसर पैटर्न नॉइज़ ढूँढने के लिए ऑटोकोरिलेशन का विश्लेषण किया।",
+    "en": "The engineer analyzed autocorrelation to find sensor pattern noise in the photo."
+   },
+   "caution": {
+    "hi": "यादृच्छिक नॉन-पीरियॉडिक नॉइज़ को ऑटोकोरिलेशन द्वारा आसानी से नहीं पहचाना जा सकता।",
+    "en": "Random non-periodic noise cannot be easily detected using autocorrelation."
+   },
+   "related": [
+    "Cross-correlation",
+    "Periodic noise",
+    "Pattern recognition",
+    "Signal-to-noise ratio"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
