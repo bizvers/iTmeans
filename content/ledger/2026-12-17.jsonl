@@ -871,3 +871,50 @@
 {"t":"2026-12-17T06:50:13.149Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Information leakage"}
 {"t":"2026-12-17T06:50:13.149Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Insecure direct object reference"}
 {"t":"2026-12-17T07:50:32.264Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-17T08:00:56.239Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T08:02:00.918Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:02:08.919Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:02:16.919Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:02:17.813Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":0}
+{"t":"2026-12-17T08:02:17.814Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":1}
+{"t":"2026-12-17T08:02:17.814Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":1}
+{"t":"2026-12-17T08:02:17.814Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arbitration process","reason":"back-translation mismatch (score 10)"}
+{"t":"2026-12-17T08:02:18.467Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Arbitrator"}
+{"t":"2026-12-17T08:02:18.467Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Convention on the Execution of Foreign Arbitral Awards","reason":"belongs_to_subtopic is false: the convention is not part of the Arbitration and Conciliation Act, 1996"}
+{"t":"2026-12-17T08:02:19.048Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Costs follow the event"}
+{"t":"2026-12-17T08:02:20.319Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T08:06:20.320Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-17T08:06:20.320Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T08:07:56.178Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:08:03.125Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":1,"refused":3}
+{"t":"2026-12-17T08:08:03.125Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":0,"refused":1}
+{"t":"2026-12-17T08:08:03.125Z","kind":"expand","domain":"law","subtopic":"banking-regulation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Banking Codes and Standards Board of India","reason":"Term not part of Banking Regulation Act, 1949 (BCSBI was a voluntary industry body set up in 2006, dissolved in 2018)."}
+{"t":"2026-12-17T08:08:03.125Z","kind":"expand","domain":"law","subtopic":"banking-regulation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Board for Financial Supervision","reason":"Term not part of Banking Regulation Act, 1949 (BFS was constituted in 1994 under the Reserve Bank of India Act)."}
+{"t":"2026-12-17T08:08:03.125Z","kind":"expand","domain":"law","subtopic":"banking-regulation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Capital adequacy ratio","reason":"copied 8+ words from source: \"is the ratio of a bank s capital\""}
+{"t":"2026-12-17T08:08:03.125Z","kind":"expand","domain":"law","subtopic":"banking-regulation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Capital conservation buffer","reason":"The term is not part of the Banking Regulation Act, 1949"}
+{"t":"2026-12-17T08:08:03.125Z","kind":"expand","domain":"law","subtopic":"banking-regulation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Cash credit","reason":"Literal meaning is merely a Hindi translation ('नकद क्रेडिट सुविधा') and does not explain the meaning of the words 'cash' and 'credit'."}
+{"t":"2026-12-17T08:08:04.396Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T08:09:13.521Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:09:20.362Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T08:09:55.542Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:10:15.936Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T08:10:15.936Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-17T08:10:46.209Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-17T08:10:57.623Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-17T08:10:57.623Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-17T08:11:56.580Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-17T08:11:56.580Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":2,"refused":0}
+{"t":"2026-12-17T08:11:56.580Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.6-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-17T08:11:56.580Z","kind":"expand","domain":"law","subtopic":"guardians-and-wards-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Assent (law)","reason":"Topic mismatch: 'Assent' is a general constitutional/contract law term, not a specific concept defined in or unique to the Guardians and Wards Act, 1890."}
+{"t":"2026-12-17T08:11:57.228Z","kind":"expand","domain":"law","subtopic":"guardians-and-wards-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Breach of fiduciary duty"}
+{"t":"2026-12-17T08:11:57.228Z","kind":"expand","domain":"law","subtopic":"guardians-and-wards-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Cestui que trust","reason":"Topic mismatch: 'Cestui que trust' is an archaic Trust law term (Indian Trusts Act, 1882), not used in the Guardians and Wards Act, 1890 which uses 'ward' or 'minor'."}
+{"t":"2026-12-17T08:11:57.817Z","kind":"expand","domain":"law","subtopic":"guardians-and-wards-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Conflict of interest"}
+{"t":"2026-12-17T08:11:57.817Z","kind":"expand","domain":"law","subtopic":"guardians-and-wards-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Conservator (law)","reason":"Jurisdiction mismatch: 'Conservator' is a US legal term (conservatorship); the Guardians and Wards Act, 1890 (India) uses 'Guardian of property'."}
+{"t":"2026-12-17T08:11:59.083Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-17T08:13:23.695Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:13:43.877Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T08:13:43.877Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T08:15:04.170Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T08:15:24.315Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T08:15:24.315Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-17T08:15:50.307Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
