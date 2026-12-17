@@ -1,0 +1,101 @@
+{"t":"2026-12-17T00:50:34.278Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-17T00:50:36.675Z","kind":"article","outcome":"error","domain":"ai","subtopic":"reinforcement-learning","reason":"Unexpected end of JSON input"}
+{"t":"2026-12-17T00:50:36.675Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-17T00:50:37.725Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-17T00:51:36.500Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T00:51:37.336Z","kind":"article","outcome":"published","domain":"ai","subtopic":"generative-ai","id":"a-02daa9e0"}
+{"t":"2026-12-17T00:51:39.299Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-17T01:00:43.696Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T01:02:43.284Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T01:03:19.854Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-17T01:03:20.055Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-17T01:03:20.055Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-17T01:03:48.503Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T01:03:59.577Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":5,"refused":0}
+{"t":"2026-12-17T01:03:59.577Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":5,"refused":0}
+{"t":"2026-12-17T01:03:59.577Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":5,"refused":0}
+{"t":"2026-12-17T01:04:00.402Z","kind":"expand","domain":"ai","subtopic":"robotics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Accelerometer"}
+{"t":"2026-12-17T01:04:01.151Z","kind":"expand","domain":"ai","subtopic":"robotics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Actuator"}
+{"t":"2026-12-17T01:04:01.903Z","kind":"expand","domain":"ai","subtopic":"robotics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adaptive control"}
+{"t":"2026-12-17T01:04:02.630Z","kind":"expand","domain":"ai","subtopic":"robotics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Aerial drone"}
+{"t":"2026-12-17T01:04:03.377Z","kind":"expand","domain":"ai","subtopic":"robotics","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Affordance"}
+{"t":"2026-12-17T01:04:04.676Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T01:05:25.204Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T01:05:29.520Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-17T01:06:50.986Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T01:06:52.065Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":3,"refused":0}
+{"t":"2026-12-17T01:06:52.065Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"check","passed":3,"refused":0}
+{"t":"2026-12-17T01:06:52.065Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":3,"refused":0}
+{"t":"2026-12-17T01:06:52.900Z","kind":"expand","domain":"law","subtopic":"judiciary-and-writs","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Abstention doctrine"}
+{"t":"2026-12-17T01:06:53.648Z","kind":"expand","domain":"law","subtopic":"judiciary-and-writs","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Abuse of discretion"}
+{"t":"2026-12-17T01:06:54.385Z","kind":"expand","domain":"law","subtopic":"judiciary-and-writs","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adequate and independent state ground"}
+{"t":"2026-12-17T01:06:54.385Z","kind":"expand","domain":"law","subtopic":"judiciary-and-writs","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Advisory opinion","reason":"copied 8+ words from source: \"sought an advisory opinion from the supreme court\""}
+{"t":"2026-12-17T01:06:54.385Z","kind":"expand","domain":"law","subtopic":"judiciary-and-writs","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"All Writs Act","reason":"copied 8+ words from source: \"the all writs act is a united states\""}
+{"t":"2026-12-17T01:06:55.688Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T01:07:20.695Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T01:07:53.432Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-17T01:07:53.432Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Account Aggregator","reason":"Term not part of Reserve Bank of India Act, 1934; it is a modern RBI regulatory framework (2016)"}
+{"t":"2026-12-17T01:07:53.432Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Balance of payments","reason":"Term not part of Reserve Bank of India Act, 1934; it is a macroeconomic concept"}
+{"t":"2026-12-17T01:07:53.432Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Banking Ombudsman Scheme","reason":"Term not part of Reserve Bank of India Act, 1934; scheme introduced under Banking Regulation Act, 1949"}
+{"t":"2026-12-17T01:07:53.432Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Basel III","reason":"Term not part of Reserve Bank of India Act, 1934; it is an international regulatory framework adopted by RBI"}
+{"t":"2026-12-17T01:07:53.432Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bharat Bill Payment System","reason":"Term not part of Reserve Bank of India Act, 1934; launched by NPCI under RBI guidance in 2016"}
+{"t":"2026-12-17T01:07:54.182Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T01:09:03.661Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T01:09:13.799Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-17T01:09:34.036Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-17T01:09:34.036Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T01:09:35.130Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T01:09:35.715Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":3,"refused":0}
+{"t":"2026-12-17T01:09:35.715Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"check","passed":3,"refused":0}
+{"t":"2026-12-17T01:09:35.715Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":3,"refused":0}
+{"t":"2026-12-17T01:09:36.546Z","kind":"expand","domain":"law","subtopic":"sarfaesi-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Asset-backed security"}
+{"t":"2026-12-17T01:09:37.307Z","kind":"expand","domain":"law","subtopic":"sarfaesi-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Attornment"}
+{"t":"2026-12-17T01:09:38.050Z","kind":"expand","domain":"law","subtopic":"sarfaesi-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Bad bank"}
+{"t":"2026-12-17T01:09:39.060Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T01:10:54.730Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T01:10:59.130Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-17T01:11:19.344Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 429"}
+{"t":"2026-12-17T01:11:19.344Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T01:11:31.244Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T01:11:42.016Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":0}
+{"t":"2026-12-17T01:11:42.016Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":1}
+{"t":"2026-12-17T01:11:42.016Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":2,"refused":1}
+{"t":"2026-12-17T01:11:42.841Z","kind":"expand","domain":"law","subtopic":"sources-of-law","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Acquis communautaire"}
+{"t":"2026-12-17T01:11:42.841Z","kind":"expand","domain":"law","subtopic":"sources-of-law","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Authentic interpretation","reason":"The term is a legislative clarification, not a primary source of law."}
+{"t":"2026-12-17T01:11:42.841Z","kind":"expand","domain":"law","subtopic":"sources-of-law","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Basic law","reason":"back-translation mismatch (score 80)"}
+{"t":"2026-12-17T01:11:43.586Z","kind":"expand","domain":"law","subtopic":"sources-of-law","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Charter"}
+{"t":"2026-12-17T01:11:44.891Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T01:13:11.618Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T01:13:16.089Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T01:13:20.130Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-17T01:13:20.552Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-17T01:13:20.552Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T01:13:27.454Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T01:13:27.881Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-17T01:13:27.881Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":3}
+{"t":"2026-12-17T01:13:27.881Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":1,"refused":0}
+{"t":"2026-12-17T01:13:27.881Z","kind":"expand","domain":"law","subtopic":"state-land-revenue-laws","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Agrarian reform","reason":"term_hi is null, so Hindi and English versions are not present for the term field."}
+{"t":"2026-12-17T01:13:27.881Z","kind":"expand","domain":"law","subtopic":"state-land-revenue-laws","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alluvion","reason":"term_hi is null, causing a mismatch between Hindi and English versions for the term field."}
+{"t":"2026-12-17T01:13:28.710Z","kind":"expand","domain":"law","subtopic":"state-land-revenue-laws","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Bhoodan"}
+{"t":"2026-12-17T01:13:28.710Z","kind":"expand","domain":"law","subtopic":"state-land-revenue-laws","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Board of Revenue","reason":"literal_meaning Hindi version is null, causing hi_en_same mismatch."}
+{"t":"2026-12-17T01:13:28.710Z","kind":"expand","domain":"law","subtopic":"state-land-revenue-laws","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Cadastral survey","reason":"term_hi is null, so Hindi and English versions are not aligned for the term field."}
+{"t":"2026-12-17T01:13:29.755Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T01:15:10.973Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T01:15:31.348Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-17T01:15:31.348Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T01:15:47.784Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T01:17:33.826Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T01:17:54.108Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-17T01:17:54.108Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T01:18:14.500Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-17T01:18:14.500Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T01:18:34.697Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-17T01:18:54.109Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T01:19:14.423Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-17T01:19:14.500Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T01:19:34.771Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-17T01:19:34.772Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Fileless trojan"}
+{"t":"2026-12-17T01:19:34.772Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Fingerprinting"}
+{"t":"2026-12-17T01:19:34.772Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Firewall"}
+{"t":"2026-12-17T01:19:34.772Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Form-based authentication"}
+{"t":"2026-12-17T01:19:34.772Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Forward secrecy"}
