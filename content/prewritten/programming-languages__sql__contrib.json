@@ -1,0 +1,245 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-ztuzmaj5",
+   "term": "Access",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "प्रवेश या पहुँच",
+    "en": "entry or permission to enter"
+   },
+   "field_meaning_en": "Microsoft's database software.",
+   "effect": {
+    "hi": "छोटे और मध्यम आकार के डेटाबेस को आसानी से बनाया और प्रबंधित किया जा सकता है।",
+    "en": "Small and medium-sized databases can be easily created and managed."
+   },
+   "effect_flow": [
+    {
+     "hi": "उपयोगकर्ता ग्राफिकल इंटरफेस में टेबल और फॉर्म बनाते हैं।",
+     "en": "Users create tables and forms in the graphical interface."
+    },
+    {
+     "hi": "डेटाबेस इंजन फाइलों के रूप में डेटा स्टोर करता है।",
+     "en": "The database engine stores data as files."
+    },
+    {
+     "hi": "क्वेरी के माध्यम से रिपोर्ट और फॉर्म प्रदर्शित होते हैं।",
+     "en": "Reports and forms are displayed through queries."
+    }
+   ],
+   "usage": {
+    "hi": "यह छोटे व्यवसायों में डेस्कटॉप डेटाबेस एप्लिकेशन बनाने के लिए उपयोग होता है।",
+    "en": "It is used in small businesses to build desktop database applications."
+   },
+   "example": {
+    "hi": "एक स्थानीय दुकान अपने ग्राहकों की जानकारी रखने के लिए Access का उपयोग करती है।",
+    "en": "A local shop uses Access to store customer information."
+   },
+   "caution": {
+    "hi": "इसे बहुत बड़े डेटाबेस या अत्यधिक ट्रैफ़िक वाले वेब एप्लिकेशन के लिए उपयोग न करें।",
+    "en": "Do not use it for very large databases or high-traffic web applications."
+   },
+   "related": [
+    "SQL",
+    "Relational Database",
+    "Table",
+    "Query"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-a4h5zvdj",
+   "term": "Active Record",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "सक्रिय रिकॉर्ड या विवरण",
+    "en": "active account or record"
+   },
+   "field_meaning_en": "A pattern to map database rows to objects.",
+   "effect": {
+    "hi": "डेवलपर्स SQL लिखे बिना ऑब्जेक्ट-ओरिएंटेड कोड द्वारा डेटाबेस ऑपरेशन्स कर सकते हैं।",
+    "en": "Developers can perform database operations using object-oriented code without writing SQL."
+   },
+   "effect_flow": [
+    {
+     "hi": "एप्लिकेशन में एक नया ऑब्जेक्ट बनाया जाता है।",
+     "en": "A new object is created in the application."
+    },
+    {
+     "hi": "ऑब्जेक्ट का save मेथड कॉल किया जाता है।",
+     "en": "The save method of the object is called."
+    },
+    {
+     "hi": "Active Record पैटर्न उसे स्वचालित SQL क्वेरी में बदल कर डेटाबेस में सेव करता है।",
+     "en": "The Active Record pattern translates it into an automatic SQL query and saves it in the database."
+    }
+   ],
+   "usage": {
+    "hi": "यह वेब फ्रेमवर्क में डेटाबेस टेबल को प्रोग्रामिंग ऑब्जेक्ट्स से जोड़ने के लिए उपयोग किया जाता है।",
+    "en": "It is used in web frameworks to map database tables to programming objects."
+   },
+   "example": {
+    "hi": "एक डेवलपर डेटाबेस में नया यूज़र जोड़ने के लिए कोड में ऑब्जेक्ट सेव करता है।",
+    "en": "A developer saves an object in code to add a new user to the database."
+   },
+   "caution": {
+    "hi": "जटिल डेटा विश्लेषणात्मक क्वेरीज़ के लिए Active Record धीमा हो सकता है।",
+    "en": "Active Record can be slow for complex analytical queries."
+   },
+   "related": [
+    "ORM",
+    "Table",
+    "Query",
+    "Relational Database"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-sgyywv6n",
+   "term": "Amazon Redshift",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "अमेज़न का लाल रंग का बदलाव",
+    "en": "Amazon's red-colored shift"
+   },
+   "field_meaning_en": "A data warehouse service on the cloud.",
+   "effect": {
+    "hi": "अत्यधिक बड़े पैमाने के डेटा पर बहुत तेजी से विश्लेषणात्मक क्वेरीज़ चलाई जा सकती हैं।",
+    "en": "Analytical queries can be run very quickly on large-scale data."
+   },
+   "effect_flow": [
+    {
+     "hi": "विभिन्न स्रोतों से डेटा Redshift क्लस्टर में अपलोड होता है।",
+     "en": "Data from various sources is loaded into the Redshift cluster."
+    },
+    {
+     "hi": "डेटा को कॉलमनर प्रारूप में स्टोर और प्रोसेस किया जाता है।",
+     "en": "Data is stored and processed in columnar format."
+    },
+    {
+     "hi": "उपयोगकर्ता जटिल बिजनेस इंटेलिजेंस रिपोर्ट तुरंत प्राप्त करते हैं।",
+     "en": "Users receive complex business intelligence reports instantly."
+    }
+   ],
+   "usage": {
+    "hi": "यह बड़ी कंपनियों में बिजनेस एनालिसिस और डेटा वेयरहाउसिंग के लिए उपयोग होता है।",
+    "en": "It is used in large enterprise applications for business analytics and data warehousing."
+   },
+   "example": {
+    "hi": "एक ई-कॉमर्स कंपनी अपनी बिक्री का विश्लेषण Amazon Redshift पर करती है।",
+    "en": "An e-commerce company analyzes its sales on Amazon Redshift."
+   },
+   "caution": {
+    "hi": "इसे वास्तविक समय के छोटे ट्रांजेक्शन के लिए उपयोग न करें।",
+    "en": "Do not use it for real-time small transactions."
+   },
+   "related": [
+    "Data Warehouse",
+    "OLAP",
+    "SQL",
+    "Cloud Database"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-dhj3ffyn",
+   "term": "Analytical processing",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "विश्लेषणात्मक प्रक्रिया",
+    "en": "process of analyzing"
+   },
+   "field_meaning_en": "Performing complex analysis on large data.",
+   "effect": {
+    "hi": "डेटा में छिपे पैटर्न और ट्रेंड्स की पहचान करके व्यापारिक निर्णय लेना आसान हो जाता है।",
+    "en": "It becomes easier to make business decisions by identifying hidden patterns and trends in data."
+   },
+   "effect_flow": [
+    {
+     "hi": "विभिन्न प्रणालियों से ऐतिहासिक डेटा एकत्र किया जाता है।",
+     "en": "Historical data is collected from various systems."
+    },
+    {
+     "hi": "डेटा को समेकित और व्यवस्थित किया जाता है।",
+     "en": "Data is aggregated and organized."
+    },
+    {
+     "hi": "जटिल विश्लेषणात्मक क्वेरी चलाकर परिणाम प्राप्त किए जाते हैं।",
+     "en": "Results are obtained by running complex analytical queries."
+    }
+   ],
+   "usage": {
+    "hi": "यह डेटा साइंस और बिजनेस इंटेलिजेंस में रिपोर्ट बनाने के लिए उपयोग होता है।",
+    "en": "It is used in data science and business intelligence to generate reports."
+   },
+   "example": {
+    "hi": "एक बैंक ग्राहकों के खर्च करने के पैटर्न का विश्लेषण करके नई सेवाएं तैयार करता है।",
+    "en": "A bank designs new services by analyzing customer spending patterns."
+   },
+   "caution": {
+    "hi": "एनालिटिकल प्रोसेसिंग क्वेरीज़ सिस्टम के मेमोरी और सीपीयू पर भारी बोझ डाल सकती हैं।",
+    "en": "Analytical processing queries can put a heavy load on system memory and CPU."
+   },
+   "related": [
+    "OLAP",
+    "Data Warehouse",
+    "Business Intelligence",
+    "Query"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-tyvcit5z",
+   "term": "ANSI SQL",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "अमेरिकन नेशनल स्टैंडर्ड्स इंस्टीट्यूट की स्ट्रक्चर्ड क्वेरी लैंग्वेज",
+    "en": "American National Standards Institute's Structured Query Language"
+   },
+   "field_meaning_en": "The standardized version of SQL, an international standard.",
+   "effect": {
+    "hi": "विभिन्न डेटाबेस सिस्टम के बीच SQL कोड की पोर्टेबिलिटी और संगतता बढ़ती है।",
+    "en": "Portability and compatibility of SQL code across different database systems increases."
+   },
+   "effect_flow": [
+    {
+     "hi": "मानक समिति सार्वभौमिक SQL नियमों का निर्धारण करती है।",
+     "en": "The standards committee defines universal SQL rules."
+    },
+    {
+     "hi": "डेटाबेस निर्माता अपने सॉफ्टवेयर में इन नियमों को लागू करते हैं।",
+     "en": "Database vendors implement these rules in their software."
+    },
+    {
+     "hi": "डेवलपर्स मानक नियमों का पालन करके क्वेरीज़ लिखते हैं।",
+     "en": "Developers write queries following standard rules."
+    }
+   ],
+   "usage": {
+    "hi": "यह सभी प्रमुख डेटाबेस सिस्टम में आधार मानक के रूप में उपयोग होता है।",
+    "en": "It is used as the base standard across all major database systems."
+   },
+   "example": {
+    "hi": "डेवलपर ने ANSI SQL मानक का पालन करते हुए एक डेटाबेस क्वेरी लिखी।",
+    "en": "The developer wrote a database query following the ANSI SQL standard."
+   },
+   "caution": {
+    "hi": "विभिन्न डेटाबेस इंजनों में कुछ फ़ंक्शन मानक नियमों से अलग हो सकते हैं।",
+    "en": "Some functions in different database engines may differ from standard rules."
+   },
+   "related": [
+    "SQL",
+    "Relational Database",
+    "MySQL",
+    "PostgreSQL"
+   ],
+   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
