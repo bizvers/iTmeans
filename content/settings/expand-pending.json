@@ -864,5 +864,115 @@
       "company": "OpenAI"
     },
     "at": "2026-12-17T03:34:07.931Z"
+  },
+  "w-rb7fv8iw": {
+    "e": {
+      "term": "Host",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सर्वर या कंप्यूटर",
+        "en": "server or computer"
+      },
+      "field_meaning_en": "A computer or server connected in a network.",
+      "effect": {
+        "hi": "क्लाइंट्स को सेवाएँ या संसाधन उपलब्ध कराता है।",
+        "en": "Provides services or resources to clients."
+      },
+      "effect_flow": [
+        {
+          "hi": "क्लाइंट अनुरोध भेजता है।",
+          "en": "Client sends a request."
+        },
+        {
+          "hi": "होस्ट अनुरोध प्राप्त करता है।",
+          "en": "Host receives the request."
+        },
+        {
+          "hi": "होस्ट प्रतिक्रिया भेजता है।",
+          "en": "Host sends a response."
+        }
+      ],
+      "usage": {
+        "hi": "नेटवर्क कॉन्फ़िगरेशन में उस मशीन को निर्दिष्ट करने के लिए उपयोग किया जाता है जो सेवाएँ प्रदान करती है।",
+        "en": "Used in network configurations to designate a machine that provides services."
+      },
+      "example": {
+        "hi": "वेब सर्वर कंपनी की वेबसाइट के लिए होस्ट के रूप में कार्य करता है।",
+        "en": "The web server acts as a host for the company's website."
+      },
+      "caution": {
+        "hi": "होस्ट को गलत कॉन्फ़िगर करने से संवेदनशील डेटा उजागर हो सकता है।",
+        "en": "Misconfiguring a host can expose sensitive data."
+      },
+      "related": [
+        "Server",
+        "Client",
+        "Network",
+        "DNS",
+        "IP Address"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-17T04:01:18.781Z"
+  },
+  "w-zpdjpzt3": {
+    "e": {
+      "term": "Impersonation",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अन्य की पहचान चुराना",
+        "en": "stealing another's identity"
+      },
+      "field_meaning_en": "Stealing another person's identity.",
+      "effect": {
+        "hi": "यह हमलावर को किसी अन्य उपयोगकर्ता के रूप में कार्य करने और अनधिकृत पहुँच प्राप्त करने की अनुमति देता है।",
+        "en": "It allows an attacker to act as another user and gain unauthorized access."
+      },
+      "effect_flow": [
+        {
+          "hi": "हमलावर क्रेडेंशियल प्राप्त करता है।",
+          "en": "Attacker obtains credentials."
+        },
+        {
+          "hi": "हमलावर उनका उपयोग करके लॉगिन करता है।",
+          "en": "Attacker uses them to log in."
+        },
+        {
+          "hi": "हमलावर शिकार के रूप में कार्य करता है।",
+          "en": "Attacker performs actions as the victim."
+        }
+      ],
+      "usage": {
+        "hi": "सुरक्षा संदर्भों में उपयोग किया जाता है जहाँ पहचान को धोखा दिया जाता है।",
+        "en": "Used in security contexts to describe attacks where identity is forged."
+      },
+      "example": {
+        "hi": "हमलावर ने प्रशासक की पहचान चुरा कर पासवर्ड रीसेट किए।",
+        "en": "The attacker impersonated the admin to reset passwords."
+      },
+      "caution": {
+        "hi": "उपयोगकर्ता पहचान की पुष्टि न करने से इम्पर्सनेशन हमले हो सकते हैं।",
+        "en": "Failing to verify user identity can lead to impersonation attacks."
+      },
+      "related": [
+        "Phishing",
+        "Spoofing",
+        "Credential Theft",
+        "Social Engineering",
+        "Authentication"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-17T04:01:18.781Z"
   }
 }

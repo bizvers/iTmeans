@@ -444,6 +444,102 @@
     "MOV"
    ],
    "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-68ga6cat",
+   "term": "Fragment shader",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "टुकड़ा शेडर",
+    "en": "fragment shade-creator"
+   },
+   "field_meaning_en": "GPU program for pixel rendering.",
+   "effect": {
+    "hi": "यह स्क्रीन के प्रत्येक पिक्सल के अंतिम रंग और छाया को तय करता है।",
+    "en": "It determines the final color and shade of each pixel on the screen."
+   },
+   "effect_flow": [
+    {
+     "hi": "मॉडल से पिक्सल डाटा प्राप्त होता है।",
+     "en": "Pixel data is received from the model."
+    },
+    {
+     "hi": "शेडर कोड रंग और लाइटिंग की गणना करता है।",
+     "en": "Shader code calculates color and lighting."
+    },
+    {
+     "hi": "अंतिम पिक्सल रंग स्क्रीन पर प्रदर्शित होता है।",
+     "en": "The final pixel color is displayed on the screen."
+    }
+   ],
+   "usage": {
+    "hi": "यह वीडियो गेम और 3D रेंडरिंग में विजुअल इफेक्ट्स बनाने में उपयोग होता है।",
+    "en": "It is used to create visual effects in video games and 3D rendering."
+   },
+   "example": {
+    "hi": "एडिटिंग सॉफ्टवेयर में धुंधला प्रभाव जोड़ने के लिए एक Fragment shader का उपयोग किया गया।",
+    "en": "A Fragment shader was used to add a blur effect in the editing software."
+   },
+   "caution": {
+    "hi": "जटिल कोड लिखने से रेंडरिंग की गति धीमी हो सकती है।",
+    "en": "Writing complex code can slow down rendering speed."
+   },
+   "related": [
+    "Vertex shader",
+    "Ray tracing",
+    "GPU",
+    "Rasterization"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-9awhin2c",
+   "term": "Full HD",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "पूर्ण उच्च परिभाषा",
+    "en": "full high definition"
+   },
+   "field_meaning_en": "1920x1080 pixel video standard.",
+   "effect": {
+    "hi": "यह मानक गुणवत्ता की तुलना में अधिक स्पष्ट और तेज वीडियो दिखाता है।",
+    "en": "It displays clearer and sharper video compared to standard quality."
+   },
+   "effect_flow": [
+    {
+     "hi": "कैमरा उच्च गुणवत्ता का वीडियो रिकॉर्ड करता है।",
+     "en": "The camera records high quality video."
+    },
+    {
+     "hi": "एडिटर टाइमलाइन में कट और इफ़ेक्ट लागू करता है।",
+     "en": "The editor applies cuts and effects in the timeline."
+    },
+    {
+     "hi": "अंतिम वीडियो स्पष्ट विजुअल के साथ एक्सपोर्ट होता है।",
+     "en": "The final video exports with clear visuals."
+    }
+   ],
+   "usage": {
+    "hi": "यह यूट्यूब वीडियो और टेलीविजन प्रसारण में व्यापक रूप से उपयोग होता है।",
+    "en": "It is widely used in YouTube videos and television broadcasting."
+   },
+   "example": {
+    "hi": "उन्होंने अपने व्लॉग को Full HD फॉर्मेट में एक्सपोर्ट किया।",
+    "en": "They exported their vlog in Full HD format."
+   },
+   "caution": {
+    "hi": "कम रिज़ॉल्यूशन वाले वीडियो को Full HD में स्केल करने पर इमेज क्वालिटी खराब हो सकती है।",
+    "en": "Scaling lower resolution video to Full HD can degrade image quality."
+   },
+   "related": [
+    "Resolution",
+    "Aspect ratio",
+    "Frame rate",
+    "4K"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
   }
  ]
 }
