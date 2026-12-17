@@ -1,0 +1,260 @@
+{
+  "keepFailed": false,
+  "entries": [
+    {
+      "id": "w-4tkvbtsg",
+      "term": "Additive blending",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "योगत्मक मिश्रण",
+        "en": "combining by adding together"
+      },
+      "field_meaning_en": "Increases brightness by adding color values.",
+      "effect": {
+        "hi": "इमेज के ओवरलैप होने वाले क्षेत्र अधिक चमकीले दिखाई देते हैं।",
+        "en": "Overlapping areas of the image appear brighter."
+      },
+      "effect_flow": [
+        {
+          "hi": "दो या अधिक लेयर्स के पिक्सेल मान चुने जाते हैं।",
+          "en": "Pixel values of two or more layers are selected."
+        },
+        {
+          "hi": "ब्लेंड मोड इन पिक्सेल मानों को आपस में जोड़ता है।",
+          "en": "The blend mode adds these pixel values together."
+        },
+        {
+          "hi": "परिणामी स्थान पर अधिक चमक उत्पन्न होती है।",
+          "en": "Increased brightness is produced at the resulting spot."
+        }
+      ],
+      "usage": {
+        "hi": "प्रकाश प्रभाव और चमक वाले तत्वों को फोटो में जोड़ने के लिए उपयोग किया जाता है।",
+        "en": "Used for adding light effects and glowing elements to photos."
+      },
+      "example": {
+        "hi": "डिजाइनर ने टॉर्च की रोशनी को फोटो में जोड़ने के लिए Additive blending का उपयोग किया।",
+        "en": "The designer used Additive blending to add torch light to the photo."
+      },
+      "caution": {
+        "hi": "बहुत अधिक प्रयोग करने से इमेज के क्षेत्र ओवरएक्सपोज्ड या सफेद हो सकते हैं।",
+        "en": "Overusing it can cause areas of the image to become overexposed or white."
+      },
+      "related": [
+        "Blend mode",
+        "Color dodge",
+        "Screen mode",
+        "Opacity"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-pihffvpi",
+      "term": "Affine transformation",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "समानांतर रेखाओं को बनाए रखने वाला परिवर्तन",
+        "en": "transformation that preserves parallelism"
+      },
+      "field_meaning_en": "Linear transformation that performs scale, rotation, translation.",
+      "effect": {
+        "hi": "इमेज का आकार, कोण और स्थिति बिना समानांतर रेखाओं को बिगाड़े बदल जाती है।",
+        "en": "The size, angle, and position of the image change without distorting parallel lines."
+      },
+      "effect_flow": [
+        {
+          "hi": "लेयर पर ट्रांसफॉर्म टूल लागू किया जाता है।",
+          "en": "A transform tool is applied to the layer."
+        },
+        {
+          "hi": "गणितीय गणितीय विधि द्वारा पिक्सेल के स्थान बदले जाते हैं।",
+          "en": "Pixel positions are changed using a mathematical method."
+        },
+        {
+          "hi": "इमेज नए आकार, कोण या स्थान पर सेट हो जाती है।",
+          "en": "The image is set to a new size, angle, or position."
+        }
+      ],
+      "usage": {
+        "hi": "लेयर्स को संरेखित करने और आकृतियों को बदलने के लिए उपयोग किया जाता है।",
+        "en": "Used for aligning layers and changing shapes."
+      },
+      "example": {
+        "hi": "संपादक ने लोगो को घुमाने और छोटा करने के लिए Affine transformation का उपयोग किया।",
+        "en": "The editor used Affine transformation to rotate and shrink the logo."
+      },
+      "caution": {
+        "hi": "बार-बार स्केल करने से पिक्सेल की स्पष्टता कम हो सकती है।",
+        "en": "Repeated scaling can reduce pixel clarity."
+      },
+      "related": [
+        "Bounding box",
+        "Free transform",
+        "Scaling",
+        "Rotation"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-mq4rnxix",
+      "term": "Affinity Photo",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "जुड़ाव या लगाव की तस्वीर",
+        "en": "photograph of affinity"
+      },
+      "field_meaning_en": "Software for layer-based editing.",
+      "effect": {
+        "hi": "उपयोगकर्ता पेशेवर स्तर पर गैर-विनाशकारी फोटो संपादन कर सकते हैं।",
+        "en": "Users can perform professional-level non-destructive photo editing."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता सॉफ़्टवेयर में इमेज फाइल खोलता है।",
+          "en": "The user opens an image file in the software."
+        },
+        {
+          "hi": "लेयर्स और मास्क का उपयोग करके संपादन किया जाता है।",
+          "en": "Editing is done using layers and masks."
+        },
+        {
+          "hi": "अंतिम चित्र को मनचाहे प्रारूप में सुरक्षित किया जाता है।",
+          "en": "The final image is saved in the desired format."
+        }
+      ],
+      "usage": {
+        "hi": "फोटो रीटचिंग और ग्राफिक डिजाइनिंग में इसका उपयोग होता है।",
+        "en": "Used in photo retouching and graphic designing."
+      },
+      "example": {
+        "hi": "अमित ने अपने पोस्टर को एडिट करने के लिए Affinity Photo का उपयोग किया।",
+        "en": "Amit used Affinity Photo to edit his poster."
+      },
+      "caution": {
+        "hi": "कुछ फ़ाइल स्वरूप अन्य सॉफ़्टवेयर के साथ पूरी तरह से संगत नहीं हो सकते हैं।",
+        "en": "Some file formats may not be fully compatible with other software."
+      },
+      "related": [
+        "Raster graphics",
+        "Adjustment layer",
+        "Layer mask",
+        "PSD"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-xxkwarvc",
+      "term": "Alpha blending",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पारदर्शिता मानों का मिश्रण",
+        "en": "mixing of transparency values"
+      },
+      "field_meaning_en": "Combines transparency.",
+      "effect": {
+        "hi": "ऊपरी लेयर नीचे की लेयर के साथ आसानी से विलीन हो जाती है।",
+        "en": "The top layer merges smoothly with the layer beneath it."
+      },
+      "effect_flow": [
+        {
+          "hi": "ऊपरी और निचली लेयर के पारदर्शिता मान पढ़े जाते हैं।",
+          "en": "Transparency values of top and bottom layers are read."
+        },
+        {
+          "hi": "पारदर्शिता के आधार पर रंगों का अनुपात तय होता है।",
+          "en": "Color proportions are determined based on transparency."
+        },
+        {
+          "hi": "दोनों लेयर्स का एक मिश्रित दृश्य बनता है।",
+          "en": "A blended visual of both layers is created."
+        }
+      ],
+      "usage": {
+        "hi": "लेयर्स के बीच पारदर्शी प्रभाव बनाने के लिए उपयोग होता है।",
+        "en": "Used for creating transparent effects between layers."
+      },
+      "example": {
+        "hi": "डिजाइनर ने वॉटरमार्क को पारदर्शी बनाने के लिए Alpha blending का उपयोग किया।",
+        "en": "The designer used Alpha blending to make the watermark transparent."
+      },
+      "caution": {
+        "hi": "गलत मान चुनने से लेयर पूरी तरह से अदृश्य हो सकती है।",
+        "en": "Choosing incorrect values can make the layer completely invisible."
+      },
+      "related": [
+        "Alpha channel",
+        "Opacity",
+        "Compositing",
+        "Layer mask"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-94n9cxp9",
+      "term": "Alpha matting",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पारदर्शिता की चटाई या आवरण बनाना",
+        "en": "creating a transparency mat"
+      },
+      "field_meaning_en": "Technique for extracting transparent edges.",
+      "effect": {
+        "hi": "बाल या कांच जैसे बारीक पारदर्शी किनारे पृष्ठभूमि से अलग हो जाते हैं।",
+        "en": "Fine transparent edges like hair or glass are separated from the background."
+      },
+      "effect_flow": [
+        {
+          "hi": "अग्रभूमि और पृष्ठभूमि के क्षेत्रों को चिह्नित किया जाता है।",
+          "en": "Foreground and background areas are marked."
+        },
+        {
+          "hi": "अल्गोरिदम धुंधले या जटिल किनारों की पारदर्शिता मापता है।",
+          "en": "The algorithm measures transparency of blurry or complex edges."
+        },
+        {
+          "hi": "सटीक पारदर्शिता के साथ किनारा विषय से अलग हो जाता है।",
+          "en": "The edge is isolated from the subject with accurate transparency."
+        }
+      ],
+      "usage": {
+        "hi": "जटिल कटआउट बनाने और पृष्ठभूमि बदलने के लिए उपयोग किया जाता है।",
+        "en": "Used for creating complex cutouts and changing backgrounds."
+      },
+      "example": {
+        "hi": "फोटोग्राफर ने मॉडल के बिखरे बालों को काटने के लिए Alpha matting तकनीक का प्रयोग किया।",
+        "en": "The photographer used the Alpha matting technique to cut out the model's hair."
+      },
+      "caution": {
+        "hi": "एक समान रंग वाले पृष्ठभूमि क्षेत्रों पर यह ठीक से काम नहीं कर सकता है।",
+        "en": "It may not work properly on background areas with similar colors."
+      },
+      "related": [
+        "Alpha channel",
+        "Cutout",
+        "Chroma key",
+        "Refine edge"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    }
+  ]
+}
