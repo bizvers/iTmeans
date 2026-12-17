@@ -104,57 +104,6 @@
       ]
     },
     {
-      "id": "w-b5g5xcqd",
-      "term": "Address space",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "पते की जगह",
-        "en": "a space of addresses"
-      },
-      "field_meaning_en": "A set of memory addresses available for a process.",
-      "effect": {
-        "hi": "यह प्रक्रिया को सुरक्षित रूप से अपनी निर्दिष्ट मेमोरी का उपयोग करने में मदद करता है।",
-        "en": "It helps a process securely access its assigned memory."
-      },
-      "effect_flow": [
-        {
-          "hi": "ऑपरेटिंग सिस्टम प्रक्रिया को एक address space आवंटित करता है।",
-          "en": "The operating system allocates an address space to a process."
-        },
-        {
-          "hi": "प्रक्रिया उस space के अंदर कोड और डेटा स्टोर करती है।",
-          "en": "The process stores code and data within that space."
-        },
-        {
-          "hi": "हार्डवेयर गलत मेमोरी पतों तक पहुँचने से रोकता है।",
-          "en": "Hardware prevents unauthorized access to wrong memory addresses."
-        }
-      ],
-      "usage": {
-        "hi": "ऑपरेटिंग सिस्टम और मेमोरी प्रबंधन में इसका उपयोग होता है।",
-        "en": "It is used in operating systems and memory management."
-      },
-      "example": {
-        "hi": "प्रोग्राम चलते समय अपनी address space से ही चर पढ़ता है।",
-        "en": "While running, a program reads variables only from its address space."
-      },
-      "caution": {
-        "hi": "निजी address space से बाहर मेमोरी access करने पर Segmentation Fault होता है।",
-        "en": "Accessing memory outside the allocated address space causes a Segmentation Fault."
-      },
-      "related": [
-        "Virtual memory",
-        "Pointer",
-        "Memory leak",
-        "Heap memory"
-      ],
-      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "a checker gave no verdict; waits for a later run"
-      ]
-    },
-    {
       "id": "w-uqhzesvj",
       "term": "Address-of operator",
       "level": "basic",
