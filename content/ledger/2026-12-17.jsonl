@@ -1262,3 +1262,53 @@
 {"t":"2026-12-17T10:08:21.880Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Live CD","reason":"Not a web-security term (general OS/DevOps/Forensics tool)","writer":"google-ai-studio/gemini-3.1-flash-lite"}
 {"t":"2026-12-17T10:08:22.400Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Local area network","revised":true,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
 {"t":"2026-12-17T10:10:24.634Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-17T10:10:50.844Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T10:13:10.536Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:13:15.090Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T10:13:18.375Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:13:21.376Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:13:22.661Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":3,"refused":2}
+{"t":"2026-12-17T10:13:22.661Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":0}
+{"t":"2026-12-17T10:13:22.661Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"back","passed":3,"refused":0}
+{"t":"2026-12-17T10:13:23.819Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"American Bar Association"}
+{"t":"2026-12-17T10:13:24.838Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Contingency fee"}
+{"t":"2026-12-17T10:13:25.888Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Counsellor at law"}
+{"t":"2026-12-17T10:13:25.888Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Cumis counsel","reason":"Literal meaning does not explain word meanings; it restates the term via case name."}
+{"t":"2026-12-17T10:13:25.888Z","kind":"expand","domain":"law","subtopic":"legal-ethics-and-professional-responsibi","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Duty of disclosure","reason":"Field meaning inaccurately implies lawyer must disclose 'all relevant information' without qualifying direction/context"}
+{"t":"2026-12-17T10:13:26.536Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T10:14:49.588Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:14:54.160Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T10:15:14.337Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T10:15:14.337Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T10:16:05.203Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:16:08.205Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:16:09.199Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":1}
+{"t":"2026-12-17T10:16:09.199Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":2,"refused":0}
+{"t":"2026-12-17T10:16:09.199Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"back","passed":2,"refused":0}
+{"t":"2026-12-17T10:16:10.277Z","kind":"expand","domain":"law","subtopic":"limitation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Adverse interest"}
+{"t":"2026-12-17T10:16:11.267Z","kind":"expand","domain":"law","subtopic":"limitation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Discovery doctrine"}
+{"t":"2026-12-17T10:16:11.267Z","kind":"expand","domain":"law","subtopic":"limitation-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Extinctive prescription","reason":"Term 'Extinctive prescription' is a civil law concept, not a term used in the Limitation Act, 1963 (which is a statute of limitations barring remedy, not necessarily extinguishing right)."}
+{"t":"2026-12-17T10:16:12.546Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T10:19:44.431Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:19:48.960Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-17T10:19:48.960Z","kind":"expand","domain":"law","subtopic":"lokpal-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Administrative Reforms Commission","reason":"Not a term under Lokpal and Lokayuktas Act, 2013."}
+{"t":"2026-12-17T10:19:48.960Z","kind":"expand","domain":"law","subtopic":"lokpal-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anti-Corruption Bureau","reason":"Not a term under Lokpal and Lokayuktas Act, 2013."}
+{"t":"2026-12-17T10:19:48.960Z","kind":"expand","domain":"law","subtopic":"lokpal-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anti-corruption law","reason":"Not a specific term under Lokpal and Lokayuktas Act, 2013."}
+{"t":"2026-12-17T10:19:48.960Z","kind":"expand","domain":"law","subtopic":"lokpal-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Asset forfeiture","reason":"Related field has no Hindi translation."}
+{"t":"2026-12-17T10:19:48.960Z","kind":"expand","domain":"law","subtopic":"lokpal-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Beneficial owner","reason":"Not a term explicitly under Lokpal and Lokayuktas Act, 2013."}
+{"t":"2026-12-17T10:19:50.208Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T10:23:08.494Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:23:12.993Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T10:23:33.119Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T10:23:33.119Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T10:24:12.039Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:24:15.040Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-17T10:24:15.759Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":1,"refused":4}
+{"t":"2026-12-17T10:24:15.759Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":1,"refused":0}
+{"t":"2026-12-17T10:24:15.759Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"back","passed":1,"refused":0}
+{"t":"2026-12-17T10:24:15.759Z","kind":"expand","domain":"law","subtopic":"partnership-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Actio personalis moritur cum persona","reason":"Term is a general common law maxim, not defined in or specific to the Indian Partnership Act, 1932"}
+{"t":"2026-12-17T10:24:15.759Z","kind":"expand","domain":"law","subtopic":"partnership-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ancillary relief","reason":"Term is a general civil procedure concept, not a term of the Indian Partnership Act, 1932"}
+{"t":"2026-12-17T10:24:15.759Z","kind":"expand","domain":"law","subtopic":"partnership-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arbitral tribunal","reason":"Term belongs to Arbitration and Conciliation Act, 1996, not the Indian Partnership Act, 1932"}
+{"t":"2026-12-17T10:24:16.767Z","kind":"expand","domain":"law","subtopic":"partnership-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Articles of partnership"}
+{"t":"2026-12-17T10:24:16.767Z","kind":"expand","domain":"law","subtopic":"partnership-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Balance sheet","reason":"Term is an accounting/financial statement term, not a legal term defined in the Indian Partnership Act, 1932"}
+{"t":"2026-12-17T10:24:17.712Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
