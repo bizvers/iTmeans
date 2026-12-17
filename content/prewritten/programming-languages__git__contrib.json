@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-adtpitfm",
-   "term": "Agile software development",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "फुर्तीला सॉफ़्टवेयर विकास",
-    "en": "nimble software development"
-   },
-   "field_meaning_en": "An iterative and flexible software development process.",
-   "effect": {
-    "hi": "टीम आवश्यकताओं में बदलाव के अनुसार तेज़ी से काम कर पाती है।",
-    "en": "The team adapts quickly to changing requirements."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "काम को छोटे हिस्सों में बांटा जाता है।",
-     "en": "Work is broken down into small parts."
+      "id": "w-adtpitfm",
+      "term": "Agile software development",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फुर्तीला सॉफ़्टवेयर विकास",
+        "en": "nimble software development"
+      },
+      "field_meaning_en": "An iterative and flexible software development process.",
+      "effect": {
+        "hi": "टीम आवश्यकताओं में बदलाव के अनुसार तेज़ी से काम कर पाती है।",
+        "en": "The team adapts quickly to changing requirements."
+      },
+      "effect_flow": [
+        {
+          "hi": "काम को छोटे हिस्सों में बांटा जाता है।",
+          "en": "Work is broken down into small parts."
+        },
+        {
+          "hi": "नियमित अंतराल पर कोड बदला जाता है।",
+          "en": "Code is updated at regular intervals."
+        },
+        {
+          "hi": "उपयोगकर्ता के फ़ीडबैक से सुधार किया जाता है।",
+          "en": "Improvements are made based on user feedback."
+        }
+      ],
+      "usage": {
+        "hi": "सॉफ़्टवेयर प्रोजेक्ट्स में जल्दी और लगातार बदलाव देने के लिए इस्तेमाल किया जाता है।",
+        "en": "Used in software projects to deliver updates quickly and continuously."
+      },
+      "example": {
+        "hi": "टीम Agile विकास का पालन करके हर दो हफ़्ते में नया फीचर जारी करती है।",
+        "en": "The team releases a new feature every two weeks by following Agile development."
+      },
+      "caution": {
+        "hi": "बिना स्पष्ट योजना के Agile अपनाने से कोड में अव्यवस्था हो सकती है।",
+        "en": "Adopting Agile without a clear plan can lead to code disorganization."
+      },
+      "related": [
+        "Scrum",
+        "Sprint",
+        "Continuous Integration",
+        "Version Control"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "नियमित अंतराल पर कोड बदला जाता है।",
-     "en": "Code is updated at regular intervals."
+      "id": "w-vdkjjr73",
+      "term": "Atlassian",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एटलास से संबंधित",
+        "en": "pertaining to Atlas"
+      },
+      "field_meaning_en": "A software company that makes Git tools.",
+      "effect": {
+        "hi": "डेवलपर्स को कोड और प्रोजेक्ट प्रबंधन के लिए एकीकृत टूल्स मिलते हैं।",
+        "en": "Developers get integrated tools for code and project management."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर्स Bitbucket पर कोड होस्ट करते हैं।",
+          "en": "Developers host code on Bitbucket."
+        },
+        {
+          "hi": "Jira के माध्यम से प्रोजेक्ट के कार्यों को ट्रैक करते हैं।",
+          "en": "They track project tasks through Jira."
+        },
+        {
+          "hi": "टीमों के बीच सहयोग आसान हो जाता है।",
+          "en": "Team collaboration becomes easier."
+        }
+      ],
+      "usage": {
+        "hi": "Bitbucket और Jira जैसे टूल्स का उपयोग करके डेवलपमेंट वर्कफ़्लो प्रबंधित करने के लिए।",
+        "en": "Used to manage development workflows using tools like Bitbucket and Jira."
+      },
+      "example": {
+        "hi": "कंपनी अपने Git रिपॉजिटरी को प्रबंधित करने के लिए Atlassian की सेवाओं का उपयोग करती है।",
+        "en": "The company uses Atlassian services to manage their Git repositories."
+      },
+      "caution": {
+        "hi": "केवल Atlassian टूल्स पर निर्भर रहने से अन्य प्लेटफॉर्म्स के साथ एकीकरण कठिन हो सकता है।",
+        "en": "Relying solely on Atlassian tools may make integration with other platforms difficult."
+      },
+      "related": [
+        "Bitbucket",
+        "Jira",
+        "GitHub",
+        "GitLab"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "उपयोगकर्ता के फ़ीडबैक से सुधार किया जाता है।",
-     "en": "Improvements are made based on user feedback."
+      "id": "w-amwb9k5q",
+      "term": "Author",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "लेखक या रचयिता",
+        "en": "a writer or creator"
+      },
+      "field_meaning_en": "This is the person who writes code.",
+      "effect": {
+        "hi": "Git रिपॉजिटरी में यह रिकॉर्ड रहता है कि मूल कोड किसने लिखा था।",
+        "en": "The Git repository keeps a record of who originally wrote the code."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर कोड में बदलाव लिखता है।",
+          "en": "The developer writes code changes."
+        },
+        {
+          "hi": "Git कमिट बनाते समय Author की जानकारी सहेजता है।",
+          "en": "Git saves the Author information while creating a commit."
+        },
+        {
+          "hi": "इतिहास जांचने पर मूल लेखक का पता चलता है।",
+          "en": "Checking the history reveals the original author."
+        }
+      ],
+      "usage": {
+        "hi": "कमिट इतिहास में कोड के मूल रचयिता की पहचान करने के लिए।",
+        "en": "Used in commit history to identify the original creator of code."
+      },
+      "example": {
+        "hi": "Git log जांचने पर पता चला कि राहुल इस बदलाव का Author है।",
+        "en": "Checking git log revealed that Rahul is the Author of this change."
+      },
+      "caution": {
+        "hi": "Author और Committer को एक ही समझना गलत है, क्योंकि कमिट करने वाला व्यक्ति अलग हो सकता है।",
+        "en": "Confusing Author with Committer is a mistake, as the person committing can be different."
+      },
+      "related": [
+        "Committer",
+        "Commit",
+        "Git Log",
+        "Repository"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-vkc8r6p5",
+      "term": "Automation",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "स्वचालन की प्रक्रिया",
+        "en": "the process of making things automatic"
+      },
+      "field_meaning_en": "Automating repetitive tasks using scripts.",
+      "effect": {
+        "hi": "मानवीय गलतियाँ कम होती हैं और काम तेज़ी से पूरा होता है।",
+        "en": "Human errors are reduced and work is completed faster."
+      },
+      "effect_flow": [
+        {
+          "hi": "बार-बार होने वाले कार्यों के लिए स्क्रिप्ट लिखी जाती है।",
+          "en": "Scripts are written for repetitive tasks."
+        },
+        {
+          "hi": "Git ट्रिगर या CI/CD पाइपलाइन स्क्रिप्ट को चलाती है।",
+          "en": "Git triggers or CI/CD pipelines run the script."
+        },
+        {
+          "hi": "बिना मानवीय हस्तक्षेप के कार्य पूरा हो जाता है।",
+          "en": "The task completes without human intervention."
+        }
+      ],
+      "usage": {
+        "hi": "कोड टेस्ट करने, बिल्ड बनाने और स्वतः डिप्लॉयमेंट करने के लिए।",
+        "en": "Used for testing code, building, and deploying automatically."
+      },
+      "example": {
+        "hi": "टीम ने कोड पुश करने पर टेस्ट चलाने के लिए Automation लागू किया।",
+        "en": "The team implemented Automation to run tests upon pushing code."
+      },
+      "caution": {
+        "hi": "खराब स्क्रिप्ट का Automation करने से बड़ी गलतियाँ स्वतः फैल सकती हैं।",
+        "en": "Automating flawed scripts can automatically spread major errors."
+      },
+      "related": [
+        "CI/CD",
+        "Git Hooks",
+        "Scripting",
+        "Continuous Integration"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-b8jpp97a",
+      "term": "Backporting",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पुराने संस्करण में वापस ले जाना",
+        "en": "porting back to an older version"
+      },
+      "field_meaning_en": "Applying existing code to an older version.",
+      "effect": {
+        "hi": "पुराने सॉफ़्टवेयर संस्करणों को नया बग फिक्स या सुरक्षा अपडेट मिल जाता है।",
+        "en": "Older software versions receive new bug fixes or security updates."
+      },
+      "effect_flow": [
+        {
+          "hi": "नए संस्करण में एक बग फिक्स लिखा जाता है।",
+          "en": "A bug fix is written in the new version."
+        },
+        {
+          "hi": "उस फिक्स के पैच या कमिट को चुना जाता है।",
+          "en": "The patch or commit of that fix is selected."
+        },
+        {
+          "hi": "फिक्स को पुराने रिलीज ब्रांच में लागू किया जाता है।",
+          "en": "The fix is applied to the older release branch."
+        }
+      ],
+      "usage": {
+        "hi": "पुराने स्थिर संस्करणों का समर्थन और सुरक्षा बनाए रखने के लिए।",
+        "en": "Used to maintain support and security for older stable versions."
+      },
+      "example": {
+        "hi": "डेवलपर ने सुरक्षा फिक्स को पुराने 1.0 संस्करण में Backporting के माध्यम से जोड़ा।",
+        "en": "The developer added the security fix to the older version 1.0 via Backporting."
+      },
+      "caution": {
+        "hi": "पुराने कोडबेस की असंगति के कारण Backporting से नए बग पैदा हो सकते हैं।",
+        "en": "Backporting can introduce new bugs due to incompatibility in the older codebase."
+      },
+      "related": [
+        "Cherry-pick",
+        "Patch",
+        "Hotfix",
+        "Branch"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "सॉफ़्टवेयर प्रोजेक्ट्स में जल्दी और लगातार बदलाव देने के लिए इस्तेमाल किया जाता है।",
-    "en": "Used in software projects to deliver updates quickly and continuously."
-   },
-   "example": {
-    "hi": "टीम Agile विकास का पालन करके हर दो हफ़्ते में नया फीचर जारी करती है।",
-    "en": "The team releases a new feature every two weeks by following Agile development."
-   },
-   "caution": {
-    "hi": "बिना स्पष्ट योजना के Agile अपनाने से कोड में अव्यवस्था हो सकती है।",
-    "en": "Adopting Agile without a clear plan can lead to code disorganization."
-   },
-   "related": [
-    "Scrum",
-    "Sprint",
-    "Continuous Integration",
-    "Version Control"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-vdkjjr73",
-   "term": "Atlassian",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एटलास से संबंधित",
-    "en": "pertaining to Atlas"
-   },
-   "field_meaning_en": "A software company that makes Git tools.",
-   "effect": {
-    "hi": "डेवलपर्स को कोड और प्रोजेक्ट प्रबंधन के लिए एकीकृत टूल्स मिलते हैं।",
-    "en": "Developers get integrated tools for code and project management."
-   },
-   "effect_flow": [
-    {
-     "hi": "डेवलपर्स Bitbucket पर कोड होस्ट करते हैं।",
-     "en": "Developers host code on Bitbucket."
-    },
-    {
-     "hi": "Jira के माध्यम से प्रोजेक्ट के कार्यों को ट्रैक करते हैं।",
-     "en": "They track project tasks through Jira."
-    },
-    {
-     "hi": "टीमों के बीच सहयोग आसान हो जाता है।",
-     "en": "Team collaboration becomes easier."
-    }
-   ],
-   "usage": {
-    "hi": "Bitbucket और Jira जैसे टूल्स का उपयोग करके डेवलपमेंट वर्कफ़्लो प्रबंधित करने के लिए।",
-    "en": "Used to manage development workflows using tools like Bitbucket and Jira."
-   },
-   "example": {
-    "hi": "कंपनी अपने Git रिपॉजिटरी को प्रबंधित करने के लिए Atlassian की सेवाओं का उपयोग करती है।",
-    "en": "The company uses Atlassian services to manage their Git repositories."
-   },
-   "caution": {
-    "hi": "केवल Atlassian टूल्स पर निर्भर रहने से अन्य प्लेटफॉर्म्स के साथ एकीकरण कठिन हो सकता है।",
-    "en": "Relying solely on Atlassian tools may make integration with other platforms difficult."
-   },
-   "related": [
-    "Bitbucket",
-    "Jira",
-    "GitHub",
-    "GitLab"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-amwb9k5q",
-   "term": "Author",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "लेखक या रचयिता",
-    "en": "a writer or creator"
-   },
-   "field_meaning_en": "This is the person who writes code.",
-   "effect": {
-    "hi": "Git रिपॉजिटरी में यह रिकॉर्ड रहता है कि मूल कोड किसने लिखा था।",
-    "en": "The Git repository keeps a record of who originally wrote the code."
-   },
-   "effect_flow": [
-    {
-     "hi": "डेवलपर कोड में बदलाव लिखता है।",
-     "en": "The developer writes code changes."
-    },
-    {
-     "hi": "Git कमिट बनाते समय Author की जानकारी सहेजता है।",
-     "en": "Git saves the Author information while creating a commit."
-    },
-    {
-     "hi": "इतिहास जांचने पर मूल लेखक का पता चलता है।",
-     "en": "Checking the history reveals the original author."
-    }
-   ],
-   "usage": {
-    "hi": "कमिट इतिहास में कोड के मूल रचयिता की पहचान करने के लिए।",
-    "en": "Used in commit history to identify the original creator of code."
-   },
-   "example": {
-    "hi": "Git log जांचने पर पता चला कि राहुल इस बदलाव का Author है।",
-    "en": "Checking git log revealed that Rahul is the Author of this change."
-   },
-   "caution": {
-    "hi": "Author और Committer को एक ही समझना गलत है, क्योंकि कमिट करने वाला व्यक्ति अलग हो सकता है।",
-    "en": "Confusing Author with Committer is a mistake, as the person committing can be different."
-   },
-   "related": [
-    "Committer",
-    "Commit",
-    "Git Log",
-    "Repository"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-vkc8r6p5",
-   "term": "Automation",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "स्वचालन की प्रक्रिया",
-    "en": "the process of making things automatic"
-   },
-   "field_meaning_en": "Automating repetitive tasks using scripts.",
-   "effect": {
-    "hi": "मानवीय गलतियाँ कम होती हैं और काम तेज़ी से पूरा होता है।",
-    "en": "Human errors are reduced and work is completed faster."
-   },
-   "effect_flow": [
-    {
-     "hi": "बार-बार होने वाले कार्यों के लिए स्क्रिप्ट लिखी जाती है।",
-     "en": "Scripts are written for repetitive tasks."
-    },
-    {
-     "hi": "Git ट्रिगर या CI/CD पाइपलाइन स्क्रिप्ट को चलाती है।",
-     "en": "Git triggers or CI/CD pipelines run the script."
-    },
-    {
-     "hi": "बिना मानवीय हस्तक्षेप के कार्य पूरा हो जाता है।",
-     "en": "The task completes without human intervention."
-    }
-   ],
-   "usage": {
-    "hi": "कोड टेस्ट करने, बिल्ड बनाने और स्वतः डिप्लॉयमेंट करने के लिए।",
-    "en": "Used for testing code, building, and deploying automatically."
-   },
-   "example": {
-    "hi": "टीम ने कोड पुश करने पर टेस्ट चलाने के लिए Automation लागू किया।",
-    "en": "The team implemented Automation to run tests upon pushing code."
-   },
-   "caution": {
-    "hi": "खराब स्क्रिप्ट का Automation करने से बड़ी गलतियाँ स्वतः फैल सकती हैं।",
-    "en": "Automating flawed scripts can automatically spread major errors."
-   },
-   "related": [
-    "CI/CD",
-    "Git Hooks",
-    "Scripting",
-    "Continuous Integration"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-b8jpp97a",
-   "term": "Backporting",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "पुराने संस्करण में वापस ले जाना",
-    "en": "porting back to an older version"
-   },
-   "field_meaning_en": "Applying existing code to an older version.",
-   "effect": {
-    "hi": "पुराने सॉफ़्टवेयर संस्करणों को नया बग फिक्स या सुरक्षा अपडेट मिल जाता है।",
-    "en": "Older software versions receive new bug fixes or security updates."
-   },
-   "effect_flow": [
-    {
-     "hi": "नए संस्करण में एक बग फिक्स लिखा जाता है।",
-     "en": "A bug fix is written in the new version."
-    },
-    {
-     "hi": "उस फिक्स के पैच या कमिट को चुना जाता है।",
-     "en": "The patch or commit of that fix is selected."
-    },
-    {
-     "hi": "फिक्स को पुराने रिलीज ब्रांच में लागू किया जाता है।",
-     "en": "The fix is applied to the older release branch."
-    }
-   ],
-   "usage": {
-    "hi": "पुराने स्थिर संस्करणों का समर्थन और सुरक्षा बनाए रखने के लिए।",
-    "en": "Used to maintain support and security for older stable versions."
-   },
-   "example": {
-    "hi": "डेवलपर ने सुरक्षा फिक्स को पुराने 1.0 संस्करण में Backporting के माध्यम से जोड़ा।",
-    "en": "The developer added the security fix to the older version 1.0 via Backporting."
-   },
-   "caution": {
-    "hi": "पुराने कोडबेस की असंगति के कारण Backporting से नए बग पैदा हो सकते हैं।",
-    "en": "Backporting can introduce new bugs due to incompatibility in the older codebase."
-   },
-   "related": [
-    "Cherry-pick",
-    "Patch",
-    "Hotfix",
-    "Branch"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
