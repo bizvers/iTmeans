@@ -1459,3 +1459,61 @@
 {"t":"2026-12-17T10:56:28.955Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Message authentication code","revised":true,"writer":"groq/openai/gpt-oss-20b"}
 {"t":"2026-12-17T10:56:29.842Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Multi-factor authentication","revised":true,"writer":"groq/openai/gpt-oss-20b"}
 {"t":"2026-12-17T10:57:48.326Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-17T10:58:01.478Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T10:59:38.301Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T10:59:44.825Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T10:59:49.004Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T10:59:52.005Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T10:59:54.244Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":2}
+{"t":"2026-12-17T10:59:54.244Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":1}
+{"t":"2026-12-17T10:59:54.244Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":1,"refused":0}
+{"t":"2026-12-17T10:59:54.244Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bayh–Dole Act","reason":"belongs_to_subtopic is false; Bayh–Dole Act is a United States statute, not part of the Indian Patents Act, 1970."}
+{"t":"2026-12-17T10:59:54.245Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Biopiracy","reason":"belongs_to_subtopic is false; Biopiracy is not a term of the Indian Patents Act, 1970."}
+{"t":"2026-12-17T10:59:54.813Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Claim construction"}
+{"t":"2026-12-17T10:59:54.813Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Continuation application","reason":"The term 'Continuation application' is not part of the Indian Patents Act, 1970."}
+{"t":"2026-12-17T10:59:56.105Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T11:01:48.805Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T11:02:07.194Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T11:02:27.300Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T11:02:27.301Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T11:03:03.065Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T11:03:06.065Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T11:03:13.540Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-17T11:03:13.540Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":4,"refused":0}
+{"t":"2026-12-17T11:03:13.540Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":4,"refused":0}
+{"t":"2026-12-17T11:03:14.119Z","kind":"expand","domain":"law","subtopic":"probation-of-offenders-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Absolute discharge"}
+{"t":"2026-12-17T11:03:14.120Z","kind":"expand","domain":"law","subtopic":"probation-of-offenders-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adjournment","reason":"Term not specific to Probation of Offenders Act, 1958; it is a general procedural term."}
+{"t":"2026-12-17T11:03:14.643Z","kind":"expand","domain":"law","subtopic":"probation-of-offenders-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Admonition"}
+{"t":"2026-12-17T11:03:15.149Z","kind":"expand","domain":"law","subtopic":"probation-of-offenders-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Approved premises"}
+{"t":"2026-12-17T11:03:15.665Z","kind":"expand","domain":"law","subtopic":"probation-of-offenders-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Central Government"}
+{"t":"2026-12-17T11:03:16.967Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T11:06:30.025Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T11:06:50.149Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T11:06:50.149Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T11:07:00.277Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T11:07:36.790Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T11:07:39.791Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T11:07:48.602Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-17T11:07:48.602Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":2,"refused":0}
+{"t":"2026-12-17T11:07:48.602Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":2,"refused":0}
+{"t":"2026-12-17T11:07:49.182Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Account Aggregator"}
+{"t":"2026-12-17T11:07:49.182Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Balance of payments","reason":"belongs_to_subtopic: term is a general macroeconomic concept, not a component of the Reserve Bank of India Act, 1934"}
+{"t":"2026-12-17T11:07:49.698Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Banking Ombudsman Scheme"}
+{"t":"2026-12-17T11:07:49.698Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Basel III","reason":"belongs_to_subtopic: term is an international regulatory framework, not part of the RBI Act, 1934"}
+{"t":"2026-12-17T11:07:49.698Z","kind":"expand","domain":"law","subtopic":"rbi-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bharat Bill Payment System","reason":"belongs_to_subtopic: term is a specific digital payment system, not part of the RBI Act, 1934"}
+{"t":"2026-12-17T11:07:51.041Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T11:09:20.476Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-17T11:09:40.583Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-17T11:09:40.583Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-17T11:09:51.537Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T11:10:25.525Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T11:10:42.900Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-17T11:10:51.810Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":1,"refused":4}
+{"t":"2026-12-17T11:10:51.810Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":1,"refused":0}
+{"t":"2026-12-17T11:10:51.810Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":1,"refused":0}
+{"t":"2026-12-17T11:10:51.810Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ancestry","reason":"Term not defined in Special Marriage Act; not a statutory concept"}
+{"t":"2026-12-17T11:10:51.810Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Aunt (law)","reason":"Not a defined term in Special Marriage Act; kinship term only"}
+{"t":"2026-12-17T11:10:52.382Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Certificate of marriage"}
+{"t":"2026-12-17T11:10:52.382Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Civil registrar","reason":"Term 'Civil registrar' not used in Special Marriage Act; the Act uses 'Marriage Officer'"}
+{"t":"2026-12-17T11:10:52.382Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Consent decree","reason":"Not a term defined in Special Marriage Act; general civil procedure term"}
+{"t":"2026-12-17T11:10:53.767Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
