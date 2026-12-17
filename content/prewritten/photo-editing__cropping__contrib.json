@@ -1,0 +1,245 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-ka88hq2k",
+   "term": "Computer vision",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "कंप्यूटर की दृष्टि",
+    "en": "Vision of a computer"
+   },
+   "field_meaning_en": "Auto-cropping by recognizing objects in an image.",
+   "effect": {
+    "hi": "यह मुख्य विषय को पहचानकर इमेज को स्वतः सही तरीके से क्रॉप कर देता है।",
+    "en": "It automatically crops the image correctly by identifying the main subject."
+   },
+   "effect_flow": [
+    {
+     "hi": "सॉफ्टवेयर इमेज में मुख्य ऑब्जेक्ट की पहचान करता है।",
+     "en": "Software identifies the main object in the image."
+    },
+    {
+     "hi": "यह मुख्य विषय के चारों ओर क्रॉप फ्रेम निर्धारित करता है।",
+     "en": "It determines a crop frame around the main subject."
+    },
+    {
+     "hi": "इमेज को स्वचालित रूप से क्रॉप कर दिया जाता है।",
+     "en": "The image gets cropped automatically."
+    }
+   ],
+   "usage": {
+    "hi": "स्मार्ट फोटो एडिटिंग टूल और ऑटो-क्रॉपिंग ऐप्स में उपयोग किया जाता है।",
+    "en": "Used in smart photo editing tools and auto-cropping apps."
+   },
+   "example": {
+    "hi": "सॉफ्टवेयर ने कंप्यूटर विजन का उपयोग करके चेहरे को केंद्र में रखकर फोटो को क्रॉप किया।",
+    "en": "The software used computer vision to crop the photo keeping the face in the center."
+   },
+   "caution": {
+    "hi": "यह कभी-कभी मुख्य विषय की गलत पहचान कर सकता है।",
+    "en": "It can sometimes incorrectly identify the main subject."
+   },
+   "related": [
+    "Object recognition",
+    "Aspect ratio",
+    "Smart crop",
+    "Image segmentation"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-u5bszm3x",
+   "term": "Contact sheet",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "संपर्क की शीट",
+    "en": "Sheet of contact"
+   },
+   "field_meaning_en": "A sheet of small versions of photos.",
+   "effect": {
+    "hi": "यह एक ही स्थान पर कई फोटो का त्वरित अवलोकन प्रदान करता है।",
+    "en": "It provides a quick overview of multiple photos in one place."
+   },
+   "effect_flow": [
+    {
+     "hi": "कई फोटो के थंबनेल एक ग्रिड में व्यवस्थित होते हैं।",
+     "en": "Thumbnails of multiple photos are arranged in a grid."
+    },
+    {
+     "hi": "उपयोगकर्ता एक ही जगह पर सभी फोटो को देखता है।",
+     "en": "The user views all photos in one place."
+    },
+    {
+     "hi": "क्रॉपिंग और संपादन के लिए सर्वश्रेष्ठ फोटो का चयन किया जाता है।",
+     "en": "The best photo is selected for cropping and editing."
+    }
+   ],
+   "usage": {
+    "hi": "फोटो चयन और गैलरी पूर्वावलोकन के दौरान उपयोग किया जाता है।",
+    "en": "Used during photo selection and gallery previewing."
+   },
+   "example": {
+    "hi": "फोटोग्राफर ने क्रॉपिंग शुरू करने से पहले प्रिंटेड कॉन्टैक्ट शीट देखी।",
+    "en": "The photographer looked at the printed contact sheet before starting to crop."
+   },
+   "caution": {
+    "hi": "छोटे आकार के कारण बारीक विवरण दिखाई नहीं दे सकते हैं।",
+    "en": "Fine details might not be visible due to the small size."
+   },
+   "related": [
+    "Thumbnail",
+    "Batch processing",
+    "Grid view",
+    "Image gallery"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-nr8eqk8k",
+   "term": "Digital image processing",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "डिजिटल छवि का प्रसंस्करण",
+    "en": "Processing of a digital image"
+   },
+   "field_meaning_en": "Editing digital photos using software.",
+   "effect": {
+    "hi": "यह फोटो की गुणवत्ता, फ्रेमिंग और रंगों को डिजिटल रूप से बेहतर बनाता है।",
+    "en": "It digitally improves photo quality, framing, and colors."
+   },
+   "effect_flow": [
+    {
+     "hi": "इमेज डेटा को एडिटिंग सॉफ्टवेयर में लोड किया जाता है।",
+     "en": "Image data is loaded into editing software."
+    },
+    {
+     "hi": "क्रॉपिंग या अन्य बदलाव लागू किए जाते हैं।",
+     "en": "Cropping or other changes are applied."
+    },
+    {
+     "hi": "संपादित इमेज को नए पिक्सेल मानों के साथ सहेजा जाता है।",
+     "en": "The edited image is saved with new pixel values."
+    }
+   ],
+   "usage": {
+    "hi": "फोटो संपादन, क्रॉपिंग और ग्राफिक डिज़ाइन में उपयोग किया जाता है।",
+    "en": "Used in photo editing, cropping, and graphic design."
+   },
+   "example": {
+    "hi": "उसने डिजिटल इमेज प्रोसेसिंग से अपनी फोटो को क्रॉप करके उसका कंट्रास्ट बढ़ाया।",
+    "en": "He cropped his photo and increased its contrast using digital image processing."
+   },
+   "caution": {
+    "hi": "अत्यधिक प्रोसेसिंग से फोटो की गुणवत्ता खराब हो सकती है।",
+    "en": "Over-processing can ruin the photo quality."
+   },
+   "related": [
+    "Raster graphics",
+    "Color grading",
+    "Resolution",
+    "Pixel manipulation"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-nud44ciw",
+   "term": "Digital sensor",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "डिजिटल संवेदक",
+    "en": "Digital sensing component"
+   },
+   "field_meaning_en": "Something that converts light into a digital signal.",
+   "effect": {
+    "hi": "यह कैमरे में रोशनी को डिजिटल पिक्सेल में बदलकर इमेज तैयार करता है।",
+    "en": "It captures light in the camera and converts it into digital pixels to create an image."
+   },
+   "effect_flow": [
+    {
+     "hi": "लेंस से आने वाला प्रकाश सेंसर की सतह पर गिरता है।",
+     "en": "Light coming through the lens falls on the sensor surface."
+    },
+    {
+     "hi": "सेंसर प्रकाश की तीव्रता को सिग्नल में बदलता है।",
+     "en": "The sensor converts light intensity into signals."
+    },
+    {
+     "hi": "यह सिग्नल डिजिटल डेटा के रूप में सेव होते हैं जिन्हें क्रॉप किया जा सकता है।",
+     "en": "These signals are saved as digital data that can be cropped."
+    }
+   ],
+   "usage": {
+    "hi": "डिजिटल कैमरों और स्मार्टफोन में फोटो खींचने के लिए उपयोग होता है।",
+    "en": "Used in digital cameras and smartphones to capture photos."
+   },
+   "example": {
+    "hi": "बड़े डिजिटल सेंसर के कारण क्रॉप करने के बाद भी फोटो स्पष्ट रही।",
+    "en": "The photo remained clear even after cropping due to the large digital sensor."
+   },
+   "caution": {
+    "hi": "धूल के कण सेंसर पर जमा होकर हर फोटो में धब्बे बना सकते हैं।",
+    "en": "Dust particles can settle on the sensor and create spots on every photo."
+   },
+   "related": [
+    "Megapixels",
+    "Aspect ratio",
+    "RAW format",
+    "Crop factor"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-pgmm7xyh",
+   "term": "Discrete cosine transform",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "अलग-अलग कोसाइन रूपांतरण",
+    "en": "Separate cosine transformation"
+   },
+   "field_meaning_en": "A compression technique for images.",
+   "effect": {
+    "hi": "यह इमेज फाइल साइज को कम करता है जिससे स्टोरेज आसान होता है।",
+    "en": "It reduces image file size, making storage easier."
+   },
+   "effect_flow": [
+    {
+     "hi": "इमेज पिक्सेल को आवृत्ति घटकों में विभाजित किया जाता है।",
+     "en": "Image pixels are divided into frequency components."
+    },
+    {
+     "hi": "कम महत्वपूर्ण आवृत्ति विवरणों को हटा दिया जाता है।",
+     "en": "Less important frequency details are discarded."
+    },
+    {
+     "hi": "इमेज को छोटे फाइल साइज के साथ सेव किया जाता है।",
+     "en": "The image is saved with a smaller file size."
+    }
+   ],
+   "usage": {
+    "hi": "JPEG कम्प्रेशन और इमेज सेविंग में उपयोग किया जाता है।",
+    "en": "Used in JPEG compression and image saving."
+   },
+   "example": {
+    "hi": "सॉफ्टवेयर ने डिस्क्रीट कोसाइन ट्रांसफॉर्म का उपयोग करके क्रॉप की गई फोटो का साइज घटाया।",
+    "en": "The software reduced the cropped photo size using discrete cosine transform."
+   },
+   "caution": {
+    "hi": "बार-बार कम्प्रेशन करने से फोटो की गुणवत्ता खराब हो सकती है।",
+    "en": "Repeated compression can degrade the photo quality."
+   },
+   "related": [
+    "Lossy compression",
+    "JPEG",
+    "Quantization",
+    "Image compression"
+   ],
+   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
