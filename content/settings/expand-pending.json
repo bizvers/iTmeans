@@ -432,5 +432,274 @@
       "company": "Alibaba"
     },
     "at": "2026-12-14T11:22:36.190Z"
+  },
+  "w-vw4ustb7": {
+    "e": {
+      "term": "Onion routing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "प्याज़ जैसी परतों वाली रूटिंग",
+        "en": "routing that uses onion-like layers"
+      },
+      "field_meaning_en": "Hiding traffic by passing it through multiple layers.",
+      "effect": {
+        "hi": "यह नेटवर्क ट्रैफिक के स्रोत और गंतव्य को छिपाता है।",
+        "en": "It obscures the source and destination of network traffic."
+      },
+      "effect_flow": [
+        {
+          "hi": "ट्रैफिक को पहले नोड पर एन्क्रिप्ट करके भेजा जाता है।",
+          "en": "Traffic is encrypted and sent to the first node."
+        },
+        {
+          "hi": "प्रत्येक नोड एक परत डिक्रिप्ट करके अगले नोड को भेजता है।",
+          "en": "Each node decrypts one layer and forwards to the next node."
+        },
+        {
+          "hi": "अंतिम नोड अंतिम परत डिक्रिप्ट करके गंतव्य पर भेजता है।",
+          "en": "The final node decrypts the last layer and sends to the destination."
+        }
+      ],
+      "usage": {
+        "hi": "टोर जैसे अनाम नेटवर्क में उपयोग किया जाता है।",
+        "en": "Used in anonymity networks like Tor."
+      },
+      "example": {
+        "hi": "टोर उपयोगकर्ताओं को गुमनाम रखने के लिए प्याज़ रूटिंग का उपयोग करता है।",
+        "en": "Tor uses onion routing to keep users anonymous."
+      },
+      "caution": {
+        "hi": "प्याज़ रूटिंग पूर्ण गुमनामी की गारंटी नहीं देती; ट्रैफ़िक विश्लेषण से खतरा हो सकता है।",
+        "en": "Onion routing does not guarantee absolute anonymity; traffic analysis can pose a risk."
+      },
+      "related": [
+        "Tor",
+        "Anonymity network",
+        "Layered encryption",
+        "Proxy",
+        "VPN"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-17T12:20:44.361Z"
+  },
+  "w-zpjje7cb": {
+    "e": {
+      "term": "Open Redirect",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "खुला पुनर्निर्देशन",
+        "en": "An open or unrestricted act of sending someone to a new destination."
+      },
+      "field_meaning_en": "A vulnerability of redirecting a user to an arbitrary URL.",
+      "effect": {
+        "hi": "उपयोगकर्ता को असुरक्षित वेबसाइट पर भेजा जा सकता है।",
+        "en": "Users can be sent to an insecure website."
+      },
+      "effect_flow": [
+        {
+          "hi": "हमलावर एक दुर्भावनापूर्ण लिंक बनाता है।",
+          "en": "An attacker creates a malicious link."
+        },
+        {
+          "hi": "उपयोगकर्ता लिंक पर क्लिक करता है।",
+          "en": "The user clicks the link."
+        },
+        {
+          "hi": "वेबसाइट उपयोगकर्ता को बाहरी साइट पर भेजती है।",
+          "en": "The website sends the user to an external site."
+        }
+      ],
+      "usage": {
+        "hi": "लॉगिन के बाद उपयोगकर्ता को वापस भेजने के लिए उपयोग किया जाता है।",
+        "en": "Used to send users back after logging in."
+      },
+      "example": {
+        "hi": "एक हमलावर लॉगिन लिंक में किसी हानिकारक वेबसाइट का पता जोड़ देता है।",
+        "en": "An attacker adds a harmful website address into a login link."
+      },
+      "caution": {
+        "hi": "उपयोगकर्ता द्वारा दिए गए URL को बिना जांचे कभी न अपनाएं।",
+        "en": "Never accept a user-provided URL without validation."
+      },
+      "related": [
+        "Cross-Site Scripting",
+        "Phishing",
+        "Server-Side Request Forgery"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-17T12:20:44.361Z"
+  },
+  "w-2ykjw2ic": {
+    "e": {
+      "term": "Open Source Intelligence",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "खुले स्रोत की बुद्धिमत्ता",
+        "en": "Information gathered from publicly available sources."
+      },
+      "field_meaning_en": "Gathering intelligence information from public sources.",
+      "effect": {
+        "hi": "लक्ष्य के बारे में महत्वपूर्ण जानकारी प्राप्त होती है।",
+        "en": "Important information about a target is obtained."
+      },
+      "effect_flow": [
+        {
+          "hi": "सार्वजनिक डेटा की खोज की जाती है।",
+          "en": "Public data is searched."
+        },
+        {
+          "hi": "डेटा को व्यवस्थित किया जाता है।",
+          "en": "The data is organized."
+        },
+        {
+          "hi": "जानकारी का विश्लेषण किया जाता है।",
+          "en": "The information is analyzed."
+        }
+      ],
+      "usage": {
+        "hi": "सुरक्षा जांच और खतरे के विश्लेषण के लिए उपयोग किया जाता है।",
+        "en": "Used for security audits and threat analysis."
+      },
+      "example": {
+        "hi": "एक सुरक्षा शोधकर्ता सोशल मीडिया से कंपनी की जानकारी ढूंढता है।",
+        "en": "A security researcher finds company information from social media."
+      },
+      "caution": {
+        "hi": "अवैध रूप से निजी डेटा न निकालें।",
+        "en": "Do not extract private data illegally."
+      },
+      "related": [
+        "Reconnaissance",
+        "Threat Intelligence",
+        "Social Engineering"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-17T12:20:44.361Z"
+  },
+  "w-xaug6djc": {
+    "e": {
+      "term": "OSSTMM",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ओएसटीएमएम एक पद्धति है।",
+        "en": "OSSTMM is a methodology."
+      },
+      "field_meaning_en": "OSSTMM is a methodology.",
+      "effect": {
+        "hi": "सुरक्षा जांच एक मानक और सुसंगत ढंग से की जाती है।",
+        "en": "Security testing is conducted in a standard and consistent manner."
+      },
+      "effect_flow": [
+        {
+          "hi": "परीक्षक पद्धति के नियमों का पालन करते हैं।",
+          "en": "The tester follows the rules of the methodology."
+        },
+        {
+          "hi": "सुरक्षा की जांच एक ही ढंग से की जाती है।",
+          "en": "Security assessment is performed in a uniform way."
+        },
+        {
+          "hi": "परिणामों की तुलना आसानी से की जा सकती है।",
+          "en": "Results can be easily compared."
+        }
+      ],
+      "usage": {
+        "hi": "इसे सुरक्षा परीक्षण के मानक प्रक्रिया के रूप में उपयोग किया जाता है।",
+        "en": "It is used as a standard process for security testing."
+      },
+      "example": {
+        "hi": "संस्था ने अपने ऑडिट के लिए ओएसटीएमएम पद्धति अपनाई।",
+        "en": "The organization adopted the OSSTMM methodology for its audit."
+      },
+      "caution": {
+        "hi": "पद्धति को समझने में समय लग सकता है।",
+        "en": "It may take time to understand the methodology."
+      },
+      "related": [
+        "Penetration Testing",
+        "Security Audit",
+        "Risk Assessment",
+        "Threat Modeling"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-17T12:27:48.521Z"
+  },
+  "w-fpu7rfvb": {
+    "e": {
+      "term": "Out-of-band management",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बैंड के बाहर प्रबंधन",
+        "en": "Management outside the band"
+      },
+      "field_meaning_en": "It manages the device from a separate channel.",
+      "effect": {
+        "hi": "यह प्रशासनिक कार्य को मुख्य डेटा ट्रैफिक से अलग करता है, जिससे नेटवर्क विफलता के दौरान भी डिवाइस को नियंत्रित किया जा सकता है।",
+        "en": "It separates administrative tasks from main data traffic, allowing device control even during network failures."
+      },
+      "effect_flow": [
+        {
+          "hi": "एडमिन एक अलग, समर्पित चैनल का उपयोग करके डिवाइस से जुड़ता है।",
+          "en": "The admin connects to the device using a separate, dedicated channel."
+        },
+        {
+          "hi": "प्रशासनिक आदेश मुख्य डेटा नेटवर्क के माध्यम से नहीं, बल्कि इस अलग चैनल से भेजे जाते हैं।",
+          "en": "Administrative commands are sent via this separate channel, not through the main data network."
+        },
+        {
+          "hi": "डिवाइस इन आदेशों को प्रोसेस करता है, भले ही मुख्य नेटवर्क बंद हो।",
+          "en": "The device processes these commands, even if the main network is down."
+        }
+      ],
+      "usage": {
+        "hi": "यह डेटा सेंटर में सर्वर, स्विच और राउटर को कन्फिगर करने और मॉनिटर करने के लिए उपयोग किया जाता है।",
+        "en": "It is used to configure and monitor servers, switches, and routers in data centers."
+      },
+      "example": {
+        "hi": "जब मुख्य इंटरनेट कनेक्शन बंद हो गया, तो एडमिन ने आउट-ऑफ-बैंड चैनल के माध्यम से राउटर को रीबूट किया।",
+        "en": "When the main internet connection went down, the admin rebooted the router via the out-of-band channel."
+      },
+      "caution": {
+        "hi": "यदि आउट-ऑफ-बैंड चैनल पर सही ऑथेंटिकेशन और एन्क्रिप्शन लागू नहीं किया जाता, तो यह एक गंभीर सुरक्षा जोखिम बन सकता है।",
+        "en": "If proper authentication and encryption are not applied to the out-of-band channel, it can become a serious security risk."
+      },
+      "related": [
+        "Bastion host",
+        "Network segmentation",
+        "IPMI",
+        "Console port"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-17T12:27:48.521Z"
   }
 }
