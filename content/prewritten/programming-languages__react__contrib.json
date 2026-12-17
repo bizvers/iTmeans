@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-2uu93ng8",
-   "term": "Capacitor (software)",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ऊर्जा संग्रहित करने वाला उपकरण",
-    "en": "an energy storing device"
-   },
-   "field_meaning_en": "Capacitor is a cross-platform tool.",
-   "effect": {
-    "hi": "वेब ऐप्स मोबाइल डिवाइस पर नेटिव ऐप की तरह चलते हैं।",
-    "en": "Web apps run like native apps on mobile devices."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "डेवलपर React कोड लिखते हैं।",
-     "en": "Developers write React code."
+      "id": "w-2uu93ng8",
+      "term": "Capacitor (software)",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ऊर्जा संग्रहित करने वाला उपकरण",
+        "en": "an energy storing device"
+      },
+      "field_meaning_en": "Capacitor is a cross-platform tool.",
+      "effect": {
+        "hi": "वेब ऐप्स मोबाइल डिवाइस पर नेटिव ऐप की तरह चलते हैं।",
+        "en": "Web apps run like native apps on mobile devices."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर React कोड लिखते हैं।",
+          "en": "Developers write React code."
+        },
+        {
+          "hi": "Capacitor कोड को नेटिव शेल में लपेटता है।",
+          "en": "Capacitor wraps the code in a native shell."
+        },
+        {
+          "hi": "ऐप मोबाइल डिवाइस पर चलता है।",
+          "en": "The app runs on mobile devices."
+        }
+      ],
+      "usage": {
+        "hi": "React ऐप्स को iOS और Android ऐप में बदलने के लिए उपयोग किया जाता है।",
+        "en": "Used to convert React apps into iOS and Android apps."
+      },
+      "example": {
+        "hi": "डेवलपर्स ने अपने React वेब ऐप को मोबाइल ऐप में बदलने के लिए Capacitor का इस्तेमाल किया।",
+        "en": "Developers used Capacitor to turn their React web app into a mobile app."
+      },
+      "caution": {
+        "hi": "कुछ नेटिव फीचर्स के लिए कस्टम प्लगइन्स की आवश्यकता हो सकती है।",
+        "en": "Some native features may require custom plugins."
+      },
+      "related": [
+        "React Native",
+        "Ionic",
+        "Cordova",
+        "Electron"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "Capacitor कोड को नेटिव शेल में लपेटता है।",
-     "en": "Capacitor wraps the code in a native shell."
+      "id": "w-9phesg59",
+      "term": "Children",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बच्चे या संतति",
+        "en": "children or offspring"
+      },
+      "field_meaning_en": "Elements or components given inside a React component.",
+      "effect": {
+        "hi": "पैरेंट कंपोनेंट अपने अंदर लिखे एलिमेंट को दिखा सकता है।",
+        "en": "Parent components can render elements written inside them."
+      },
+      "effect_flow": [
+        {
+          "hi": "पैरेंट कंपोनेंट टैग के अंदर कंटेंट लिखा जाता है।",
+          "en": "Content is written inside parent component tags."
+        },
+        {
+          "hi": "React उस कंटेंट को props.children के रूप में पास करता है।",
+          "en": "React passes that content as props.children."
+        },
+        {
+          "hi": "पैरेंट कंपोनेंट उसे स्क्रीन पर रेंडर करता है।",
+          "en": "The parent component renders it on the screen."
+        }
+      ],
+      "usage": {
+        "hi": "कस्टम लेआउट और रीयूजेबल कंपोनेंट बनाने के लिए उपयोग किया जाता है।",
+        "en": "Used to create custom layouts and reusable components."
+      },
+      "example": {
+        "hi": "कार्ड कंपोनेंट ने अपने अंदर के टेक्स्ट को चिल्ड्रन के रूप में रेंडर किया।",
+        "en": "The Card component rendered its inner text as children."
+      },
+      "caution": {
+        "hi": "चिल्ड्रन का टाइप हमेशा सिंगल ऑब्जेक्ट नहीं होता, यह ऐरे भी हो सकता है।",
+        "en": "The type of children is not always a single object, it can also be an array."
+      },
+      "related": [
+        "Props",
+        "Component",
+        "JSX",
+        "React DOM"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "ऐप मोबाइल डिवाइस पर चलता है।",
-     "en": "The app runs on mobile devices."
+      "id": "w-tnaj2xig",
+      "term": "Class component",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वर्ग के रूप में बना हिस्सा",
+        "en": "a part formed as a class"
+      },
+      "field_meaning_en": "A component created using class syntax in React.",
+      "effect": {
+        "hi": "स्टेट मैनेजमेंट और लाइफसाइकिल मेथड एक ही कंपोनेंट में उपलब्ध हो जाते हैं।",
+        "en": "State management and lifecycle methods become available in a single component."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर React.Component को एक्सटेंड करके क्लास बनाते हैं।",
+          "en": "Developers create a class extending React.Component."
+        },
+        {
+          "hi": "कंपोनेंट में state और render मेथड परिभाषित किए जाते हैं।",
+          "en": "State and render methods are defined in the component."
+        },
+        {
+          "hi": "React स्टेट के बदलने पर यूजर इंटरफेस को अपडेट करता है।",
+          "en": "React updates the user interface when state changes."
+        }
+      ],
+      "usage": {
+        "hi": "पुराने React कोडबेस और कॉम्पलेक्स कंपोनेंट्स में इस्तेमाल होता है।",
+        "en": "Used in older React codebases and complex components."
+      },
+      "example": {
+        "hi": "डेवलपर ने यूजर डेटा मैनेज करने के लिए क्लास कंपोनेंट लिखा।",
+        "en": "The developer wrote a class component to manage user data."
+      },
+      "caution": {
+        "hi": "यह this कीवर्ड के कारण कोड को जटिल बना सकता है।",
+        "en": "It can make code complex due to the this keyword."
+      },
+      "related": [
+        "Functional component",
+        "State",
+        "Lifecycle methods",
+        "JSX"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-7sh4p9ap",
+      "term": "Client-side rendering",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ग्राहक की तरफ प्रस्तुतिकरण करना",
+        "en": "rendering on the client side"
+      },
+      "field_meaning_en": "Client-side rendering creates HTML in the browser.",
+      "effect": {
+        "hi": "पेज लोड होने के बाद नेविगेशन बहुत तेज हो जाता है।",
+        "en": "Navigation becomes very fast after the page loads."
+      },
+      "effect_flow": [
+        {
+          "hi": "ब्राउज़र सर्वर से जावास्क्रिप्ट फाइल डाउनलोड करता है।",
+          "en": "The browser downloads JavaScript files from the server."
+        },
+        {
+          "hi": "जावास्क्रिप्ट कोड ब्राउज़र में चलता है।",
+          "en": "The JavaScript code runs in the browser."
+        },
+        {
+          "hi": "ब्राउज़र यूजर स्क्रीन पर HTML एलिमेंट बनाता है।",
+          "en": "The browser creates HTML elements on the user screen."
+        }
+      ],
+      "usage": {
+        "hi": "सिंगल पेज एप्लीकेशन बनाने में उपयोग होता है।",
+        "en": "Used in building single page applications."
+      },
+      "example": {
+        "hi": "वेबसाइट ने पेज बदले बिना डेटा दिखाने के लिए क्लाइंट-साइड रेंडरिंग का उपयोग किया।",
+        "en": "The website used client-side rendering to display data without reloading the page."
+      },
+      "caution": {
+        "hi": "शुरुआती लोड समय धीमा हो सकता है और सर्च इंजन ऑप्टिमाइजेशन प्रभावित हो सकता है।",
+        "en": "Initial load time can be slow and search engine optimization can be affected."
+      },
+      "related": [
+        "Server-side rendering",
+        "Single-page application",
+        "DOM",
+        "React DOM"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-c3ng4wyc",
+      "term": "CodeSandbox",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "कोड के लिए रेत का डिब्बा",
+        "en": "a sandbox for code"
+      },
+      "field_meaning_en": "An online platform for running React code in the browser.",
+      "effect": {
+        "hi": "बिना किसी लोकल सेटअप के कोड तुरंत रन और शेयर हो जाता है।",
+        "en": "Code runs and gets shared instantly without any local setup."
+      },
+      "effect_flow": [
+        {
+          "hi": "यूज़र ऑनलाइन कोड एडिटर खोलता है।",
+          "en": "The user opens the online code editor."
+        },
+        {
+          "hi": "कोड एडिटर में React कोड लिखा जाता है।",
+          "en": "React code is written in the code editor."
+        },
+        {
+          "hi": "प्लेटफॉर्म आउटपुट को लाइव प्रिव्यू विंडो में दिखाता है।",
+          "en": "The platform displays the output in a live preview window."
+        }
+      ],
+      "usage": {
+        "hi": "प्रोटोटाइपिंग, टेस्टिंग और कोड शेयर करने के लिए इस्तेमाल होता है।",
+        "en": "Used for prototyping, testing, and sharing code."
+      },
+      "example": {
+        "hi": "डेवलपर ने अपनी समस्या दिखाने के लिए CodeSandbox का लिंक शेयर किया।",
+        "en": "The developer shared a CodeSandbox link to demonstrate their issue."
+      },
+      "caution": {
+        "hi": "बड़े प्रोजेक्ट्स के लिए इंटरनेट कनेक्शन की लगातार आवश्यकता होती है।",
+        "en": "Requires a continuous internet connection for large projects."
+      },
+      "related": [
+        "StackBlitz",
+        "JSFiddle",
+        "Codepen",
+        "Node.js"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "React ऐप्स को iOS और Android ऐप में बदलने के लिए उपयोग किया जाता है।",
-    "en": "Used to convert React apps into iOS and Android apps."
-   },
-   "example": {
-    "hi": "डेवलपर्स ने अपने React वेब ऐप को मोबाइल ऐप में बदलने के लिए Capacitor का इस्तेमाल किया।",
-    "en": "Developers used Capacitor to turn their React web app into a mobile app."
-   },
-   "caution": {
-    "hi": "कुछ नेटिव फीचर्स के लिए कस्टम प्लगइन्स की आवश्यकता हो सकती है।",
-    "en": "Some native features may require custom plugins."
-   },
-   "related": [
-    "React Native",
-    "Ionic",
-    "Cordova",
-    "Electron"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-9phesg59",
-   "term": "Children",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "बच्चे या संतति",
-    "en": "children or offspring"
-   },
-   "field_meaning_en": "Elements or components given inside a React component.",
-   "effect": {
-    "hi": "पैरेंट कंपोनेंट अपने अंदर लिखे एलिमेंट को दिखा सकता है।",
-    "en": "Parent components can render elements written inside them."
-   },
-   "effect_flow": [
-    {
-     "hi": "पैरेंट कंपोनेंट टैग के अंदर कंटेंट लिखा जाता है।",
-     "en": "Content is written inside parent component tags."
-    },
-    {
-     "hi": "React उस कंटेंट को props.children के रूप में पास करता है।",
-     "en": "React passes that content as props.children."
-    },
-    {
-     "hi": "पैरेंट कंपोनेंट उसे स्क्रीन पर रेंडर करता है।",
-     "en": "The parent component renders it on the screen."
-    }
-   ],
-   "usage": {
-    "hi": "कस्टम लेआउट और रीयूजेबल कंपोनेंट बनाने के लिए उपयोग किया जाता है।",
-    "en": "Used to create custom layouts and reusable components."
-   },
-   "example": {
-    "hi": "कार्ड कंपोनेंट ने अपने अंदर के टेक्स्ट को चिल्ड्रन के रूप में रेंडर किया।",
-    "en": "The Card component rendered its inner text as children."
-   },
-   "caution": {
-    "hi": "चिल्ड्रन का टाइप हमेशा सिंगल ऑब्जेक्ट नहीं होता, यह ऐरे भी हो सकता है।",
-    "en": "The type of children is not always a single object, it can also be an array."
-   },
-   "related": [
-    "Props",
-    "Component",
-    "JSX",
-    "React DOM"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-tnaj2xig",
-   "term": "Class component",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "वर्ग के रूप में बना हिस्सा",
-    "en": "a part formed as a class"
-   },
-   "field_meaning_en": "A component created using class syntax in React.",
-   "effect": {
-    "hi": "स्टेट मैनेजमेंट और लाइफसाइकिल मेथड एक ही कंपोनेंट में उपलब्ध हो जाते हैं।",
-    "en": "State management and lifecycle methods become available in a single component."
-   },
-   "effect_flow": [
-    {
-     "hi": "डेवलपर React.Component को एक्सटेंड करके क्लास बनाते हैं।",
-     "en": "Developers create a class extending React.Component."
-    },
-    {
-     "hi": "कंपोनेंट में state और render मेथड परिभाषित किए जाते हैं।",
-     "en": "State and render methods are defined in the component."
-    },
-    {
-     "hi": "React स्टेट के बदलने पर यूजर इंटरफेस को अपडेट करता है।",
-     "en": "React updates the user interface when state changes."
-    }
-   ],
-   "usage": {
-    "hi": "पुराने React कोडबेस और कॉम्पलेक्स कंपोनेंट्स में इस्तेमाल होता है।",
-    "en": "Used in older React codebases and complex components."
-   },
-   "example": {
-    "hi": "डेवलपर ने यूजर डेटा मैनेज करने के लिए क्लास कंपोनेंट लिखा।",
-    "en": "The developer wrote a class component to manage user data."
-   },
-   "caution": {
-    "hi": "यह this कीवर्ड के कारण कोड को जटिल बना सकता है।",
-    "en": "It can make code complex due to the this keyword."
-   },
-   "related": [
-    "Functional component",
-    "State",
-    "Lifecycle methods",
-    "JSX"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-7sh4p9ap",
-   "term": "Client-side rendering",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ग्राहक की तरफ प्रस्तुतिकरण करना",
-    "en": "rendering on the client side"
-   },
-   "field_meaning_en": "Client-side rendering creates HTML in the browser.",
-   "effect": {
-    "hi": "पेज लोड होने के बाद नेविगेशन बहुत तेज हो जाता है।",
-    "en": "Navigation becomes very fast after the page loads."
-   },
-   "effect_flow": [
-    {
-     "hi": "ब्राउज़र सर्वर से जावास्क्रिप्ट फाइल डाउनलोड करता है।",
-     "en": "The browser downloads JavaScript files from the server."
-    },
-    {
-     "hi": "जावास्क्रिप्ट कोड ब्राउज़र में चलता है।",
-     "en": "The JavaScript code runs in the browser."
-    },
-    {
-     "hi": "ब्राउज़र यूजर स्क्रीन पर HTML एलिमेंट बनाता है।",
-     "en": "The browser creates HTML elements on the user screen."
-    }
-   ],
-   "usage": {
-    "hi": "सिंगल पेज एप्लीकेशन बनाने में उपयोग होता है।",
-    "en": "Used in building single page applications."
-   },
-   "example": {
-    "hi": "वेबसाइट ने पेज बदले बिना डेटा दिखाने के लिए क्लाइंट-साइड रेंडरिंग का उपयोग किया।",
-    "en": "The website used client-side rendering to display data without reloading the page."
-   },
-   "caution": {
-    "hi": "शुरुआती लोड समय धीमा हो सकता है और सर्च इंजन ऑप्टिमाइजेशन प्रभावित हो सकता है।",
-    "en": "Initial load time can be slow and search engine optimization can be affected."
-   },
-   "related": [
-    "Server-side rendering",
-    "Single-page application",
-    "DOM",
-    "React DOM"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-c3ng4wyc",
-   "term": "CodeSandbox",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "कोड के लिए रेत का डिब्बा",
-    "en": "a sandbox for code"
-   },
-   "field_meaning_en": "An online platform for running React code in the browser.",
-   "effect": {
-    "hi": "बिना किसी लोकल सेटअप के कोड तुरंत रन और शेयर हो जाता है।",
-    "en": "Code runs and gets shared instantly without any local setup."
-   },
-   "effect_flow": [
-    {
-     "hi": "यूज़र ऑनलाइन कोड एडिटर खोलता है।",
-     "en": "The user opens the online code editor."
-    },
-    {
-     "hi": "कोड एडिटर में React कोड लिखा जाता है।",
-     "en": "React code is written in the code editor."
-    },
-    {
-     "hi": "प्लेटफॉर्म आउटपुट को लाइव प्रिव्यू विंडो में दिखाता है।",
-     "en": "The platform displays the output in a live preview window."
-    }
-   ],
-   "usage": {
-    "hi": "प्रोटोटाइपिंग, टेस्टिंग और कोड शेयर करने के लिए इस्तेमाल होता है।",
-    "en": "Used for prototyping, testing, and sharing code."
-   },
-   "example": {
-    "hi": "डेवलपर ने अपनी समस्या दिखाने के लिए CodeSandbox का लिंक शेयर किया।",
-    "en": "The developer shared a CodeSandbox link to demonstrate their issue."
-   },
-   "caution": {
-    "hi": "बड़े प्रोजेक्ट्स के लिए इंटरनेट कनेक्शन की लगातार आवश्यकता होती है।",
-    "en": "Requires a continuous internet connection for large projects."
-   },
-   "related": [
-    "StackBlitz",
-    "JSFiddle",
-    "Codepen",
-    "Node.js"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }

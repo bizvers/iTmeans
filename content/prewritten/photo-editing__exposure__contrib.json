@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-rrq3wvjq",
-   "term": "Active D-Lighting",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "सक्रिय गतिशील प्रकाश व्यवस्था",
-    "en": "active dynamic lighting"
-   },
-   "field_meaning_en": "This balances shadows and highlights.",
-   "effect": {
-    "hi": "तस्वीर के अंधेरे और अत्यधिक चमकदार दोनों हिस्सों में डिटेल बनी रहती है।",
-    "en": "Details are preserved in both dark and overly bright parts of the image."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "कैमरा सीन के कंट्रास्ट का विश्लेषण करता है।",
-     "en": "The camera analyzes the contrast of the scene."
+      "id": "w-rrq3wvjq",
+      "term": "Active D-Lighting",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सक्रिय गतिशील प्रकाश व्यवस्था",
+        "en": "active dynamic lighting"
+      },
+      "field_meaning_en": "This balances shadows and highlights.",
+      "effect": {
+        "hi": "तस्वीर के अंधेरे और अत्यधिक चमकदार दोनों हिस्सों में डिटेल बनी रहती है।",
+        "en": "Details are preserved in both dark and overly bright parts of the image."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरा सीन के कंट्रास्ट का विश्लेषण करता है।",
+          "en": "The camera analyzes the contrast of the scene."
+        },
+        {
+          "hi": "अंधेरे वाले क्षेत्रों को हल्का और चमकीले क्षेत्रों को सुरक्षित किया जाता है।",
+          "en": "Dark areas are brightened and highlight areas are preserved."
+        },
+        {
+          "hi": "अंतिम फोटो में एक संतुलित एक्सपोजर प्राप्त होता है।",
+          "en": "A balanced exposure is obtained in the final photo."
+        }
+      ],
+      "usage": {
+        "hi": "उच्च कंट्रास्ट वाले दृश्यों को शूट करते समय उपयोग किया जाता है।",
+        "en": "Used when shooting high-contrast scenes."
+      },
+      "example": {
+        "hi": "मैंने तेज धूप में फोटो लेते समय Active D-Lighting ऑन कर दिया।",
+        "en": "I turned on Active D-Lighting while taking photos in harsh sunlight."
+      },
+      "caution": {
+        "hi": "इसे बहुत अधिक इस्तेमाल करने से तस्वीरों में नॉइज़ बढ़ सकता है।",
+        "en": "Using it excessively can increase noise in the photos."
+      },
+      "related": [
+        "Dynamic range",
+        "Exposure compensation",
+        "HDR",
+        "Highlights"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "अंधेरे वाले क्षेत्रों को हल्का और चमकीले क्षेत्रों को सुरक्षित किया जाता है।",
-     "en": "Dark areas are brightened and highlight areas are preserved."
+      "id": "w-hukdg3qn",
+      "term": "Active pixel sensor",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सक्रिय पिक्सेल संवेदक",
+        "en": "active pixel sensing unit"
+      },
+      "field_meaning_en": "A digital sensor that captures images.",
+      "effect": {
+        "hi": "रोशनी को इलेक्ट्रॉनिक सिग्नल में बदलकर डिजिटल फोटो बनती है।",
+        "en": "Light is converted into electronic signals to create a digital photo."
+      },
+      "effect_flow": [
+        {
+          "hi": "प्रकाश पिक्सेल पर पड़ता है।",
+          "en": "Light hits the pixels."
+        },
+        {
+          "hi": "प्रत्येक पिक्सेल पर मौजूद एम्पलीफायर सिग्नल को मजबूत करता है।",
+          "en": "The amplifier at each pixel strengthens the signal."
+        },
+        {
+          "hi": "सिग्नल डेटा में बदलकर इमेज बनाता है।",
+          "en": "The signal turns into data to create the image."
+        }
+      ],
+      "usage": {
+        "hi": "आधुनिक डिजिटल कैमरों और स्मार्टफोन में इस्तेमाल होता है।",
+        "en": "Used in modern digital cameras and smartphones."
+      },
+      "example": {
+        "hi": "मेरे फोन का कैमरा Active pixel sensor तकनीक का उपयोग करता है।",
+        "en": "My phone camera uses Active pixel sensor technology."
+      },
+      "caution": {
+        "hi": "कम रोशनी में पिक्सेल गर्म होने से इमेज की गुणवत्ता प्रभावित हो सकती है।",
+        "en": "Pixel overheating in low light can affect image quality."
+      },
+      "related": [
+        "CMOS sensor",
+        "Dynamic range",
+        "ISO speed",
+        "Sensor size"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "अंतिम फोटो में एक संतुलित एक्सपोजर प्राप्त होता है।",
-     "en": "A balanced exposure is obtained in the final photo."
+      "id": "w-8vbxigsa",
+      "term": "Analog-to-digital converter",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एनालॉग से डिजिटल में बदलने वाला उपकरण",
+        "en": "device converting analog to digital"
+      },
+      "field_meaning_en": "Converts signals into digital data.",
+      "effect": {
+        "hi": "कैमरा सेंसर के प्रकाश संकेतों को प्रोसेसिंग योग्य raw डेटा में बदलता है।",
+        "en": "Converts light signals from the camera sensor into processable raw data."
+      },
+      "effect_flow": [
+        {
+          "hi": "सेंसर से एनालॉग सिग्नल प्राप्त होता है।",
+          "en": "An analog signal is received from the sensor."
+        },
+        {
+          "hi": "कनवर्टर सिग्नल का मापन करता है।",
+          "en": "The converter measures the signal."
+        },
+        {
+          "hi": "माप को बाइनरी डिजिटल डेटा में बदल दिया जाता है।",
+          "en": "The measurement is converted into binary digital data."
+        }
+      ],
+      "usage": {
+        "hi": "कैमरा सेंसर द्वारा कैप्चर की गई रोशनी को डेटा में बदलने के लिए।",
+        "en": "To convert light captured by the camera sensor into data."
+      },
+      "example": {
+        "hi": "एक अच्छा Analog-to-digital converter रंग और टोन को सही ढंग से कैप्चर करता है।",
+        "en": "A good Analog-to-digital converter captures colors and tones accurately."
+      },
+      "caution": {
+        "hi": "कम गुणवत्ता वाला कनवर्टर इमेज में बैंडिंग और नॉइज़ पैदा कर सकता है।",
+        "en": "A low-quality converter can create banding and noise in the image."
+      },
+      "related": [
+        "Bit depth",
+        "RAW format",
+        "Dynamic range",
+        "CMOS sensor"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-jdcx6ncg",
+      "term": "Angle of view",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "देखने का कोण",
+        "en": "angle of sight"
+      },
+      "field_meaning_en": "This is the area of the scene visible in the frame.",
+      "effect": {
+        "hi": "तय करता है कि लेंस के माध्यम से कितना दृश्य कैप्चर किया जाएगा।",
+        "en": "Determines how much of the scene will be captured through the lens."
+      },
+      "effect_flow": [
+        {
+          "hi": "लेंस की फोकल लेंथ चुनी जाती है।",
+          "en": "The focal length of the lens is selected."
+        },
+        {
+          "hi": "सेंसर का आकार दृश्य क्षेत्र को सीमित या विस्तारित करता है।",
+          "en": "The sensor size limits or expands the visible area."
+        },
+        {
+          "hi": "सीन की चौड़ाई कैमरे के फ्रेम में दर्ज होती है।",
+          "en": "The width of the scene is recorded in the camera frame."
+        }
+      ],
+      "usage": {
+        "hi": "वाइड-एंगल या टेलीफोटो लेंस चुनते समय इसका ध्यान रखा जाता है।",
+        "en": "It is considered when choosing wide-angle or telephoto lenses."
+      },
+      "example": {
+        "hi": "लैंडस्केप फोटो के लिए व्यापक Angle of view वाले लेंस की आवश्यकता होती है।",
+        "en": "A lens with a wide Angle of view is needed for landscape photos."
+      },
+      "caution": {
+        "hi": "अत्यधिक व्यापक कोण के उपयोग से किनारों पर डिस्टॉर्शन आ सकता है।",
+        "en": "Using an excessively wide angle can cause distortion at the edges."
+      },
+      "related": [
+        "Focal length",
+        "Crop factor",
+        "Sensor size",
+        "Field of view"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-ag5yccbi",
+      "term": "Anti-reflective coating",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "परावर्तन-रोधी लेप",
+        "en": "anti-reflection coating"
+      },
+      "field_meaning_en": "A layer on the lens that reduces glare.",
+      "effect": {
+        "hi": "लेंस फ्लेयर और घोस्टिंग की समस्या कम हो जाती है।",
+        "en": "Lens flare and ghosting issues are reduced."
+      },
+      "effect_flow": [
+        {
+          "hi": "प्रकाश लेंस की सतह से टकराता है।",
+          "en": "Light strikes the lens surface."
+        },
+        {
+          "hi": "कोटिंग प्रकाश के अवांछित परावर्तन को रोकती है।",
+          "en": "The coating blocks unwanted reflection of light."
+        },
+        {
+          "hi": "अधिक स्पष्ट और कंट्रास्ट वाली फोटो प्राप्त होती है।",
+          "en": "A clearer photo with better contrast is obtained."
+        }
+      ],
+      "usage": {
+        "hi": "तेज रोशनी या सूरज के सामने शूटिंग करते समय।",
+        "en": "When shooting in bright light or directly facing the sun."
+      },
+      "example": {
+        "hi": "मेरे लेंस पर Anti-reflective coating होने से धूप में भी साफ फोटो आती है।",
+        "en": "Having Anti-reflective coating on my lens gives clear photos even in sunlight."
+      },
+      "caution": {
+        "hi": "कठोर कपड़े से लेंस साफ करने पर यह परत खराब हो सकती है।",
+        "en": "Cleaning the lens with a rough cloth can damage this layer."
+      },
+      "related": [
+        "Lens flare",
+        "Ghosting",
+        "Contrast",
+        "Lens filter"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "उच्च कंट्रास्ट वाले दृश्यों को शूट करते समय उपयोग किया जाता है।",
-    "en": "Used when shooting high-contrast scenes."
-   },
-   "example": {
-    "hi": "मैंने तेज धूप में फोटो लेते समय Active D-Lighting ऑन कर दिया।",
-    "en": "I turned on Active D-Lighting while taking photos in harsh sunlight."
-   },
-   "caution": {
-    "hi": "इसे बहुत अधिक इस्तेमाल करने से तस्वीरों में नॉइज़ बढ़ सकता है।",
-    "en": "Using it excessively can increase noise in the photos."
-   },
-   "related": [
-    "Dynamic range",
-    "Exposure compensation",
-    "HDR",
-    "Highlights"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-hukdg3qn",
-   "term": "Active pixel sensor",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "सक्रिय पिक्सेल संवेदक",
-    "en": "active pixel sensing unit"
-   },
-   "field_meaning_en": "A digital sensor that captures images.",
-   "effect": {
-    "hi": "रोशनी को इलेक्ट्रॉनिक सिग्नल में बदलकर डिजिटल फोटो बनती है।",
-    "en": "Light is converted into electronic signals to create a digital photo."
-   },
-   "effect_flow": [
-    {
-     "hi": "प्रकाश पिक्सेल पर पड़ता है।",
-     "en": "Light hits the pixels."
-    },
-    {
-     "hi": "प्रत्येक पिक्सेल पर मौजूद एम्पलीफायर सिग्नल को मजबूत करता है।",
-     "en": "The amplifier at each pixel strengthens the signal."
-    },
-    {
-     "hi": "सिग्नल डेटा में बदलकर इमेज बनाता है।",
-     "en": "The signal turns into data to create the image."
-    }
-   ],
-   "usage": {
-    "hi": "आधुनिक डिजिटल कैमरों और स्मार्टफोन में इस्तेमाल होता है।",
-    "en": "Used in modern digital cameras and smartphones."
-   },
-   "example": {
-    "hi": "मेरे फोन का कैमरा Active pixel sensor तकनीक का उपयोग करता है।",
-    "en": "My phone camera uses Active pixel sensor technology."
-   },
-   "caution": {
-    "hi": "कम रोशनी में पिक्सेल गर्म होने से इमेज की गुणवत्ता प्रभावित हो सकती है।",
-    "en": "Pixel overheating in low light can affect image quality."
-   },
-   "related": [
-    "CMOS sensor",
-    "Dynamic range",
-    "ISO speed",
-    "Sensor size"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-8vbxigsa",
-   "term": "Analog-to-digital converter",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एनालॉग से डिजिटल में बदलने वाला उपकरण",
-    "en": "device converting analog to digital"
-   },
-   "field_meaning_en": "Converts signals into digital data.",
-   "effect": {
-    "hi": "कैमरा सेंसर के प्रकाश संकेतों को प्रोसेसिंग योग्य raw डेटा में बदलता है।",
-    "en": "Converts light signals from the camera sensor into processable raw data."
-   },
-   "effect_flow": [
-    {
-     "hi": "सेंसर से एनालॉग सिग्नल प्राप्त होता है।",
-     "en": "An analog signal is received from the sensor."
-    },
-    {
-     "hi": "कनवर्टर सिग्नल का मापन करता है।",
-     "en": "The converter measures the signal."
-    },
-    {
-     "hi": "माप को बाइनरी डिजिटल डेटा में बदल दिया जाता है।",
-     "en": "The measurement is converted into binary digital data."
-    }
-   ],
-   "usage": {
-    "hi": "कैमरा सेंसर द्वारा कैप्चर की गई रोशनी को डेटा में बदलने के लिए।",
-    "en": "To convert light captured by the camera sensor into data."
-   },
-   "example": {
-    "hi": "एक अच्छा Analog-to-digital converter रंग और टोन को सही ढंग से कैप्चर करता है।",
-    "en": "A good Analog-to-digital converter captures colors and tones accurately."
-   },
-   "caution": {
-    "hi": "कम गुणवत्ता वाला कनवर्टर इमेज में बैंडिंग और नॉइज़ पैदा कर सकता है।",
-    "en": "A low-quality converter can create banding and noise in the image."
-   },
-   "related": [
-    "Bit depth",
-    "RAW format",
-    "Dynamic range",
-    "CMOS sensor"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-jdcx6ncg",
-   "term": "Angle of view",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "देखने का कोण",
-    "en": "angle of sight"
-   },
-   "field_meaning_en": "This is the area of the scene visible in the frame.",
-   "effect": {
-    "hi": "तय करता है कि लेंस के माध्यम से कितना दृश्य कैप्चर किया जाएगा।",
-    "en": "Determines how much of the scene will be captured through the lens."
-   },
-   "effect_flow": [
-    {
-     "hi": "लेंस की फोकल लेंथ चुनी जाती है।",
-     "en": "The focal length of the lens is selected."
-    },
-    {
-     "hi": "सेंसर का आकार दृश्य क्षेत्र को सीमित या विस्तारित करता है।",
-     "en": "The sensor size limits or expands the visible area."
-    },
-    {
-     "hi": "सीन की चौड़ाई कैमरे के फ्रेम में दर्ज होती है।",
-     "en": "The width of the scene is recorded in the camera frame."
-    }
-   ],
-   "usage": {
-    "hi": "वाइड-एंगल या टेलीफोटो लेंस चुनते समय इसका ध्यान रखा जाता है।",
-    "en": "It is considered when choosing wide-angle or telephoto lenses."
-   },
-   "example": {
-    "hi": "लैंडस्केप फोटो के लिए व्यापक Angle of view वाले लेंस की आवश्यकता होती है।",
-    "en": "A lens with a wide Angle of view is needed for landscape photos."
-   },
-   "caution": {
-    "hi": "अत्यधिक व्यापक कोण के उपयोग से किनारों पर डिस्टॉर्शन आ सकता है।",
-    "en": "Using an excessively wide angle can cause distortion at the edges."
-   },
-   "related": [
-    "Focal length",
-    "Crop factor",
-    "Sensor size",
-    "Field of view"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-ag5yccbi",
-   "term": "Anti-reflective coating",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "परावर्तन-रोधी लेप",
-    "en": "anti-reflection coating"
-   },
-   "field_meaning_en": "A layer on the lens that reduces glare.",
-   "effect": {
-    "hi": "लेंस फ्लेयर और घोस्टिंग की समस्या कम हो जाती है।",
-    "en": "Lens flare and ghosting issues are reduced."
-   },
-   "effect_flow": [
-    {
-     "hi": "प्रकाश लेंस की सतह से टकराता है।",
-     "en": "Light strikes the lens surface."
-    },
-    {
-     "hi": "कोटिंग प्रकाश के अवांछित परावर्तन को रोकती है।",
-     "en": "The coating blocks unwanted reflection of light."
-    },
-    {
-     "hi": "अधिक स्पष्ट और कंट्रास्ट वाली फोटो प्राप्त होती है।",
-     "en": "A clearer photo with better contrast is obtained."
-    }
-   ],
-   "usage": {
-    "hi": "तेज रोशनी या सूरज के सामने शूटिंग करते समय।",
-    "en": "When shooting in bright light or directly facing the sun."
-   },
-   "example": {
-    "hi": "मेरे लेंस पर Anti-reflective coating होने से धूप में भी साफ फोटो आती है।",
-    "en": "Having Anti-reflective coating on my lens gives clear photos even in sunlight."
-   },
-   "caution": {
-    "hi": "कठोर कपड़े से लेंस साफ करने पर यह परत खराब हो सकती है।",
-    "en": "Cleaning the lens with a rough cloth can damage this layer."
-   },
-   "related": [
-    "Lens flare",
-    "Ghosting",
-    "Contrast",
-    "Lens filter"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
