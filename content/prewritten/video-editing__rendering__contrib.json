@@ -1,545 +1,566 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-we3terdi",
-   "term": "Bidirectional reflectance distribution function",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "दो दिशाओं में सतह से प्रकाश के परावर्तन को दर्शाने वाला फ़ंक्शन",
-    "en": "a function that shows how light reflects off a surface in two directions"
-   },
-   "field_meaning_en": "Measuring the reflection of light on a surface.",
-   "effect": {
-    "hi": "वास्तविक प्रकाश परावर्तन को रेंडर करके सतहें यथार्थवादी दिखती हैं।",
-    "en": "Surfaces look realistic by rendering realistic light reflections."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "लाइट सोर्स से प्रकाश सतह पर गिरता है।",
-     "en": "Light from a source hits the surface."
+      "id": "w-we3terdi",
+      "term": "Bidirectional reflectance distribution function",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "दो दिशाओं में सतह से प्रकाश के परावर्तन को दर्शाने वाला फ़ंक्शन",
+        "en": "a function that shows how light reflects off a surface in two directions"
+      },
+      "field_meaning_en": "Measuring the reflection of light on a surface.",
+      "effect": {
+        "hi": "वास्तविक प्रकाश परावर्तन को रेंडर करके सतहें यथार्थवादी दिखती हैं।",
+        "en": "Surfaces look realistic by rendering realistic light reflections."
+      },
+      "effect_flow": [
+        {
+          "hi": "लाइट सोर्स से प्रकाश सतह पर गिरता है।",
+          "en": "Light from a source hits the surface."
+        },
+        {
+          "hi": "फंक्शन आने वाले और जाने वाले प्रकाश कोणों की गणना करता है।",
+          "en": "The function calculates incoming and outgoing light angles."
+        },
+        {
+          "hi": "रेंडरर अंतिम पिक्सेल की चमक और रंग निर्धारित करता है।",
+          "en": "The renderer determines final pixel brightness and color."
+        }
+      ],
+      "usage": {
+        "hi": "3D रेंडरिंग और CGI सॉफ़्टवेयर में यथार्थवादी सामग्री बनाने के लिए इसका उपयोग किया जाता है।",
+        "en": "It is used in 3D rendering and CGI software to create realistic materials."
+      },
+      "example": {
+        "hi": "3D कलाकार ने कार की सतह को चमकीला बनाने के लिए BRDF सेटिंग्स को बदला।",
+        "en": "The 3D artist adjusted the BRDF settings to make the car surface shiny."
+      },
+      "caution": {
+        "hi": "गलत BRDF मानों का उपयोग करने से 3D मॉडल अस्वाभाविक दिख सकते हैं।",
+        "en": "Using incorrect BRDF values can make 3D models look unnatural."
+      },
+      "related": [
+        "Ray tracing",
+        "Shading",
+        "Global illumination",
+        "3D Rendering"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "फंक्शन आने वाले और जाने वाले प्रकाश कोणों की गणना करता है।",
-     "en": "The function calculates incoming and outgoing light angles."
+      "id": "w-54ymp46u",
+      "term": "Buffer underrun",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अस्थायी भंडारण बफर में डेटा का समाप्त होना",
+        "en": "running out of data in a temporary storage buffer"
+      },
+      "field_meaning_en": "Video streaming stopping due to lack of data.",
+      "effect": {
+        "hi": "प्लेबैक फ्रीज या अटक जाता है क्योंकि सिस्टम डेटा लोड होने का इंतजार करता है।",
+        "en": "Playback freezes or stutters because the system waits for data to load."
+      },
+      "effect_flow": [
+        {
+          "hi": "बफर का डेटा प्लेयर के प्रोसेस करने की दर से अधिक तेज़ी से खाली होता है।",
+          "en": "Buffer data empties faster than the player processes it."
+        },
+        {
+          "hi": "बफर पूरी तरह से खाली हो जाता है।",
+          "en": "The buffer becomes completely empty."
+        },
+        {
+          "hi": "वीडियो प्लेबैक अस्थायी रूप से रुक जाता है।",
+          "en": "Video playback stops temporarily."
+        }
+      ],
+      "usage": {
+        "hi": "धीमी इंटरनेट या धीमी स्टोरेज से वीडियो प्लेबैक और राइटिंग के दौरान होता है।",
+        "en": "Occurs during video playback and writing over slow internet or slow storage."
+      },
+      "example": {
+        "hi": "धीमी इंटरनेट स्पीड के कारण लाइव स्ट्रीम के दौरान buffer underrun हुआ।",
+        "en": "A buffer underrun occurred during the live stream due to slow internet speed."
+      },
+      "caution": {
+        "hi": "बहुत अधिक बिटरेट पर एक्सपोर्ट करने से प्लेबैक के दौरान बफर समस्याएं हो सकती हैं।",
+        "en": "Exporting at a very high bitrate can cause buffer issues during playback."
+      },
+      "related": [
+        "Bitrate",
+        "Streaming",
+        "Rendering",
+        "Frame rate"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "रेंडरर अंतिम पिक्सेल की चमक और रंग निर्धारित करता है।",
-     "en": "The renderer determines final pixel brightness and color."
+      "id": "w-teqadqzy",
+      "term": "Chroma keying",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "रंग के आधार पर किसी छवि को अलग करना",
+        "en": "isolating an image based on color"
+      },
+      "field_meaning_en": "Removing a green screen background.",
+      "effect": {
+        "hi": "विषयों को नए बैकग्राउंड पर जोड़ने के लिए बैकग्राउंड के रंग हटा दिए जाते हैं।",
+        "en": "Background colors are removed to composite subjects over new backgrounds."
+      },
+      "effect_flow": [
+        {
+          "hi": "सॉफ़्टवेयर विशिष्ट रंग सीमा की पहचान करता है।",
+          "en": "Software identifies a specific color range."
+        },
+        {
+          "hi": "पहचाने गए रंग वाले पिक्सेल पारदर्शी बन जाते हैं।",
+          "en": "Pixels with identified colors become transparent."
+        },
+        {
+          "hi": "नया बैकग्राउंड पारदर्शी हिस्से में दिखाई देने लगता है।",
+          "en": "A new background becomes visible in the transparent area."
+        }
+      ],
+      "usage": {
+        "hi": "फिल्म और समाचार निर्माण में पृष्ठभूमि बदलने के लिए उपयोग किया जाता है।",
+        "en": "Used in film and news production to change background environments."
+      },
+      "example": {
+        "hi": "मौसम समाचार वाचक को डिजिटल नक्शे के सामने रखने के लिए chroma keying का उपयोग किया गया।",
+        "en": "Chroma keying was used to place the weather presenter in front of a digital map."
+      },
+      "caution": {
+        "hi": "विषय पर असमान रोशनी होने से बैकग्राउंड ठीक से साफ नहीं होता।",
+        "en": "Uneven lighting on the subject prevents proper background removal."
+      },
+      "related": [
+        "Compositing",
+        "Matte",
+        "Color grading",
+        "Alpha channel"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-vtyzsivp",
+      "term": "Chroma subsampling",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "चमक की तुलना में कम रिज़ॉल्यूशन रंग डेटा का नमूना लेना",
+        "en": "sampling lower resolution color data relative to brightness"
+      },
+      "field_meaning_en": "Reduces color data of a video frame.",
+      "effect": {
+        "hi": "दृश्य गुणवत्ता स्वीकार्य रहते हुए फ़ाइल का आकार काफी कम हो जाता है।",
+        "en": "File size drops significantly while visual quality remains visually acceptable."
+      },
+      "effect_flow": [
+        {
+          "hi": "वीडियो डेटा को चमक और रंग घटकों में विभाजित किया जाता है।",
+          "en": "Video data is separated into brightness and color components."
+        },
+        {
+          "hi": "रंग घटक का रिज़ॉल्यूशन कम किया जाता है।",
+          "en": "Resolution of the color component is reduced."
+        },
+        {
+          "hi": "कम डेटा के साथ फ़ाइल आकार छोटा हो जाता है।",
+          "en": "File size becomes smaller with reduced data."
+        }
+      ],
+      "usage": {
+        "hi": "वीडियो कंप्रेशन और नेटवर्क बैंडविड्थ बचाने के लिए एक्सपोर्ट के समय उपयोग किया जाता है।",
+        "en": "Used during export to compress video and save network bandwidth."
+      },
+      "example": {
+        "hi": "वेबसाइट के लिए वीडियो फ़ाइल का आकार कम करने के लिए chroma subsampling लागू किया गया।",
+        "en": "Chroma subsampling was applied to reduce the video file size for the website."
+      },
+      "caution": {
+        "hi": "अत्यधिक रंग डेटा घटाने से टेक्स्ट और सूक्ष्म किनारों पर रंग संबंधी खामियां दिख सकती हैं।",
+        "en": "Excessive color reduction can cause color artifacts around text and fine edges."
+      },
+      "related": [
+        "Video Compression",
+        "Bitrate",
+        "Encoding",
+        "Color depth"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-7mw27h7k",
+      "term": "Blu-ray",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "नीली किरण डिस्क",
+        "en": "Blue ray disc"
+      },
+      "field_meaning_en": "High-capacity optical disc storage media.",
+      "effect": {
+        "hi": "उच्च गुणवत्ता वाला वीडियो भौतिक डिस्क पर संग्रहीत किया जा सकता है।",
+        "en": "High-definition video content can be stored on physical discs."
+      },
+      "effect_flow": [
+        {
+          "hi": "संपादक अंतिम वीडियो निर्यात करता है।",
+          "en": "The editor exports the finalized video."
+        },
+        {
+          "hi": "सॉफ़्टवेयर एक डिस्क इमेज फ़ाइल बनाता है।",
+          "en": "The software creates a disc image file."
+        },
+        {
+          "hi": "डेटा को लेज़र का उपयोग करके डिस्क पर बर्न किया जाता है।",
+          "en": "Data is burned onto the disc using a laser."
+        }
+      ],
+      "usage": {
+        "hi": "उच्च गुणवत्ता वाली व्यावसायिक फिल्मों और भौतिक वितरण के लिए उपयोग किया जाता है।",
+        "en": "Used for high-definition commercial movies and physical video distribution."
+      },
+      "example": {
+        "hi": "निर्माता ने अपनी फ़िल्म की उच्च गुणवत्ता वाली भौतिक प्रति तैयार करने के लिए उसे Blu-ray पर बर्न किया।",
+        "en": "The filmmaker burned the film onto a Blu-ray to create a high quality physical copy."
+      },
+      "caution": {
+        "hi": "उपयुक्त ड्राइव के बिना यह आधुनिक कंप्यूटरों पर नहीं चल सकती।",
+        "en": "It cannot be played on modern computers without a suitable drive."
+      },
+      "related": [
+        "DVD",
+        "Codec",
+        "Bitrate",
+        "Export"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-6kckwr57",
+      "term": "Cinematic",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सिनेमा या फ़िल्मों से संबंधित",
+        "en": "Relating to cinema or movies"
+      },
+      "field_meaning_en": "A style of visual, color, and movement like cinema.",
+      "effect": {
+        "hi": "वीडियो साधारण रिकॉर्डिंग के बजाय पेशेवर फ़िल्म जैसा दिखता है।",
+        "en": "Video looks like a professional film rather than a simple recording."
+      },
+      "effect_flow": [
+        {
+          "hi": "विशेष रंग ग्रेडिंग और फ्रेम दर लागू की जाती है।",
+          "en": "Specific color grading and frame rate are applied."
+        },
+        {
+          "hi": "पहलू अनुपात को विस्तृत स्क्रीन में बदला जाता है।",
+          "en": "The aspect ratio is changed to widescreen."
+        },
+        {
+          "hi": "अंतिम वीडियो एक कलात्मक दृश्य रूप प्राप्त करता है।",
+          "en": "The final video achieves an artistic visual look."
+        }
+      ],
+      "usage": {
+        "hi": "फ़िल्मों, संगीत वीडियो और विज्ञापनों में दृश्य गुणवत्ता बढ़ाने के लिए उपयोग किया जाता है।",
+        "en": "Used in movies, music videos, and advertisements to enhance visual quality."
+      },
+      "example": {
+        "hi": "संपादक ने वीडियो में रंग सुधार करके उसे Cinematic रूप दिया।",
+        "en": "The editor added color grading to the video to give it a Cinematic look."
+      },
+      "caution": {
+        "hi": "अत्यधिक रंग संशोधन से वीडियो अप्राकृतिक लग सकता है।",
+        "en": "Excessive color modification can make the video look unnatural."
+      },
+      "related": [
+        "Color Grading",
+        "Frame Rate",
+        "Aspect Ratio",
+        "LUT"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-uedriqa2",
+      "term": "Cinepak",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सिनेमा डेटा का पैकेट",
+        "en": "Packet of cinema data"
+      },
+      "field_meaning_en": "An old codec or compression format for video.",
+      "effect": {
+        "hi": "पुराने सिस्टम पर बिना भारी प्रोसेसिंग के वीडियो चल सकता है।",
+        "en": "Video can play on older systems without heavy processing."
+      },
+      "effect_flow": [
+        {
+          "hi": "वीडियो फ्रेम को Cinepak तकनीक से संपीडित किया जाता है।",
+          "en": "Video frames are compressed using Cinepak technology."
+        },
+        {
+          "hi": "संपीड़न फ़ाइल का आकार छोटा कर देता है।",
+          "en": "Compression reduces the file size."
+        },
+        {
+          "hi": "पुराने कंप्यूटर आसानी से वीडियो को चला पाते हैं।",
+          "en": "Older computers easily play the video."
+        }
+      ],
+      "usage": {
+        "hi": "पुराने कंप्यूटरों और शुरुआती मीडिया प्लेयरों में उपयोग किया जाता था।",
+        "en": "It was used in older computers and early media players."
+      },
+      "example": {
+        "hi": "पुराने गेम में वीडियो दृश्यों के लिए Cinepak तकनीक का उपयोग किया गया था।",
+        "en": "The Cinepak codec was used for video cutscenes in an old game."
+      },
+      "caution": {
+        "hi": "आधुनिक तकनीकों की तुलना में यह खराब गुणवत्ता देता है।",
+        "en": "It provides poor quality compared to modern technologies."
+      },
+      "related": [
+        "Codec",
+        "Compression",
+        "QuickTime",
+        "Encoding"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-eu59kj2v",
+      "term": "Deblocking filter",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "चौकोर विकृतियों को हटाने वाला फ़िल्टर",
+        "en": "A filter that removes block shapes"
+      },
+      "field_meaning_en": "A video filter that removes block artifacts.",
+      "effect": {
+        "hi": "संपीडित वीडियो की चौकोर रेखाएं धुंधली होकर चिकनी हो जाती हैं।",
+        "en": "Pixelated grid lines of compressed video become blurred and smoothed out."
+      },
+      "effect_flow": [
+        {
+          "hi": "फ़िल्टर वीडियो के चौकोर किनारों की पहचान करता है।",
+          "en": "The filter detects block edges in the video."
+        },
+        {
+          "hi": "यह सीमाओं के पिक्सल को आपस में मिलाता है।",
+          "en": "It blends pixels along the boundaries."
+        },
+        {
+          "hi": "वीडियो की दृश्य स्पष्टता सहज हो जाती है।",
+          "en": "The visual clarity of the video becomes seamless."
+        }
+      ],
+      "usage": {
+        "hi": "कम डेटा दर वाले वीडियो में विकृतियों को घटाने के लिए उपयोग किया जाता है।",
+        "en": "Used to reduce artifacts in low bitrate videos."
+      },
+      "example": {
+        "hi": "तकनीशियन ने अत्यधिक संपीडित वीडियो से चौकोर डिब्बों को हटाने के लिए Deblocking filter चालू किया।",
+        "en": "The technician enabled the Deblocking filter to remove square boxes from the highly compressed video."
+      },
+      "caution": {
+        "hi": "इसके बहुत अधिक प्रयोग से वीडियो की तीक्ष्णता कम हो सकती है।",
+        "en": "Using it excessively can reduce the sharpness of the video."
+      },
+      "related": [
+        "Artifacts",
+        "Compression",
+        "H.264",
+        "Codec"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-axigdxd9",
+      "term": "File format",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "फ़ाइल की संरचना का प्रकार",
+        "en": "The structure type of a file"
+      },
+      "field_meaning_en": "A structure for storing video data.",
+      "effect": {
+        "hi": "मीडिया प्लेयर डेटा को सही ढंग से समझकर वीडियो चला पाता है।",
+        "en": "A media player can properly read the data and play the video."
+      },
+      "effect_flow": [
+        {
+          "hi": "निर्यात प्रक्रिया के दौरान फ़ाइल संरचना चुनी जाती है।",
+          "en": "The file structure is chosen during the export process."
+        },
+        {
+          "hi": "वीडियो और ऑडियो डेटा एक साथ व्यवस्थित होते हैं।",
+          "en": "Video and audio data are organized together."
+        },
+        {
+          "hi": "सिस्टम फ़ाइल के नाम के विस्तार को पहचानकर उसे चलाता है।",
+          "en": "The system recognizes the file extension and plays it."
+        }
+      ],
+      "usage": {
+        "hi": "वीडियो निर्यात करते समय उपयुक्त प्लेयर चुनने के लिए।",
+        "en": "Used when exporting video to ensure player compatibility."
+      },
+      "example": {
+        "hi": "संपादक ने परियोजना को सहेजने के लिए MP4 File format चुना।",
+        "en": "The editor selected the MP4 File format to save the project."
+      },
+      "caution": {
+        "hi": "गलत संरचना चुनने पर वीडियो कई उपकरणों में नहीं चल पाएगा।",
+        "en": "Choosing an incompatible structure will cause the video to fail on many devices."
+      },
+      "related": [
+        "Container",
+        "Codec",
+        "MP4",
+        "MOV"
+      ],
+      "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-68ga6cat",
+      "term": "Fragment shader",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "टुकड़ा शेडर",
+        "en": "fragment shade-creator"
+      },
+      "field_meaning_en": "GPU program for pixel rendering.",
+      "effect": {
+        "hi": "यह स्क्रीन के प्रत्येक पिक्सल के अंतिम रंग और छाया को तय करता है।",
+        "en": "It determines the final color and shade of each pixel on the screen."
+      },
+      "effect_flow": [
+        {
+          "hi": "मॉडल से पिक्सल डाटा प्राप्त होता है।",
+          "en": "Pixel data is received from the model."
+        },
+        {
+          "hi": "शेडर कोड रंग और लाइटिंग की गणना करता है।",
+          "en": "Shader code calculates color and lighting."
+        },
+        {
+          "hi": "अंतिम पिक्सल रंग स्क्रीन पर प्रदर्शित होता है।",
+          "en": "The final pixel color is displayed on the screen."
+        }
+      ],
+      "usage": {
+        "hi": "यह वीडियो गेम और 3D रेंडरिंग में विजुअल इफेक्ट्स बनाने में उपयोग होता है।",
+        "en": "It is used to create visual effects in video games and 3D rendering."
+      },
+      "example": {
+        "hi": "एडिटिंग सॉफ्टवेयर में धुंधला प्रभाव जोड़ने के लिए एक Fragment shader का उपयोग किया गया।",
+        "en": "A Fragment shader was used to add a blur effect in the editing software."
+      },
+      "caution": {
+        "hi": "जटिल कोड लिखने से रेंडरिंग की गति धीमी हो सकती है।",
+        "en": "Writing complex code can slow down rendering speed."
+      },
+      "related": [
+        "Vertex shader",
+        "Ray tracing",
+        "GPU",
+        "Rasterization"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-9awhin2c",
+      "term": "Full HD",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "पूर्ण उच्च परिभाषा",
+        "en": "full high definition"
+      },
+      "field_meaning_en": "1920x1080 pixel video standard.",
+      "effect": {
+        "hi": "यह मानक गुणवत्ता की तुलना में अधिक स्पष्ट और तेज वीडियो दिखाता है।",
+        "en": "It displays clearer and sharper video compared to standard quality."
+      },
+      "effect_flow": [
+        {
+          "hi": "कैमरा उच्च गुणवत्ता का वीडियो रिकॉर्ड करता है।",
+          "en": "The camera records high quality video."
+        },
+        {
+          "hi": "एडिटर टाइमलाइन में कट और इफ़ेक्ट लागू करता है।",
+          "en": "The editor applies cuts and effects in the timeline."
+        },
+        {
+          "hi": "अंतिम वीडियो स्पष्ट विजुअल के साथ एक्सपोर्ट होता है।",
+          "en": "The final video exports with clear visuals."
+        }
+      ],
+      "usage": {
+        "hi": "यह यूट्यूब वीडियो और टेलीविजन प्रसारण में व्यापक रूप से उपयोग होता है।",
+        "en": "It is widely used in YouTube videos and television broadcasting."
+      },
+      "example": {
+        "hi": "उन्होंने अपने व्लॉग को Full HD फॉर्मेट में एक्सपोर्ट किया।",
+        "en": "They exported their vlog in Full HD format."
+      },
+      "caution": {
+        "hi": "कम रिज़ॉल्यूशन वाले वीडियो को Full HD में स्केल करने पर इमेज क्वालिटी खराब हो सकती है।",
+        "en": "Scaling lower resolution video to Full HD can degrade image quality."
+      },
+      "related": [
+        "Resolution",
+        "Aspect ratio",
+        "Frame rate",
+        "4K"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "3D रेंडरिंग और CGI सॉफ़्टवेयर में यथार्थवादी सामग्री बनाने के लिए इसका उपयोग किया जाता है।",
-    "en": "It is used in 3D rendering and CGI software to create realistic materials."
-   },
-   "example": {
-    "hi": "3D कलाकार ने कार की सतह को चमकीला बनाने के लिए BRDF सेटिंग्स को बदला।",
-    "en": "The 3D artist adjusted the BRDF settings to make the car surface shiny."
-   },
-   "caution": {
-    "hi": "गलत BRDF मानों का उपयोग करने से 3D मॉडल अस्वाभाविक दिख सकते हैं।",
-    "en": "Using incorrect BRDF values can make 3D models look unnatural."
-   },
-   "related": [
-    "Ray tracing",
-    "Shading",
-    "Global illumination",
-    "3D Rendering"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "a checker gave no verdict; waits for a later run"
-   ]
-  },
-  {
-   "id": "w-54ymp46u",
-   "term": "Buffer underrun",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अस्थायी भंडारण बफर में डेटा का समाप्त होना",
-    "en": "running out of data in a temporary storage buffer"
-   },
-   "field_meaning_en": "Video streaming stopping due to lack of data.",
-   "effect": {
-    "hi": "प्लेबैक फ्रीज या अटक जाता है क्योंकि सिस्टम डेटा लोड होने का इंतजार करता है।",
-    "en": "Playback freezes or stutters because the system waits for data to load."
-   },
-   "effect_flow": [
-    {
-     "hi": "बफर का डेटा प्लेयर के प्रोसेस करने की दर से अधिक तेज़ी से खाली होता है।",
-     "en": "Buffer data empties faster than the player processes it."
-    },
-    {
-     "hi": "बफर पूरी तरह से खाली हो जाता है।",
-     "en": "The buffer becomes completely empty."
-    },
-    {
-     "hi": "वीडियो प्लेबैक अस्थायी रूप से रुक जाता है।",
-     "en": "Video playback stops temporarily."
-    }
-   ],
-   "usage": {
-    "hi": "धीमी इंटरनेट या धीमी स्टोरेज से वीडियो प्लेबैक और राइटिंग के दौरान होता है।",
-    "en": "Occurs during video playback and writing over slow internet or slow storage."
-   },
-   "example": {
-    "hi": "धीमी इंटरनेट स्पीड के कारण लाइव स्ट्रीम के दौरान buffer underrun हुआ।",
-    "en": "A buffer underrun occurred during the live stream due to slow internet speed."
-   },
-   "caution": {
-    "hi": "बहुत अधिक बिटरेट पर एक्सपोर्ट करने से प्लेबैक के दौरान बफर समस्याएं हो सकती हैं।",
-    "en": "Exporting at a very high bitrate can cause buffer issues during playback."
-   },
-   "related": [
-    "Bitrate",
-    "Streaming",
-    "Rendering",
-    "Frame rate"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "a checker gave no verdict; waits for a later run"
-   ]
-  },
-  {
-   "id": "w-teqadqzy",
-   "term": "Chroma keying",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "रंग के आधार पर किसी छवि को अलग करना",
-    "en": "isolating an image based on color"
-   },
-   "field_meaning_en": "Removing a green screen background.",
-   "effect": {
-    "hi": "विषयों को नए बैकग्राउंड पर जोड़ने के लिए बैकग्राउंड के रंग हटा दिए जाते हैं।",
-    "en": "Background colors are removed to composite subjects over new backgrounds."
-   },
-   "effect_flow": [
-    {
-     "hi": "सॉफ़्टवेयर विशिष्ट रंग सीमा की पहचान करता है।",
-     "en": "Software identifies a specific color range."
-    },
-    {
-     "hi": "पहचाने गए रंग वाले पिक्सेल पारदर्शी बन जाते हैं।",
-     "en": "Pixels with identified colors become transparent."
-    },
-    {
-     "hi": "नया बैकग्राउंड पारदर्शी हिस्से में दिखाई देने लगता है।",
-     "en": "A new background becomes visible in the transparent area."
-    }
-   ],
-   "usage": {
-    "hi": "फिल्म और समाचार निर्माण में पृष्ठभूमि बदलने के लिए उपयोग किया जाता है।",
-    "en": "Used in film and news production to change background environments."
-   },
-   "example": {
-    "hi": "मौसम समाचार वाचक को डिजिटल नक्शे के सामने रखने के लिए chroma keying का उपयोग किया गया।",
-    "en": "Chroma keying was used to place the weather presenter in front of a digital map."
-   },
-   "caution": {
-    "hi": "विषय पर असमान रोशनी होने से बैकग्राउंड ठीक से साफ नहीं होता।",
-    "en": "Uneven lighting on the subject prevents proper background removal."
-   },
-   "related": [
-    "Compositing",
-    "Matte",
-    "Color grading",
-    "Alpha channel"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "a checker gave no verdict; waits for a later run"
-   ]
-  },
-  {
-   "id": "w-vtyzsivp",
-   "term": "Chroma subsampling",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "चमक की तुलना में कम रिज़ॉल्यूशन रंग डेटा का नमूना लेना",
-    "en": "sampling lower resolution color data relative to brightness"
-   },
-   "field_meaning_en": "Reduces color data of a video frame.",
-   "effect": {
-    "hi": "दृश्य गुणवत्ता स्वीकार्य रहते हुए फ़ाइल का आकार काफी कम हो जाता है।",
-    "en": "File size drops significantly while visual quality remains visually acceptable."
-   },
-   "effect_flow": [
-    {
-     "hi": "वीडियो डेटा को चमक और रंग घटकों में विभाजित किया जाता है।",
-     "en": "Video data is separated into brightness and color components."
-    },
-    {
-     "hi": "रंग घटक का रिज़ॉल्यूशन कम किया जाता है।",
-     "en": "Resolution of the color component is reduced."
-    },
-    {
-     "hi": "कम डेटा के साथ फ़ाइल आकार छोटा हो जाता है।",
-     "en": "File size becomes smaller with reduced data."
-    }
-   ],
-   "usage": {
-    "hi": "वीडियो कंप्रेशन और नेटवर्क बैंडविड्थ बचाने के लिए एक्सपोर्ट के समय उपयोग किया जाता है।",
-    "en": "Used during export to compress video and save network bandwidth."
-   },
-   "example": {
-    "hi": "वेबसाइट के लिए वीडियो फ़ाइल का आकार कम करने के लिए chroma subsampling लागू किया गया।",
-    "en": "Chroma subsampling was applied to reduce the video file size for the website."
-   },
-   "caution": {
-    "hi": "अत्यधिक रंग डेटा घटाने से टेक्स्ट और सूक्ष्म किनारों पर रंग संबंधी खामियां दिख सकती हैं।",
-    "en": "Excessive color reduction can cause color artifacts around text and fine edges."
-   },
-   "related": [
-    "Video Compression",
-    "Bitrate",
-    "Encoding",
-    "Color depth"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash",
-   "_objections": [
-    "a checker gave no verdict; waits for a later run"
-   ]
-  },
-  {
-   "id": "w-7mw27h7k",
-   "term": "Blu-ray",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "नीली किरण डिस्क",
-    "en": "Blue ray disc"
-   },
-   "field_meaning_en": "High-capacity optical disc storage media.",
-   "effect": {
-    "hi": "उच्च गुणवत्ता वाला वीडियो भौतिक डिस्क पर संग्रहीत किया जा सकता है।",
-    "en": "High-definition video content can be stored on physical discs."
-   },
-   "effect_flow": [
-    {
-     "hi": "संपादक अंतिम वीडियो निर्यात करता है।",
-     "en": "The editor exports the finalized video."
-    },
-    {
-     "hi": "सॉफ़्टवेयर एक डिस्क इमेज फ़ाइल बनाता है।",
-     "en": "The software creates a disc image file."
-    },
-    {
-     "hi": "डेटा को लेज़र का उपयोग करके डिस्क पर बर्न किया जाता है।",
-     "en": "Data is burned onto the disc using a laser."
-    }
-   ],
-   "usage": {
-    "hi": "उच्च गुणवत्ता वाली व्यावसायिक फिल्मों और भौतिक वितरण के लिए उपयोग किया जाता है।",
-    "en": "Used for high-definition commercial movies and physical video distribution."
-   },
-   "example": {
-    "hi": "निर्माता ने अपनी फ़िल्म की उच्च गुणवत्ता वाली भौतिक प्रति तैयार करने के लिए उसे Blu-ray पर बर्न किया।",
-    "en": "The filmmaker burned the film onto a Blu-ray to create a high quality physical copy."
-   },
-   "caution": {
-    "hi": "उपयुक्त ड्राइव के बिना यह आधुनिक कंप्यूटरों पर नहीं चल सकती।",
-    "en": "It cannot be played on modern computers without a suitable drive."
-   },
-   "related": [
-    "DVD",
-    "Codec",
-    "Bitrate",
-    "Export"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-6kckwr57",
-   "term": "Cinematic",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "सिनेमा या फ़िल्मों से संबंधित",
-    "en": "Relating to cinema or movies"
-   },
-   "field_meaning_en": "A style of visual, color, and movement like cinema.",
-   "effect": {
-    "hi": "वीडियो साधारण रिकॉर्डिंग के बजाय पेशेवर फ़िल्म जैसा दिखता है।",
-    "en": "Video looks like a professional film rather than a simple recording."
-   },
-   "effect_flow": [
-    {
-     "hi": "विशेष रंग ग्रेडिंग और फ्रेम दर लागू की जाती है।",
-     "en": "Specific color grading and frame rate are applied."
-    },
-    {
-     "hi": "पहलू अनुपात को विस्तृत स्क्रीन में बदला जाता है।",
-     "en": "The aspect ratio is changed to widescreen."
-    },
-    {
-     "hi": "अंतिम वीडियो एक कलात्मक दृश्य रूप प्राप्त करता है।",
-     "en": "The final video achieves an artistic visual look."
-    }
-   ],
-   "usage": {
-    "hi": "फ़िल्मों, संगीत वीडियो और विज्ञापनों में दृश्य गुणवत्ता बढ़ाने के लिए उपयोग किया जाता है।",
-    "en": "Used in movies, music videos, and advertisements to enhance visual quality."
-   },
-   "example": {
-    "hi": "संपादक ने वीडियो में रंग सुधार करके उसे Cinematic रूप दिया।",
-    "en": "The editor added color grading to the video to give it a Cinematic look."
-   },
-   "caution": {
-    "hi": "अत्यधिक रंग संशोधन से वीडियो अप्राकृतिक लग सकता है।",
-    "en": "Excessive color modification can make the video look unnatural."
-   },
-   "related": [
-    "Color Grading",
-    "Frame Rate",
-    "Aspect Ratio",
-    "LUT"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-uedriqa2",
-   "term": "Cinepak",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "सिनेमा डेटा का पैकेट",
-    "en": "Packet of cinema data"
-   },
-   "field_meaning_en": "An old codec or compression format for video.",
-   "effect": {
-    "hi": "पुराने सिस्टम पर बिना भारी प्रोसेसिंग के वीडियो चल सकता है।",
-    "en": "Video can play on older systems without heavy processing."
-   },
-   "effect_flow": [
-    {
-     "hi": "वीडियो फ्रेम को Cinepak तकनीक से संपीडित किया जाता है।",
-     "en": "Video frames are compressed using Cinepak technology."
-    },
-    {
-     "hi": "संपीड़न फ़ाइल का आकार छोटा कर देता है।",
-     "en": "Compression reduces the file size."
-    },
-    {
-     "hi": "पुराने कंप्यूटर आसानी से वीडियो को चला पाते हैं।",
-     "en": "Older computers easily play the video."
-    }
-   ],
-   "usage": {
-    "hi": "पुराने कंप्यूटरों और शुरुआती मीडिया प्लेयरों में उपयोग किया जाता था।",
-    "en": "It was used in older computers and early media players."
-   },
-   "example": {
-    "hi": "पुराने गेम में वीडियो दृश्यों के लिए Cinepak तकनीक का उपयोग किया गया था।",
-    "en": "The Cinepak codec was used for video cutscenes in an old game."
-   },
-   "caution": {
-    "hi": "आधुनिक तकनीकों की तुलना में यह खराब गुणवत्ता देता है।",
-    "en": "It provides poor quality compared to modern technologies."
-   },
-   "related": [
-    "Codec",
-    "Compression",
-    "QuickTime",
-    "Encoding"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-eu59kj2v",
-   "term": "Deblocking filter",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "चौकोर विकृतियों को हटाने वाला फ़िल्टर",
-    "en": "A filter that removes block shapes"
-   },
-   "field_meaning_en": "A video filter that removes block artifacts.",
-   "effect": {
-    "hi": "संपीडित वीडियो की चौकोर रेखाएं धुंधली होकर चिकनी हो जाती हैं।",
-    "en": "Pixelated grid lines of compressed video become blurred and smoothed out."
-   },
-   "effect_flow": [
-    {
-     "hi": "फ़िल्टर वीडियो के चौकोर किनारों की पहचान करता है।",
-     "en": "The filter detects block edges in the video."
-    },
-    {
-     "hi": "यह सीमाओं के पिक्सल को आपस में मिलाता है।",
-     "en": "It blends pixels along the boundaries."
-    },
-    {
-     "hi": "वीडियो की दृश्य स्पष्टता सहज हो जाती है।",
-     "en": "The visual clarity of the video becomes seamless."
-    }
-   ],
-   "usage": {
-    "hi": "कम डेटा दर वाले वीडियो में विकृतियों को घटाने के लिए उपयोग किया जाता है।",
-    "en": "Used to reduce artifacts in low bitrate videos."
-   },
-   "example": {
-    "hi": "तकनीशियन ने अत्यधिक संपीडित वीडियो से चौकोर डिब्बों को हटाने के लिए Deblocking filter चालू किया।",
-    "en": "The technician enabled the Deblocking filter to remove square boxes from the highly compressed video."
-   },
-   "caution": {
-    "hi": "इसके बहुत अधिक प्रयोग से वीडियो की तीक्ष्णता कम हो सकती है।",
-    "en": "Using it excessively can reduce the sharpness of the video."
-   },
-   "related": [
-    "Artifacts",
-    "Compression",
-    "H.264",
-    "Codec"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-axigdxd9",
-   "term": "File format",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "फ़ाइल की संरचना का प्रकार",
-    "en": "The structure type of a file"
-   },
-   "field_meaning_en": "A structure for storing video data.",
-   "effect": {
-    "hi": "मीडिया प्लेयर डेटा को सही ढंग से समझकर वीडियो चला पाता है।",
-    "en": "A media player can properly read the data and play the video."
-   },
-   "effect_flow": [
-    {
-     "hi": "निर्यात प्रक्रिया के दौरान फ़ाइल संरचना चुनी जाती है।",
-     "en": "The file structure is chosen during the export process."
-    },
-    {
-     "hi": "वीडियो और ऑडियो डेटा एक साथ व्यवस्थित होते हैं।",
-     "en": "Video and audio data are organized together."
-    },
-    {
-     "hi": "सिस्टम फ़ाइल के नाम के विस्तार को पहचानकर उसे चलाता है।",
-     "en": "The system recognizes the file extension and plays it."
-    }
-   ],
-   "usage": {
-    "hi": "वीडियो निर्यात करते समय उपयुक्त प्लेयर चुनने के लिए।",
-    "en": "Used when exporting video to ensure player compatibility."
-   },
-   "example": {
-    "hi": "संपादक ने परियोजना को सहेजने के लिए MP4 File format चुना।",
-    "en": "The editor selected the MP4 File format to save the project."
-   },
-   "caution": {
-    "hi": "गलत संरचना चुनने पर वीडियो कई उपकरणों में नहीं चल पाएगा।",
-    "en": "Choosing an incompatible structure will cause the video to fail on many devices."
-   },
-   "related": [
-    "Container",
-    "Codec",
-    "MP4",
-    "MOV"
-   ],
-   "_writer": "contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-68ga6cat",
-   "term": "Fragment shader",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "टुकड़ा शेडर",
-    "en": "fragment shade-creator"
-   },
-   "field_meaning_en": "GPU program for pixel rendering.",
-   "effect": {
-    "hi": "यह स्क्रीन के प्रत्येक पिक्सल के अंतिम रंग और छाया को तय करता है।",
-    "en": "It determines the final color and shade of each pixel on the screen."
-   },
-   "effect_flow": [
-    {
-     "hi": "मॉडल से पिक्सल डाटा प्राप्त होता है।",
-     "en": "Pixel data is received from the model."
-    },
-    {
-     "hi": "शेडर कोड रंग और लाइटिंग की गणना करता है।",
-     "en": "Shader code calculates color and lighting."
-    },
-    {
-     "hi": "अंतिम पिक्सल रंग स्क्रीन पर प्रदर्शित होता है।",
-     "en": "The final pixel color is displayed on the screen."
-    }
-   ],
-   "usage": {
-    "hi": "यह वीडियो गेम और 3D रेंडरिंग में विजुअल इफेक्ट्स बनाने में उपयोग होता है।",
-    "en": "It is used to create visual effects in video games and 3D rendering."
-   },
-   "example": {
-    "hi": "एडिटिंग सॉफ्टवेयर में धुंधला प्रभाव जोड़ने के लिए एक Fragment shader का उपयोग किया गया।",
-    "en": "A Fragment shader was used to add a blur effect in the editing software."
-   },
-   "caution": {
-    "hi": "जटिल कोड लिखने से रेंडरिंग की गति धीमी हो सकती है।",
-    "en": "Writing complex code can slow down rendering speed."
-   },
-   "related": [
-    "Vertex shader",
-    "Ray tracing",
-    "GPU",
-    "Rasterization"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-9awhin2c",
-   "term": "Full HD",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "पूर्ण उच्च परिभाषा",
-    "en": "full high definition"
-   },
-   "field_meaning_en": "1920x1080 pixel video standard.",
-   "effect": {
-    "hi": "यह मानक गुणवत्ता की तुलना में अधिक स्पष्ट और तेज वीडियो दिखाता है।",
-    "en": "It displays clearer and sharper video compared to standard quality."
-   },
-   "effect_flow": [
-    {
-     "hi": "कैमरा उच्च गुणवत्ता का वीडियो रिकॉर्ड करता है।",
-     "en": "The camera records high quality video."
-    },
-    {
-     "hi": "एडिटर टाइमलाइन में कट और इफ़ेक्ट लागू करता है।",
-     "en": "The editor applies cuts and effects in the timeline."
-    },
-    {
-     "hi": "अंतिम वीडियो स्पष्ट विजुअल के साथ एक्सपोर्ट होता है।",
-     "en": "The final video exports with clear visuals."
-    }
-   ],
-   "usage": {
-    "hi": "यह यूट्यूब वीडियो और टेलीविजन प्रसारण में व्यापक रूप से उपयोग होता है।",
-    "en": "It is widely used in YouTube videos and television broadcasting."
-   },
-   "example": {
-    "hi": "उन्होंने अपने व्लॉग को Full HD फॉर्मेट में एक्सपोर्ट किया।",
-    "en": "They exported their vlog in Full HD format."
-   },
-   "caution": {
-    "hi": "कम रिज़ॉल्यूशन वाले वीडियो को Full HD में स्केल करने पर इमेज क्वालिटी खराब हो सकती है।",
-    "en": "Scaling lower resolution video to Full HD can degrade image quality."
-   },
-   "related": [
-    "Resolution",
-    "Aspect ratio",
-    "Frame rate",
-    "4K"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
