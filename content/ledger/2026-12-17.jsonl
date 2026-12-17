@@ -2264,3 +2264,11 @@
 {"t":"2026-12-17T18:08:56.848Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Open Redirect"}
 {"t":"2026-12-17T18:08:56.848Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Open Source Intelligence"}
 {"t":"2026-12-17T18:08:56.848Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"OpenPGP"}
+{"t":"2026-12-17T18:51:02.405Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-17T18:51:04.809Z","kind":"article","outcome":"error","domain":"programming-languages","subtopic":"r","reason":"Unexpected end of JSON input"}
+{"t":"2026-12-17T18:51:04.809Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-17T18:51:06.960Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-17T18:55:06.960Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-17T18:55:06.961Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-17T18:57:11.920Z","kind":"article","outcome":"limits","domain":"programming-languages","subtopic":"php","reason":"no model available for checker (excluded: Google,NVIDIA) "}
+{"t":"2026-12-17T18:57:13.881Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
