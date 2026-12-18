@@ -1545,3 +1545,45 @@
 {"t":"2026-12-18T10:11:59.655Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Social engineering"}
 {"t":"2026-12-18T10:11:59.655Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Supply chain attack"}
 {"t":"2026-12-18T10:22:01.540Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-18T10:22:12.250Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-18T10:23:14.279Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T10:23:20.185Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-18T10:23:43.691Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T10:24:03.807Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T10:24:03.807Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T10:25:23.341Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T10:25:43.455Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T10:25:43.455Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T10:26:17.809Z","kind":"verdict","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","step":"check","passed":3,"refused":2}
+{"t":"2026-12-18T10:26:17.809Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-18T10:26:17.809Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":1,"refused":0}
+{"t":"2026-12-18T10:26:17.809Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.5-flash","step":"back","passed":2,"refused":1}
+{"t":"2026-12-18T10:26:18.818Z","kind":"expand","domain":"video-editing","subtopic":"keyframing","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Anchor point (computer graphics)"}
+{"t":"2026-12-18T10:26:18.818Z","kind":"expand","domain":"video-editing","subtopic":"keyframing","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Animation director","reason":"Term is a production management role, not a keyframing concept or technique."}
+{"t":"2026-12-18T10:26:18.818Z","kind":"expand","domain":"video-editing","subtopic":"keyframing","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Autodesk 3ds Max","reason":"Term is a specific software application, not a keyframing concept."}
+{"t":"2026-12-18T10:26:18.818Z","kind":"expand","domain":"video-editing","subtopic":"keyframing","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Extrapolation","reason":"back-translation mismatch (score 85)"}
+{"t":"2026-12-18T10:26:19.708Z","kind":"expand","domain":"video-editing","subtopic":"keyframing","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Keyframe animation"}
+{"t":"2026-12-18T10:26:20.960Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T10:29:00.250Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T10:29:20.371Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T10:29:20.371Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-18T10:31:04.256Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T10:31:24.371Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T10:31:24.371Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T10:32:54.372Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T10:32:54.372Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-18T10:34:24.373Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T10:34:24.374Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-18T10:34:24.374Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":2,"refused":0}
+{"t":"2026-12-18T10:34:24.374Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Bidirectional reflectance distribution function","reason":"no checker available now"}
+{"t":"2026-12-18T10:34:24.374Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Buffer underrun","reason":"Term primarily belongs to Streaming/Playback/Authoring, not core Rendering"}
+{"t":"2026-12-18T10:34:24.374Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Chroma keying","reason":"Term belongs to Compositing/VFX, not Rendering"}
+{"t":"2026-12-18T10:34:24.374Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Chroma subsampling","reason":"no checker available now"}
+{"t":"2026-12-18T10:34:24.374Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Blu-ray","reason":"Term belongs to Distribution/Authoring/Storage, not Rendering"}
+{"t":"2026-12-18T10:34:25.615Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T10:37:04.764Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Cinematic","reason":"no checker available now"}
+{"t":"2026-12-18T10:37:04.764Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Cinepak","reason":"no checker available now"}
+{"t":"2026-12-18T10:37:04.764Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Deblocking filter","reason":"no checker available now"}
+{"t":"2026-12-18T10:37:04.764Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"File format","reason":"no checker available now"}
+{"t":"2026-12-18T10:37:04.764Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Fragment shader","reason":"no checker available now"}
+{"t":"2026-12-18T10:37:04.811Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
