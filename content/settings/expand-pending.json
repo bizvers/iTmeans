@@ -433,320 +433,50 @@
     },
     "at": "2026-12-14T11:22:36.190Z"
   },
-  "w-vw4ustb7": {
+  "w-bpk3ncbw": {
     "e": {
-      "term": "Onion routing",
+      "term": "Password manager",
       "level": "basic",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "प्याज़ जैसी परतों वाली रूटिंग",
-        "en": "routing that uses onion-like layers"
+        "hi": "पासवर्ड को प्रबंधित करने वाला",
+        "en": "One that manages passwords"
       },
-      "field_meaning_en": "Hiding traffic by passing it through multiple layers.",
+      "field_meaning_en": "An app that securely stores passwords.",
       "effect": {
-        "hi": "यह नेटवर्क ट्रैफिक के स्रोत और गंतव्य को छिपाता है।",
-        "en": "It obscures the source and destination of network traffic."
+        "hi": "यूज़र को हर साइट के लिए अलग-अलग पासवर्ड याद रखने की ज़रूरत नहीं रहती।",
+        "en": "Users no longer need to remember unique passwords for every site."
       },
       "effect_flow": [
         {
-          "hi": "ट्रैफिक को पहले नोड पर एन्क्रिप्ट करके भेजा जाता है।",
-          "en": "Traffic is encrypted and sent to the first node."
+          "hi": "यूज़र एक मास्टर पासवर्ड से ऐप में लॉगिन करता है।",
+          "en": "The user logs into the app with a master password."
         },
         {
-          "hi": "प्रत्येक नोड एक परत डिक्रिप्ट करके अगले नोड को भेजता है।",
-          "en": "Each node decrypts one layer and forwards to the next node."
+          "hi": "ऐप एन्क्रिप्टेड डेटाबेस से सही पासवर्ड निकालता है।",
+          "en": "The app retrieves the correct password from the encrypted database."
         },
         {
-          "hi": "अंतिम नोड अंतिम परत डिक्रिप्ट करके गंतव्य पर भेजता है।",
-          "en": "The final node decrypts the last layer and sends to the destination."
+          "hi": "ब्राउज़र फॉर्म में पासवर्ड अपने आप भर देता है।",
+          "en": "The browser automatically fills the password into the form."
         }
       ],
       "usage": {
-        "hi": "टोर जैसे अनाम नेटवर्क में उपयोग किया जाता है।",
-        "en": "Used in anonymity networks like Tor."
+        "hi": "यह वेबसाइट्स और ऐप्स पर लॉगिन करने के समय इस्तेमाल होता है।",
+        "en": "It is used when logging into websites and apps."
       },
       "example": {
-        "hi": "टोर उपयोगकर्ताओं को गुमनाम रखने के लिए प्याज़ रूटिंग का उपयोग करता है।",
-        "en": "Tor uses onion routing to keep users anonymous."
+        "hi": "अलीसा ने अपना बैंक खाता लॉगिन करने के लिए पासवर्ड मैनेजर का इस्तेमाल किया।",
+        "en": "Alice used her password manager to log in to her bank account."
       },
       "caution": {
-        "hi": "प्याज़ रूटिंग पूर्ण गुमनामी की गारंटी नहीं देती; ट्रैफ़िक विश्लेषण से खतरा हो सकता है।",
-        "en": "Onion routing does not guarantee absolute anonymity; traffic analysis can pose a risk."
+        "hi": "मास्टर पासवर्ड को कभी भी साझा न करें या याद न रखें।",
+        "en": "Never share or forget your master password."
       },
       "related": [
-        "Tor",
-        "Anonymity network",
-        "Layered encryption",
-        "Proxy",
-        "VPN"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "openai/gpt-oss-20b",
-      "company": "OpenAI"
-    },
-    "at": "2026-12-17T12:20:44.361Z"
-  },
-  "w-zpjje7cb": {
-    "e": {
-      "term": "Open Redirect",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "खुला पुनर्निर्देशन",
-        "en": "An open or unrestricted act of sending someone to a new destination."
-      },
-      "field_meaning_en": "A vulnerability of redirecting a user to an arbitrary URL.",
-      "effect": {
-        "hi": "उपयोगकर्ता को असुरक्षित वेबसाइट पर भेजा जा सकता है।",
-        "en": "Users can be sent to an insecure website."
-      },
-      "effect_flow": [
-        {
-          "hi": "हमलावर एक दुर्भावनापूर्ण लिंक बनाता है।",
-          "en": "An attacker creates a malicious link."
-        },
-        {
-          "hi": "उपयोगकर्ता लिंक पर क्लिक करता है।",
-          "en": "The user clicks the link."
-        },
-        {
-          "hi": "वेबसाइट उपयोगकर्ता को बाहरी साइट पर भेजती है।",
-          "en": "The website sends the user to an external site."
-        }
-      ],
-      "usage": {
-        "hi": "लॉगिन के बाद उपयोगकर्ता को वापस भेजने के लिए उपयोग किया जाता है।",
-        "en": "Used to send users back after logging in."
-      },
-      "example": {
-        "hi": "एक हमलावर लॉगिन लिंक में किसी हानिकारक वेबसाइट का पता जोड़ देता है।",
-        "en": "An attacker adds a harmful website address into a login link."
-      },
-      "caution": {
-        "hi": "उपयोगकर्ता द्वारा दिए गए URL को बिना जांचे कभी न अपनाएं।",
-        "en": "Never accept a user-provided URL without validation."
-      },
-      "related": [
-        "Cross-Site Scripting",
-        "Phishing",
-        "Server-Side Request Forgery"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-17T12:20:44.361Z"
-  },
-  "w-2ykjw2ic": {
-    "e": {
-      "term": "Open Source Intelligence",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "खुले स्रोत की बुद्धिमत्ता",
-        "en": "Information gathered from publicly available sources."
-      },
-      "field_meaning_en": "Gathering intelligence information from public sources.",
-      "effect": {
-        "hi": "लक्ष्य के बारे में महत्वपूर्ण जानकारी प्राप्त होती है।",
-        "en": "Important information about a target is obtained."
-      },
-      "effect_flow": [
-        {
-          "hi": "सार्वजनिक डेटा की खोज की जाती है।",
-          "en": "Public data is searched."
-        },
-        {
-          "hi": "डेटा को व्यवस्थित किया जाता है।",
-          "en": "The data is organized."
-        },
-        {
-          "hi": "जानकारी का विश्लेषण किया जाता है।",
-          "en": "The information is analyzed."
-        }
-      ],
-      "usage": {
-        "hi": "सुरक्षा जांच और खतरे के विश्लेषण के लिए उपयोग किया जाता है।",
-        "en": "Used for security audits and threat analysis."
-      },
-      "example": {
-        "hi": "एक सुरक्षा शोधकर्ता सोशल मीडिया से कंपनी की जानकारी ढूंढता है।",
-        "en": "A security researcher finds company information from social media."
-      },
-      "caution": {
-        "hi": "अवैध रूप से निजी डेटा न निकालें।",
-        "en": "Do not extract private data illegally."
-      },
-      "related": [
-        "Reconnaissance",
-        "Threat Intelligence",
-        "Social Engineering"
-      ]
-    },
-    "row": {
-      "service": "google-ai-studio",
-      "model": "gemini-3.1-flash-lite",
-      "company": "Google"
-    },
-    "at": "2026-12-17T12:20:44.361Z"
-  },
-  "w-xaug6djc": {
-    "e": {
-      "term": "OSSTMM",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "ओएसटीएमएम एक पद्धति है।",
-        "en": "OSSTMM is a methodology."
-      },
-      "field_meaning_en": "OSSTMM is a methodology.",
-      "effect": {
-        "hi": "सुरक्षा जांच एक मानक और सुसंगत ढंग से की जाती है।",
-        "en": "Security testing is conducted in a standard and consistent manner."
-      },
-      "effect_flow": [
-        {
-          "hi": "परीक्षक पद्धति के नियमों का पालन करते हैं।",
-          "en": "The tester follows the rules of the methodology."
-        },
-        {
-          "hi": "सुरक्षा की जांच एक ही ढंग से की जाती है।",
-          "en": "Security assessment is performed in a uniform way."
-        },
-        {
-          "hi": "परिणामों की तुलना आसानी से की जा सकती है।",
-          "en": "Results can be easily compared."
-        }
-      ],
-      "usage": {
-        "hi": "इसे सुरक्षा परीक्षण के मानक प्रक्रिया के रूप में उपयोग किया जाता है।",
-        "en": "It is used as a standard process for security testing."
-      },
-      "example": {
-        "hi": "संस्था ने अपने ऑडिट के लिए ओएसटीएमएम पद्धति अपनाई।",
-        "en": "The organization adopted the OSSTMM methodology for its audit."
-      },
-      "caution": {
-        "hi": "पद्धति को समझने में समय लग सकता है।",
-        "en": "It may take time to understand the methodology."
-      },
-      "related": [
-        "Penetration Testing",
-        "Security Audit",
-        "Risk Assessment",
-        "Threat Modeling"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "qwen/qwen3.8-27b",
-      "company": "Alibaba"
-    },
-    "at": "2026-12-17T12:27:48.521Z"
-  },
-  "w-fpu7rfvb": {
-    "e": {
-      "term": "Out-of-band management",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "बैंड के बाहर प्रबंधन",
-        "en": "Management outside the band"
-      },
-      "field_meaning_en": "It manages the device from a separate channel.",
-      "effect": {
-        "hi": "यह प्रशासनिक कार्य को मुख्य डेटा ट्रैफिक से अलग करता है, जिससे नेटवर्क विफलता के दौरान भी डिवाइस को नियंत्रित किया जा सकता है।",
-        "en": "It separates administrative tasks from main data traffic, allowing device control even during network failures."
-      },
-      "effect_flow": [
-        {
-          "hi": "एडमिन एक अलग, समर्पित चैनल का उपयोग करके डिवाइस से जुड़ता है।",
-          "en": "The admin connects to the device using a separate, dedicated channel."
-        },
-        {
-          "hi": "प्रशासनिक आदेश मुख्य डेटा नेटवर्क के माध्यम से नहीं, बल्कि इस अलग चैनल से भेजे जाते हैं।",
-          "en": "Administrative commands are sent via this separate channel, not through the main data network."
-        },
-        {
-          "hi": "डिवाइस इन आदेशों को प्रोसेस करता है, भले ही मुख्य नेटवर्क बंद हो।",
-          "en": "The device processes these commands, even if the main network is down."
-        }
-      ],
-      "usage": {
-        "hi": "यह डेटा सेंटर में सर्वर, स्विच और राउटर को कन्फिगर करने और मॉनिटर करने के लिए उपयोग किया जाता है।",
-        "en": "It is used to configure and monitor servers, switches, and routers in data centers."
-      },
-      "example": {
-        "hi": "जब मुख्य इंटरनेट कनेक्शन बंद हो गया, तो एडमिन ने आउट-ऑफ-बैंड चैनल के माध्यम से राउटर को रीबूट किया।",
-        "en": "When the main internet connection went down, the admin rebooted the router via the out-of-band channel."
-      },
-      "caution": {
-        "hi": "यदि आउट-ऑफ-बैंड चैनल पर सही ऑथेंटिकेशन और एन्क्रिप्शन लागू नहीं किया जाता, तो यह एक गंभीर सुरक्षा जोखिम बन सकता है।",
-        "en": "If proper authentication and encryption are not applied to the out-of-band channel, it can become a serious security risk."
-      },
-      "related": [
-        "Bastion host",
-        "Network segmentation",
-        "IPMI",
-        "Console port"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "qwen/qwen3.8-27b",
-      "company": "Alibaba"
-    },
-    "at": "2026-12-17T12:27:48.521Z"
-  },
-  "w-cecb6a8a": {
-    "e": {
-      "term": "One-way function",
-      "level": "advanced",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "एक दिशा वाला कार्य",
-        "en": "a function that works in one direction"
-      },
-      "field_meaning_en": "A mathematical operation that cannot be reversed.",
-      "effect": {
-        "hi": "डेटा को सुरक्षित रूप में बदलता है ताकि मूल जानकारी प्राप्त न हो सके।",
-        "en": "Converts data into a secure form so that the original information cannot be retrieved."
-      },
-      "effect_flow": [
-        {
-          "hi": "मूल डेटा इनपुट के रूप में दिया जाता है।",
-          "en": "The original data is provided as input."
-        },
-        {
-          "hi": "फंक्शन डेटा को एक अद्वितीय आउटपुट में बदलता है।",
-          "en": "The function converts the data into a unique output."
-        },
-        {
-          "hi": "आउटपुट से मूल डेटा को वापस पाना असंभव होता है।",
-          "en": "Retrieving the original data from the output becomes impossible."
-        }
-      ],
-      "usage": {
-        "hi": "पासवर्ड स्टोरेज और क्रिप्टोग्राफिक सिस्टम में उपयोग किया जाता है।",
-        "en": "Used in password storage and cryptographic systems."
-      },
-      "example": {
-        "hi": "यूज़र का पासवर्ड डेटाबेस में एक वन-वे फंक्शन के रूप में स्टोर किया जाता है।",
-        "en": "The user's password is stored in the database as a one-way function."
-      },
-      "caution": {
-        "hi": "बिना सॉल्ट के उपयोग से रेनबो टेबल अटैक का खतरा बढ़ जाता है।",
-        "en": "Using it without salt increases the risk of rainbow table attacks."
-      },
-      "related": [
-        "Hashing",
-        "Salt",
+        "Two-factor authentication",
         "Encryption",
-        "Digital signature"
+        "Session cookie"
       ]
     },
     "row": {
@@ -754,162 +484,106 @@
       "model": "qwen/qwen3.8-27b",
       "company": "Alibaba"
     },
-    "at": "2026-12-17T12:58:14.179Z"
+    "at": "2026-12-18T01:04:56.901Z"
   },
-  "w-a4ideeqk": {
+  "w-ks63d92q": {
     "e": {
-      "term": "OpenPGP",
+      "term": "Path traversal",
       "level": "advanced",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "खुला PGP (Pretty Good Privacy)",
-        "en": "Open Pretty Good Privacy"
+        "hi": "पथ को पार करना",
+        "en": "Crossing or moving through a path"
       },
-      "field_meaning_en": "Standard for data encryption and signing.",
+      "field_meaning_en": "Accessing outside the permitted limits in the file system.",
       "effect": {
-        "hi": "डेटा को एन्क्रिप्ट और साइन करके गोपनीयता और प्रामाणिकता सुनिश्चित करता है।",
-        "en": "Encrypts and signs data to ensure confidentiality and authenticity."
+        "hi": "हैकर सिस्टम की संवेदनशील फाइलों को पढ़ या बदल सकते हैं।",
+        "en": "Hackers can read or modify sensitive system files."
       },
       "effect_flow": [
         {
-          "hi": "उपयोगकर्ता डेटा को प्राप्तकर्ता के सार्वजनिक कुंजी से एन्क्रिप्ट करता है।",
-          "en": "User encrypts data with the recipient's public key."
+          "hi": "अटैकर URL में विशेष कैरेक्टर्स जैसे ../ डालता है।",
+          "en": "The attacker inserts special characters like ../ in the URL."
         },
         {
-          "hi": "प्राप्तकर्ता अपनी निजी कुंजी से डेटा को डिक्रिप्ट करता है।",
-          "en": "Recipient decrypts data with their private key."
+          "hi": "वेब सर्वर इनपुट को सत्यापित किए बिना फाइल पथ बनाता है।",
+          "en": "The web server constructs the file path without validating the input."
         },
         {
-          "hi": "सिग्नेचर से प्रेषक की पहचान सत्यापित होती है।",
-          "en": "Signature verifies the sender's identity."
+          "hi": "सर्वर अनुमत डायरेक्टरी से बाहर की फाइल को सर्व करता है।",
+          "en": "The server serves a file from outside the allowed directory."
         }
       ],
       "usage": {
-        "hi": "ईमेल एन्क्रिप्शन, फ़ाइल सुरक्षा, डिजिटल हस्ताक्षर में उपयोग होता है।",
-        "en": "Used for email encryption, file protection, and digital signatures."
+        "hi": "यह वेब ऐप की फाइल एक्सेस लॉजिक में एक सुरक्षा खतरा है।",
+        "en": "It is a security risk in web app file access logic."
       },
       "example": {
-        "hi": "मैंने अपने ईमेल को OpenPGP से एन्क्रिप्ट किया।",
-        "en": "I encrypted my email using OpenPGP."
+        "hi": "हैकर ने /etc/passwd फाइल को पढ़ने के लिए पैथ ट्रावर्सल अटैक किया।",
+        "en": "The hacker performed a path traversal attack to read the /etc/passwd file."
       },
       "caution": {
-        "hi": "सार्वजनिक कुंजी का आदान-प्रदान न करना या कमजोर पासफ़्रेज़ का उपयोग करना सामान्य जोखिम है।",
-        "en": "A common risk is failing to exchange public keys or using a weak passphrase."
+        "hi": "यूज़र इनपुट को सत्यापित किए बिना फाइल सिस्टम में इस्तेमाल न करें।",
+        "en": "Do not use user input in the file system without validation."
       },
       "related": [
-        "PGP",
-        "GPG",
-        "S/MIME",
-        "TLS",
-        "RSA"
+        "Input validation",
+        "Directory listing",
+        "Server-side request forgery"
       ]
     },
     "row": {
       "service": "groq",
-      "model": "openai/gpt-oss-20b",
-      "company": "OpenAI"
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
     },
-    "at": "2026-12-17T13:03:20.508Z"
+    "at": "2026-12-18T01:04:56.902Z"
   },
-  "w-kftpn4bd": {
+  "w-euz74nm5": {
     "e": {
-      "term": "OpenVAS",
+      "term": "Penetration test",
       "level": "advanced",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "खुला भेद्यता मूल्यांकन प्रणाली",
-        "en": "Open Vulnerability Assessment System"
+        "hi": "पेनेट्रेशन का अर्थ है घुसपैठ, और टेस्ट का अर्थ है परीक्षण।",
+        "en": "Penetration means intrusion, and test means examination."
       },
-      "field_meaning_en": "A tool that finds security vulnerabilities in a network.",
+      "field_meaning_en": "It is the process of checking the security of the system.",
       "effect": {
-        "hi": "नेटवर्क में मौजूद सुरक्षा खामियों की पहचान करके सुरक्षा स्तर को बेहतर बनाता है।",
-        "en": "By identifying security vulnerabilities present in a network, it improves the security level."
+        "hi": "सिस्टम में छिपे हुए सुरक्षा खामियों को पता चलता है और उन्हें ठीक करने का मौका मिलता है।",
+        "en": "Hidden security flaws in the system are identified, providing an opportunity to fix them."
       },
       "effect_flow": [
         {
-          "hi": "नेटवर्क स्कैन शुरू करता है।",
-          "en": "Initiates a network scan."
+          "hi": "टेस्टर सिस्टम पर हमले की कोशिश करता है।",
+          "en": "The tester attempts to attack the system."
         },
         {
-          "hi": "सुरक्षा खामियों का पता लगाता है।",
-          "en": "Detects security vulnerabilities."
+          "hi": "सुरक्षा की कमजोरियां या छेद मिलते हैं।",
+          "en": "Security weaknesses or vulnerabilities are found."
         },
         {
-          "hi": "खोज के परिणाम रिपोर्ट करता है।",
-          "en": "Reports the findings."
+          "hi": "रिपोर्ट बनाई जाती है और सुरक्षा बेहतर होती है।",
+          "en": "A report is created and security is improved."
         }
       ],
       "usage": {
-        "hi": "सुरक्षा ऑडिट के दौरान या नेटवर्क प्रबंधन में उपयोग किया जाता है।",
-        "en": "Used during security audits or network management."
+        "hi": "इसे वेबसाइट या ऐप को लॉन्च करने से पहले या नियमित रूप से सुरक्षा जांच के लिए उपयोग किया जाता है।",
+        "en": "It is used before launching a website or app, or regularly for security checks."
       },
       "example": {
-        "hi": "किसी कंपनी ने OpenVAS का उपयोग करके अपने सर्वर पर कमजोरियों का पता लगाया।",
-        "en": "A company used OpenVAS to detect vulnerabilities on its servers."
+        "hi": "कंपनी ने अपने नए ऑनलाइन स्टोर को लॉन्च करने से पहले पेनेट्रेशन टेस्ट करवाया।",
+        "en": "The company conducted a penetration test before launching its new online store."
       },
       "caution": {
-        "hi": "अक्सर स्कैन को गलत कॉन्फ़िगर करने से नेटवर्क पर अनावश्यक लोड पड़ता है।",
-        "en": "Incorrectly configuring the scan can cause unnecessary load on the network."
+        "hi": "अनधिकृत पेनेट्रेशन टेस्ट करना कानूनी रूप से गलत है और गंभीर परिणाम दे सकता है।",
+        "en": "Unauthorized penetration testing is illegal and can have serious consequences."
       },
       "related": [
-        "Nmap",
-        "Nessus",
-        "Metasploit",
-        "Burp Suite",
-        "Nikto"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "openai/gpt-oss-20b",
-      "company": "OpenAI"
-    },
-    "at": "2026-12-17T13:03:20.508Z"
-  },
-  "w-mtikqi4m": {
-    "e": {
-      "term": "OWASP",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "ओडब्ल्यूएएसपी एक संगठन का नाम है।",
-        "en": "OWASP is the name of an organization."
-      },
-      "field_meaning_en": "OWASP is a web application security organization.",
-      "effect": {
-        "hi": "डेवलपर्स को सुरक्षा मानकों और टूल्स का उपयोग करने में मदद मिलती है।",
-        "en": "Developers get help in using security standards and tools."
-      },
-      "effect_flow": [
-        {
-          "hi": "संगठन सुरक्षा जानकारी और टूल्स प्रकाशित करता है।",
-          "en": "The organization publishes security information and tools."
-        },
-        {
-          "hi": "डेवलपर्स इन संसाधनों का उपयोग करके कोड बनाते हैं।",
-          "en": "Developers create code using these resources."
-        },
-        {
-          "hi": "वेब एप्लिकेशन सुरक्षित बनते हैं।",
-          "en": "Web applications become secure."
-        }
-      ],
-      "usage": {
-        "hi": "वेब डेवलपमेंट और साइबर सुरक्षा टीमों द्वारा उपयोग किया जाता है।",
-        "en": "Used by web development and cybersecurity teams."
-      },
-      "example": {
-        "hi": "हमने OWASP गाइडलाइन का पालन करके लॉगिन पेज बनाया।",
-        "en": "We created the login page by following OWASP guidelines."
-      },
-      "caution": {
-        "hi": "सिर्फ OWASP टूल्स का उपयोग करना पर्याप्त नहीं है, कोड की समीक्षा भी ज़रूरी है।",
-        "en": "Using only OWASP tools is not sufficient, code review is also necessary."
-      },
-      "related": [
-        "Penetration testing",
+        "Vulnerability scan",
         "Security audit",
-        "Vulnerability scanner"
+        "Ethical hacking",
+        "Firewall"
       ]
     },
     "row": {
@@ -917,107 +591,53 @@
       "model": "qwen/qwen3.8-27b",
       "company": "Alibaba"
     },
-    "at": "2026-12-17T13:13:01.746Z"
+    "at": "2026-12-18T01:04:56.902Z"
   },
-  "w-c64xks8n": {
+  "w-p4d56mzq": {
     "e": {
-      "term": "OWASP Top Ten",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "ओवास्प की दस सबसे बड़ी चीज़ों की सूची",
-        "en": "The list of the ten biggest things by OWASP"
-      },
-      "field_meaning_en": "A main list of security risks.",
-      "effect": {
-        "hi": "डेवलपर्स को अपने ऐप में सबसे खतरनाक सुरक्षा गलतियों को ठीक करने में मदद मिलती है।",
-        "en": "Developers get help in fixing the most dangerous security mistakes in their app."
-      },
-      "effect_flow": [
-        {
-          "hi": "डेवलपर OWASP Top Ten सूची को देखता है।",
-          "en": "The developer looks at the OWASP Top Ten list."
-        },
-        {
-          "hi": "वे अपने कोड में उन्हीं जोखिमों की जाँच करते हैं।",
-          "en": "They check for those specific risks in their code."
-        },
-        {
-          "hi": "वे पाए गए कमज़ोरियों को ठीक करके ऐप को सुरक्षित बनाते हैं।",
-          "en": "They fix the found weaknesses to make the app secure."
-        }
-      ],
-      "usage": {
-        "hi": "यह वेब ऐप डेवलपमेंट और सुरक्षा ऑडिट के दौरान उपयोग की जाती है।",
-        "en": "It is used during web app development and security audits."
-      },
-      "example": {
-        "hi": "हमने OWASP Top Ten के आधार पर हमारे लॉगिन पेज की सुरक्षा जाँच की।",
-        "en": "We checked the security of our login page based on the OWASP Top Ten."
-      },
-      "caution": {
-        "hi": "सिर्फ़ इस सूची को देखना पर्याप्त नहीं है, आपको हर जोखिम को गहराई से समझना होगा।",
-        "en": "Just looking at this list is not enough; you must understand each risk in depth."
-      },
-      "related": [
-        "SQL Injection",
-        "Cross-Site Scripting",
-        "Authentication",
-        "Encryption"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "qwen/qwen3.8-27b",
-      "company": "Alibaba"
-    },
-    "at": "2026-12-17T13:13:01.747Z"
-  },
-  "w-w2rfzev3": {
-    "e": {
-      "term": "Padding oracle attack",
+      "term": "Perfect forward secrecy",
       "level": "advanced",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "पैडिंग (भरने की सामग्री) और ऑरेकल (सत्य बताने वाला) से हमला",
-        "en": "An attack using padding (filling material) and an oracle (truth-teller)"
+        "hi": "परफेक्ट का अर्थ है पूर्ण, फॉरवर्ड का अर्थ है आगे की ओर, और सीक्रेसी का अर्थ है गोपनीयता।",
+        "en": "Perfect means complete, forward means towards the future, and secrecy means confidentiality."
       },
-      "field_meaning_en": "A method of decoding data from encryption errors.",
+      "field_meaning_en": "Guarantee of the security of old sessions.",
       "effect": {
-        "hi": "गुप्त डेटा बिना की के डिकोड हो जाता है और सुरक्षा टूट जाती है।",
-        "en": "Encrypted data gets decoded without the key and security is broken."
+        "hi": "पुराने सत्रों की सुरक्षा की गारंटी मिलती है, भले ही वर्तमान की कुंजी ली जाए।",
+        "en": "Security of old sessions is guaranteed, even if the current key is stolen."
       },
       "effect_flow": [
         {
-          "hi": "अटैकर बदले हुए पैडिंग वाले डेटा भेजता है।",
-          "en": "The attacker sends data with modified padding."
+          "hi": "हर नए सत्र के लिए अलग सेटिंग की कुंजी बनाई जाती है।",
+          "en": "A unique session key is created for each new session."
         },
         {
-          "hi": "सर्वर पैडिंग की जांच करके त्रुटि या सफलता बताता है।",
-          "en": "The server checks padding and indicates error or success."
+          "hi": "सत्र समाप्त होने पर वह कुंजी हटा दी जाती है।",
+          "en": "The key is deleted when the session ends."
         },
         {
-          "hi": "अटैकर इन संकेतों से मूल डेटा को धीरे-धीरे डिकोड करता है।",
-          "en": "The attacker slowly decodes the original data using these signals."
+          "hi": "पुराने डेटा को डिकोड करने के लिए कुंजी उपलब्ध नहीं रहती।",
+          "en": "No key remains available to decode old data."
         }
       ],
       "usage": {
-        "hi": "जब भी ब्लॉक साइज़र एन्क्रिप्शन (जैसे AES-CBC) का उपयोग किया जाता है।",
-        "en": "Whenever block cipher encryption (like AES-CBC) is used."
+        "hi": "इसे HTTPS कनेक्शन में उपयोग किया जाता है ताकि लंबे समय तक सुरक्षित संचार सुनिश्चित हो।",
+        "en": "It is used in HTTPS connections to ensure secure communication over time."
       },
       "example": {
-        "hi": "एक वेब ऐप ने पैडिंग त्रुटि को छुपाया नहीं, जिससे अटैकर ने सत्र टोकन चुरा लिया।",
-        "en": "A web app did not hide the padding error, allowing an attacker to steal the session token."
+        "hi": "बैंकिंग ऐप परफेक्ट फॉरवर्ड सीक्रेसी का उपयोग करके पुराने ट्रांज़ैक्शन डेटा की सुरक्षा सुनिश्चित करता है।",
+        "en": "The banking app ensures the security of old transaction data by using perfect forward secrecy."
       },
       "caution": {
-        "hi": "पैडिंग त्रुटियों के संदेशों को सामान्य त्रुटि संदेशों से अलग न करें।",
-        "en": "Do not distinguish padding error messages from general error messages."
+        "hi": "यदि सत्र की कुंजी सुरक्षित रूप से हटाई नहीं जाती, तो यह सुरक्षा फेल हो सकती है।",
+        "en": "If the session key is not securely deleted, this security can fail."
       },
       "related": [
-        "AES-CBC",
-        "Cipher Block Chaining",
-        "Side-channel attack",
-        "Cryptographic padding"
+        "TLS",
+        "Encryption",
+        "Session key",
+        "HTTPS"
       ]
     },
     "row": {
@@ -1025,6 +645,60 @@
       "model": "qwen/qwen3.8-27b",
       "company": "Alibaba"
     },
-    "at": "2026-12-17T13:13:01.747Z"
+    "at": "2026-12-18T01:04:56.902Z"
+  },
+  "w-spuk5b7t": {
+    "e": {
+      "term": "Phishing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "मछली पकड़ना",
+        "en": "Fishing"
+      },
+      "field_meaning_en": "Stealing user data through fake emails.",
+      "effect": {
+        "hi": "उपयोगकर्ता की गोपनीय जानकारी हमलावर के पास पहुँच जाती है।",
+        "en": "User's confidential information reaches the attacker."
+      },
+      "effect_flow": [
+        {
+          "hi": "हमलावर एक बहाने वाला ईमेल भेजता है।",
+          "en": "The attacker sends a deceptive email."
+        },
+        {
+          "hi": "उपयोगकर्ता लिंक पर क्लिक करके डेटा भरता है।",
+          "en": "The user clicks the link and enters data."
+        },
+        {
+          "hi": "हमलावर डेटा को अपने सर्वर पर भेजता है।",
+          "en": "The attacker sends the data to their server."
+        }
+      ],
+      "usage": {
+        "hi": "यह ईमेल और सोशल मीडिया पर उपयोगकर्ताओं को लुभाने के लिए उपयोग किया जाता है।",
+        "en": "It is used to lure users via email and social media."
+      },
+      "example": {
+        "hi": "एक बैंक का नाम लेते हुए ईमेल भेजा गया जिसमें पासवर्ड माँगा गया।",
+        "en": "An email was sent in the name of a bank asking for a password."
+      },
+      "caution": {
+        "hi": "अज्ञात लिंक पर कभी भी क्लिक न करें।",
+        "en": "Never click on unknown links."
+      },
+      "related": [
+        "Malware",
+        "Social Engineering",
+        "Two-Factor Authentication",
+        "Spam"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-18T01:04:56.902Z"
   }
 }
