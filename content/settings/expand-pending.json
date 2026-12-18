@@ -540,5 +540,167 @@
       "company": "Google"
     },
     "at": "2026-12-18T01:29:08.519Z"
+  },
+  "w-32hm284d": {
+    "e": {
+      "term": "Public key certificate",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सार्वजनिक कुंजी का प्रमाण पत्र",
+        "en": "A document that certifies a public key"
+      },
+      "field_meaning_en": "A document that verifies digital identity.",
+      "effect": {
+        "hi": "यह डिजिटल पहचान की पुष्टि करता है।",
+        "en": "It confirms digital identity."
+      },
+      "effect_flow": [
+        {
+          "hi": "एक प्रमाणन प्राधिकरण पहचान की जांच करता है।",
+          "en": "A certificate authority checks identity."
+        },
+        {
+          "hi": "यह डिजिटल हस्ताक्षर के साथ प्रमाण पत्र जारी करता है।",
+          "en": "It issues a certificate with a digital signature."
+        },
+        {
+          "hi": "उपयोगकर्ता इस प्रमाण पत्र से पहचान सत्यापित करते हैं।",
+          "en": "Users verify identity using this certificate."
+        }
+      ],
+      "usage": {
+        "hi": "वेबसाइटों की प्रामाणिकता सुनिश्चित करने के लिए उपयोग किया जाता है।",
+        "en": "Used to ensure the authenticity of websites."
+      },
+      "example": {
+        "hi": "एक ब्राउज़र वेबसाइट के प्रमाण पत्र की जांच करता है।",
+        "en": "A browser checks the certificate of a website."
+      },
+      "caution": {
+        "hi": "अमान्य प्रमाण पत्र का उपयोग करने से सुरक्षा जोखिम हो सकता है।",
+        "en": "Using an invalid certificate can lead to security risks."
+      },
+      "related": [
+        "SSL",
+        "TLS",
+        "Digital signature",
+        "Encryption"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-18T02:15:22.212Z"
+  },
+  "w-v7vtjkeb": {
+    "e": {
+      "term": "Public key infrastructure",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सार्वजनिक कुंजी का ढांचा",
+        "en": "The framework for public keys"
+      },
+      "field_meaning_en": "A Public key infrastructure system performs secure communication.",
+      "effect": {
+        "hi": "यह नेटवर्क पर सुरक्षित डेटा विनिमय को सक्षम बनाता है।",
+        "en": "It enables secure data exchange over a network."
+      },
+      "effect_flow": [
+        {
+          "hi": "सिस्टम डिजिटल प्रमाण पत्र बनाता है।",
+          "en": "The system creates digital certificates."
+        },
+        {
+          "hi": "यह कुंजियों का प्रबंधन और वितरण करता है।",
+          "en": "It manages and distributes keys."
+        },
+        {
+          "hi": "यह डेटा को सुरक्षित रूप से एन्क्रिप्ट और डिक्रिप्ट करता है।",
+          "en": "It encrypts and decrypts data securely."
+        }
+      ],
+      "usage": {
+        "hi": "बड़े पैमाने पर सुरक्षित संचार के लिए उपयोग किया जाता है।",
+        "en": "Used for secure communication at a large scale."
+      },
+      "example": {
+        "hi": "एक कंपनी अपने कर्मचारियों के लिए सुरक्षित ईमेल सेटअप करती है।",
+        "en": "A company sets up secure email for its employees."
+      },
+      "caution": {
+        "hi": "निजी कुंजी खोने से पूरी सुरक्षा प्रणाली विफल हो सकती है।",
+        "en": "Losing the private key can cause the entire security system to fail."
+      },
+      "related": [
+        "Certificate authority",
+        "Asymmetric encryption",
+        "Private key",
+        "Root certificate"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.1-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-18T02:15:22.212Z"
+  },
+  "w-jpbudu5b": {
+    "e": {
+      "term": "Public-key cryptography",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक सार्वजनिक कुंजी वाली कूटलिपि प्रणाली",
+        "en": "a secret-writing system using a public key"
+      },
+      "field_meaning_en": "Public-key cryptography does encryption using two keys.",
+      "effect": {
+        "hi": "सुरक्षित संचार और डेटा की गोपनीयता संभव होती है।",
+        "en": "Secure communication and data confidentiality become possible."
+      },
+      "effect_flow": [
+        {
+          "hi": "प्रेषक डेटा को प्राप्तकर्ता की सार्वजनिक कुंजी से एन्क्रिप्ट करता है।",
+          "en": "The sender encrypts data with the recipient's public key."
+        },
+        {
+          "hi": "एन्क्रिप्टेड डेटा नेटवर्क पर भेजा जाता है।",
+          "en": "The encrypted data is sent across the network."
+        },
+        {
+          "hi": "प्राप्तकर्ता अपनी निजी कुंजी का उपयोग करके डेटा को डिक्रिप्ट करता है।",
+          "en": "The recipient decrypts the data using their private key."
+        }
+      ],
+      "usage": {
+        "hi": "यह HTTPS, डिजिटल हस्ताक्षर और सुरक्षित ईमेल में उपयोग किया जाता है।",
+        "en": "It is used in HTTPS, digital signatures, and secure emails."
+      },
+      "example": {
+        "hi": "ऑनलाइन खरीदारी करते समय आपकी ब्राउज़र जानकारी को सार्वजनिक कुंजी से सुरक्षित किया जाता है।",
+        "en": "When making an online purchase, your browser information is secured with a public key."
+      },
+      "caution": {
+        "hi": "निजी कुंजी को सुरक्षित रखना आवश्यक है, अन्यथा सुरक्षा टूट सकती है।",
+        "en": "It is essential to keep the private key secure, otherwise security can be broken."
+      },
+      "related": [
+        "SSL/TLS",
+        "Certificate authority",
+        "Encryption",
+        "Digital signature"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-18T02:15:22.212Z"
   }
 }
