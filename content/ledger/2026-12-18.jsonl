@@ -2391,3 +2391,63 @@
 {"t":"2026-12-18T22:08:33.274Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Session management"}
 {"t":"2026-12-18T22:08:33.274Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Side-channel attack"}
 {"t":"2026-12-18T22:08:33.274Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Social engineering"}
+{"t":"2026-12-18T22:09:51.735Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-18T22:09:53.242Z","kind":"article","outcome":"held","domain":"law","subtopic":"specific-relief-act","reason":"word Preventive relief: Specific Relief Act में निषेधाज्ञा द्वारा राहत। is not a published word of law/specific-relief-act"}
+{"t":"2026-12-18T22:09:53.242Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-18T22:09:54.220Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T22:10:06.861Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T22:11:36.862Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T22:11:36.862Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-18T22:13:06.862Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T22:13:06.863Z","kind":"article","outcome":"limits","domain":"law","subtopic":"land-acquisition-act","reason":"no model available for checker (excluded: Alibaba,NVIDIA) google-ai-studio/gemini-3.5-flash: The operation was aborted due to timeout; google-ai-studio/gemini-3"}
+{"t":"2026-12-18T22:13:08.410Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-18T22:13:15.927Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T22:13:34.523Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Full HD","reason":"no checker available now"}
+{"t":"2026-12-18T22:13:35.891Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T22:15:18.475Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Agile software development","reason":"no checker available now"}
+{"t":"2026-12-18T22:15:18.475Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Amazon Elastic Compute Cloud","reason":"no checker available now"}
+{"t":"2026-12-18T22:15:18.475Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ansible","reason":"no checker available now"}
+{"t":"2026-12-18T22:15:18.475Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Airflow","reason":"no checker available now"}
+{"t":"2026-12-18T22:15:18.476Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Ant","reason":"no checker available now"}
+{"t":"2026-12-18T22:15:19.776Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T22:16:49.849Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Hadoop","reason":"no checker available now"}
+{"t":"2026-12-18T22:16:49.849Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Maven","reason":"no checker available now"}
+{"t":"2026-12-18T22:16:49.849Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Pinot","reason":"no checker available now"}
+{"t":"2026-12-18T22:16:49.849Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Spark","reason":"no checker available now"}
+{"t":"2026-12-18T22:16:49.849Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Superset","reason":"no checker available now"}
+{"t":"2026-12-18T22:16:51.156Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T22:18:14.815Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ad blocking","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:14.816Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ad Campaign","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:14.816Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ad Exchange","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:14.816Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ad Extensions","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:14.816Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ad Group","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:16.124Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T22:18:55.542Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Acceptance criteria","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:55.542Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Acceptance testing","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:55.542Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Agile testing","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:55.542Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache JMeter","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:55.542Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Appium","reason":"no checker available now"}
+{"t":"2026-12-18T22:18:56.317Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T22:20:43.464Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Assertion","reason":"no checker available now"}
+{"t":"2026-12-18T22:20:43.464Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Automated testing","reason":"no checker available now"}
+{"t":"2026-12-18T22:20:43.464Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Backtesting","reason":"no checker available now"}
+{"t":"2026-12-18T22:20:44.823Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T22:21:47.931Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Mood board","reason":"no checker available now"}
+{"t":"2026-12-18T22:21:47.931Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Quality assurance","reason":"no checker available now"}
+{"t":"2026-12-18T22:21:47.931Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"ViewBox","reason":"no checker available now"}
+{"t":"2026-12-18T22:21:47.931Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Vignette","reason":"no checker available now"}
+{"t":"2026-12-18T22:21:47.931Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Xerox Alto","reason":"no checker available now"}
+{"t":"2026-12-18T22:21:48.947Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T22:23:43.690Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Xerox Star","reason":"no checker available now"}
+{"t":"2026-12-18T22:23:43.690Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Xfce","reason":"no checker available now"}
+{"t":"2026-12-18T22:23:43.690Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"XULRunner","reason":"no checker available now"}
+{"t":"2026-12-18T22:23:43.690Z","kind":"expand","domain":"web-development","subtopic":"ui-ux","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Zigzag","reason":"no checker available now"}
+{"t":"2026-12-18T22:23:44.147Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-18T22:24:19.530Z","kind":"expand","domain":"web-development","subtopic":"web-security","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Algorithm","reason":"no checker available now"}
+{"t":"2026-12-18T22:24:19.530Z","kind":"expand","domain":"web-development","subtopic":"web-security","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Asset","reason":"no checker available now"}
+{"t":"2026-12-18T22:24:24.275Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T22:25:06.148Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Security Assertion Markup Language"}
+{"t":"2026-12-18T22:25:06.148Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Session hijacking"}
+{"t":"2026-12-18T22:25:06.148Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Session management"}
+{"t":"2026-12-18T22:25:06.148Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Side-channel attack"}
+{"t":"2026-12-18T22:25:06.148Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Social engineering"}
