@@ -204,57 +204,6 @@
       "_objections": [
         "no checker available now"
       ]
-    },
-    {
-      "id": "w-fk5xanyb",
-      "term": "Apache POI",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "अपाचे खराब अस्पष्टता कार्यान्वयन",
-        "en": "Apache poor obfuscation implementation"
-      },
-      "field_meaning_en": "A Java library for reading MS Office files.",
-      "effect": {
-        "hi": "जावा प्रोग्राम MS Office फाइलों से डेटा एक्सेस और राइट कर पाते हैं।",
-        "en": "Java programs can access and write data from MS Office files."
-      },
-      "effect_flow": [
-        {
-          "hi": "जावा कोड Excel या Word फाइल को इनपुट की तरह लोड करता है।",
-          "en": "Java code loads the Excel or Word file as an input."
-        },
-        {
-          "hi": "Apache POI फाइल की अंदरूनी संरचना को पार्स करता है।",
-          "en": "Apache POI parses the internal structure of the file."
-        },
-        {
-          "hi": "प्रोग्राम फाइल से डेटा पढ़ता है या नया डेटा जोड़ता है।",
-          "en": "The program reads data from the file or adds new data."
-        }
-      ],
-      "usage": {
-        "hi": "Excel रिपोर्ट जनरेट करने और डेटा इम्पोर्ट या एक्सपॉर्ट करने के लिए इसका उपयोग होता है।",
-        "en": "It is used for generating Excel reports and importing or exporting data."
-      },
-      "example": {
-        "hi": "एप्लिकेशन ने Apache POI की मदद से यूजर डेटा से Excel शीट बनाई।",
-        "en": "The application created an Excel sheet from user data using Apache POI."
-      },
-      "caution": {
-        "hi": "बड़ी Excel फाइलों को एक साथ मेमोरी में लोड करने से सिस्टम स्लो हो सकता है।",
-        "en": "Loading large Excel files into memory all at once can slow down the system."
-      },
-      "related": [
-        "Java library",
-        "Excel",
-        "File I/O",
-        "Data parsing"
-      ],
-      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "no checker available now"
-      ]
     }
   ]
 }
