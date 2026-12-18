@@ -700,5 +700,113 @@
       "company": "Google"
     },
     "at": "2026-12-18T10:11:59.655Z"
+  },
+  "w-iv2ir7ye": {
+    "e": {
+      "term": "Security Assertion Markup Language",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सुरक्षा के दावे को लिखने का मार्कअप ढांचा",
+        "en": "a markup framework for writing security assertions"
+      },
+      "field_meaning_en": "An XML-based standard for sharing authentication data.",
+      "effect": {
+        "hi": "उपयोगकर्ता को एक ही लॉगिन से अलग-अलग वेब एप्लिकेशन तक पहुँच मिलती है।",
+        "en": "The user gains access to different web applications using a single login."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता पहचान प्रदाता के माध्यम से लॉगिन करता है।",
+          "en": "The user logs in through the identity provider."
+        },
+        {
+          "hi": "पहचान प्रदाता ऑथेंटिकेशन डेटा का एक XML दस्तावेज बनाता है।",
+          "en": "The identity provider creates an XML document of authentication data."
+        },
+        {
+          "hi": "सेवा प्रदाता उस दस्तावेज की जांच करके उपयोगकर्ता को प्रवेश देता है।",
+          "en": "The service provider verifies that document to grant the user entry."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग बड़े संगठनों में सिंगल साइन-ऑन लागू करने के लिए किया जाता है।",
+        "en": "It is used to implement single sign-on in large organizations."
+      },
+      "example": {
+        "hi": "एक कर्मचारी कंपनी के मुख्य पोर्टल से लॉगिन करके बिना दोबारा पासवर्ड डाले सीधे ईमेल खोल लेता है।",
+        "en": "An employee logs in from the main company portal and opens email directly without entering the password again."
+      },
+      "caution": {
+        "hi": "XML हस्ताक्षर ठीक से सत्यापित न होने पर सुरक्षा में सेंध लग सकती है।",
+        "en": "Failing to properly verify XML signatures can lead to security breaches."
+      },
+      "related": [
+        "OAuth",
+        "OpenID Connect",
+        "JSON Web Token",
+        "Single Sign-On"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-18T10:45:06.353Z"
+  },
+  "w-qpuidvsv": {
+    "e": {
+      "term": "Third-party cookie",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक बाहरी या तीसरी पार्टी द्वारा बनाई गई कुकी",
+        "en": "a cookie created by an external or third party"
+      },
+      "field_meaning_en": "A cookie set by an external website.",
+      "effect": {
+        "hi": "विज्ञापनों और उपयोगकर्ता गतिविधियों को ट्रैक करने की अनुमति मिलती है।",
+        "en": "Tracking of advertisements and user activities is permitted."
+      },
+      "effect_flow": [
+        {
+          "hi": "मुख्य वेबसाइट पर बाहरी कोड लोड होता है।",
+          "en": "External code loads on the main website."
+        },
+        {
+          "hi": "ब्राउज़र तीसरे पक्ष के सर्वर को डेटा भेजता है।",
+          "en": "The browser sends data to the third-party server."
+        },
+        {
+          "hi": "सर्वर उपयोगकर्ता की गतिविधि का रिकॉर्ड रखता है।",
+          "en": "The server keeps a record of user activity."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग ऑनलाइन विज्ञापनों और क्रॉस-साइट ट्रैकिंग के लिए किया जाता है।",
+        "en": "It is used for online advertising and cross-site tracking."
+      },
+      "example": {
+        "hi": "एक विज्ञापन नेटवर्क आपके ब्राउज़िंग इतिहास को ट्रैक करने के लिए थर्ड-पार्टी कुकी का उपयोग करता है।",
+        "en": "An ad network uses a third-party cookie to track your browsing history."
+      },
+      "caution": {
+        "hi": "यह उपयोगकर्ताओं की गोपनीयता के लिए जोखिम पैदा कर सकता है।",
+        "en": "This can create risks for user privacy."
+      },
+      "related": [
+        "First-party cookie",
+        "Cross-site scripting",
+        "SameSite attribute",
+        "Tracking pixel"
+      ]
+    },
+    "row": {
+      "service": "google-ai-studio",
+      "model": "gemini-3.5-flash-lite",
+      "company": "Google"
+    },
+    "at": "2026-12-18T10:50:23.531Z"
   }
 }
