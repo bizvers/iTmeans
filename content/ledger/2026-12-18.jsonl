@@ -1448,3 +1448,99 @@
 {"t":"2026-12-18T09:37:53.381Z","kind":"expand","outcome":"expanded","domain":"web-development","subtopic":"web-security","term":"Secure Sockets Layer","revised":false,"writer":"google-ai-studio/gemini-3.1-flash-lite"}
 {"t":"2026-12-18T09:37:53.382Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
 {"t":"2026-12-18T09:37:55.012Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Secure Hash Algorithm","reason":"literal meaning only repeats the term","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-18T09:39:14.610Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-18T09:39:23.854Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T09:40:59.932Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T09:41:07.933Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T09:41:15.933Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T09:41:36.064Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T09:41:36.064Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T09:42:16.658Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-18T09:42:16.658Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":3,"refused":1}
+{"t":"2026-12-18T09:42:16.658Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.5-flash","step":"back","passed":3,"refused":0}
+{"t":"2026-12-18T09:42:17.263Z","kind":"expand","domain":"video-editing","subtopic":"audio","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"A-weighting"}
+{"t":"2026-12-18T09:42:17.783Z","kind":"expand","domain":"video-editing","subtopic":"audio","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Ambisonics"}
+{"t":"2026-12-18T09:42:18.305Z","kind":"expand","domain":"video-editing","subtopic":"audio","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Analog-to-digital converter"}
+{"t":"2026-12-18T09:42:18.305Z","kind":"expand","domain":"video-editing","subtopic":"audio","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anti-aliasing filter","reason":"Field meaning is slightly narrow (focuses only on removing high frequencies) and does not fully capture the anti‑aliasing purpose."}
+{"t":"2026-12-18T09:42:18.305Z","kind":"expand","domain":"video-editing","subtopic":"audio","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Attenuation","reason":"Field meaning 'Signal attenuation' is circular and does not explain what attenuation means"}
+{"t":"2026-12-18T09:42:19.585Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T09:43:08.224Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T09:43:28.340Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T09:43:28.340Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-18T09:46:28.341Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T09:46:28.341Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-18T09:46:36.942Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-18T09:46:36.942Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe RGB","reason":"Term belongs to Color/Color Space, not Cutting"}
+{"t":"2026-12-18T09:46:36.942Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alpha channel","reason":"Term belongs to Compositing/Channels, not Cutting"}
+{"t":"2026-12-18T09:46:36.942Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Anamorphic lens","reason":"Term belongs to Cinematography/Lenses, not Cutting"}
+{"t":"2026-12-18T09:46:36.942Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Aperture","reason":"Term belongs to Cinematography/Exposure, not Cutting"}
+{"t":"2026-12-18T09:46:36.942Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Autofocus","reason":"Term belongs to Cinematography/Camera, not Cutting"}
+{"t":"2026-12-18T09:46:38.219Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T09:48:13.585Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T09:48:33.756Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T09:48:33.756Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-18T09:48:38.184Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-18T09:48:38.184Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bird's-eye view","reason":"Term refers to a shot angle, not a cutting technique."}
+{"t":"2026-12-18T09:48:38.184Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Blue screen","reason":"Term refers to a VFX/compositing technique, not a cutting technique."}
+{"t":"2026-12-18T09:48:38.184Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Camera angle","reason":"Term refers to a cinematography concept, not a cutting technique."}
+{"t":"2026-12-18T09:48:38.184Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Camera shake","reason":"Term refers to camera movement artifact, not a cutting technique."}
+{"t":"2026-12-18T09:48:38.184Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Chroma key","reason":"Term is a compositing/VFX technique, not a cutting/editing technique."}
+{"t":"2026-12-18T09:48:39.457Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T09:50:11.352Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T09:50:31.544Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T09:50:31.544Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-18T09:50:59.302Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-18T09:51:02.206Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T09:52:30.157Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T09:54:00.157Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T09:54:00.157Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-18T09:54:27.295Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-18T09:54:35.295Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-18T09:54:57.771Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-18T09:55:17.900Z","kind":"call-failed","service":"groq","model":"qwen/qwen3.8-27b","role":"writer","message":"groq HTTP 429"}
+{"t":"2026-12-18T09:56:17.908Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-18T09:56:19.328Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T09:59:02.673Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T09:59:09.527Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-18T09:59:09.530Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-18T09:59:17.532Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-18T09:59:25.533Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-18T09:59:33.532Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-18T09:59:41.532Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-18T09:59:43.250Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-18T10:03:00.842Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-18T10:04:30.843Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T10:04:30.843Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-18T10:06:00.844Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-18T10:06:00.844Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-18T10:06:21.038Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-18T10:06:21.038Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-18T10:06:41.236Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-18T10:06:41.236Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-18T10:07:01.425Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-18T10:07:21.054Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-18T10:07:41.198Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-18T10:07:41.237Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-18T10:08:01.416Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-18T10:08:01.417Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Secure Hash Algorithm","reason":"literal_ok: literal meaning is a direct translation/repeat of the term, not an explanatory definition.","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-18T10:08:01.417Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Security Assertion Markup Language","reason":"literal_ok: literal meaning is a direct translation/repeat of the term.","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-18T10:08:01.417Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Security token","reason":"literal_ok: literal meaning is a direct translation/repeat of the term.","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-18T10:08:01.417Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Server-side request forgery","reason":"literal_ok: literal meaning is a direct translation/repeat of the term.","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-18T10:08:01.417Z","kind":"expand","outcome":"failed","domain":"web-development","subtopic":"web-security","term":"Session fixation","reason":"literal_ok: literal meaning is a direct translation/repeat of the term.","writer":"groq/openai/gpt-oss-20b"}
+{"t":"2026-12-18T10:08:02.681Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
+{"t":"2026-12-18T10:08:05.096Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-18T10:08:09.096Z","kind":"call","service":"google-ai-studio","model":"gemini-3.1-flash-lite","role":"writer"}
+{"t":"2026-12-18T10:08:10.358Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-18T10:10:19.087Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T10:10:39.280Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T10:10:39.280Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-18T10:10:59.655Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-18T10:10:59.655Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-18T10:11:19.834Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker","message":"cloudflare-workers-ai HTTP 429"}
+{"t":"2026-12-18T10:11:39.289Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-18T10:11:59.424Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-18T10:11:59.654Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Session hijacking"}
+{"t":"2026-12-18T10:11:59.655Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Session management"}
+{"t":"2026-12-18T10:11:59.655Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Side-channel attack"}
+{"t":"2026-12-18T10:11:59.655Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Social engineering"}
+{"t":"2026-12-18T10:11:59.655Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"web-security","term":"Supply chain attack"}
