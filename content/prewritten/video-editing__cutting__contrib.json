@@ -1,0 +1,245 @@
+{
+ "keepFailed": false,
+ "entries": [
+  {
+   "id": "w-w7j4nzjg",
+   "term": "Adobe RGB",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "एडोब कंपनी का लाल, हरा और नीला रंग मॉडल",
+    "en": "Adobe company's red, green, and blue color model"
+   },
+   "field_meaning_en": "A large color space that shows colors.",
+   "effect": {
+    "hi": "वीडियो और तस्वीरों में अधिक विस्तृत रंग दिखाई देते हैं।",
+    "en": "More detailed colors appear in videos and images."
+   },
+   "effect_flow": [
+    {
+     "hi": "कैमरा या सॉफ्टवेयर एडोब आरजीबी प्रोफाइल चुनता है।",
+     "en": "Camera or software selects the Adobe RGB profile."
+    },
+    {
+     "hi": "सेंसर अधिक रंगों की जानकारी कैप्चर करता है।",
+     "en": "The sensor captures more color information."
+    },
+    {
+     "hi": "डिस्प्ले पर अधिक समृद्ध रंग दिखाई देते हैं।",
+     "en": "Richer colors appear on the display."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग व्यावसायिक फोटो प्रिंटिंग और उच्च गुणवत्ता वाले वीडियो एडिटिंग में होता है।",
+    "en": "It is used in professional photo printing and high quality video editing."
+   },
+   "example": {
+    "hi": "संपादक ने प्रिंटिंग के लिए फोटो को एडोब आरजीबी मोड में सेव किया।",
+    "en": "The editor saved the photo in Adobe RGB mode for printing."
+   },
+   "caution": {
+    "hi": "यदि वेब ब्राउजर इस प्रोफाइल का समर्थन नहीं करता है, तो रंग सुस्त दिख सकते हैं।",
+    "en": "Colors may look dull if the web browser does not support this profile."
+   },
+   "related": [
+    "sRGB",
+    "Color gamut",
+    "Color space",
+    "Rec. 709"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-6xcdwhhy",
+   "term": "Alpha channel",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "पारदर्शिता बताने वाला चौथा चैनल",
+    "en": "A fourth channel indicating transparency"
+   },
+   "field_meaning_en": "A channel that stores image transparency.",
+   "effect": {
+    "hi": "बैकग्राउंड को पारदर्शी बनाकर अन्य क्लिप्स को नीचे से देखना संभव होता है।",
+    "en": "Making the background transparent allows seeing other clips underneath."
+   },
+   "effect_flow": [
+    {
+     "hi": "संपादक वीडियो फाइल में अल्फा चैनल जोड़ता है।",
+     "en": "Editor adds an alpha channel to the video file."
+    },
+    {
+     "hi": "यह चैनल पिक्सल की पारदर्शिता मान तय करता है।",
+     "en": "This channel determines the transparency value of pixels."
+    },
+    {
+     "hi": "निचली लेयर पारदर्शी हिस्सों से दिखाई देने लगती है।",
+     "en": "The lower layer becomes visible through the transparent parts."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग मोशन ग्राफिक्स, ओवरले और लोअर थर्ड्स में किया जाता है।",
+    "en": "It is used in motion graphics, overlays, and lower thirds."
+   },
+   "example": {
+    "hi": "उसने लोगो को पारदर्शी बैकग्राउंड के साथ अल्फा चैनल में एक्सपोर्ट किया।",
+    "en": "He exported the logo with a transparent background in an alpha channel."
+   },
+   "caution": {
+    "hi": "बिना अल्फा चैनल सपोर्ट वाले फॉर्मेट में सेव करने से पारदर्शिता हट जाती है।",
+    "en": "Saving in a format without alpha channel support removes transparency."
+   },
+   "related": [
+    "Chroma key",
+    "Compositing",
+    "Opacity",
+    "Matte"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-gzxrfk9d",
+   "term": "Anamorphic lens",
+   "level": "advanced",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "विकृत या आकार बदलने वाला लेंस",
+    "en": "Distorted or shape-changing lens"
+   },
+   "field_meaning_en": "A lens that creates a wide image.",
+   "effect": {
+    "hi": "सिनेमैटिक चौड़ा एस्पेक्ट रेशियो और अनोखा लेंस फ्लेयर मिलता है।",
+    "en": "A cinematic widescreen aspect ratio and unique lens flare are produced."
+   },
+   "effect_flow": [
+    {
+     "hi": "लेंस चौड़े दृश्य को सेंसर पर दबाकर रिकॉर्ड करता है।",
+     "en": "Lens compresses the wide scene onto the sensor."
+    },
+    {
+     "hi": "एडिटिंग सॉफ्टवेयर में फुटेज को वापस चौड़ा किया जाता है।",
+     "en": "Footage is stretched back to wide in editing software."
+    },
+    {
+     "hi": "अंतिम स्क्रीन पर चौड़ा सिनेमैटिक वीडियो बनता है।",
+     "en": "A wide cinematic video is formed on the final screen."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग बड़े पर्दे की फिल्मों और सिनेमैटिक वीडियो शूट करने में होता है।",
+    "en": "It is used in shooting feature films and cinematic videos."
+   },
+   "example": {
+    "hi": "निर्देशक ने सिनेमैटिक लुक देने के लिए एनामॉर्फिक लेंस का उपयोग किया।",
+    "en": "The director used an anamorphic lens to give a cinematic look."
+   },
+   "caution": {
+    "hi": "एडिटिंग के समय फुटेज को सही एस्पेक्ट रेशियो में ना बदलने से चित्र दबा हुआ दिखेगा।",
+    "en": "Not adjusting footage to the correct aspect ratio during editing will make the image look squished."
+   },
+   "related": [
+    "Aspect ratio",
+    "Lens flare",
+    "Focal length",
+    "Depth of field"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-jig9j8xa",
+   "term": "Aperture",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "एक छोटा छिद्र या खुला स्थान",
+    "en": "A small hole or open space"
+   },
+   "field_meaning_en": "The open size of a camera lens, controlling light.",
+   "effect": {
+    "hi": "इमेज की ब्राइटनेस और बैकग्राउंड ब्लर का स्तर बदल जाता है।",
+    "en": "The brightness of the image and the level of background blur change."
+   },
+   "effect_flow": [
+    {
+     "hi": "ऑपरेटर लेंस के छेद का आकार बदलता है।",
+     "en": "Operator changes the size of the lens opening."
+    },
+    {
+     "hi": "सेंसर तक पहुँचने वाले प्रकाश की मात्रा बदलती है।",
+     "en": "Amount of light reaching the sensor changes."
+    },
+    {
+     "hi": "डेप्थ ऑफ फील्ड और ब्राइटनेस में बदलाव आता है।",
+     "en": "Depth of field and brightness change."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग कम रोशनी में शूटिंग और बैकग्राउंड ब्लर करने के लिए किया जाता है।",
+    "en": "It is used for low-light shooting and blurring the background."
+   },
+   "example": {
+    "hi": "उसने बैकग्राउंड ब्लर करने के लिए एपर्चर का आकार बड़ा किया।",
+    "en": "He increased the aperture size to blur the background."
+   },
+   "caution": {
+    "hi": "बहुत ज्यादा एपर्चर खोलने पर मुख्य विषय फोकस से बाहर हो सकता है।",
+    "en": "Opening the aperture too much can make the main subject go out of focus."
+   },
+   "related": [
+    "Shutter speed",
+    "ISO",
+    "Depth of field",
+    "F-stop"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  },
+  {
+   "id": "w-hpfy4hq7",
+   "term": "Autofocus",
+   "level": "basic",
+   "term_hi": null,
+   "literal_meaning": {
+    "hi": "स्वचालित रूप से केंद्रित करना",
+    "en": "Focusing automatically"
+   },
+   "field_meaning_en": "Focusing automatically by the camera.",
+   "effect": {
+    "hi": "सब्जेक्ट गतिमान होने पर भी स्पष्ट दिखाई देता है।",
+    "en": "The subject remains sharp even when moving."
+   },
+   "effect_flow": [
+    {
+     "hi": "कैमरा सेंसर विषय की दूरी को मापता है।",
+     "en": "Camera sensor measures the distance to the subject."
+    },
+    {
+     "hi": "कैमरा मोटर लेंस को आगे-पीछे खिसकाती है।",
+     "en": "Camera motor moves the lens back and forth."
+    },
+    {
+     "hi": "सब्जेक्ट स्क्रीन पर एकदम स्पष्ट हो जाता है।",
+     "en": "Subject becomes sharp on screen."
+    }
+   ],
+   "usage": {
+    "hi": "इसका उपयोग व्लॉगिंग, स्पोर्ट्स और इवेंट रिकॉर्डिंग में होता है।",
+    "en": "It is used in vlogging, sports, and event recording."
+   },
+   "example": {
+    "hi": "व्लॉगर ने चलते समय चेहरे को ट्रैक करने के लिए ऑटोफोकस चालू किया।",
+    "en": "The vlogger turned on autofocus to track faces while walking."
+   },
+   "caution": {
+    "hi": "कम रोशनी में ऑटोफोकस सही विषय पर फोकस करने में भटक सकता है।",
+    "en": "In low light, autofocus may struggle to focus on the correct subject."
+   },
+   "related": [
+    "Manual focus",
+    "Focus racking",
+    "Depth of field",
+    "Tracking focus"
+   ],
+   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
+  }
+ ]
+}
