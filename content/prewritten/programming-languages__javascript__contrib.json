@@ -53,57 +53,6 @@
       ]
     },
     {
-      "id": "w-6a5sqsfa",
-      "term": "Array.prototype",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "ऐरे का मूल प्रारूप",
-        "en": "original prototype of array"
-      },
-      "field_meaning_en": "A collection of base methods for Array in JavaScript.",
-      "effect": {
-        "hi": "सभी ऐरे ऑब्जेक्ट्स को समान बिल्ट-इन मेथड्स की पहुँच मिल जाती है।",
-        "en": "All array objects gain access to the same built-in methods."
-      },
-      "effect_flow": [
-        {
-          "hi": "जावास्क्रिप्ट में एक नया ऐरे बनाया जाता है।",
-          "en": "A new array is created in JavaScript."
-        },
-        {
-          "hi": "ऐरे ऑब्जेक्ट इंटरनली Array.prototype से जुड़ता है।",
-          "en": "The array object internally links to Array.prototype."
-        },
-        {
-          "hi": "ऐरे सभी प्रोटोटाइप मेथड्स का उपयोग करने में सक्षम हो जाता है।",
-          "en": "The array becomes capable of using all prototype methods."
-        }
-      ],
-      "usage": {
-        "hi": "यह ऐरे के लिए कस्टम मेथड्स जोड़ने या डिफ़ॉल्ट व्यवहार की जांच करने में इस्तेमाल होता है।",
-        "en": "It is used to add custom methods or inspect default behavior for arrays."
-      },
-      "example": {
-        "hi": "डेवलपर्स सभी ऐरे में एक नया कस्टम यूटिलिटी मेथड जोड़ने के लिए प्रोटोटाइप का उपयोग करते हैं।",
-        "en": "Developers use the prototype to add a new custom utility method to all arrays."
-      },
-      "caution": {
-        "hi": "प्रोटोटाइप में सीधे बदलाव करने से तीसरे पक्ष की लाइब्रेरी में समस्याएं हो सकती हैं।",
-        "en": "Modifying the prototype directly can cause issues in third-party libraries."
-      },
-      "related": [
-        "Prototype",
-        "Object.prototype",
-        "Array",
-        "Inheritance"
-      ],
-      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
-      "_objections": [
-        "no checker available now"
-      ]
-    },
-    {
       "id": "w-5v29zthx",
       "term": "Array.prototype.filter",
       "level": "basic",
