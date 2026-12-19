@@ -355,3 +355,54 @@
 {"t":"2026-12-19T01:34:29.136Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
 {"t":"2026-12-19T01:34:31.415Z","kind":"expand","outcome":"bad-reply","reason":"Expected double-quoted property name in JSON at position 1302 (line 1 column 1303)"}
 {"t":"2026-12-19T01:35:55.614Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-19T01:47:41.693Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T01:48:44.540Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T01:49:17.679Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T01:49:18.711Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T01:49:24.443Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-19T01:49:24.443Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":4,"refused":0}
+{"t":"2026-12-19T01:49:24.443Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":2,"refused":2}
+{"t":"2026-12-19T01:49:24.444Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arbitration process","reason":"back-translation mismatch (score 60)"}
+{"t":"2026-12-19T01:49:24.444Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Convention on the Execution of Foreign Arbitral Awards","reason":"back-translation mismatch (score 70)"}
+{"t":"2026-12-19T01:49:24.444Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Domestic arbitration","reason":"Hindi field_meaning is circular: uses English term 'Domestic arbitration' to define itself"}
+{"t":"2026-12-19T01:49:25.146Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Ex aequo et bono"}
+{"t":"2026-12-19T01:49:25.785Z","kind":"expand","domain":"law","subtopic":"arbitration-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Foreign arbitral award"}
+{"t":"2026-12-19T01:49:27.110Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T01:51:29.437Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T01:51:37.438Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T01:51:38.157Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T01:54:38.158Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-19T01:54:38.158Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T01:54:44.150Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-19T01:54:44.150Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-19T01:54:44.150Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":2,"refused":0}
+{"t":"2026-12-19T01:54:44.150Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"APY","reason":"term does not belong to Cybercrime and Digital Forensics Law subtopic (it is a financial yield metric)"}
+{"t":"2026-12-19T01:54:44.150Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"California Consumer Privacy Act","reason":"term is a California consumer privacy law, not directly part of Cybercrime and Digital Forensics Law"}
+{"t":"2026-12-19T01:54:44.150Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Carpenter v. United States","reason":"literal_ok: literal meaning merely repeats the case name without explaining the legal concept"}
+{"t":"2026-12-19T01:54:44.797Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Centralized exchange"}
+{"t":"2026-12-19T01:54:45.399Z","kind":"expand","domain":"law","subtopic":"cybercrime-and-digital-forensics-law","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"CLOUD Act"}
+{"t":"2026-12-19T01:54:46.737Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T01:55:24.423Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T01:55:29.095Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T01:55:31.908Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T01:55:32.456Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T01:55:33.511Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":2}
+{"t":"2026-12-19T01:55:33.511Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-19T01:55:33.511Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"back","passed":2,"refused":0}
+{"t":"2026-12-19T01:55:33.511Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bayh–Dole Act","reason":"Term is US legislation (1980), not part of the Indian Patents Act, 1970."}
+{"t":"2026-12-19T01:55:34.204Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Biopiracy"}
+{"t":"2026-12-19T01:55:34.204Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Continuation application","reason":"Term is a US patent law concept (continuation application); Indian Patents Act, 1970 provides for divisional applications (Section 16) and patents of addition (Section 54), not continuation applications."}
+{"t":"2026-12-19T01:55:34.204Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Controller General of Patents, Designs and Trade Marks","reason":"copied 8+ words from source: \"the controller general of patents designs and trade\""}
+{"t":"2026-12-19T01:55:34.840Z","kind":"expand","domain":"law","subtopic":"patents-act","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Controller of Patents"}
+{"t":"2026-12-19T01:55:36.186Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T01:57:13.572Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T01:57:21.571Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T01:57:22.074Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T01:57:23.977Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-19T01:57:23.977Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":1}
+{"t":"2026-12-19T01:57:23.977Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":1,"refused":0}
+{"t":"2026-12-19T01:57:23.977Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alien species","reason":"term does not belong to Wild Life (Protection) Act, 1972 subtopic; primarily a biodiversity/environmental law concept."}
+{"t":"2026-12-19T01:57:23.977Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Animal Welfare Board of India","reason":"term is not part of Wild Life (Protection) Act, 1972 subtopic; constituted under Prevention of Cruelty to Animals Act, 1960."}
+{"t":"2026-12-19T01:57:23.977Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"CAMPA","reason":"term is not part of Wild Life (Protection) Act, 1972 subtopic; governed by Forest Conservation Act, 1980."}
+{"t":"2026-12-19T01:57:23.977Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Central Zoo Authority","reason":"Term not directly part of Wild Life (Protection) Act, 1972"}
+{"t":"2026-12-19T01:57:24.664Z","kind":"expand","domain":"law","subtopic":"wildlife-protection-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Chief Wildlife Warden"}
