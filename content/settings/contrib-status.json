@@ -1,35 +1,35 @@
 {
  "writers": {
-  "at": "2026-12-19T17:57:20.165Z",
+  "at": "2026-12-19T18:57:30.754Z",
   "keys_saved": 3,
   "keys_used": 2,
   "skipped": 1,
   "topics_open": 130,
-  "sent": 0,
-  "today": 185,
+  "sent": 5,
+  "today": 190,
   "report": [
    {
     "hash": "f4919c24ee9b",
-    "status": "ok",
+    "status": "limit",
     "sent": 0,
     "written": 0,
-    "error": "other: network: TimeoutError"
+    "error": "limit: 429"
    },
    {
     "hash": "5f2666d38a20",
     "status": "ok",
-    "sent": 0,
-    "written": 0,
-    "error": "other: network: TimeoutError"
+    "sent": 5,
+    "written": 5,
+    "error": "other: 503"
    }
   ]
  },
  "pull": {
-  "at": "2026-12-19T17:57:21.025Z",
+  "at": "2026-12-19T18:57:32.628Z",
   "waiting_in_firestore": 0,
   "added": 0,
   "refused": 0,
   "deleted": 0,
-  "today": 185
+  "today": 190
  }
 }
