@@ -2532,3 +2532,12 @@
 {"t":"2026-12-19T19:06:23.538Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Deep web"}
 {"t":"2026-12-19T19:06:23.538Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Description"}
 {"t":"2026-12-19T19:06:23.538Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Digital advertising"}
+{"t":"2026-12-19T19:23:32.251Z","kind":"call","service":"groq","model":"openai/gpt-oss-20b","role":"writer"}
+{"t":"2026-12-19T19:23:34.328Z","kind":"article","outcome":"held","domain":"web-development","subtopic":"cloud-computing","reason":"word Firecracker is not a published word of web-development/cloud-computing"}
+{"t":"2026-12-19T19:23:34.328Z","kind":"call","service":"groq","model":"qwen/qwen3.8-27b","role":"writer"}
+{"t":"2026-12-19T19:23:35.308Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T19:23:35.519Z","kind":"call-failed","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker","message":"nvidia-nim HTTP 400"}
+{"t":"2026-12-19T19:23:35.519Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T19:23:52.895Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-19T19:24:49.242Z","kind":"article","outcome":"held","domain":"web-development","subtopic":"database","reason":"Google: Unnatural Hindi phrasing: 'पीछे की पंक्तियों में' is a literal translation of 'behind the scenes' (should be 'परदे के पीछे' or 'बैकएंड में')."}
+{"t":"2026-12-19T19:24:51.304Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
