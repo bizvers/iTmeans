@@ -1,0 +1,260 @@
+{
+  "keepFailed": false,
+  "entries": [
+    {
+      "id": "w-2jd6a2d7",
+      "term": "align-content",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सामग्री को एक सीध में रखना",
+        "en": "lining up the content"
+      },
+      "field_meaning_en": "Aligns items on the main axis in Flexbox.",
+      "effect": {
+        "hi": "मल्टी-लाइन कंटेनर के अंदर की पंक्तियों के बीच का स्थान बदल जाता है।",
+        "en": "The spacing between lines inside a multi-line container changes."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर कंटेनर पर align-content प्रॉपर्टी सेट करता है।",
+          "en": "The developer sets the align-content property on the container."
+        },
+        {
+          "hi": "ब्राउज़र अतिरिक्त खाली जगह की गणना करता है।",
+          "en": "The browser calculates the extra free space."
+        },
+        {
+          "hi": "पंक्तियों को परिभाषित मान के अनुसार पुनर्व्यवस्थित किया जाता है।",
+          "en": "Lines are rearranged according to the defined value."
+        }
+      ],
+      "usage": {
+        "hi": "फ्लेक्स या ग्रिड कंटेनर में मल्टी-लाइन लेआउट की पंक्तियों को मैनेज करने के लिए उपयोग किया जाता है।",
+        "en": "Used to manage lines of multi-line layouts in a flex or grid container."
+      },
+      "example": {
+        "hi": "जब एक फोटो गैलरी में कई पंक्तियाँ होती हैं, तब पंक्तियों की दूरी को नियंत्रित किया जाता है।",
+        "en": "When a photo gallery has multiple lines, the distance between lines is controlled."
+      },
+      "caution": {
+        "hi": "यह सिंगल-लाइन फ्लेक्स कंटेनर पर काम नहीं करता है।",
+        "en": "This does not work on a single-line flex container."
+      },
+      "related": [
+        "Flexbox",
+        "Grid layout",
+        "justify-content",
+        "align-items"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-srfv3k93",
+      "term": "align-items",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "वस्तुओं को एक सीध में रखना",
+        "en": "lining up the items"
+      },
+      "field_meaning_en": "Aligns the items of a flex container.",
+      "effect": {
+        "hi": "क्रॉस एक्सिस पर सभी चाइल्ड एलिमेंट्स की स्थिति बदल जाती है।",
+        "en": "The position of all child elements on the cross axis changes."
+      },
+      "effect_flow": [
+        {
+          "hi": "फ्लेक्स कंटेनर पर align-items नियम लागू किया जाता है।",
+          "en": "The align-items rule is applied to the flex container."
+        },
+        {
+          "hi": "ब्राउज़र क्रॉस एक्सिस की दिशा निर्धारित करता है।",
+          "en": "The browser determines the direction of the cross axis."
+        },
+        {
+          "hi": "सभी चाइल्ड आइटम्स निर्धारित स्थान पर संरेखित हो जाते हैं।",
+          "en": "All child items align to the specified position."
+        }
+      ],
+      "usage": {
+        "hi": "फ्लेक्स कंटेनर में एलिमेंट्स को लंबवत रूप से बीच में लाने के लिए उपयोग किया जाता है।",
+        "en": "Used to vertically center elements inside a flex container."
+      },
+      "example": {
+        "hi": "नेविगेशन बार में लोगो और टेक्स्ट को एक ही रेखा में रखा जाता है।",
+        "en": "The logo and text in a navigation bar are placed in a single line."
+      },
+      "caution": {
+        "hi": "यह प्रॉपर्टी केवल कंटेनर पर काम करती है, सीधे चाइल्ड एलिमेंट पर नहीं।",
+        "en": "This property only works on the container, not directly on a child element."
+      },
+      "related": [
+        "Flexbox",
+        "align-self",
+        "justify-content",
+        "align-content"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-d4kdtjss",
+      "term": "align-self",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "स्वयं को एक सीध में रखना",
+        "en": "lining up oneself"
+      },
+      "field_meaning_en": "Aligns a flex item individually.",
+      "effect": {
+        "hi": "केवल चुने हुए सिंगल एलिमेंट की संरेखण स्थिति बदल जाती है।",
+        "en": "Only the alignment position of the selected single element changes."
+      },
+      "effect_flow": [
+        {
+          "hi": "किसी विशिष्ट फ्लेक्स आइटम पर align-self प्रॉपर्टी लागू की जाती है।",
+          "en": "The align-self property is applied to a specific flex item."
+        },
+        {
+          "hi": "यह प्रॉपर्टी पैरेंट कंटेनर के align-items मान को ओवरराइड करती है।",
+          "en": "This property overrides the align-items value of the parent container."
+        },
+        {
+          "hi": "वह अकेला आइटम अपनी नई स्थिति में स्थानांतरित हो जाता है।",
+          "en": "That single item moves to its new position."
+        }
+      ],
+      "usage": {
+        "hi": "जब फ्लेक्स कंटेनर के किसी एक आइटम को बाकी आइटमों से अलग स्थिति में रखना हो।",
+        "en": "Used when one item of a flex container needs a position different from the rest."
+      },
+      "example": {
+        "hi": "कार्ड लेआउट में एक बटन को नीचे के कोने में अलग से रखा जाता है।",
+        "en": "A button in a card layout is placed separately at the bottom corner."
+      },
+      "caution": {
+        "hi": "यदि पैरेंट कंटेनर फ्लेक्स या ग्रिड नहीं है तो यह काम नहीं करता है।",
+        "en": "It does not work if the parent container is not a flex or grid."
+      },
+      "related": [
+        "align-items",
+        "Flexbox",
+        "Grid layout",
+        "justify-self"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-khgg9k3u",
+      "term": "all",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सब या सभी",
+        "en": "everything or all"
+      },
+      "field_meaning_en": "It resets all CSS properties at once.",
+      "effect": {
+        "hi": "एलिमेंट पर लागू पुरानी सभी स्टाइलिंग एक साथ बदल जाती है।",
+        "en": "All previously applied styling on an element changes at once."
+      },
+      "effect_flow": [
+        {
+          "hi": "एलिमेंट पर all प्रॉपर्टी लागू की जाती है।",
+          "en": "The all property is applied to an element."
+        },
+        {
+          "hi": "ब्राउज़र दिशा निर्देश के अनुसार मान सेट करता है।",
+          "en": "The browser sets values according to the directive."
+        },
+        {
+          "hi": "एलिमेंट की सभी पुरानी शैलियाँ नए मान में रीसेट हो जाती हैं।",
+          "en": "All old styles of the element reset to the new value."
+        }
+      ],
+      "usage": {
+        "hi": "किसी कॉम्पोनेंट की सभी मौजूदा शैलियों को डिफ़ॉल्ट मान पर रीसेट करने के लिए उपयोग किया जाता है।",
+        "en": "Used to reset all existing styles of a component to default values."
+      },
+      "example": {
+        "hi": "किसी बाहरी विजेट की सभी डिफ़ॉल्ट शैलियों को साफ़ किया जाता है।",
+        "en": "All default styles of a third-party widget are cleared."
+      },
+      "caution": {
+        "hi": "यह unicode-bidi और direction प्रॉपर्टीज को रीसेट नहीं करता है।",
+        "en": "It does not reset unicode-bidi and direction properties."
+      },
+      "related": [
+        "Cascade",
+        "Inheritance",
+        "Specificity",
+        "Initial"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-u8f4dza2",
+      "term": "Alpha",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ग्रीक वर्णमाला का पहला अक्षर",
+        "en": "the first letter of the Greek alphabet"
+      },
+      "field_meaning_en": "Indicates transparency level in color.",
+      "effect": {
+        "hi": "एलिमेंट का रंग पारदर्शी या अपारदर्शी बन जाता है।",
+        "en": "The color of the element becomes transparent or opaque."
+      },
+      "effect_flow": [
+        {
+          "hi": "कलर फ़ंक्शन में अल्फा वैल्यू जोड़ी जाती है।",
+          "en": "An alpha value is added into the color function."
+        },
+        {
+          "hi": "ब्राउज़र बैकग्राउंड के साथ रंग को मिलाता है।",
+          "en": "The browser blends the color with the background."
+        },
+        {
+          "hi": "तत्व की दृश्यता का स्तर बदल जाता है।",
+          "en": "The visibility level of the element changes."
+        }
+      ],
+      "usage": {
+        "hi": "वेब पेज के बैकग्राउंड या टेक्स्ट को धुंधला या पारदर्शी बनाने के लिए उपयोग किया जाता है।",
+        "en": "Used to make backgrounds or text on a web page translucent or transparent."
+      },
+      "example": {
+        "hi": "एक पॉप-अप विंडो के पीछे का बैकग्राउंड धुंधला दिखाई देता है।",
+        "en": "The background behind a pop-up window appears translucent."
+      },
+      "caution": {
+        "hi": "पूरी तरह पारदर्शी बनाने से पीछे का कंटेंट छिप या अप्रयुक्त हो सकता है।",
+        "en": "Making it completely transparent can cause content underneath to be obscured or unusable."
+      },
+      "related": [
+        "Opacity",
+        "RGBA",
+        "HSLA",
+        "Color model"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    }
+  ]
+}
