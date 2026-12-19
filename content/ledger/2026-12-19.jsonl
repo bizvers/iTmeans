@@ -1721,3 +1721,58 @@
 {"t":"2026-12-19T10:49:54.237Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Dmoz"}
 {"t":"2026-12-19T10:49:54.237Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Domain authority"}
 {"t":"2026-12-19T10:51:32.263Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-19T11:01:23.523Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T11:02:24.205Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T11:02:32.208Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T11:02:52.285Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T11:02:52.285Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-19T11:03:09.595Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-19T11:03:11.135Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"google-ai-studio HTTP 503"}
+{"t":"2026-12-19T11:03:11.135Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-19T11:03:26.367Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-19T11:03:26.367Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":0}
+{"t":"2026-12-19T11:03:26.367Z","kind":"verdict","service":"google-ai-studio","model":"gemini-3.5-flash","step":"back","passed":2,"refused":0}
+{"t":"2026-12-19T11:03:26.367Z","kind":"expand","domain":"law","subtopic":"deeds-and-contracts","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Capital gains tax","reason":"Term belongs to tax law, not deeds and contracts"}
+{"t":"2026-12-19T11:03:27.254Z","kind":"expand","domain":"law","subtopic":"deeds-and-contracts","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Corporation"}
+{"t":"2026-12-19T11:03:27.254Z","kind":"expand","domain":"law","subtopic":"deeds-and-contracts","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Customs clearance","reason":"Topic 'deeds-and-contracts' is incorrect (belongs to customs/trade law)"}
+{"t":"2026-12-19T11:03:27.254Z","kind":"expand","domain":"law","subtopic":"deeds-and-contracts","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Doctrine of part performance","reason":"Hindi literal meaning includes 'अंशकालिक कार्य' (part-time work) not present in English"}
+{"t":"2026-12-19T11:03:28.087Z","kind":"expand","domain":"law","subtopic":"deeds-and-contracts","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Duress in English law"}
+{"t":"2026-12-19T11:03:29.462Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T11:05:25.813Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T11:05:45.933Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T11:06:45.933Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T11:07:06.048Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T11:08:06.084Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T11:08:26.224Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T11:08:26.224Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Civil and political rights","reason":"no checker available now"}
+{"t":"2026-12-19T11:08:26.224Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Command responsibility","reason":"no checker available now"}
+{"t":"2026-12-19T11:08:26.224Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Convention against Torture","reason":"no checker available now"}
+{"t":"2026-12-19T11:08:26.224Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Detention without trial","reason":"no checker available now"}
+{"t":"2026-12-19T11:08:26.224Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Economic, social and cultural rights","reason":"no checker available now"}
+{"t":"2026-12-19T11:08:27.542Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T11:10:59.623Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Cessio bonorum","reason":"no checker available now"}
+{"t":"2026-12-19T11:10:59.624Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Chapter 11, Title 11, United States Code","reason":"no checker available now"}
+{"t":"2026-12-19T11:10:59.624Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Clawback","reason":"no checker available now"}
+{"t":"2026-12-19T11:10:59.624Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Connected Person","reason":"no checker available now"}
+{"t":"2026-12-19T11:10:59.624Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Credit Bid","reason":"no checker available now"}
+{"t":"2026-12-19T11:11:00.966Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T11:12:41.456Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Assumpsit","reason":"no checker available now"}
+{"t":"2026-12-19T11:12:41.456Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Continuance","reason":"no checker available now"}
+{"t":"2026-12-19T11:12:41.456Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"General demurrer","reason":"no checker available now"}
+{"t":"2026-12-19T11:12:41.456Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Impleader","reason":"no checker available now"}
+{"t":"2026-12-19T11:12:41.456Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Judgment as a matter of law","reason":"no checker available now"}
+{"t":"2026-12-19T11:12:42.780Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-19T11:13:29.713Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Analytic geometry","reason":"no checker available now"}
+{"t":"2026-12-19T11:13:29.713Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Angle","reason":"no checker available now"}
+{"t":"2026-12-19T11:13:29.713Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Applied mathematics","reason":"no checker available now"}
+{"t":"2026-12-19T11:13:29.713Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Approximation","reason":"no checker available now"}
+{"t":"2026-12-19T11:13:29.713Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Arc","reason":"no checker available now"}
+{"t":"2026-12-19T11:13:30.112Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T11:13:59.153Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ansible","reason":"no checker available now"}
+{"t":"2026-12-19T11:13:59.153Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Airflow","reason":"no checker available now"}
+{"t":"2026-12-19T11:14:00.560Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T11:15:16.725Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Appium","reason":"no checker available now"}
+{"t":"2026-12-19T11:15:16.725Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Backtesting","reason":"no checker available now"}
+{"t":"2026-12-19T11:15:16.725Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"BDD","reason":"no checker available now"}
+{"t":"2026-12-19T11:15:16.725Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Behavior-driven development","reason":"no checker available now"}
+{"t":"2026-12-19T11:15:16.725Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Beta testing","reason":"no checker available now"}
