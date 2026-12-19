@@ -10,3 +10,72 @@
 {"t":"2026-12-19T00:11:50.303Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
 {"t":"2026-12-19T00:12:00.367Z","kind":"article","outcome":"published","domain":"law","subtopic":"land-acquisition-act","id":"a-e8b7febd"}
 {"t":"2026-12-19T00:12:02.017Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-19T00:18:11.122Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T00:19:00.700Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T00:19:22.705Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T00:19:23.832Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T00:19:24.529Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":1,"refused":0}
+{"t":"2026-12-19T00:19:24.530Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":1,"refused":0}
+{"t":"2026-12-19T00:19:24.530Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","step":"back","passed":1,"refused":0}
+{"t":"2026-12-19T00:19:25.246Z","kind":"expand","domain":"video-editing","subtopic":"rendering","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Full HD"}
+{"t":"2026-12-19T00:19:26.562Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T00:20:44.904Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T00:20:48.903Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-19T00:22:39.086Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-19T00:22:39.086Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-19T00:24:09.087Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-19T00:24:09.087Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T00:24:15.463Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T00:24:19.553Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-19T00:24:19.553Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":2}
+{"t":"2026-12-19T00:24:19.553Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"back","passed":2,"refused":0}
+{"t":"2026-12-19T00:24:20.288Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Agile software development"}
+{"t":"2026-12-19T00:24:20.954Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Amazon Elastic Compute Cloud"}
+{"t":"2026-12-19T00:24:20.954Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ansible","reason":"Literal meaning ('एक कल्पित त्वरित संचार उपकरण') does not explain the term 'Ansible'."}
+{"t":"2026-12-19T00:24:20.954Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Apache Airflow","reason":"Apache Airflow is primarily a data pipeline tool, not a core DevOps concept."}
+{"t":"2026-12-19T00:24:20.954Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Apache Ant","reason":"Effect describes tool function (automates compiling/packaging) rather than a resulting benefit/outcome (e.g., consistent builds, reduced manual effort)."}
+{"t":"2026-12-19T00:24:22.254Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T00:26:35.367Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T00:26:40.095Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T00:26:48.096Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T00:26:48.514Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T00:26:56.020Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":1,"refused":4}
+{"t":"2026-12-19T00:26:56.020Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":0}
+{"t":"2026-12-19T00:26:56.020Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":1,"refused":0}
+{"t":"2026-12-19T00:26:56.020Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Apache Hadoop","reason":"term not typically classified under DevOps subtopic (it is a big data processing framework)"}
+{"t":"2026-12-19T00:26:56.742Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Apache Maven"}
+{"t":"2026-12-19T00:26:56.742Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Apache Pinot","reason":"term not typically classified under DevOps subtopic (it is a real-time analytics database)"}
+{"t":"2026-12-19T00:26:56.742Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Apache Spark","reason":"term not typically classified under DevOps subtopic (it is a big data cluster computing engine)"}
+{"t":"2026-12-19T00:26:56.742Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Apache Superset","reason":"term not typically classified under DevOps subtopic (it is a business intelligence/dashboard tool)"}
+{"t":"2026-12-19T00:26:58.072Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T00:27:24.341Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T00:27:33.765Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":0,"refused":5}
+{"t":"2026-12-19T00:27:33.765Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ad blocking","reason":"Not an SEO term; belongs to browser technology / digital advertising ecosystem"}
+{"t":"2026-12-19T00:27:33.765Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ad Campaign","reason":"Not an SEO term; belongs to paid search / digital advertising (SEM/PPC)"}
+{"t":"2026-12-19T00:27:33.765Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ad Exchange","reason":"Not an SEO term; belongs to programmatic advertising / ad tech"}
+{"t":"2026-12-19T00:27:33.765Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ad Extensions","reason":"Not an SEO term; belongs to paid search advertising (Google Ads / PPC)"}
+{"t":"2026-12-19T00:27:33.765Z","kind":"expand","domain":"web-development","subtopic":"seo","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ad Group","reason":"Not an SEO term; belongs to paid search campaign structure (PPC/SEM)"}
+{"t":"2026-12-19T00:27:35.070Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T00:30:22.173Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T00:30:26.823Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T00:30:31.787Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T00:30:44.001Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T00:30:44.778Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-19T00:30:44.778Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":4,"refused":0}
+{"t":"2026-12-19T00:30:44.778Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":4,"refused":0}
+{"t":"2026-12-19T00:30:45.503Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Acceptance criteria"}
+{"t":"2026-12-19T00:30:46.181Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Acceptance testing"}
+{"t":"2026-12-19T00:30:46.871Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Agile testing"}
+{"t":"2026-12-19T00:30:47.572Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Apache JMeter"}
+{"t":"2026-12-19T00:30:47.572Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Appium","reason":"Literal meaning does not explain the component words of the term; it provides a functional description instead."}
+{"t":"2026-12-19T00:30:48.490Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T00:31:19.973Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T00:31:31.497Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T00:31:32.298Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T00:31:33.013Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":1}
+{"t":"2026-12-19T00:31:33.013Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","step":"check","passed":2,"refused":0}
+{"t":"2026-12-19T00:31:33.013Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":0}
+{"t":"2026-12-19T00:31:33.741Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Assertion"}
+{"t":"2026-12-19T00:31:34.417Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Automated testing"}
+{"t":"2026-12-19T00:31:34.417Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Backtesting","reason":"Term primarily belongs to finance/quantitative analysis, not web development testing"}
+{"t":"2026-12-19T00:31:35.850Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
