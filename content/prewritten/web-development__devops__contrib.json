@@ -1,101 +1,107 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-m4svhn7t",
-   "term": "Ansible",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "एक काल्पनिक त्वरित संचार उपकरण",
-    "en": "a fictional instantaneous communication device"
-   },
-   "field_meaning_en": "An IT automation tool.",
-   "effect": {
-    "hi": "सर्वर कॉन्फ़िगरेशन और सॉफ़्टवेयर डिप्लॉयमेंट बिना एजेंट के स्वचालित हो जाते हैं।",
-    "en": "Server configuration and software deployment are automated without agents."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "ऑटोमेशन कार्य प्लेबुक फ़ाइलों में परिभाषित किए जाते हैं।",
-     "en": "Automation tasks are defined in playbook files."
+      "id": "w-m4svhn7t",
+      "term": "Ansible",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "एक काल्पनिक त्वरित संचार उपकरण",
+        "en": "a fictional instantaneous communication device"
+      },
+      "field_meaning_en": "An IT automation tool.",
+      "effect": {
+        "hi": "सर्वर कॉन्फ़िगरेशन और सॉफ़्टवेयर डिप्लॉयमेंट बिना एजेंट के स्वचालित हो जाते हैं।",
+        "en": "Server configuration and software deployment are automated without agents."
+      },
+      "effect_flow": [
+        {
+          "hi": "ऑटोमेशन कार्य प्लेबुक फ़ाइलों में परिभाषित किए जाते हैं।",
+          "en": "Automation tasks are defined in playbook files."
+        },
+        {
+          "hi": "Ansible SSH तकनीक द्वारा लक्षित मशीनों से जुड़ता है।",
+          "en": "Ansible connects to target machines using SSH technology."
+        },
+        {
+          "hi": "निर्धारित कॉन्फ़िगरेशन सभी सर्वरों पर लागू हो जाती है।",
+          "en": "The specified configuration is applied across all servers."
+        }
+      ],
+      "usage": {
+        "hi": "सर्वर इंफ्रास्ट्रक्चर प्रबंधित करने और स्वचालित सॉफ़्टवेयर सेटअप में उपयोग किया जाता है।",
+        "en": "Used for managing server infrastructure and automated software setup."
+      },
+      "example": {
+        "hi": "सिस्टम एडमिनिस्ट्रेटर ने कई सर्वरों पर एक साथ सुरक्षा अपडेट इंस्टॉल करने के लिए Ansible का उपयोग किया।",
+        "en": "The system administrator used Ansible to install security updates on multiple servers at once."
+      },
+      "caution": {
+        "hi": "प्लेबुक फ़ाइल में एक छोटी सी सिंटैक्स गलती गलत सर्वर सेटिंग्स लागू कर सकती है।",
+        "en": "A small syntax error in a playbook file can apply incorrect server settings."
+      },
+      "related": [
+        "Terraform",
+        "Docker",
+        "Puppet",
+        "Chef"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "Ansible SSH तकनीक द्वारा लक्षित मशीनों से जुड़ता है।",
-     "en": "Ansible connects to target machines using SSH technology."
-    },
-    {
-     "hi": "निर्धारित कॉन्फ़िगरेशन सभी सर्वरों पर लागू हो जाती है।",
-     "en": "The specified configuration is applied across all servers."
+      "id": "w-ih99nc5e",
+      "term": "Apache Airflow",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अपाचे हवा का प्रवाह",
+        "en": "Apache flow of air"
+      },
+      "field_meaning_en": "A data pipeline automation tool.",
+      "effect": {
+        "hi": "जटिल डेटा वर्कफ़्लो का शेड्यूलिंग और निष्पादन आसान हो जाता है।",
+        "en": "Scheduling and execution of complex data workflows becomes easy."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेटा पाइपलाइन के चरण पाइथन कोड में परिभाषित किए जाते हैं।",
+          "en": "Data pipeline steps are defined in Python code."
+        },
+        {
+          "hi": "शेड्यूलर सही समय और निर्भरता के अनुसार टास्क चलाता है।",
+          "en": "The scheduler runs tasks according to timing and dependencies."
+        },
+        {
+          "hi": "वेब इंटरफ़ेस पर प्रत्येक कार्य की स्थिति की निगरानी की जाती है।",
+          "en": "The status of each task is monitored on the web interface."
+        }
+      ],
+      "usage": {
+        "hi": "ETL प्रक्रियाओं और बड़े डेटा वर्कफ़्लो को स्वचालित रूप से चलाने में उपयोग होता है।",
+        "en": "Used in automatically running ETL processes and large data workflows."
+      },
+      "example": {
+        "hi": "डेटा इंजीनियरिंग टीम ने दैनिक रिपोर्ट तैयार करने के लिए Apache Airflow का उपयोग किया।",
+        "en": "The data engineering team used Apache Airflow to generate daily reports."
+      },
+      "caution": {
+        "hi": "पाइपलाइन फ़ाइलों के अंदर भारी डेटा प्रोसेस करने से शेड्यूलर धीमा हो सकता है।",
+        "en": "Processing heavy data inside pipeline files can slow down the scheduler."
+      },
+      "related": [
+        "Apache Spark",
+        "ETL",
+        "Cron",
+        "Kubernetes"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "सर्वर इंफ्रास्ट्रक्चर प्रबंधित करने और स्वचालित सॉफ़्टवेयर सेटअप में उपयोग किया जाता है।",
-    "en": "Used for managing server infrastructure and automated software setup."
-   },
-   "example": {
-    "hi": "सिस्टम एडमिनिस्ट्रेटर ने कई सर्वरों पर एक साथ सुरक्षा अपडेट इंस्टॉल करने के लिए Ansible का उपयोग किया।",
-    "en": "The system administrator used Ansible to install security updates on multiple servers at once."
-   },
-   "caution": {
-    "hi": "प्लेबुक फ़ाइल में एक छोटी सी सिंटैक्स गलती गलत सर्वर सेटिंग्स लागू कर सकती है।",
-    "en": "A small syntax error in a playbook file can apply incorrect server settings."
-   },
-   "related": [
-    "Terraform",
-    "Docker",
-    "Puppet",
-    "Chef"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-ih99nc5e",
-   "term": "Apache Airflow",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अपाचे हवा का प्रवाह",
-    "en": "Apache flow of air"
-   },
-   "field_meaning_en": "A data pipeline automation tool.",
-   "effect": {
-    "hi": "जटिल डेटा वर्कफ़्लो का शेड्यूलिंग और निष्पादन आसान हो जाता है।",
-    "en": "Scheduling and execution of complex data workflows becomes easy."
-   },
-   "effect_flow": [
-    {
-     "hi": "डेटा पाइपलाइन के चरण पाइथन कोड में परिभाषित किए जाते हैं।",
-     "en": "Data pipeline steps are defined in Python code."
-    },
-    {
-     "hi": "शेड्यूलर सही समय और निर्भरता के अनुसार टास्क चलाता है।",
-     "en": "The scheduler runs tasks according to timing and dependencies."
-    },
-    {
-     "hi": "वेब इंटरफ़ेस पर प्रत्येक कार्य की स्थिति की निगरानी की जाती है।",
-     "en": "The status of each task is monitored on the web interface."
-    }
-   ],
-   "usage": {
-    "hi": "ETL प्रक्रियाओं और बड़े डेटा वर्कफ़्लो को स्वचालित रूप से चलाने में उपयोग होता है।",
-    "en": "Used in automatically running ETL processes and large data workflows."
-   },
-   "example": {
-    "hi": "डेटा इंजीनियरिंग टीम ने दैनिक रिपोर्ट तैयार करने के लिए Apache Airflow का उपयोग किया।",
-    "en": "The data engineering team used Apache Airflow to generate daily reports."
-   },
-   "caution": {
-    "hi": "पाइपलाइन फ़ाइलों के अंदर भारी डेटा प्रोसेस करने से शेड्यूलर धीमा हो सकता है।",
-    "en": "Processing heavy data inside pipeline files can slow down the scheduler."
-   },
-   "related": [
-    "Apache Spark",
-    "ETL",
-    "Cron",
-    "Kubernetes"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }

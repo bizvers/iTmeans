@@ -1,245 +1,260 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-yvi7ip28",
-   "term": "Appium",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "ऐप और सेलेनियम का मिला-जुला नाम",
-    "en": "a combined name from application and Selenium"
-   },
-   "field_meaning_en": "It is an automation testing tool for mobile apps.",
-   "effect": {
-    "hi": "इससे मोबाइल ऐप्स की मैन्युअल टेस्टिंग की आवश्यकता कम हो जाती है।",
-    "en": "It reduces the need for manual testing of mobile apps."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "डेवलपर टेस्ट स्क्रिप्ट लिखते हैं।",
-     "en": "Developers write test scripts."
+      "id": "w-yvi7ip28",
+      "term": "Appium",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "ऐप और सेलेनियम का मिला-जुला नाम",
+        "en": "a combined name from application and Selenium"
+      },
+      "field_meaning_en": "It is an automation testing tool for mobile apps.",
+      "effect": {
+        "hi": "इससे मोबाइल ऐप्स की मैन्युअल टेस्टिंग की आवश्यकता कम हो जाती है।",
+        "en": "It reduces the need for manual testing of mobile apps."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर टेस्ट स्क्रिप्ट लिखते हैं।",
+          "en": "Developers write test scripts."
+        },
+        {
+          "hi": "ऐपियम उन स्क्रिप्ट्स को मोबाइल डिवाइस पर चलाता है।",
+          "en": "Appium executes those scripts on mobile devices."
+        },
+        {
+          "hi": "टेस्टिंग परिणाम अपने आप जनरेट हो जाते हैं।",
+          "en": "Testing results are generated automatically."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग Android और iOS ऐप्स के ऑटोमेशन परीक्षण के लिए किया जाता है।",
+        "en": "It is used for automated testing of Android and iOS apps."
+      },
+      "example": {
+        "hi": "टीम ने लॉगिन स्क्रीन की टेस्टिंग के लिए ऐपियम का उपयोग किया।",
+        "en": "The team used Appium to test the login screen."
+      },
+      "caution": {
+        "hi": "सही ड्राइवर कॉन्फ़िगर न करने पर टेस्ट स्क्रिप्ट सही से नहीं चलती हैं।",
+        "en": "Test scripts will not run properly if drivers are not correctly configured."
+      },
+      "related": [
+        "Selenium",
+        "End-to-end testing",
+        "Automation testing",
+        "Unit testing"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "ऐपियम उन स्क्रिप्ट्स को मोबाइल डिवाइस पर चलाता है।",
-     "en": "Appium executes those scripts on mobile devices."
+      "id": "w-eezy7wg5",
+      "term": "Backtesting",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अतीत के डेटा पर वापस जाकर परीक्षण करना",
+        "en": "testing by going back to past data"
+      },
+      "field_meaning_en": "Backtesting tests a strategy on historical data.",
+      "effect": {
+        "hi": "इससे नई रणनीति का पुराना प्रदर्शन और उसकी कमियां पता चलती हैं।",
+        "en": "It reveals the past performance and flaws of a new strategy."
+      },
+      "effect_flow": [
+        {
+          "hi": "पुराना डेटा और नियम सेट किए जाते हैं।",
+          "en": "Past data and rules are defined."
+        },
+        {
+          "hi": "एल्गोरिदम पुराने डेटा पर चलाकर देखा जाता है।",
+          "en": "The algorithm is run against historical data."
+        },
+        {
+          "hi": "रणनीति की सफलता का आकलन किया जाता है।",
+          "en": "The success of the strategy is evaluated."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग ट्रेडिंग सॉफ्टवेयर और वित्तीय मॉडल के परीक्षण के लिए किया जाता है।",
+        "en": "It is used for testing trading software and financial models."
+      },
+      "example": {
+        "hi": "डेवलपर ने अपनी नई ट्रेडिंग एल्गोरिदम की बैकटेस्टिंग की।",
+        "en": "The developer performed backtesting on their new trading algorithm."
+      },
+      "caution": {
+        "hi": "पिछला प्रदर्शन भविष्य के सही परिणाम की गारंटी नहीं देता है।",
+        "en": "Past performance does not guarantee future results."
+      },
+      "related": [
+        "Integration testing",
+        "Stress testing",
+        "Regression testing",
+        "A/B testing"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "टेस्टिंग परिणाम अपने आप जनरेट हो जाते हैं।",
-     "en": "Testing results are generated automatically."
+      "id": "w-axmm3rc9",
+      "term": "BDD",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "व्यवहार पर आधारित विकास दृष्टिकोण",
+        "en": "an approach to development based on behavior"
+      },
+      "field_meaning_en": "A method of behavior-driven development.",
+      "effect": {
+        "hi": "इससे डेवलपर्स और बिजनेस टीम के बीच संचार बेहतर होता है।",
+        "en": "It improves communication between developers and the business team."
+      },
+      "effect_flow": [
+        {
+          "hi": "साधारण भाषा में यूजर के व्यवहार के परिदृश्य लिखे जाते हैं।",
+          "en": "User behavior scenarios are written in plain language."
+        },
+        {
+          "hi": "इन परिदृश्यों से स्वचालित टेस्ट केस बनाए जाते हैं।",
+          "en": "Automated test cases are created from these scenarios."
+        },
+        {
+          "hi": "टेस्ट पास होने तक कोड विकसित किया जाता है।",
+          "en": "Code is developed until tests pass."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग तब किया जाता है जब तकनीकी और गैर-तकनीकी टीम को मिलकर सॉफ्टवेयर बनाना होता है।",
+        "en": "It is used when technical and non-technical teams collaborate on software development."
+      },
+      "example": {
+        "hi": "टीम ने BDD का उपयोग करके नए फीचर्स के टेस्ट सिनेरियो लिखे।",
+        "en": "The team used BDD to write test scenarios for new features."
+      },
+      "caution": {
+        "hi": "यदि टेस्ट परिदृश्य स्पष्ट नहीं हैं तो विकास प्रक्रिया धीमी हो सकती है।",
+        "en": "The development process can slow down if test scenarios are not clear."
+      },
+      "related": [
+        "TDD",
+        "Behavior-driven development",
+        "Unit testing",
+        "User acceptance testing"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-dujwyxff",
+      "term": "Behavior-driven development",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "व्यवहार द्वारा संचालित सॉफ्टवेयर निर्माण",
+        "en": "software creation driven by behavior"
+      },
+      "field_meaning_en": "A software development methodology based on behavior.",
+      "effect": {
+        "hi": "इससे सॉफ्टवेयर उपयोगकर्ता की आवश्यकताओं के अधिक अनुकूल बनता है।",
+        "en": "It makes software more aligned with user requirements."
+      },
+      "effect_flow": [
+        {
+          "hi": "हितधारक वांछित व्यवहार को परिभाषित करते हैं।",
+          "en": "Stakeholders define desired behavior."
+        },
+        {
+          "hi": "डेवलपर व्यवहार के अनुसार ऑटोमेटेड टेस्ट तैयार करते हैं।",
+          "en": "Developers create automated tests based on behavior."
+        },
+        {
+          "hi": "आवश्यकताओं को पूरा करने के लिए कोड लिखा जाता है।",
+          "en": "Code is written to satisfy requirements."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग फुली-ऑटोमेटेड टेस्ट सूट और स्पष्ट व्यावसायिक विनिर्देश बनाने में होता है।",
+        "en": "It is used to build fully-automated test suites and clear business specifications."
+      },
+      "example": {
+        "hi": "कंपनी ने ग्राहकों की ज़रूरतों को सही से समझने के लिए Behavior-driven development अपनाया।",
+        "en": "The company adopted Behavior-driven development to understand customer needs correctly."
+      },
+      "caution": {
+        "hi": "टीम समन्वय की कमी से यह दृष्टिकोण विफल हो सकता है।",
+        "en": "Lack of team collaboration can cause this approach to fail."
+      },
+      "related": [
+        "BDD",
+        "TDD",
+        "Agile development",
+        "Acceptance testing"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-ii7swsa8",
+      "term": "Beta testing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "रिलीज़ से ठीक पहले का द्वितीय चरण परीक्षण",
+        "en": "second-stage testing right before release"
+      },
+      "field_meaning_en": "Testing by external users before release.",
+      "effect": {
+        "hi": "इससे वास्तविक वातावरण में छिपी हुई त्रुटियों की पहचान होती है।",
+        "en": "It identifies hidden bugs in a real-world environment."
+      },
+      "effect_flow": [
+        {
+          "hi": "सॉफ्टवेयर को सीमित वास्तविक यूज़र्स को दिया जाता है।",
+          "en": "Software is delivered to a limited group of real users."
+        },
+        {
+          "hi": "यूज़र्स ऐप का उपयोग करते हैं और फ़ीडबैक देते हैं।",
+          "en": "Users use the app and provide feedback."
+        },
+        {
+          "hi": "डेवलपर्स अंतिम रिलीज़ से पहले बग्स को ठीक करते हैं।",
+          "en": "Developers fix bugs before the final release."
+        }
+      ],
+      "usage": {
+        "hi": "इसका उपयोग सार्वजनिक रिलीज़ से पहले बग्स और उपयोगिता संबंधी समस्याओं को ढूंढने के लिए किया जाता है।",
+        "en": "It is used to find bugs and usability issues prior to public release."
+      },
+      "example": {
+        "hi": "ऐप स्टोर पर लॉन्च करने से पहले गेम की बीटा टेस्टिंग की गई।",
+        "en": "Beta testing of the game was conducted before launching on the app store."
+      },
+      "caution": {
+        "hi": "बीटा वर्ज़न में बग्स हो सकते हैं जो यूजर डेटा को नुकसान पहुंचा सकते हैं।",
+        "en": "Beta versions may contain bugs that could damage user data."
+      },
+      "related": [
+        "Alpha testing",
+        "User acceptance testing",
+        "Usability testing",
+        "Smoke testing"
+      ],
+      "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग Android और iOS ऐप्स के ऑटोमेशन परीक्षण के लिए किया जाता है।",
-    "en": "It is used for automated testing of Android and iOS apps."
-   },
-   "example": {
-    "hi": "टीम ने लॉगिन स्क्रीन की टेस्टिंग के लिए ऐपियम का उपयोग किया।",
-    "en": "The team used Appium to test the login screen."
-   },
-   "caution": {
-    "hi": "सही ड्राइवर कॉन्फ़िगर न करने पर टेस्ट स्क्रिप्ट सही से नहीं चलती हैं।",
-    "en": "Test scripts will not run properly if drivers are not correctly configured."
-   },
-   "related": [
-    "Selenium",
-    "End-to-end testing",
-    "Automation testing",
-    "Unit testing"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-eezy7wg5",
-   "term": "Backtesting",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "अतीत के डेटा पर वापस जाकर परीक्षण करना",
-    "en": "testing by going back to past data"
-   },
-   "field_meaning_en": "Backtesting tests a strategy on historical data.",
-   "effect": {
-    "hi": "इससे नई रणनीति का पुराना प्रदर्शन और उसकी कमियां पता चलती हैं।",
-    "en": "It reveals the past performance and flaws of a new strategy."
-   },
-   "effect_flow": [
-    {
-     "hi": "पुराना डेटा और नियम सेट किए जाते हैं।",
-     "en": "Past data and rules are defined."
-    },
-    {
-     "hi": "एल्गोरिदम पुराने डेटा पर चलाकर देखा जाता है।",
-     "en": "The algorithm is run against historical data."
-    },
-    {
-     "hi": "रणनीति की सफलता का आकलन किया जाता है।",
-     "en": "The success of the strategy is evaluated."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग ट्रेडिंग सॉफ्टवेयर और वित्तीय मॉडल के परीक्षण के लिए किया जाता है।",
-    "en": "It is used for testing trading software and financial models."
-   },
-   "example": {
-    "hi": "डेवलपर ने अपनी नई ट्रेडिंग एल्गोरिदम की बैकटेस्टिंग की।",
-    "en": "The developer performed backtesting on their new trading algorithm."
-   },
-   "caution": {
-    "hi": "पिछला प्रदर्शन भविष्य के सही परिणाम की गारंटी नहीं देता है।",
-    "en": "Past performance does not guarantee future results."
-   },
-   "related": [
-    "Integration testing",
-    "Stress testing",
-    "Regression testing",
-    "A/B testing"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-axmm3rc9",
-   "term": "BDD",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "व्यवहार पर आधारित विकास दृष्टिकोण",
-    "en": "an approach to development based on behavior"
-   },
-   "field_meaning_en": "A method of behavior-driven development.",
-   "effect": {
-    "hi": "इससे डेवलपर्स और बिजनेस टीम के बीच संचार बेहतर होता है।",
-    "en": "It improves communication between developers and the business team."
-   },
-   "effect_flow": [
-    {
-     "hi": "साधारण भाषा में यूजर के व्यवहार के परिदृश्य लिखे जाते हैं।",
-     "en": "User behavior scenarios are written in plain language."
-    },
-    {
-     "hi": "इन परिदृश्यों से स्वचालित टेस्ट केस बनाए जाते हैं।",
-     "en": "Automated test cases are created from these scenarios."
-    },
-    {
-     "hi": "टेस्ट पास होने तक कोड विकसित किया जाता है।",
-     "en": "Code is developed until tests pass."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग तब किया जाता है जब तकनीकी और गैर-तकनीकी टीम को मिलकर सॉफ्टवेयर बनाना होता है।",
-    "en": "It is used when technical and non-technical teams collaborate on software development."
-   },
-   "example": {
-    "hi": "टीम ने BDD का उपयोग करके नए फीचर्स के टेस्ट सिनेरियो लिखे।",
-    "en": "The team used BDD to write test scenarios for new features."
-   },
-   "caution": {
-    "hi": "यदि टेस्ट परिदृश्य स्पष्ट नहीं हैं तो विकास प्रक्रिया धीमी हो सकती है।",
-    "en": "The development process can slow down if test scenarios are not clear."
-   },
-   "related": [
-    "TDD",
-    "Behavior-driven development",
-    "Unit testing",
-    "User acceptance testing"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-dujwyxff",
-   "term": "Behavior-driven development",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "व्यवहार द्वारा संचालित सॉफ्टवेयर निर्माण",
-    "en": "software creation driven by behavior"
-   },
-   "field_meaning_en": "A software development methodology based on behavior.",
-   "effect": {
-    "hi": "इससे सॉफ्टवेयर उपयोगकर्ता की आवश्यकताओं के अधिक अनुकूल बनता है।",
-    "en": "It makes software more aligned with user requirements."
-   },
-   "effect_flow": [
-    {
-     "hi": "हितधारक वांछित व्यवहार को परिभाषित करते हैं।",
-     "en": "Stakeholders define desired behavior."
-    },
-    {
-     "hi": "डेवलपर व्यवहार के अनुसार ऑटोमेटेड टेस्ट तैयार करते हैं।",
-     "en": "Developers create automated tests based on behavior."
-    },
-    {
-     "hi": "आवश्यकताओं को पूरा करने के लिए कोड लिखा जाता है।",
-     "en": "Code is written to satisfy requirements."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग फुली-ऑटोमेटेड टेस्ट सूट और स्पष्ट व्यावसायिक विनिर्देश बनाने में होता है।",
-    "en": "It is used to build fully-automated test suites and clear business specifications."
-   },
-   "example": {
-    "hi": "कंपनी ने ग्राहकों की ज़रूरतों को सही से समझने के लिए Behavior-driven development अपनाया।",
-    "en": "The company adopted Behavior-driven development to understand customer needs correctly."
-   },
-   "caution": {
-    "hi": "टीम समन्वय की कमी से यह दृष्टिकोण विफल हो सकता है।",
-    "en": "Lack of team collaboration can cause this approach to fail."
-   },
-   "related": [
-    "BDD",
-    "TDD",
-    "Agile development",
-    "Acceptance testing"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-ii7swsa8",
-   "term": "Beta testing",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "रिलीज़ से ठीक पहले का द्वितीय चरण परीक्षण",
-    "en": "second-stage testing right before release"
-   },
-   "field_meaning_en": "Testing by external users before release.",
-   "effect": {
-    "hi": "इससे वास्तविक वातावरण में छिपी हुई त्रुटियों की पहचान होती है।",
-    "en": "It identifies hidden bugs in a real-world environment."
-   },
-   "effect_flow": [
-    {
-     "hi": "सॉफ्टवेयर को सीमित वास्तविक यूज़र्स को दिया जाता है।",
-     "en": "Software is delivered to a limited group of real users."
-    },
-    {
-     "hi": "यूज़र्स ऐप का उपयोग करते हैं और फ़ीडबैक देते हैं।",
-     "en": "Users use the app and provide feedback."
-    },
-    {
-     "hi": "डेवलपर्स अंतिम रिलीज़ से पहले बग्स को ठीक करते हैं।",
-     "en": "Developers fix bugs before the final release."
-    }
-   ],
-   "usage": {
-    "hi": "इसका उपयोग सार्वजनिक रिलीज़ से पहले बग्स और उपयोगिता संबंधी समस्याओं को ढूंढने के लिए किया जाता है।",
-    "en": "It is used to find bugs and usability issues prior to public release."
-   },
-   "example": {
-    "hi": "ऐप स्टोर पर लॉन्च करने से पहले गेम की बीटा टेस्टिंग की गई।",
-    "en": "Beta testing of the game was conducted before launching on the app store."
-   },
-   "caution": {
-    "hi": "बीटा वर्ज़न में बग्स हो सकते हैं जो यूजर डेटा को नुकसान पहुंचा सकते हैं।",
-    "en": "Beta versions may contain bugs that could damage user data."
-   },
-   "related": [
-    "Alpha testing",
-    "User acceptance testing",
-    "Usability testing",
-    "Smoke testing"
-   ],
-   "_writer": "contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }

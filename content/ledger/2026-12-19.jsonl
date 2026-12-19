@@ -1632,3 +1632,40 @@
 {"t":"2026-12-19T10:11:24.646Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"The operation was aborted due to timeout"}
 {"t":"2026-12-19T10:11:24.646Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
 {"t":"2026-12-19T10:22:36.822Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-19T10:25:57.920Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-19T10:26:39.741Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T10:26:47.744Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T10:26:55.746Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T10:27:15.893Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T10:27:15.893Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T10:27:19.874Z","kind":"verdict","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","step":"check","passed":2,"refused":3}
+{"t":"2026-12-19T10:27:19.875Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":1}
+{"t":"2026-12-19T10:27:19.875Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"back","passed":1,"refused":0}
+{"t":"2026-12-19T10:27:19.875Z","kind":"expand","domain":"science","subtopic":"chemistry","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Acetic acid","reason":"Field meaning vague: 'found in sour things' instead of specifically vinegar"}
+{"t":"2026-12-19T10:27:19.875Z","kind":"expand","domain":"science","subtopic":"chemistry","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Acetone","reason":"Literal meaning describes property ('pungent liquid'), not etymology/word meaning"}
+{"t":"2026-12-19T10:27:19.875Z","kind":"expand","domain":"science","subtopic":"chemistry","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alcohol","reason":"Field meaning too general: 'an organic compound' does not define alcohol class (-OH group)"}
+{"t":"2026-12-19T10:27:19.875Z","kind":"expand","domain":"science","subtopic":"chemistry","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Aldehyde","reason":"literal meaning inaccurate; aldehyde is not 'alcohol without hydrogen'"}
+{"t":"2026-12-19T10:27:20.476Z","kind":"expand","domain":"science","subtopic":"chemistry","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Alkali"}
+{"t":"2026-12-19T10:27:21.743Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T10:28:12.780Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T10:31:12.782Z","kind":"call-failed","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-19T10:31:12.783Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T10:31:32.910Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T10:32:32.956Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T10:32:53.113Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T10:32:53.114Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Analytic geometry","reason":"no checker available now"}
+{"t":"2026-12-19T10:32:53.114Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Angle","reason":"no checker available now"}
+{"t":"2026-12-19T10:32:53.114Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Applied mathematics","reason":"no checker available now"}
+{"t":"2026-12-19T10:32:53.114Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Approximation","reason":"no checker available now"}
+{"t":"2026-12-19T10:32:53.114Z","kind":"expand","domain":"science","subtopic":"maths","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Arc","reason":"no checker available now"}
+{"t":"2026-12-19T10:32:53.482Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T10:33:53.122Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T10:34:13.253Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T10:34:13.253Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ansible","reason":"no checker available now"}
+{"t":"2026-12-19T10:34:13.253Z","kind":"expand","domain":"web-development","subtopic":"devops","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Apache Airflow","reason":"no checker available now"}
+{"t":"2026-12-19T10:34:14.528Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T10:35:25.620Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Appium","reason":"no checker available now"}
+{"t":"2026-12-19T10:35:25.620Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Backtesting","reason":"no checker available now"}
+{"t":"2026-12-19T10:35:25.620Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"BDD","reason":"no checker available now"}
+{"t":"2026-12-19T10:35:25.620Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Behavior-driven development","reason":"no checker available now"}
+{"t":"2026-12-19T10:35:25.620Z","kind":"expand","domain":"web-development","subtopic":"testing","writer":"contrib-5f2666d38a20/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Beta testing","reason":"no checker available now"}
