@@ -1,101 +1,107 @@
 {
- "keepFailed": false,
- "entries": [
-  {
-   "id": "w-ka88hq2k",
-   "term": "Computer vision",
-   "level": "advanced",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "कंप्यूटर की दृष्टि",
-    "en": "computer's sight"
-   },
-   "field_meaning_en": "Auto-cropping by recognizing objects in an image.",
-   "effect": {
-    "hi": "सॉफ्टवेयर फोटो में मुख्य विषय को पहचानकर अपने आप सही तरीके से क्रॉप कर देता है।",
-    "en": "The software recognizes the main subject in a photo and automatically crops it correctly."
-   },
-   "effect_flow": [
+  "keepFailed": false,
+  "entries": [
     {
-     "hi": "सॉफ्टवेयर इमेज डेटा को स्कैन करता है।",
-     "en": "Software scans the image data."
+      "id": "w-ka88hq2k",
+      "term": "Computer vision",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "कंप्यूटर की दृष्टि",
+        "en": "computer's sight"
+      },
+      "field_meaning_en": "Auto-cropping by recognizing objects in an image.",
+      "effect": {
+        "hi": "सॉफ्टवेयर फोटो में मुख्य विषय को पहचानकर अपने आप सही तरीके से क्रॉप कर देता है।",
+        "en": "The software recognizes the main subject in a photo and automatically crops it correctly."
+      },
+      "effect_flow": [
+        {
+          "hi": "सॉफ्टवेयर इमेज डेटा को स्कैन करता है।",
+          "en": "Software scans the image data."
+        },
+        {
+          "hi": "यह मुख्य ऑब्जेक्ट और चेहरों का पता लगाता है।",
+          "en": "It detects main objects and faces."
+        },
+        {
+          "hi": "यह विषय के चारों ओर क्रॉप फ्रेम सेट करता है।",
+          "en": "It sets a crop frame around the subject."
+        }
+      ],
+      "usage": {
+        "hi": "स्मार्टफोन कैमरा ऐप और ऑटोमेटेड फोटो एडिटिंग टूल में उपयोग होता है।",
+        "en": "Used in smartphone camera apps and automated photo editing tools."
+      },
+      "example": {
+        "hi": "स्मार्टफोन की गैलरी ऐप कंप्यूटर विजन का उपयोग करके पोर्ट्रेट फोटो को ऑटो-क्रॉप करती है।",
+        "en": "A smartphone gallery app uses computer vision to auto-crop a portrait photo."
+      },
+      "caution": {
+        "hi": "यह कभी-कभी गलत ऑब्जेक्ट को मुख्य विषय मानकर गलत क्रॉप कर सकता है।",
+        "en": "It may sometimes misidentify the main subject and create an incorrect crop."
+      },
+      "related": [
+        "Object detection",
+        "Pattern recognition",
+        "Image processing",
+        "Machine learning"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     },
     {
-     "hi": "यह मुख्य ऑब्जेक्ट और चेहरों का पता लगाता है।",
-     "en": "It detects main objects and faces."
-    },
-    {
-     "hi": "यह विषय के चारों ओर क्रॉप फ्रेम सेट करता है।",
-     "en": "It sets a crop frame around the subject."
+      "id": "w-u5bszm3x",
+      "term": "Contact sheet",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "संपर्क पत्र",
+        "en": "contact page"
+      },
+      "field_meaning_en": "A sheet of small versions of photos.",
+      "effect": {
+        "hi": "कई फोटो के थंबनेल एक साथ दिखने से सही शॉट चुनना आसान हो जाता है।",
+        "en": "Viewing thumbnails of multiple photos together makes selecting the right shot easier."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता कई फोटो का चयन करता है।",
+          "en": "User selects multiple photos."
+        },
+        {
+          "hi": "सॉफ्टवेयर छोटे थंबनेल की ग्रिड बनाता है।",
+          "en": "Software generates a grid of small thumbnails."
+        },
+        {
+          "hi": "सभी फोटो एक ही पेज पर दिखाई देती हैं।",
+          "en": "All photos appear on a single page."
+        }
+      ],
+      "usage": {
+        "hi": "फोटो सिलेक्शन, प्रिंट प्रीव्यू और पोर्टफोलियो की समीक्षा के लिए उपयोग किया जाता है।",
+        "en": "Used for photo selection, print previews, and portfolio reviews."
+      },
+      "example": {
+        "hi": "फोटोग्राफर ने पूरे फोटोशूट को एक साथ देखने के लिए एक कांटेक्ट शीट बनाई।",
+        "en": "The photographer created a contact sheet to view the entire photoshoot at once."
+      },
+      "caution": {
+        "hi": "थंबनेल का आकार बहुत छोटा होने पर बारीकियों को देखना कठिन हो सकता है।",
+        "en": "Fine details may be hard to see if the thumbnail size is too small."
+      },
+      "related": [
+        "Thumbnail grid",
+        "Proof sheet",
+        "Photo catalog",
+        "Batch export"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
     }
-   ],
-   "usage": {
-    "hi": "स्मार्टफोन कैमरा ऐप और ऑटोमेटेड फोटो एडिटिंग टूल में उपयोग होता है।",
-    "en": "Used in smartphone camera apps and automated photo editing tools."
-   },
-   "example": {
-    "hi": "स्मार्टफोन की गैलरी ऐप कंप्यूटर विजन का उपयोग करके पोर्ट्रेट फोटो को ऑटो-क्रॉप करती है।",
-    "en": "A smartphone gallery app uses computer vision to auto-crop a portrait photo."
-   },
-   "caution": {
-    "hi": "यह कभी-कभी गलत ऑब्जेक्ट को मुख्य विषय मानकर गलत क्रॉप कर सकता है।",
-    "en": "It may sometimes misidentify the main subject and create an incorrect crop."
-   },
-   "related": [
-    "Object detection",
-    "Pattern recognition",
-    "Image processing",
-    "Machine learning"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  },
-  {
-   "id": "w-u5bszm3x",
-   "term": "Contact sheet",
-   "level": "basic",
-   "term_hi": null,
-   "literal_meaning": {
-    "hi": "संपर्क पत्र",
-    "en": "contact page"
-   },
-   "field_meaning_en": "A sheet of small versions of photos.",
-   "effect": {
-    "hi": "कई फोटो के थंबनेल एक साथ दिखने से सही शॉट चुनना आसान हो जाता है।",
-    "en": "Viewing thumbnails of multiple photos together makes selecting the right shot easier."
-   },
-   "effect_flow": [
-    {
-     "hi": "उपयोगकर्ता कई फोटो का चयन करता है।",
-     "en": "User selects multiple photos."
-    },
-    {
-     "hi": "सॉफ्टवेयर छोटे थंबनेल की ग्रिड बनाता है।",
-     "en": "Software generates a grid of small thumbnails."
-    },
-    {
-     "hi": "सभी फोटो एक ही पेज पर दिखाई देती हैं।",
-     "en": "All photos appear on a single page."
-    }
-   ],
-   "usage": {
-    "hi": "फोटो सिलेक्शन, प्रिंट प्रीव्यू और पोर्टफोलियो की समीक्षा के लिए उपयोग किया जाता है।",
-    "en": "Used for photo selection, print previews, and portfolio reviews."
-   },
-   "example": {
-    "hi": "फोटोग्राफर ने पूरे फोटोशूट को एक साथ देखने के लिए एक कांटेक्ट शीट बनाई।",
-    "en": "The photographer created a contact sheet to view the entire photoshoot at once."
-   },
-   "caution": {
-    "hi": "थंबनेल का आकार बहुत छोटा होने पर बारीकियों को देखना कठिन हो सकता है।",
-    "en": "Fine details may be hard to see if the thumbnail size is too small."
-   },
-   "related": [
-    "Thumbnail grid",
-    "Proof sheet",
-    "Photo catalog",
-    "Batch export"
-   ],
-   "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash"
-  }
- ]
+  ]
 }
