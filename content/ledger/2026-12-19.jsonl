@@ -1883,3 +1883,54 @@
 {"t":"2026-12-19T12:20:37.730Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Deep web"}
 {"t":"2026-12-19T12:20:37.730Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Description"}
 {"t":"2026-12-19T12:20:37.730Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Digital advertising"}
+{"t":"2026-12-19T12:22:27.649Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-19T12:29:34.218Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T12:30:48.546Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T12:30:56.548Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T12:31:16.719Z","kind":"call-failed","service":"groq","model":"openai/gpt-oss-120b","role":"checker","message":"groq HTTP 429"}
+{"t":"2026-12-19T12:31:16.719Z","kind":"call","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker"}
+{"t":"2026-12-19T12:32:46.721Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.6-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-19T12:32:46.722Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker"}
+{"t":"2026-12-19T12:34:16.722Z","kind":"call-failed","service":"google-ai-studio","model":"gemini-3.5-flash","role":"checker","message":"The operation was aborted due to timeout"}
+{"t":"2026-12-19T12:34:16.723Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":2,"refused":3}
+{"t":"2026-12-19T12:34:16.723Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":1,"refused":1}
+{"t":"2026-12-19T12:34:16.723Z","kind":"expand","domain":"law","subtopic":"bharatiya-nagarik-suraksha-sanhita","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Algorithm","reason":"Term not defined in BNSS; general technical term, not a legal term specific to the subtopic"}
+{"t":"2026-12-19T12:34:16.723Z","kind":"expand","domain":"law","subtopic":"bharatiya-nagarik-suraksha-sanhita","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Appeal","reason":"Field meaning incorrectly limits appeals to High Court only; BNSS provides for appeals to multiple courts (Sessions, High Court, Supreme Court)"}
+{"t":"2026-12-19T12:34:16.723Z","kind":"expand","domain":"law","subtopic":"bharatiya-nagarik-suraksha-sanhita","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Arraignment","reason":"Term not used in BNSS; Indian law uses 'framing of charge' (Section 251 BNSS) instead"}
+{"t":"2026-12-19T12:34:16.723Z","kind":"expand","domain":"law","subtopic":"bharatiya-nagarik-suraksha-sanhita","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bench warrant","reason":"Term is not specific to the subtopic Bharatiya Nagarik Suraksha Sanhita, 2023"}
+{"t":"2026-12-19T12:34:16.723Z","kind":"expand","domain":"law","subtopic":"bharatiya-nagarik-suraksha-sanhita","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Bharatiya Nagarik Suraksha Sanhita, 2023","reason":"no checker available now"}
+{"t":"2026-12-19T12:34:17.468Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T12:36:11.254Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Civil and political rights","reason":"no checker available now"}
+{"t":"2026-12-19T12:36:11.254Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Detention without trial","reason":"no checker available now"}
+{"t":"2026-12-19T12:36:11.254Z","kind":"expand","domain":"law","subtopic":"human-rights-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Economic, social and cultural rights","reason":"no checker available now"}
+{"t":"2026-12-19T12:36:12.560Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T12:37:56.667Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Cessio bonorum","reason":"no checker available now"}
+{"t":"2026-12-19T12:37:56.667Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Chapter 11, Title 11, United States Code","reason":"no checker available now"}
+{"t":"2026-12-19T12:37:56.667Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Clawback","reason":"no checker available now"}
+{"t":"2026-12-19T12:37:56.667Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Connected Person","reason":"no checker available now"}
+{"t":"2026-12-19T12:37:56.667Z","kind":"expand","domain":"law","subtopic":"insolvency-bankruptcy-code","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Credit Bid","reason":"no checker available now"}
+{"t":"2026-12-19T12:37:57.986Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T12:40:33.202Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Assumpsit","reason":"no checker available now"}
+{"t":"2026-12-19T12:40:33.202Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Continuance","reason":"no checker available now"}
+{"t":"2026-12-19T12:40:33.202Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"General demurrer","reason":"no checker available now"}
+{"t":"2026-12-19T12:40:33.202Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Impleader","reason":"no checker available now"}
+{"t":"2026-12-19T12:40:33.202Z","kind":"expand","domain":"law","subtopic":"pleadings","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Judgment as a matter of law","reason":"no checker available now"}
+{"t":"2026-12-19T12:40:34.550Z","kind":"call","service":"openrouter","model":"nvidia/nemotron-3-ultra-550b-a55b:free","role":"checker"}
+{"t":"2026-12-19T12:42:30.013Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Ancestry","reason":"no checker available now"}
+{"t":"2026-12-19T12:42:30.013Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Aunt (law)","reason":"no checker available now"}
+{"t":"2026-12-19T12:42:30.013Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Declaration (law)","reason":"no checker available now"}
+{"t":"2026-12-19T12:42:30.013Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Decree of restitution of conjugal rights","reason":"no checker available now"}
+{"t":"2026-12-19T12:42:30.013Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Domicile","reason":"no checker available now"}
+{"t":"2026-12-19T12:42:31.317Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T12:43:47.516Z","kind":"expand","domain":"law","subtopic":"un-and-international-courts","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Allied Control Council","reason":"no checker available now"}
+{"t":"2026-12-19T12:43:47.516Z","kind":"expand","domain":"law","subtopic":"un-and-international-courts","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Bosphorus Strait","reason":"no checker available now"}
+{"t":"2026-12-19T12:43:47.516Z","kind":"expand","domain":"law","subtopic":"un-and-international-courts","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Comity of nations","reason":"no checker available now"}
+{"t":"2026-12-19T12:43:47.516Z","kind":"expand","domain":"law","subtopic":"un-and-international-courts","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Continental shelf","reason":"no checker available now"}
+{"t":"2026-12-19T12:43:47.516Z","kind":"expand","domain":"law","subtopic":"un-and-international-courts","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"waiting","term":"Convention","reason":"no checker available now"}
+{"t":"2026-12-19T12:43:48.949Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T12:44:38.918Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T12:45:48.461Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Conversion rate optimization"}
+{"t":"2026-12-19T12:45:48.461Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Deep linking"}
+{"t":"2026-12-19T12:45:48.461Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Deep web"}
+{"t":"2026-12-19T12:45:48.461Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Description"}
+{"t":"2026-12-19T12:45:48.461Z","kind":"expand","outcome":"waiting","domain":"web-development","subtopic":"seo","term":"Digital advertising"}
