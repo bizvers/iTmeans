@@ -492,3 +492,49 @@
 {"t":"2026-12-19T02:12:04.944Z","kind":"call","service":"google-ai-studio","model":"gemini-3.5-flash-lite","role":"writer"}
 {"t":"2026-12-19T02:12:07.280Z","kind":"expand","outcome":"bad-reply","reason":"Expected ',' or '}' after property value in JSON at position 2651 (line 1 column 2652)"}
 {"t":"2026-12-19T02:13:26.554Z","kind":"skip","reason":"no open topic: waiting for the admin to approve a new topic"}
+{"t":"2026-12-19T02:24:51.503Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T02:26:27.433Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T02:26:31.964Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T02:26:36.110Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T02:26:46.809Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T02:26:47.355Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-19T02:26:47.355Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":2}
+{"t":"2026-12-19T02:26:47.355Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":2,"refused":0}
+{"t":"2026-12-19T02:26:47.355Z","kind":"expand","domain":"law","subtopic":"administrative-tribunals-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Administrative hearing","reason":"Literal meaning does not accurately explain the term (uses 'listening' instead of 'hearing')"}
+{"t":"2026-12-19T02:26:48.021Z","kind":"expand","domain":"law","subtopic":"administrative-tribunals-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Administrative law judge"}
+{"t":"2026-12-19T02:26:48.021Z","kind":"expand","domain":"law","subtopic":"administrative-tribunals-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Administrative procedure","reason":"Field meaning incorrectly limits administrative procedure to tribunal rules"}
+{"t":"2026-12-19T02:26:48.629Z","kind":"expand","domain":"law","subtopic":"administrative-tribunals-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Administrative tribunal"}
+{"t":"2026-12-19T02:26:48.629Z","kind":"expand","domain":"law","subtopic":"administrative-tribunals-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Annual Confidential Report","reason":"Not a term of the Administrative Tribunals Act, 1985; it is a personnel record unrelated to the Act."}
+{"t":"2026-12-19T02:26:50.629Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T02:27:50.853Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T02:27:55.223Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T02:27:59.669Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T02:28:02.312Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T02:28:07.670Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T02:28:08.386Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":4,"refused":1}
+{"t":"2026-12-19T02:28:08.386Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"check","passed":2,"refused":2}
+{"t":"2026-12-19T02:28:08.386Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":1,"refused":1}
+{"t":"2026-12-19T02:28:09.050Z","kind":"expand","domain":"law","subtopic":"sale-of-goods-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Anticipatory repudiation"}
+{"t":"2026-12-19T02:28:09.050Z","kind":"expand","domain":"law","subtopic":"sale-of-goods-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Appropriation (law)","reason":"back-translation mismatch (score 30)"}
+{"t":"2026-12-19T02:28:09.050Z","kind":"expand","domain":"law","subtopic":"sale-of-goods-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ascertained goods","reason":"Effect description does not capture the legal consequence (risk passes to buyer upon appropriation/delivery)."}
+{"t":"2026-12-19T02:28:09.050Z","kind":"expand","domain":"law","subtopic":"sale-of-goods-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Auctioneer","reason":"Auctioneer is not a term specifically covered under the Sale of Goods Act, 1930 subtopic."}
+{"t":"2026-12-19T02:28:09.050Z","kind":"expand","domain":"law","subtopic":"sale-of-goods-act","writer":"contrib-6bed1ed0f893/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Bills of Lading Act 1855","reason":"Term is a separate statute (Bills of Lading Act 1855), not a term within the Sale of Goods Act 1930 subtopic."}
+{"t":"2026-12-19T02:28:10.321Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","role":"checker"}
+{"t":"2026-12-19T02:30:54.893Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/meta/llama-4-scout-17b-16e-instruct","role":"checker"}
+{"t":"2026-12-19T02:31:05.104Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/mistralai/mistral-small-3.1-24b-instruct","role":"checker"}
+{"t":"2026-12-19T02:31:09.678Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T02:31:41.758Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T02:31:49.761Z","kind":"call","service":"groq","model":"openai/gpt-oss-120b","role":"checker"}
+{"t":"2026-12-19T02:31:50.384Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3.5-lightning-30b-a3b","step":"check","passed":3,"refused":2}
+{"t":"2026-12-19T02:31:50.384Z","kind":"verdict","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","step":"check","passed":3,"refused":0}
+{"t":"2026-12-19T02:31:50.384Z","kind":"verdict","service":"groq","model":"openai/gpt-oss-120b","step":"back","passed":3,"refused":0}
+{"t":"2026-12-19T02:31:50.384Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Ancestry","reason":"Term 'Ancestry' is not a defined term under the Special Marriage Act, 1954."}
+{"t":"2026-12-19T02:31:50.384Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Aunt (law)","reason":"Term 'Aunt (law)' is not a defined term under the Special Marriage Act, 1954."}
+{"t":"2026-12-19T02:31:51.037Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Civil registrar"}
+{"t":"2026-12-19T02:31:51.638Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Consent decree"}
+{"t":"2026-12-19T02:31:52.250Z","kind":"expand","domain":"law","subtopic":"special-marriage-act","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"expanded","term":"Custody of children"}
+{"t":"2026-12-19T02:31:52.615Z","kind":"call","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","role":"checker"}
+{"t":"2026-12-19T02:32:17.122Z","kind":"call","service":"cloudflare-workers-ai","model":"@cf/zai-org/glm-4.7-flash","role":"checker"}
+{"t":"2026-12-19T02:32:39.866Z","kind":"verdict","service":"nvidia-nim","model":"nvidia/nemotron-3-ultra-550b-a55b","step":"check","passed":0,"refused":2}
+{"t":"2026-12-19T02:32:39.866Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Adobe RGB","reason":"Term belongs to 'Color' or 'Color Space' subtopic, not 'Cutting'"}
+{"t":"2026-12-19T02:32:39.866Z","kind":"expand","domain":"video-editing","subtopic":"cutting","writer":"contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash","outcome":"failed","term":"Alpha channel","reason":"Term belongs to 'Compositing' or 'Transparency' subtopic, not 'Cutting'"}
