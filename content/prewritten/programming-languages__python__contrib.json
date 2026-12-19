@@ -1,0 +1,260 @@
+{
+  "keepFailed": false,
+  "entries": [
+    {
+      "id": "w-gfm9s8td",
+      "term": "Alembic (database migration tool)",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "रसायन विज्ञान में इस्तेमाल होने वाला आसवन यंत्र (भबका)",
+        "en": "a distilling apparatus used in chemistry"
+      },
+      "field_meaning_en": "It is a tool for DB migration in Python.",
+      "effect": {
+        "hi": "डेटाबेस स्कीमा परिवर्तनों को समय के साथ सुरक्षित रूप से ट्रैक और लागू किया जा सकता है।",
+        "en": "Database schema changes can be safely tracked and applied over time."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर कोड में डेटाबेस स्कीमा में बदलाव करता है।",
+          "en": "Developer makes a database schema change in code."
+        },
+        {
+          "hi": "Alembic स्वचालित रूप से माइग्रेशन स्क्रिप्ट तैयार करता है।",
+          "en": "Alembic automatically generates a migration script."
+        },
+        {
+          "hi": "माइग्रेशन स्क्रिप्ट डेटाबेस की संरचना को अपडेट करती है।",
+          "en": "The migration script updates the structure of the database."
+        }
+      ],
+      "usage": {
+        "hi": "SQLAlchemy प्रोजेक्ट्स में डेटाबेस स्कीमा वर्शनिंग प्रबंधित करने के लिए उपयोग किया जाता है।",
+        "en": "Used in SQLAlchemy projects to manage database schema versioning."
+      },
+      "example": {
+        "hi": "टीम ने डेटाबेस में नई तालिका जोड़ने के लिए Alembic का उपयोग किया।",
+        "en": "The team used Alembic to add a new table to the database."
+      },
+      "caution": {
+        "hi": "बिना बैकअप लिए माइग्रेशन स्क्रिप्ट चलाने से डेटा नष्ट हो सकता है।",
+        "en": "Running migration scripts without taking a backup can cause data loss."
+      },
+      "related": [
+        "SQLAlchemy",
+        "PostgreSQL",
+        "Django ORM",
+        "Database schema"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-ttznaahj",
+      "term": "Anaconda (Python distribution)",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "दक्षिण अमेरिका में पाया जाने वाला एक विशालकाय सांप",
+        "en": "a large snake found in South America"
+      },
+      "field_meaning_en": "Anaconda is a Python data platform.",
+      "effect": {
+        "hi": "डेटा साइंस पैकेज और वर्चुअलाइज़ेशन एनवायरनमेंट आसानी से इंस्टॉल और मैनेज हो जाते हैं।",
+        "en": "Data science packages and virtualization environments get easily installed and managed."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगकर्ता Anaconda प्लेटफॉर्म को अपने सिस्टम पर इंस्टॉल करता है।",
+          "en": "User installs the Anaconda platform on their system."
+        },
+        {
+          "hi": "पैकेज मैनेजर आवश्यक डेटा विज्ञान लाइब्रेरी को सेटअप करता है।",
+          "en": "Package manager sets up necessary data science libraries."
+        },
+        {
+          "hi": "डेवलपर बिना किसी पैकेज टकराव के काम शुरू कर सकता है।",
+          "en": "Developer can start working without any package conflicts."
+        }
+      ],
+      "usage": {
+        "hi": "मशीन लर्निंग, डेटा विश्लेषण और वैज्ञानिक गणनाओं के लिए एनवायरनमेंट बनाने में उपयोग किया जाता है।",
+        "en": "Used for creating environments in machine learning, data analysis, and scientific computing."
+      },
+      "example": {
+        "hi": "शोधकर्ता ने अपने डेटा विश्लेषण प्रोजेक्ट के लिए Anaconda में एक नया एनवायरनमेंट बनाया।",
+        "en": "The researcher created a new environment in Anaconda for their data analysis project."
+      },
+      "caution": {
+        "hi": "यह कंप्यूटर पर बहुत अधिक डिस्क स्पेस लेता है।",
+        "en": "It consumes a large amount of disk space on the computer."
+      },
+      "related": [
+        "Jupyter Notebook",
+        "Conda",
+        "Pandas",
+        "NumPy"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-b7f7iiqh",
+      "term": "Annotation",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "किसी पाठ या दस्तावेज़ पर लिखी गई व्याख्यात्मक टिप्पणी",
+        "en": "an explanatory note or comment added to a text or document"
+      },
+      "field_meaning_en": "It tells the type of variables.",
+      "effect": {
+        "hi": "कोड को पढ़ना आसान हो जाता है और IDE बेहतर ऑटो-कंप्लीशन प्रदान करता है।",
+        "en": "Code becomes easier to read and IDEs provide better auto-completion."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर कोड में वेरिएबल के साथ एनोटेशन लिखता है।",
+          "en": "Developer writes an annotation alongside a variable in the code."
+        },
+        {
+          "hi": "IDE या स्टेटिक टाइप चेकर कोड का विश्लेषण करता है।",
+          "en": "The IDE or static type checker analyzes the code."
+        },
+        {
+          "hi": "डेवलपर को संभावित टाइप गलतियों की सूचना तुरंत मिल जाती है।",
+          "en": "Developer gets immediate feedback on potential type errors."
+        }
+      ],
+      "usage": {
+        "hi": "फ़ंक्शन पैरामीटर और रिटर्न वैल्यू के डेटा टाइप को स्पष्ट करने के लिए उपयोग किया जाता है।",
+        "en": "Used to specify data types of function parameters and return values."
+      },
+      "example": {
+        "hi": "डेवलपर ने यह बताने के लिए एनोटेशन जोड़ा कि आयु एक इंटीजर है।",
+        "en": "The developer added an annotation to specify that age is an integer."
+      },
+      "caution": {
+        "hi": "Python रनटाइम के दौरान एनोटेशन नियमों को लागू नहीं करता है।",
+        "en": "Python does not enforce annotation rules during runtime."
+      },
+      "related": [
+        "Type hinting",
+        "Docstring",
+        "Variable",
+        "Static analysis"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-h8k3rbef",
+      "term": "Ansible (software)",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "विज्ञान कथाओं में वर्णित एक काल्पनिक त्वरित संचार उपकरण",
+        "en": "a fictional instant communication device in science fiction"
+      },
+      "field_meaning_en": "IT automation and configuration tool.",
+      "effect": {
+        "hi": "सर्वर कॉन्फ़िगरेशन और सॉफ़्टवेयर परिनियोजन की प्रक्रिया स्वचालित हो जाती है।",
+        "en": "The process of server configuration and software deployment becomes automated."
+      },
+      "effect_flow": [
+        {
+          "hi": "व्यवस्थापक YAML फ़ाइल में प्लेबुक निर्देश लिखता है।",
+          "en": "Administrator writes playbook instructions in a YAML file."
+        },
+        {
+          "hi": "Ansible बिना एजेंट के SSH द्वारा रिमोट सर्वर से जुड़ता है।",
+          "en": "Ansible connects to remote servers via SSH without agents."
+        },
+        {
+          "hi": "निर्देशों के अनुसार सर्वर स्वचालित रूप से कॉन्फ़िगर हो जाते हैं।",
+          "en": "Servers get configured automatically according to the instructions."
+        }
+      ],
+      "usage": {
+        "hi": "कई सर्वरों पर एक साथ सॉफ़्टवेयर इंस्टॉल और अपडेट करने के लिए उपयोग किया जाता है।",
+        "en": "Used to install and update software across multiple servers simultaneously."
+      },
+      "example": {
+        "hi": "टीम ने सभी वेब सर्वरों पर सुरक्षा अपडेट इंस्टॉल करने के लिए Ansible का उपयोग किया।",
+        "en": "The team used Ansible to install security updates on all web servers."
+      },
+      "caution": {
+        "hi": "प्लेबुक में एक गलत कमांड कई सर्वरों को एक साथ प्रभावित कर सकती है।",
+        "en": "An incorrect command in a playbook can affect multiple servers at once."
+      },
+      "related": [
+        "YAML",
+        "SSH",
+        "Docker",
+        "DevOps"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    },
+    {
+      "id": "w-r2v5ejdj",
+      "term": "Apache Airflow",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "अपाचे जनजातीय नाम तथा हवा की गति या प्रवाह",
+        "en": "Apache tribal name and the movement or flow of air"
+      },
+      "field_meaning_en": "It is a tool for managing workflows.",
+      "effect": {
+        "hi": "जटिल डेटा पाइपलाइनों को शेड्यूल करना और ट्रैक करना आसान हो जाता है।",
+        "en": "Scheduling and tracking complex data pipelines becomes easy."
+      },
+      "effect_flow": [
+        {
+          "hi": "डेवलपर कोड के रूप में वर्कफ़्लो को परिभाषित करता है।",
+          "en": "Developer defines a workflow as code."
+        },
+        {
+          "hi": "Airflow शेड्यूलर निर्धारित समय पर कार्यों को चलाता है।",
+          "en": "Airflow scheduler runs tasks at the specified time."
+        },
+        {
+          "hi": "यूज़र वेब डैशबोर्ड पर प्रगति की निगरानी करता है।",
+          "en": "User monitors the progress on the web dashboard."
+        }
+      ],
+      "usage": {
+        "hi": "डेटा इंजीनियरिंग में प्रतिदिन डेटा प्रोसेसिंग कार्यों को स्वचालित करने के लिए उपयोग किया जाता है।",
+        "en": "Used in data engineering to automate daily data processing tasks."
+      },
+      "example": {
+        "hi": "कंपनी हर रात डेटा प्रोसेसिंग वर्कफ़्लो चलाने के लिए Apache Airflow का उपयोग करती है।",
+        "en": "The company uses Apache Airflow to run data processing workflows every night."
+      },
+      "caution": {
+        "hi": "बहुत अधिक डेटा प्रोसेसिंग का काम सीधे Airflow में करने से परफॉर्मेंस धीमी हो सकती है।",
+        "en": "Doing heavy data processing directly inside Airflow can slow down performance."
+      },
+      "related": [
+        "DAG",
+        "ETL pipeline",
+        "Cron job",
+        "Celery"
+      ],
+      "_writer": "contrib-f4919c24ee9b/google-ai-studio/gemini-3.5-flash",
+      "_objections": [
+        "no checker available now"
+      ]
+    }
+  ]
+}
