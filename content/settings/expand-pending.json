@@ -433,104 +433,320 @@
     },
     "at": "2026-12-14T11:22:36.190Z"
   },
-  "w-fssnrv3n": {
+  "w-7v439kfi": {
     "e": {
-      "term": "Bounce rate",
-      "level": "basic",
-      "term_hi": null,
-      "literal_meaning": {
-        "hi": "उछलने की दर",
-        "en": "The rate of bouncing"
-      },
-      "field_meaning_en": "The percentage of leaving on the first page only.",
-      "effect": {
-        "hi": "वेबसाइट की उपयोगिता और उपयोगकर्ता संतुष्टि का स्तर बदलता है।",
-        "en": "The level of website utility and user satisfaction changes."
-      },
-      "effect_flow": [
-        {
-          "hi": "उपयोगकर्ता एक पेज पर आते हैं।",
-          "en": "A user arrives on a page."
-        },
-        {
-          "hi": "उपयोगकर्ता बिना किसी अन्य पेज खोले चले जाते हैं।",
-          "en": "The user leaves without opening any other page."
-        },
-        {
-          "hi": "बाउंस रेट का मान बढ़ जाता है।",
-          "en": "The bounce rate value increases."
-        }
-      ],
-      "usage": {
-        "hi": "SEO विश्लेषण और वेबसाइट प्रदर्शन ट्रैकिंग में उपयोग किया जाता है।",
-        "en": "Used in SEO analysis and website performance tracking."
-      },
-      "example": {
-        "hi": "उच्च बाउंस रेट यह संकेत देता है कि पेज का सामग्री दर्शकों को आकर्षित नहीं कर रहा है।",
-        "en": "A high bounce rate indicates that the page content is not engaging the viewers."
-      },
-      "caution": {
-        "hi": "ब्लॉग या लेख के लिए उच्च बाउंस रेट हमेशा बुरा नहीं होता है।",
-        "en": "A high bounce rate is not always bad for blogs or articles."
-      },
-      "related": [
-        "Page views",
-        "Session duration",
-        "Click-through rate",
-        "User engagement"
-      ]
-    },
-    "row": {
-      "service": "groq",
-      "model": "qwen/qwen3.8-27b",
-      "company": "Alibaba"
-    },
-    "at": "2026-12-19T06:00:29.176Z"
-  },
-  "w-zssf6a6u": {
-    "e": {
-      "term": "Canonicalization",
+      "term": "Cloaking",
       "level": "advanced",
       "term_hi": null,
       "literal_meaning": {
-        "hi": "कैनोनिकल (मानक) बनाने की प्रक्रिया।",
-        "en": "The process of making something canonical (standard)."
+        "hi": "छिपाना",
+        "en": "to hide"
       },
-      "field_meaning_en": "Choosing the main URL for a duplicate page.",
+      "field_meaning_en": "Show different content to search engines and users.",
       "effect": {
-        "hi": "सर्च इंजन को पता चलता है कि कौन सा URL मुख्य है, जिससे डुप्लिकेट कंटेंट की समस्या हल होती है।",
-        "en": "Search engines know which URL is primary, resolving duplicate content issues."
+        "hi": "सर्च इंजन साइट को दंडित कर सकते हैं।",
+        "en": "Search engines may penalize the site."
       },
       "effect_flow": [
         {
-          "hi": "वेबमास्टर पेज में कैनोनिकल टैग जोड़ता है।",
-          "en": "The webmaster adds a canonical tag to the page."
+          "hi": "साइट सर्च इंजन को अलग सामग्री दिखाती है।",
+          "en": "The site serves different content to search engines."
         },
         {
-          "hi": "सर्च इंजन क्रॉलर उस टैग को पढ़ता है।",
-          "en": "The search engine crawler reads that tag."
+          "hi": "सर्च इंजन असंगति का पता लगाता है।",
+          "en": "The search engine detects the mismatch."
         },
         {
-          "hi": "सर्च इंजन केवल मुख्य URL को इंडेक्स करता है।",
-          "en": "The search engine indexes only the main URL."
+          "hi": "सर्च इंजन दंड लागू करता है।",
+          "en": "The search engine applies a penalty."
         }
       ],
       "usage": {
-        "hi": "जब एक ही कंटेंट के कई URL हों, जैसे HTTP और HTTPS या www और non-www।",
-        "en": "When there are multiple URLs for the same content, such as HTTP and HTTPS or www and non-www."
+        "hi": "जब साइट सर्च इंजन और उपयोगकर्ताओं को अलग सामग्री दिखाना चाहती है।",
+        "en": "When a site wants to show different content to search engines and users."
       },
       "example": {
-        "hi": "एक ब्लॉग पोस्ट के लिए www.example.com/post और example.com/post दोनों पर कैनोनिकल टैग से मुख्य URL तय किया जाता है।",
-        "en": "For a blog post, the main URL is determined using a canonical tag on both www.example.com/post and example.com/post."
+        "hi": "एक साइट सर्च इंजन को छूट दिखाती है लेकिन उपयोगकर्ताओं को नहीं।",
+        "en": "A site shows a discount to search engines but not to users."
       },
       "caution": {
-        "hi": "गलत URL पर कैनोनिकल टैग लगाने से सही पेज का रैंकिंग नुकसान हो सकता है।",
-        "en": "Placing a canonical tag on the wrong URL can harm the ranking of the correct page."
+        "hi": "सर्च इंजन द्वारा दंडित होने का जोखिम।",
+        "en": "Risk of being penalized by search engines."
       },
       "related": [
         "Duplicate content",
-        "Meta tag",
-        "Search engine optimization"
+        "Hidden text",
+        "Meta robots",
+        "User-agent"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-19T06:55:13.067Z"
+  },
+  "w-ei6t8s7z": {
+    "e": {
+      "term": "Competitor analysis",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "प्रतिस्पर्धी विश्लेषण",
+        "en": "analysis of competitors"
+      },
+      "field_meaning_en": "Understanding competitors' strategies",
+      "effect": {
+        "hi": "साइट की SEO रणनीति बेहतर होती है",
+        "en": "SEO strategy improves"
+      },
+      "effect_flow": [
+        {
+          "hi": "प्रतिस्पर्धियों के डेटा को एकत्रित करना",
+          "en": "Collect competitor data"
+        },
+        {
+          "hi": "उनकी ताकत और कमजोरियों का विश्लेषण करना",
+          "en": "Analyze their strengths and weaknesses"
+        },
+        {
+          "hi": "अपनी SEO रणनीति को समायोजित करना",
+          "en": "Adjust your SEO strategy"
+        }
+      ],
+      "usage": {
+        "hi": "SEO योजना बनाते समय",
+        "en": "When planning SEO"
+      },
+      "example": {
+        "hi": "हमने प्रतियोगी विश्लेषण किया और अपनी कीवर्ड रणनीति बदली।",
+        "en": "We performed competitor analysis and changed our keyword strategy."
+      },
+      "caution": {
+        "hi": "सिर्फ डेटा पर निर्भर रहना, बिना संदर्भ के",
+        "en": "Relying solely on data without context"
+      },
+      "related": [
+        "Keyword research",
+        "Backlink analysis",
+        "Market segmentation"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-19T06:55:13.067Z"
+  },
+  "w-qdtzkrdd": {
+    "e": {
+      "term": "Content farm",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सामग्री का फार्म",
+        "en": "farm of content"
+      },
+      "field_meaning_en": "Creating large-scale content without value",
+      "effect": {
+        "hi": "सर्च इंजन दंड का जोखिम बढ़ता है",
+        "en": "Risk of search engine penalties increases"
+      },
+      "effect_flow": [
+        {
+          "hi": "बड़ी मात्रा में कम गुणवत्ता का कंटेंट बनाना",
+          "en": "Create large amounts of low-quality content"
+        },
+        {
+          "hi": "सर्च इंजन इसे स्पैम मानते हैं",
+          "en": "Search engines consider it spam"
+        },
+        {
+          "hi": "दंड या रैंकिंग में गिरावट होती है",
+          "en": "Penalty or drop in rankings occurs"
+        }
+      ],
+      "usage": {
+        "hi": "कम गुणवत्ता वाली वेबसाइटों पर",
+        "en": "On low-quality websites"
+      },
+      "example": {
+        "hi": "कई वेबसाइटें कंटेंट फार्म चलाती हैं जो कम गुणवत्ता के लेख प्रकाशित करती हैं।",
+        "en": "Many websites run content farms that publish low-quality articles."
+      },
+      "caution": {
+        "hi": "सर्च इंजन दंड का जोखिम",
+        "en": "Risk of search engine penalties"
+      },
+      "related": [
+        "Low-quality content",
+        "Duplicate content",
+        "PBN (Private Blog Network)"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-19T06:55:13.067Z"
+  },
+  "w-duy8rhkk": {
+    "e": {
+      "term": "Content marketing",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सामग्री का विपणन",
+        "en": "marketing of content"
+      },
+      "field_meaning_en": "Use useful content to attract audiences.",
+      "effect": {
+        "hi": "दर्शकों की सहभागिता बढ़ती है और वेबसाइट पर ट्रैफ़िक बढ़ता है।",
+        "en": "Audience engagement increases and website traffic rises."
+      },
+      "effect_flow": [
+        {
+          "hi": "उपयोगी सामग्री बनाएं",
+          "en": "Create useful content"
+        },
+        {
+          "hi": "सामग्री को प्रचारित करें",
+          "en": "Promote the content"
+        },
+        {
+          "hi": "दर्शकों को आकर्षित करें",
+          "en": "Attract the audience"
+        }
+      ],
+      "usage": {
+        "hi": "वेबसाइट पर उपयोगी सामग्री प्रकाशित करके दर्शकों को आकर्षित करने के लिए।",
+        "en": "Used to attract audiences by publishing useful content on a website."
+      },
+      "example": {
+        "hi": "हमने ब्लॉग पर एक गाइड प्रकाशित किया, जिससे ट्रैफ़िक बढ़ा।",
+        "en": "We published a guide on the blog, which increased traffic."
+      },
+      "caution": {
+        "hi": "सिर्फ कीवर्ड पर ध्यान देने से सामग्री की गुणवत्ता घट सकती है।",
+        "en": "Focusing only on keywords can reduce content quality."
+      },
+      "related": [
+        "SEO",
+        "Keyword research",
+        "Link building",
+        "Content calendar",
+        "Audience segmentation"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-19T06:59:29.668Z"
+  },
+  "w-jbkqjamp": {
+    "e": {
+      "term": "Content strategy",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "सामग्री की वेब योजना",
+        "en": "web plan for content"
+      },
+      "field_meaning_en": "Web plan for content.",
+      "effect": {
+        "hi": "संगठित सामग्री से ब्रांड की विश्वसनीयता बढ़ती है और उपयोगकर्ता अनुभव सुधरता है।",
+        "en": "Organized content increases brand credibility and improves user experience."
+      },
+      "effect_flow": [
+        {
+          "hi": "लक्ष्य परिभाषित करें",
+          "en": "Define goals"
+        },
+        {
+          "hi": "सामग्री के प्रकार की योजना बनाएं",
+          "en": "Plan content types"
+        },
+        {
+          "hi": "प्रकाशित करें और मूल्यांकन करें",
+          "en": "Publish and evaluate"
+        }
+      ],
+      "usage": {
+        "hi": "वेबसाइट पर सामग्री को व्यवस्थित करने के लिए।",
+        "en": "Used to organize content on a website."
+      },
+      "example": {
+        "hi": "हमने नई वेबसाइट के लिए एक सामग्री रणनीति बनाई।",
+        "en": "We created a content strategy for the new website."
+      },
+      "caution": {
+        "hi": "अस्पष्ट लक्ष्यों से रणनीति असंगत हो सकती है।",
+        "en": "Unclear goals can make the strategy inconsistent."
+      },
+      "related": [
+        "Content calendar",
+        "Audience personas",
+        "SEO",
+        "Content audit",
+        "Content governance"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "openai/gpt-oss-20b",
+      "company": "OpenAI"
+    },
+    "at": "2026-12-19T06:59:29.668Z"
+  },
+  "w-cjz8x8hi": {
+    "e": {
+      "term": "Conversion rate",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बदलाव की दर",
+        "en": "The rate of change"
+      },
+      "field_meaning_en": "The percentage of visitors who complete the desired action.",
+      "effect": {
+        "hi": "यह बताता है कि वेबसाइट कितनी प्रभावी है।",
+        "en": "It indicates how effective the website is."
+      },
+      "effect_flow": [
+        {
+          "hi": "विज़िटर्स वेबसाइट पर आते हैं।",
+          "en": "Visitors arrive on the website."
+        },
+        {
+          "hi": "कुछ विज़िटर्स लक्षित क्रिया करते हैं।",
+          "en": "Some visitors perform the target action."
+        },
+        {
+          "hi": "कुल विज़िटर्स में से इसका अनुपात निकाला जाता है।",
+          "en": "The ratio is calculated from total visitors."
+        }
+      ],
+      "usage": {
+        "hi": "मार्केटिंग और वेब एनालिटिक्स में उपयोग किया जाता है।",
+        "en": "Used in marketing and web analytics."
+      },
+      "example": {
+        "hi": "हमारी वेबसाइट का कन्वर्जन रेट इस महीने बढ़ा।",
+        "en": "Our website's conversion rate increased this month."
+      },
+      "caution": {
+        "hi": "सही लक्षित क्रिया परिभाषित न करना गलत डेटा देता है।",
+        "en": "Not defining the target action correctly leads to wrong data."
+      },
+      "related": [
+        "Click-through rate",
+        "Bounce rate",
+        "Funnel analysis"
       ]
     },
     "row": {
@@ -538,6 +754,113 @@
       "model": "qwen/qwen3.8-27b",
       "company": "Alibaba"
     },
-    "at": "2026-12-19T06:14:25.107Z"
+    "at": "2026-12-19T06:59:29.668Z"
+  },
+  "w-midtgxtx": {
+    "e": {
+      "term": "Conversion rate optimization",
+      "level": "advanced",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "बदलाव दर को सर्वोत्तम बनाना",
+        "en": "Making the change rate optimal"
+      },
+      "field_meaning_en": "The process of increasing the conversion rate on a website.",
+      "effect": {
+        "hi": "वेबसाइट से अधिक लीड्स या बिक्री होती है।",
+        "en": "More leads or sales are generated from the website."
+      },
+      "effect_flow": [
+        {
+          "hi": "वेबसाइट पर बदलाव किए जाते हैं।",
+          "en": "Changes are made on the website."
+        },
+        {
+          "hi": "विज़िटर्स की प्रतिक्रिया मापी जाती है।",
+          "en": "Visitor response is measured."
+        },
+        {
+          "hi": "बेहतर परिणाम वाले बदलाव रखे जाते हैं।",
+          "en": "Changes with better results are kept."
+        }
+      ],
+      "usage": {
+        "hi": "डिजिटल मार्केटिंग और UX डिज़ाइन में उपयोग किया जाता है।",
+        "en": "Used in digital marketing and UX design."
+      },
+      "example": {
+        "hi": "हमने बटन का रंग बदलकर कन्वर्ज़न रेट ऑप्टिमाइज़ेशन किया।",
+        "en": "We performed conversion rate optimization by changing the button color."
+      },
+      "caution": {
+        "hi": "बिना परीक्षण के बदलाव करने से परिणाम बिगड़ सकते हैं।",
+        "en": "Making changes without testing can worsen results."
+      },
+      "related": [
+        "A/B testing",
+        "User experience",
+        "Call to action"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-19T06:59:29.668Z"
+  },
+  "w-6adyndm6": {
+    "e": {
+      "term": "Core Web Vitals",
+      "level": "basic",
+      "term_hi": null,
+      "literal_meaning": {
+        "hi": "मुख्य वेब संकेत",
+        "en": "Main web signals"
+      },
+      "field_meaning_en": "Page experience metrics.",
+      "effect": {
+        "hi": "यूज़र के लिए पेज लोडिंग और इंटरैक्टिविटी का अनुभव बेहतर होता है।",
+        "en": "The user's experience of page loading and interactivity improves."
+      },
+      "effect_flow": [
+        {
+          "hi": "ब्राउज़र पेज के प्रदर्शन डेटा को मापता है।",
+          "en": "The browser measures the page performance data."
+        },
+        {
+          "hi": "गूगल इन मेट्रिक्स का विश्लेषण करके स्कोर बनाता है।",
+          "en": "Google analyzes these metrics to create a score."
+        },
+        {
+          "hi": "बेहतर स्कोर से सर्च रिजल्ट्स में रैंकिंग में सुधार होता है।",
+          "en": "A better score leads to improved ranking in search results."
+        }
+      ],
+      "usage": {
+        "hi": "वेब डेवलपर्स और SEO विशेषज्ञ पेज स्पीड ऑप्टिमाइज़ेशन के लिए इसका उपयोग करते हैं।",
+        "en": "Web developers and SEO specialists use it for page speed optimization."
+      },
+      "example": {
+        "hi": "हमने इमेजें को कंप्रेस करके Core Web Vitals स्कोर को बेहतर बनाया।",
+        "en": "We improved the Core Web Vitals score by compressing the images."
+      },
+      "caution": {
+        "hi": "केवल टेक्निकल स्पीड पर ध्यान देना पर्याप्त नहीं है, कंटेंट की गुणवत्ता भी ज़रूरी है।",
+        "en": "Focusing only on technical speed is not enough; content quality is also necessary."
+      },
+      "related": [
+        "PageSpeed Insights",
+        "Largest Contentful Paint",
+        "First Input Delay",
+        "Cumulative Layout Shift"
+      ]
+    },
+    "row": {
+      "service": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "company": "Alibaba"
+    },
+    "at": "2026-12-19T06:59:29.668Z"
   }
 }
